@@ -24694,9 +24694,46 @@
  },
  "ioniq5": {
   "url": "https://www.araclo.com/vehicles/hyundai-ioniq-5/kronik-sorunlar",
-  "durum": "kayit_yok",
-  "kayitlar": [],
-  "ozet_sayi": null,
+  "durum": "tamam",
+  "kayitlar": [
+   {
+    "sev": "Kritik",
+    "baslik": "Şarj kontrol ünitesi (ICCU) arızası",
+    "yil": "2022–2024",
+    "maliyet": "orta",
+    "nesil": null,
+    "nesil_bas": null,
+    "nesil_bit": null,
+    "kapsam": "HMG-EGMP-125kW-RWD-58 motorunda",
+    "belirti": "Uyarılar yanar, 12 V akü şarj olmaz; güç giderek düşer, araç kaplumbağa moduna geçip tamamen durabilir",
+    "kontrol": "Yetkili serviste şasi numarasıyla şarj ünitesi geri çağırmasının yapıldığını ve ünitenin değişip değişmediğini sorun"
+   },
+   {
+    "sev": "Kritik",
+    "baslik": "Şarj kontrol ünitesi (ICCU) arızası",
+    "yil": "2022–2024",
+    "maliyet": "orta",
+    "nesil": null,
+    "nesil_bas": null,
+    "nesil_bit": null,
+    "kapsam": "HMG-EGMP-225kW-AWD-73 motorunda",
+    "belirti": "Uyarılar yanar, 12 V akü şarj olmaz; güç giderek düşer, araç kaplumbağa moduna geçip tamamen durabilir",
+    "kontrol": "Yetkili serviste şasi numarasıyla şarj ünitesi geri çağırmasının yapıldığını ve ünitenin değişip değişmediğini sorun"
+   },
+   {
+    "sev": "Kritik",
+    "baslik": "Şarj kontrol ünitesi (ICCU) arızası 2025–",
+    "yil": null,
+    "maliyet": "orta",
+    "nesil": null,
+    "nesil_bas": null,
+    "nesil_bit": null,
+    "kapsam": "HMG-EGMP-160kW-RWD-84 motorunda",
+    "belirti": "Uyarılar yanar, 12 V akü şarj olmaz; güç giderek düşer, araç kaplumbağa moduna geçip tamamen durabilir",
+    "kontrol": "Bu kasa geri çağırma kapsamında değil; serviste şarj ünitesi arıza ve değişim kaydını sorun, 12 V aküyü test ettirin"
+   }
+  ],
+  "ozet_sayi": 3,
   "sorun_satiri": 0
  },
  "jazz": {

@@ -23,7 +23,7 @@ troc,Volkswagen,T-Roc,"[2018, 2026, 'W']",2017–present,2017 | 2020 | 2025 | 20
 passat,Volkswagen,Passat,"[2015, 2026, 'D']",1973–present,1973 | 1993 | 2001 | 2005 | 2010 | 2019,aralikta,"başlangıç 2015 Wikipedia üretim aralığında (1973-günümüz); nesil başlangıcıyla eşleşmiyor [1973, 1993, 2001, 2005, 2010, 2019] (Türkiye lansmanı sonradan olabilir)"
 tiguan,Volkswagen,Tiguan,"[2016, 2026, 'W']",2007–present,2007 | 2012 | 2016 | 2017 | 2024,uyumlu,"başlangıç 2016, bir nesil başlangıcıyla (±1) uyumlu: [2007, 2012, 2016, 2017, 2024]"
 tcross,Volkswagen,T-Cross,"[2019, 2026, 'W']",December 2018 – present,2018,uyumlu,"başlangıç 2019, bir nesil başlangıcıyla (±1) uyumlu: [2018]"
-id4,Volkswagen,ID.4 / ID.7,"[2022, 2026, 'D']",2020–present,2020,aralikta,başlangıç 2022 Wikipedia üretim aralığında (2020-günümüz); nesil başlangıcıyla eşleşmiyor [2020] (Türkiye lansmanı sonradan olabilir)
+id4,Volkswagen,ID.4 / ID.7,"[2022, 2026, 'D']",2020–2026,2020,aralikta,başlangıç 2022 Wikipedia üretim aralığında (2020-2026); nesil başlangıcıyla eşleşmiyor [2020] (Türkiye lansmanı sonradan olabilir)
 octavia,Skoda,Octavia,"[2020, 2026, 'W']",1996–present,1996 | 2001 | 2004 | 2012 | 2019 | 2020,uyumlu,"başlangıç 2020, bir nesil başlangıcıyla (±1) uyumlu: [1996, 2001, 2004, 2012, 2019, 2020]"
 superb,Skoda,Superb,"[2016, 2026, 'W']",2001–present,2001 | 2008 | 2015 | 2023,uyumlu,"başlangıç 2016, bir nesil başlangıcıyla (±1) uyumlu: [2001, 2008, 2015, 2023]"
 fabia,Skoda,Fabia,"[2022, 2026, 'W']",1999–present,1999 | 2007 | 2014 | 2021,uyumlu,"başlangıç 2022, bir nesil başlangıcıyla (±1) uyumlu: [1999, 2007, 2014, 2021]"
@@ -84,7 +84,7 @@ micra,Nissan,Micra,"[2017, 2023, 'W']",1982–present,1982 | 1992 | 1997 | 2002 
 xtrail,Nissan,X-Trail,"[2014, 2026, 'W']",2000–present,2000 | 2007 | 2013 | 2017 | 2021 | 2025 | 2026 | 2027,uyumlu,"başlangıç 2014, bir nesil başlangıcıyla (±1) uyumlu: [2000, 2007, 2013, 2017, 2021, 2025, 2026, 2027]"
 civic,Honda,Civic,"[2016, 2026, 'W']",1972–present,1972 | 1979 | 1983 | 1987 | 1991 | 1995 | 2000 | 2005 | 2011 | 2015 | 2021,uyumlu,"başlangıç 2016, bir nesil başlangıcıyla (±1) uyumlu: [1972, 1979, 1983, 1987, 1991, 1995, 2000, 2005, 2011, 2015, 2021]"
 city,Honda,City,"[2020, 2026, 'W']",1981–1995; 1996–present,1981 | 1986 | 1996 | 2002 | 2008 | 2013 | 2019,uyumlu,"başlangıç 2020, bir nesil başlangıcıyla (±1) uyumlu: [1981, 1986, 1996, 2002, 2008, 2013, 2019]"
-crv,Honda,CR-V,"[2019, 2026, 'D']",1995–present,1995 | 2001 | 2002 | 2007 | 2012 | 2017 | 2023,aralikta,"başlangıç 2019 Wikipedia üretim aralığında (1995-günümüz); nesil başlangıcıyla eşleşmiyor [1995, 2001, 2002, 2007, 2012, 2017, 2023] (Türkiye lansmanı sonradan olabilir)"
+crv,Honda,CR-V,"[2019, 2026, 'D']",1995–present,1995 | 2001 | 2002 | 2007 | 2012 | 2017 | 2023 | 2027 | 2028,aralikta,"başlangıç 2019 Wikipedia üretim aralığında (1995-günümüz); nesil başlangıcıyla eşleşmiyor [1995, 2001, 2002, 2007, 2012, 2017, 2023, 2027, 2028] (Türkiye lansmanı sonradan olabilir)"
 hrv,Honda,HR-V,"[2015, 2026, 'D']",1999–2006; 2013–present,1999 | 2013 | 2021,aralikta,"başlangıç 2015 Wikipedia üretim aralığında (1999-günümüz); nesil başlangıcıyla eşleşmiyor [1999, 2013, 2021] (Türkiye lansmanı sonradan olabilir)"
 jazz,Honda,Jazz,"[2020, 2026, 'W']",June 2001 – present,2001 | 2007 | 2013 | 2020,uyumlu,"başlangıç 2020, bir nesil başlangıcıyla (±1) uyumlu: [2001, 2007, 2013, 2020]"
 b1,BMW,1 Serisi,"[2011, 2026, 'W']",2004–present,2004 | 2011 | 2019 | 2024,uyumlu,"başlangıç 2011, bir nesil başlangıcıyla (±1) uyumlu: [2004, 2011, 2019, 2024]"

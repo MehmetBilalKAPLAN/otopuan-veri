@@ -573,7 +573,6 @@
    "image",
    "manufacturer",
    "name",
-   "predecessor",
    "production",
    "related"
   ],
@@ -1219,9 +1218,10 @@
   "ham_alanlar": [],
   "sayfa": "Volkswagen ID.4",
   "url": "https://en.wikipedia.org/wiki/Volkswagen_ID.4",
-  "uretim": "2020–present",
+  "uretim": "2020–2026",
   "uretim_yillari": [
-   2020
+   2020,
+   2026
   ],
   "model_yillari": "",
   "nesil_basliklari": [],
@@ -4504,7 +4504,8 @@
    "Third generation (2007)",
    "Fourth generation (2012)",
    "Fifth generation (2017)",
-   "Sixth generation (2023)"
+   "Sixth generation (2023)",
+   "Seventh generation (2028)"
   ],
   "bilgi_kutulari": [
    {
@@ -4521,6 +4522,11 @@
     "ad": "Second generation",
     "uretim": "2001–2006",
     "model_yillari": "2002–2006"
+   },
+   {
+    "ad": "Seventh generation",
+    "uretim": "2027 (to commence)",
+    "model_yillari": "2028"
    }
   ],
   "id": "crv",
