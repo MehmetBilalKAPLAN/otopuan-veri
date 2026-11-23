@@ -72,10 +72,41 @@ Togg T10F Elektrikli 2025– RWD Standart Menzil
 RWD Uzun Menzil
 4More AWD
 TOGG T10F Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 6 Değerlendirmeler Dokümanlar
 TOGG T10F Kronik Sorunları
-Kayıtlı sorun yok
-Bu araç için onaylanmış kronik sorun kaydı henüz yok.
+6 bilinen sorun · önem sırasıyla · nesle göre
+4 yüksek 2 orta
+Togg T10F 2025– 6 sorun
+Yüksek Dahili AC şarj ünitesinin (araç içi şarj cihazı) arızalanması Onarım maliyeti yüksek
+Belirtiler
+Ev tipi kabloda ya da AC istasyonda şarj başlamaz veya hemen kesilir; araç yalnız DC hızlı şarjla doldurulabilir. Parça değişimi için servis bekleme süresi uzun
+Alırken kontrol edin
+Aracı alırken hem ev tipi kabloyla hem de bir AC istasyonda en az 15 dakika şarj edin; servis kaydında şarj ünitesi değişimi olup olmadığını ve garanti durumunu sorun
+Yüksek Klimanın tamamen çalışmaz hale gelmesi Onarım maliyeti orta
+Belirtiler
+Klima ve fan çalışmaz, camlar buğulanır; çoğu zaman ekranda acil çağrı (SOS) sistemi arızası uyarısıyla birlikte görülür. Modem değişimi ya da yazılım sıfırlamasından sonra tekrar edebilir
+Alırken kontrol edin
+Klimayı soğutma ve ısıtmada 15 dakika çalıştırın, ön cam buğu çözmeyi deneyin; ekranda SOS ya da bağlantı uyarısı olup olmadığına bakın, servis kaydında modem veya kontrol modülü değişimini sorun
+Yüksek 12 V akünün park halinde boşalması 2025–2026 Onarım maliyeti düşük
+Belirtiler
+Bir süre park halinde kalan araç açılmaz ya da çalışmaz, ekranda enerji sistemi uyarıları çıkar; yol yardımı gerekir. Aynı araçta tekrar edebilir
+Alırken kontrol edin
+Servis kaydında 12 V akü değişimi ya da takviye kaydı olup olmadığını sorun; yazılımın güncel sürümde olduğunu kontrol edin, aracı birkaç gün bekletilmiş haldeyken çalıştırmayı deneyin
+Yüksek Lastik yanağının küçük darbede yarılması Onarım maliyeti orta
+Belirtiler
+Fabrika çıkışı alçak profilli lastikler küçük bir çukurda ya da düz yolda yanaktan yarılır; araçta stepne olmadığı için araç yolda kalır
+Alırken kontrol edin
+Dört lastiğin yanaklarında şişlik, kesik ve jantta darbe izi arayın; lastik basıncını kontrol edin, araçta tamir kiti olup olmadığına bakın
+Orta Multimedya ve gösterge ekranlarının donması ya da kararması 2025–2026 Onarım maliyeti düşük
+Belirtiler
+Sürüş sırasında ekranlar kararır ya da donar, ses sistemi takılır; bazı araçlarda ekranlar günlerce açılmaz. Çoğu zaman yeniden başlatınca düzelir
+Alırken kontrol edin
+Ekranı, navigasyonu ve ses sistemini 15 dakika kullanın; yazılım sürümünü kontrol edin ve servis kaydında ekran ya da ana ünite değişimini sorun
+Orta Geri görüş ve çevre kameralarının arızalanması Onarım maliyeti orta
+Belirtiler
+Geri vitese alınca kamera görüntüsü gelmez ya da kamera hatası uyarısı çıkar; bazı araçlarda yazılım güncellemesinden sonra başlar, kamera değişimi gerekir
+Alırken kontrol edin
+Geri vitese birkaç kez geçip arka ve çevre kameralarının görüntüsünü kontrol edin; servis kaydında kamera değişimini sorun
 Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.

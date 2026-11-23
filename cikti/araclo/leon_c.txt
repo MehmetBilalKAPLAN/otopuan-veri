@@ -75,10 +75,76 @@ Cupra Leon KL 2021–2024 1.4 e-Hybrid Şarj edilebilir hibrit
 2.0 TSI
 1.5 eTSI
 Cupra Leon Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 11 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 23 Değerlendirmeler Dokümanlar
 Cupra Leon Kronik Sorunları
-11 bilinen sorun · önem sırasıyla · nesle göre
-3 kritik 4 yüksek 4 orta
+23 bilinen sorun · önem sırasıyla · nesle göre
+5 kritik 6 yüksek 9 orta 3 düşük
+Cupra Leon KL (makyajlı) 2024– 3 Cupra Leon KL 2021–2024 9 Tüm nesiller 11
+Cupra Leon KL (makyajlı) 2024– 3 sorun
+Kritik Elektrikli direksiyon yardımının yazılım hatasıyla kesilmesi (geri çağırma) 2024–2026 Onarım maliyeti düşük
+Belirtiler
+Bazı sürüş koşullarında direksiyon yardımı anlık kesilir, özellikle virajda direksiyon birden ağırlaşır
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla direksiyon yazılımı geri çağırma kaydının kapatılıp kapatılmadığını sorun
+Orta Adaptif süspansiyonda (DCC) ön amortisörlerin tıkırdaması Onarım maliyeti orta
+Belirtiler
+Araç yeniyken bile kasis ve bozuk yolda önden tıkırtı ya da vuruntu sesi gelir; servisteki yağlama işe yaramaz, amortisör değişiminden sonra da azalarak sürebilir
+Alırken kontrol edin
+Test sürüşünü kasisli ve parke taşlı yolda yapın, konfor ve spor modlarında dinleyin; ön amortisörlerin garantide değişip değişmediğini sorun
+Düşük Anahtarsız giriş ve yaklaşınca kilit açma özelliğinin ara ara çalışmaması Onarım maliyeti düşük
+Belirtiler
+Araca yaklaşınca kilit açılmaz ya da uzaklaşınca kilitlenmez; bagaj anahtarsız açılmaz, anahtarın düğmesine basmak gerekir
+Alırken kontrol edin
+Anahtar cepteyken araca birkaç kez yaklaşıp uzaklaşın, kapıları ve bagajı kolla açmayı deneyin; yazılım güncellemesinin yapılıp yapılmadığını sorun
+Cupra Leon KL 2021–2024 9 sorun
+Neslin tamamında · 8
+Kritik Ön emniyet kemeri bağlantı noktasının hatalı üretilmesi (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Belirtiler
+Sürüşte belirti vermez; kaza ya da sert frenlemede ön kemerin bağlantı noktası yeterince dayanmayabilir, yaralanma riski artar
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla emniyet kemeri bağlantısı geri çağırma kaydının kapatılıp kapatılmadığını sorun; özellikle 2021 başı üretimlerde
+Yüksek Acil çağrı (SOS) modülü arızası ve sürücü destek sistemlerinin devre dışı kalması 2021–2022 Onarım maliyeti orta
+Belirtiler
+Göstergede sarı üçgenle birlikte acil çağrı arızası uyarısı çıkar; ön hoparlörden çift tıklama sesi gelir, navigasyon ve bağlantılı servisler kesilir; adaptif hız sabitleyici, çarpışma önleme ve şerit asistanı kullanılamaz hale gelebilir
+Alırken kontrol edin
+Test sürüşünde göstergede SOS ya da asistan arızası uyarısı olup olmadığına bakın, ön hoparlörde tıklama sesini dinleyin; serviste tavandaki telematik modülün değiştirilip değiştirilmediğini ve yazılım güncellemelerini sorun
+Yüksek Radyatörün yerine sağlam sabitlenmemesi (geri çağırma) 2021–2022 Onarım maliyeti düşük
+Belirtiler
+Radyatör yerinden oynayabilir ve motor soğutma suyu kaçırabilir; soğutma suyu uyarısı yanar, motor hararet yapabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla radyatör bağlantısı geri çağırma kaydını sorun; motor bölmesinde soğutma suyu izi ve eksilmesi olup olmadığına bakın
+Orta Multimedya ekranının donması, kararması ve kendi kendine yeniden başlaması 2021–2023 Onarım maliyeti düşük
+Belirtiler
+Ekran donar ya da kararır, çoğunlukla çalıştırmadan sonraki ilk dakikalarda kendiliğinden yeniden başlar; Apple CarPlay ve Android Auto kopar, dokunmatik geç tepki verir; ekran gidince klima ayarı, sürüş modu seçimi ve geri görüş kamerası da kullanılamaz
+Alırken kontrol edin
+Ekranı 15-20 dakika kullanın, telefonu bağlayıp kamerayı birkaç kez açıp kapatın; ayarlardan yazılım sürümüne bakın, eski sürümdeyse serviste güncel yazılımın yüklenmesini isteyin
+Orta Park sensörlerinin ve manevra freninin devre dışı kalması Onarım maliyeti orta
+Belirtiler
+Çalıştırınca ya da geri vitese takınca park sistemi kullanılamıyor, manevra freni şu an kullanılamıyor gibi uyarılar çıkar; ön ya da yan sensörler çalışmaz; çoğunlukla ıslak, soğuk ya da çok sıcak havada görülür, aracı kapatıp açınca geçebilir
+Alırken kontrol edin
+Aracı birkaç kez çalıştırıp geri vitese takın, ön, yan ve arka sensörlerin hepsinin uyarı verdiğini kontrol edin; servis geçmişinde sensör ya da yazılım işlemi olup olmadığını sorun
+Orta Adaptif süspansiyonda (DCC) ön amortisörlerin tıkırdaması Onarım maliyeti orta
+Belirtiler
+Kasis ve bozuk yolda, düşük hızda önden metalik tık ya da boğuk vuruntu sesi gelir; yalnız adaptif süspansiyonlu araçlarda görülür, amortisör fişi çıkarılınca ses kesilir
+Alırken kontrol edin
+Test sürüşünü kasisli ve parke taşlı yolda yapın, konfor ve spor modlarında ayrı ayrı dinleyin; ön amortisörlerin garantide değişip değişmediğini sorun
+Düşük Anahtarsız girişin ara ara çalışmaması Onarım maliyeti düşük
+Belirtiler
+Kapı kolu ya da bagaj anahtarsız açılmaz, anahtarın düğmesine basmak gerekir; kilitleme genelde çalışır, açma ara ara başarısız olur
+Alırken kontrol edin
+Anahtar cepteyken iki ön kapıyı ve bagajı birkaç kez kolla açmayı deneyin; iki anahtarı da ayrı ayrı deneyin
+Düşük Kapı döşemeleri ve torpidodan gıcırtı ve tıkırtı Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda kapı döşemelerinden, torpido çevresinden ya da arka koltuk sırtı kilidinden tıkırtı ve gıcırtı gelir
+Alırken kontrol edin
+Test sürüşünü bozuk yolda radyo kapalıyken yapın; arka koltuk sırtını ve kapı döşemelerini elle bastırarak sesin kesilip kesilmediğine bakın
+1.4 e-Hybrid motorunda · 1
+Orta Arka fren disklerinin paslanması ve oyulması Onarım maliyeti düşük
+Belirtiler
+Fren çoğunlukla elektrik motoruyla yapıldığı için arka diskler az çalışır; disk yüzeyi paslanır, oyuk ve çizgiler oluşur, balata diske düzgün oturmaz; muayenede arka fren dengesizliği çıkabilir
+Alırken kontrol edin
+Jantların arasından arka disk yüzeyine bakın, pas ve oyuk olup olmadığını kontrol edin; disk ve balata değişimi yapılıp yapılmadığını sorun
+Tüm nesillerde (motor ve şanzıman) 11 sorun
 EA211-1.5eTSI motorunda · 1
 Kritik 48 V marş-şarj ünitesi (alternatör) ya da 48 V akü arızası Onarım maliyeti yüksek
 Belirtiler

@@ -81,10 +81,167 @@ CR-V III 2007–2009 2.0 i-VTEC
 CR-V II 2002–2006 2.0 i-VTEC
 2.2 i-CTDi
 Honda CR-V Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 10 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 37 Değerlendirmeler Dokümanlar
 Honda CR-V Kronik Sorunları
-10 bilinen sorun · önem sırasıyla · nesle göre
-2 yüksek 8 orta
+37 bilinen sorun · önem sırasıyla · nesle göre
+9 kritik 3 yüksek 25 orta
+CR-V VI 2023– 1 CR-V V 2018–2023 4 CR-V IV (makyajlı) 2015–2018 3 CR-V IV 2013–2015 4 CR-V III (makyajlı) 2010–2012 4 CR-V III 2007–2009 5 CR-V II 2002–2006 6 Tüm nesiller 10
+CR-V VI 2023– 1 sorun
+Kritik Çeki demiri bağlantısının yüksek gerilim ünitesine temas riski (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; yanlış etiket nedeniyle başka araca ait çeki demiri takılmış olabilir, arkadan çarpmada yüksek gerilim ünitesine değip kısa devre ve yangına yol açabilir
+Alırken kontrol edin
+Araçta çeki demiri varsa yetkili serviste şasi numarasıyla çeki demiri geri çağırma kaydını sorun
+CR-V V 2018–2023 4 sorun
+Neslin tamamında · 3
+Kritik Çarpışma önleyici fren sisteminin (CMBS) yersiz fren yapması 2018–2019 Onarım maliyeti düşük
+Belirtiler
+Önde engel yokken uyarı verir ve yolda aniden fren yapar; tabela, köprü, gölge gibi nesneleri radar engel sanabilir
+Alırken kontrol edin
+Deneme sürüşünü trafiği az bir yolda yapın, yersiz uyarı ya da fren olup olmadığına bakın; serviste CMBS yazılım güncellemesi ve kalibrasyon kaydını sorun
+Orta Multimedya ekranının donması ya da kararması Onarım maliyeti düşük
+Belirtiler
+Ekran donar, dokunmaya tepki vermez ya da 20 dakikaya kadar kararır; navigasyon, geri görüş kamerası ve ses gider, Bluetooth bağlantısı kopar. Ekranı kapatıp açmak geçici çözer
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu bağlayıp birkaç kez geri vitese takarak kamerayı açın; serviste multimedya yazılım güncellemesi yapılıp yapılmadığını sorun
+Orta Park halinde akünün boşalması 2018–2021 Onarım maliyeti düşük
+Belirtiler
+Araç 2–5 gün beklediğinde akü biter, marş basmaz ya da hibrit sistem çalışmaz; kapatıldıktan sonra uykuya geçmeyen bir beyin akım çeker. Yazılım güncellemesiyle çoğunlukla düzelir
+Alırken kontrol edin
+Aküyü ölçtürüp yaşını öğrenin; serviste akü boşalmasına yönelik yazılım güncellemesinin yapılıp yapılmadığını sorun
+2.0 i-MMD Hybrid motorunda · 1
+Kritik 12 V akü kablosunda sigorta olmaması (geri çağırma) 2019–2022 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; sol ön çamurluk bölgesinden alınan bir darbede sigortasız akü kablosu kısa devre yapıp aşırı ısınabilir ve yangın çıkarabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla akü kablosuna sigorta eklenmesi geri çağırmasının yapılıp yapılmadığını sorun
+CR-V IV (makyajlı) 2015–2018 3 sorun
+Orta Kapı kilit motorlarının arızalanması 100.000 km sonrası Onarım maliyeti düşük
+Belirtiler
+Kilitlerken kapı içinden yüksek takırtı ya da vızıltı, sonra hırıltı gelir; kapı sonunda kumandaya ve merkezi kilide tepki vermez
+Alırken kontrol edin
+Kumanda, anahtar ve iç düğmeyle her kapıyı ayrı ayrı birkaç kez kilitleyip açın, ses dinleyin
+Orta Park halinde akünün boşalması (Honda Connect ünitesi) Onarım maliyeti orta
+Belirtiler
+Araç birkaç gün beklediğinde akü biter, marş basmaz; bazı araçlarda Honda Connect multimedya ünitesi kontak kapalıyken akım çeker ve ünite değişimi gerekir
+Alırken kontrol edin
+Aküyü ölçtürüp yaşını öğrenin, servis kayıtlarında akü ya da multimedya ünitesi değişimi var mı bakın; mümkünse araç birkaç gün bekledikten sonra ilk marşı deneyin
+Orta Teker rulmanlarının erken bozulması Onarım maliyeti orta
+Belirtiler
+Hız arttıkça yükselen uğultu ya da inleme gelir, virajda ses değişir; düşük kilometrede bile görülebilir
+Alırken kontrol edin
+Deneme sürüşünde 60–100 km/s arasında uğultu dinleyin, hafif sağa sola yüklenince sesin değişip değişmediğine bakın; lifte tekerlerde boşluk kontrol ettirin
+CR-V IV 2013–2015 4 sorun
+Kritik Çarpışma önleyici fren sisteminin (CMBS) yersiz fren yapması (geri çağırma) 2013–2014 Onarım maliyeti düşük
+Belirtiler
+Yol kenarındaki metal korkuluk ya da tel çit gibi nesneleri engel sanıp uyarı verir ve yolda aniden sert fren yapabilir
+Alırken kontrol edin
+Araçta CMBS varsa yetkili serviste şasi numarasıyla CMBS yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun
+Orta Kapı kilit motorlarının arızalanması 100.000 km sonrası Onarım maliyeti düşük
+Belirtiler
+Kilitlerken kapı içinden yüksek takırtı, sonra plastik dişli sıyırınca hırıltı gelir; kapı sonunda kumandaya ve merkezi kilide tepki vermez, çoğunlukla önce ön yolcu kapısında başlar
+Alırken kontrol edin
+Kumanda, anahtar ve iç düğmeyle her kapıyı ayrı ayrı birkaç kez kilitleyip açın, ses dinleyin
+Orta Park halinde akünün boşalması Onarım maliyeti düşük
+Belirtiler
+Araç 3–5 gün beklediğinde akü biter, marş basmaz; çoğu zaman yazılım güncellemesi ya da akım çeken modülün bulunmasıyla düzelir
+Alırken kontrol edin
+Aküyü ölçtürüp yaşını öğrenin, servis kayıtlarında sık akü değişimi var mı bakın; mümkünse araç birkaç gün bekledikten sonra ilk marşı deneyin
+Orta Teker rulmanlarının erken bozulması Onarım maliyeti orta
+Belirtiler
+Hız arttıkça yükselen uğultu ya da inleme gelir, virajda ses değişir; düşük kilometrede bile görülebilir
+Alırken kontrol edin
+Deneme sürüşünde 60–100 km/s arasında uğultu dinleyin, hafif sağa sola yüklenince sesin değişip değişmediğine bakın; lifte tekerlerde boşluk kontrol ettirin
+CR-V III (makyajlı) 2010–2012 4 sorun
+Kritik Hava yastığı geri çağırmaları (Takata şişirici ve Continental kontrol ünitesi) 2010–2012 Onarım maliyeti düşük
+Belirtiler
+Çoğu zaman belirti vermez, bazen hava yastığı uyarı lambası yanar. Takata şişiricisi kazada patlayarak metal parça saçabilir; kontrol ünitesi hatasında hava yastığı gereksiz açılabilir ya da gerektiğinde açılmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla tüm hava yastığı geri çağırma işlemlerinin (şişirici ve kontrol ünitesi) yapılıp yapılmadığını sorun; hava yastığı lambasının kontak açılınca yanıp söndüğüne bakın
+Orta Klima kompresörü kavramasının arızalanması 80.000–150.000 km 2010–2011 Onarım maliyeti orta
+Belirtiler
+Klima aralıklı soğutur ya da tamamen keser; kompresör devreye girerken takırtı gelir. Kavrama bobini korozyonla bozulur, ileri aşamada kompresör kilitlenebilir
+Alırken kontrol edin
+Klimayı 10–15 dakika çalıştırın, soğukluğun kesilip gelmediğine bakın ve motor bölmesinden takırtı dinleyin; kompresör ya da kavrama değişim faturası var mı sorun
+Orta Arka diferansiyelden dönüşlerde inleme ve sarsıntı (dört çeker) 2010–2012 Onarım maliyeti düşük
+Belirtiler
+Yavaş ve keskin dönüşlerde arkadan inleme ya da sarsıntı gelir; diferansiyel yağı erken bozulur, bazı araçlarda yağa nem karışması aynı sarsıntıyı yapar
+Alırken kontrol edin
+Boş bir alanda direksiyonu sonuna kadar kırıp yavaşça birkaç tur atın; arka diferansiyel yağının (Honda Dual Pump Fluid II) değişim kaydını sorun
+Orta Park halinde akünün boşalması 2010–2012 Onarım maliyeti düşük
+Belirtiler
+Araç birkaç gün beklediğinde akü biter, marş basmaz; bazı araçlarda telefon (Bluetooth) ünitesi kontak kapalıyken akım çeker
+Alırken kontrol edin
+Aküyü ölçtürüp yaşını öğrenin, servis kayıtlarında sık akü değişimi var mı bakın; mümkünse araç birkaç gün bekledikten sonra ilk marşı deneyin
+CR-V III 2007–2009 5 sorun
+Kritik Hava yastığı geri çağırmaları (Takata şişirici ve Continental kontrol ünitesi) 2007–2009 Onarım maliyeti düşük
+Belirtiler
+Çoğu zaman belirti vermez, bazen hava yastığı uyarı lambası yanar. Takata şişiricisi kazada patlayarak metal parça saçabilir; kontrol ünitesi hatasında hava yastığı gereksiz açılabilir ya da gerektiğinde açılmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla tüm hava yastığı geri çağırma işlemlerinin (şişirici ve kontrol ünitesi) yapılıp yapılmadığını sorun; hava yastığı lambasının kontak açılınca yanıp söndüğüne bakın
+Orta Klima kompresörü kavramasının arızalanması 80.000–120.000 km 2007–2009 Onarım maliyeti orta
+Belirtiler
+Klima aralıklı soğutur ya da tamamen keser; kompresör devreye girerken takırtı gelir. Kavrama bobini korozyonla bozulur, ileri aşamada kompresör kilitlenip kayışa zarar verebilir
+Alırken kontrol edin
+Klimayı 10–15 dakika çalıştırın, soğukluğun kesilip gelmediğine bakın ve motor bölmesinden takırtı dinleyin; kompresör ya da kavrama değişim faturası var mı sorun
+Orta Kapı kilit motorlarının arızalanması 2007–2009 Onarım maliyeti düşük
+Belirtiler
+Kapılar kumandayla kilitlenmez ya da kilitlenip hemen açılır, seyir halinde kendi kendine kilitlenip açılabilir; kilitlerken kapı içinden vızıltı ya da tıkırtı gelir
+Alırken kontrol edin
+Kumanda, anahtar ve iç düğmeyle her kapıyı ayrı ayrı birkaç kez kilitleyip açın, ses dinleyin
+Orta Arka diferansiyelden dönüşlerde inleme ve sarsıntı (dört çeker) 2007–2009 Onarım maliyeti düşük
+Belirtiler
+Yavaş ve keskin dönüşlerde, özellikle direksiyon sonuna kadar kırılıyken arkadan inleme ya da sarsıntı gelir; diferansiyel yağı erken bozulur
+Alırken kontrol edin
+Boş bir alanda direksiyonu sonuna kadar kırıp yavaşça birkaç tur atın; arka diferansiyel yağının (Honda Dual Pump Fluid II) değişim kaydını sorun
+Orta Park halinde akünün boşalması 2007–2009 Onarım maliyeti düşük
+Belirtiler
+Araç birkaç gün beklediğinde akü biter, marş basmaz; bazı araçlarda telefon (Bluetooth) ünitesi ya da beyin yazılımı kaynaklı tüketim görülür, akü sık değişir
+Alırken kontrol edin
+Aküyü ölçtürüp yaşını öğrenin, servis kayıtlarında sık akü değişimi var mı bakın; mümkünse araç birkaç gün bekledikten sonra ilk marşı deneyin
+CR-V II 2002–2006 6 sorun
+Kritik Takata hava yastığı şişiricisi (geri çağırma) 2002–2006 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada sürücü ya da yolcu hava yastığının şişiricisi patlayarak metal parça saçabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla sürücü ve yolcu hava yastığı geri çağırma işlemlerinin yapılıp yapılmadığını sorun; yapılmamışsa aracı almadan yaptırın
+Kritik Sürücü kapısı cam düğmesinin su alıp erimesi (geri çağırma) 2002–2006 Onarım maliyeti düşük
+Belirtiler
+Açık camdan giren yağmur suyu sürücü kapısındaki ana cam düğmesine ulaşır; düğme çalışmaz, ısınır, yanık kokusu ya da duman gelir. Araç park halindeyken bile yangın çıkabilir
+Alırken kontrol edin
+Sürücü kapısındaki tüm cam tuşlarını deneyin, düğme çevresinde yanık izi ve koku arayın; yetkili serviste şasi numarasıyla geri çağırma işleminin yapılıp yapılmadığını sorun
+Kritik Far kolu soketinin erimesiyle kısa farların sönmesi 2002–2004 Onarım maliyeti düşük
+Belirtiler
+Kısa farlar aralıklı ya da bir anda söner; far kolunun bağlantı soketinde temas aşınır, ısınır ve plastik erir
+Alırken kontrol edin
+Farları açıp far kolunu birkaç kez kısa ve uzun arasında çevirin, kısa farların sönüp sönmediğine bakın; yetkili serviste far kolu geri çağırma kaydını sorun
+Yüksek Klima kompresörünün içten dağılması 120.000–200.000 km 2002–2006 Onarım maliyeti yüksek
+Belirtiler
+Klima birden soğutmayı keser, motor bölmesinden takırtı ya da öğütme sesi gelir. Kompresör dağılınca metal talaşı kondenser, genleşme valfi ve evaporatöre yayılır; yalnız kompresör değişirse yenisi de kısa sürede bozulur
+Alırken kontrol edin
+Klimayı en soğuk ayarda 10 dakika çalıştırın, kompresör devreye girerken ses dinleyin; daha önce kompresör değiştiyse sistemin tamamen temizlenip temizlenmediğini faturadan sorun
+Orta Arka diferansiyelden dönüşlerde inleme ve sarsıntı (dört çeker) 2002–2006 Onarım maliyeti düşük
+Belirtiler
+Yavaş ve keskin dönüşlerde arkadan inleme, takırtı ya da zıplama gibi sarsıntı gelir; diferansiyel yağı eskidikçe artar, ihmal edilirse diferansiyel onarımı ya da değişimi gerekir
+Alırken kontrol edin
+Boş bir alanda direksiyonu sonuna kadar kırıp yavaşça birkaç tur atın; arka diferansiyel yağının (Honda Dual Pump Fluid II) düzenli değiştiğini servis kaydından görün
+Orta Arka çamurluk kemerleri, marşpiyel ve bagaj kapağı dikişinde paslanma Onarım maliyeti orta
+Belirtiler
+Arka teker kemerlerinde, marşpiyellerde ve bagaj kapağı alt dikişinde boya kabarır, pas çıkar; ileri aşamada süspansiyon bağlantı noktalarına ilerler
+Alırken kontrol edin
+Arka teker kemerlerini, marşpiyelleri ve bagaj kapağının alt kenarını inceleyin; lifte alt şasi, süspansiyon bağlantıları ve fren borularındaki pası kontrol ettirin
+Tüm nesillerde (motor ve şanzıman) 10 sorun
+N22B-2.2iDTEC motorunda · 2
+Yüksek Partikül filtresi rejenerasyonunda yağ seviyesinin yükselmesi 2008–2011 Onarım maliyeti yüksek
+Belirtiler
+Filtre uyarı lambası yanar, motor güç kaybına geçer, yağ çubuğunda seviye artar
+Alırken kontrol edin
+Yağ çubuğunda seviyenin üst sınırı aşmadığına bakın; yazılım güncellemesinin yapıldığını yetkili serviste sorun
+Orta EGR borusunun esnek bağlantısından çatlaması Onarım maliyeti orta
+Belirtiler
+Motor bölmesinden tıslama, dizel kokusu, arıza lambası ve zamanla güç kaybı
+Alırken kontrol edin
+Motor çalışırken EGR borusu çevresini dinleyin; revize borunun takılıp takılmadığını sorun
 N22A-2.2iCTDi motorunda · 3
 Yüksek Eksantrik zincirinin uzaması (2006 öncesi motorlar) 100.000–150.000 km 2003–2005 Onarım maliyeti yüksek
 Belirtiler
@@ -101,29 +258,18 @@ Belirtiler
 Çekiş düşer, sabah zor çalışır, rölanti düzensizleşir, arıza lambası yanar
 Alırken kontrol edin
 Kısa yol ağırlıklı kullanılmış araçta EGR temizliği ya da değişimini sorun
-N22B-2.2iDTEC motorunda · 2
-Yüksek Partikül filtresi rejenerasyonunda yağ seviyesinin yükselmesi 2008–2011 Onarım maliyeti yüksek
-Belirtiler
-Filtre uyarı lambası yanar, motor güç kaybına geçer, yağ çubuğunda seviye artar
-Alırken kontrol edin
-Yağ çubuğunda seviyenin üst sınırı aşmadığına bakın; yazılım güncellemesinin yapıldığını yetkili serviste sorun
-Orta EGR borusunun esnek bağlantısından çatlaması Onarım maliyeti orta
-Belirtiler
-Motor bölmesinden tıslama, dizel kokusu, arıza lambası ve zamanla güç kaybı
-Alırken kontrol edin
-Motor çalışırken EGR borusu çevresini dinleyin; revize borunun takılıp takılmadığını sorun
-K20-2.0iVTEC motorunda · 1
-Orta Yüksek kilometrede triger zincirinin uzaması ve gergi aşınması 160.000 km sonrası Onarım maliyeti orta
-Belirtiler
-Soğuk çalıştırmada kısa süreli zincir şıkırtısı, sonra arıza lambası
-Alırken kontrol edin
-Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir ve gergi değişim kaydını sorun
 L15B-1.5T motorunda · 1
 Orta Motor yağına yakıt karışması 2017–2018 Onarım maliyeti orta
 Belirtiler
 Yağ seviyesi artar, yağda benzin kokusu; tekleme, güç kaybı ya da arıza lambası görülebilir
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına ve benzin kokusuna bakın; yazılım güncellemesinin yapıldığını serviste sorun
+K20-2.0iVTEC motorunda · 1
+Orta Yüksek kilometrede triger zincirinin uzaması ve gergi aşınması 160.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Soğuk çalıştırmada kısa süreli zincir şıkırtısı, sonra arıza lambası
+Alırken kontrol edin
+Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir ve gergi değişim kaydını sorun
 N16A-1.6iDTEC motorunda · 2
 Orta Dizel partikül filtresinin tıkanması 50.000–100.000 km Onarım maliyeti yüksek
 Belirtiler

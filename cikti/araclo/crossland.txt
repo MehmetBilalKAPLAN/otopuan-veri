@@ -75,10 +75,38 @@ Crossland X 2017–2020 1.2
 1.6 D
 1.5 D
 Opel Crossland Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 4 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 9 Değerlendirmeler Dokümanlar
 Opel Crossland Kronik Sorunları
-4 bilinen sorun · önem sırasıyla · nesle göre
-2 kritik 2 yüksek
+9 bilinen sorun · önem sırasıyla · nesle göre
+3 kritik 2 yüksek 4 orta
+Crossland 2021–2024 5 Tüm nesiller 4
+Crossland 2021–2024 5 sorun
+Kritik Arka aks traversinin kırılma riski (geri çağırma) 2022–2022 Onarım maliyeti düşük
+Belirtiler
+Çeliğin sertliği yetersiz olduğu için arka aks traversinde çatlak oluşabilir; yol tutuşu bozulur ve kaza riski artar
+Alırken kontrol edin
+Mayıs–Haziran 2022 üretimi araçlarda yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; traversin kontrol edilip gerekirse değiştirildiğini belgeleyin
+Orta Fren disklerinin erken paslanması ve aşınması Onarım maliyeti orta
+Belirtiler
+Özellikle arka diskler düşük kilometrede paslanır, arkadan sürtünme sesi gelir; disk ve balatalar beklenenden erken değişir
+Alırken kontrol edin
+Jant arasından arka disklerin dış yüzeyine ve kenarına bakın; deneme sürüşünde frenlemede ses ve titreme olup olmadığını dinleyin
+Orta Kalorifer fanı kontrol ünitesinin arızalanması Onarım maliyeti orta
+Belirtiler
+Fan sıcaklıktan bağımsız olarak düzensiz hızlanır, ayak boşluğunda gümbürtü ya da vuruntu sesi yapar; ünite gaz pedalının arkasında olduğu için onarım işçiliği yüksektir
+Alırken kontrol edin
+Fanı tüm kademelerde çalıştırın, hızın kademeyle değiştiğini ve ayak boşluğundan ses gelmediğini kontrol edin
+Orta Multimedya ekranının ve geri görüş kamerasının kararması Onarım maliyeti orta
+Belirtiler
+Multimedya ekranı açılmaz ya da donar, geri vites takılınca kamera görüntüsü gelmez; kontak kapatıp açınca ya da yazılım güncellemesiyle düzelir
+Alırken kontrol edin
+Ekranı ve telefon bağlantısını 15 dakika kullanın, geri vitese birkaç kez takıp kamerayı kontrol edin; serviste yazılım sürümünü sorun
+Orta Aracın sağa çekmesi ve ön lastiklerin düzensiz aşınması Onarım maliyeti orta
+Belirtiler
+Araç özellikle gaz verirken sağa çeker, rot ayarı yapılsa da düzelmez; tam kırık direksiyonda sürtünme sesi gelir, ön lastikler iç ve dış kenardan farklı aşınır
+Alırken kontrol edin
+Düz yolda direksiyonu hafifçe bırakıp aracın yönünü izleyin; ön lastiklerin iç ve dış kenarlarına bakın, rot ayarı faturalarını sorun
+Tüm nesillerde (motor ve şanzıman) 4 sorun
 DV5-1.5BlueHDi motorunda · 2
 Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
 Belirtiler

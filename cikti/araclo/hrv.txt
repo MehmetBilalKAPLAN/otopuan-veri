@@ -75,10 +75,116 @@ HR-V II (RU) makyajlı 2019–2021 1.5 i-VTEC
 HR-V II (RU) 2016–2019 1.5 i-VTEC
 1.6 i-DTEC
 Honda HR-V Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 3 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 23 Değerlendirmeler Dokümanlar
 Honda HR-V Kronik Sorunları
-3 bilinen sorun · önem sırasıyla · nesle göre
-3 orta
+23 bilinen sorun · önem sırasıyla · nesle göre
+6 kritik 13 orta 4 düşük
+HR-V III (RV) makyajlı 2024– 1 HR-V III (RV) 2022–2024 4 HR-V II (RU) makyajlı 2019–2021 7 HR-V II (RU) 2016–2019 8 Tüm nesiller 3
+HR-V III (RV) makyajlı 2024– 1 sorun
+Orta Multimedya ekranının donması ve kablosuz telefon bağlantısının kopması 2025–2025 Onarım maliyeti düşük
+Belirtiler
+Navigasyon kullanırken ekran kararır ya da donar, kablosuz Android Auto ve Apple CarPlay bağlantısı kopar; motor kapatıp açınca geçici olarak düzelir
+Alırken kontrol edin
+Test sürüşünde navigasyonu ve kablosuz telefon bağlantısını 15 dakika kullanın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+HR-V III (RV) 2022–2024 4 sorun
+Kritik Fren simülatörünün arızalanması 2022–2022 Onarım maliyeti yüksek
+Belirtiler
+Hibritte fren pedalıyla fren sistemi arasındaki elektronik birim (fren simülatörü) arızalanınca fren uyarısı yanar, pedal uzar ve tutarsızlaşır, fren desteği kaybolur; araç ancak pedala çok sert basınca yavaşlar
+Alırken kontrol edin
+Ocak 2021 – Ocak 2022 üretimiyse yetkili serviste şasi numarasıyla fren simülatörü kampanyasının yapılıp yapılmadığını sorun; test sürüşünde düşük ve orta hızda pedal hissini kontrol edin. Kampanya dışında kalan araçta parça pahalıdır
+Orta 12 V akünün park halinde boşalması 2022–2024 Onarım maliyeti düşük
+Belirtiler
+Araç 5–7 gün kullanılmadan bekleyince 12 V akü biter; kapılar açılmaz, araç çalışmaya hazır duruma geçmez. Gövde beyni (BCM) yazılımındaki hatadan kaynaklanır
+Alırken kontrol edin
+Kontak kapalıyken 12 V akü voltajını ölçtürün; gövde beyni yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+Orta Şerit takip ve yoldan çıkma önleme sisteminin gereksiz müdahalesi 2022–2024 Onarım maliyeti düşük
+Belirtiler
+Çizgisi silik, kesik ya da birleşen yollarda direksiyon kendiliğinden sağa sola çekilir, şehirde park halindeki araçlara doğru yönlendirme hissedilir; sistem her çalıştırmada yeniden açılır
+Alırken kontrol edin
+Test sürüşünü çizgisi belirsiz bir yolda ve şehir içinde yapın; sistemi kapatıp açmayı deneyin, yazılım güncellemesi olup olmadığını serviste sorun
+Orta Klima soğutmasının zayıflaması 2022–2024 Onarım maliyeti orta
+Belirtiler
+Klima zamanla zayıf soğutur, sonra ılık hava verir; kondenserde gaz kaçağı bulunur
+Alırken kontrol edin
+Klimayı en soğukta 10 dakika çalıştırıp çıkış havasını kontrol edin; gaz dolumu ya da kondenser değişimi yapıldıysa servis kaydını isteyin
+HR-V II (RU) makyajlı 2019–2021 7 sorun
+Kritik Ön yolcu koltuğu ağırlık sensörünün çatlaması 2020–2021 Onarım maliyeti düşük
+Belirtiler
+Sensör çatlayıp kısa devre yaparsa koltukta çocuk varken ön yolcu hava yastığı kapanmayabilir ve kazada çocuğu yaralayabilir
+Alırken kontrol edin
+Geri çağırma konusudur: Haziran 2020 – Mart 2021 üretimiyse yetkili serviste şasi numarasıyla hava yastığı sensörü geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Depo içindeki yakıt pompasının arızalanması 2019–2019 Onarım maliyeti düşük
+Belirtiler
+Yakıt pompası pervanesi üretim hatası yüzünden çatlayabilir; motor tekler, çalışmaz ya da yolda aniden stop eder
+Alırken kontrol edin
+Geri çağırma konusudur: Ağustos 2019'a kadar üretilen araçlarda yetkili serviste şasi numarasıyla yakıt pompası geri çağırmasının (Honda 6FE) yapılıp yapılmadığını sorun
+Kritik Arka orta emniyet kemeri sensörünün çalışmaması 2019–2019 Onarım maliyeti düşük
+Belirtiler
+Arka orta emniyet kemerindeki kemer sensörü çalışmayabilir; kemer gerektiği gibi görev yapmayabilir
+Alırken kontrol edin
+Geri çağırma konusudur: Ağustos – Eylül 2019 üretimiyse yetkili serviste şasi numarasıyla kemer geri çağırmasının yapılıp yapılmadığını sorun
+Orta Geri görüş kamerası görüntüsünün gelmemesi 2019–2021 Onarım maliyeti düşük
+Belirtiler
+Geri vitese takınca ekranda kamera görüntüsü çıkmaz; çoğunlukla motor anahtarla çalıştırıldığında ses sistemi devresindeki tasarım hatası yüzünden olur
+Alırken kontrol edin
+Motoru birkaç kez yeniden çalıştırıp kamerayı deneyin; ses sistemi yazılım güncellemesi geri çağırmasının (Honda 6DW ve sonraki düzeltme) yapıldığını serviste sorun
+Orta Multimedya ekranının donması ya da kararması 2019–2021 Onarım maliyeti düşük
+Belirtiler
+Dokunmatik ekran donar, kararır ya da kendi kendine yeniden başlar; Bluetooth, Apple CarPlay ve Android Auto bağlantısı kopar
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu kabloyla ve Bluetooth ile bağlayıp deneyin; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+Orta Klima kondenserinin gaz kaçırması 2019–2021 Onarım maliyeti orta
+Belirtiler
+Klima zamanla zayıf soğutur, sonra ılık hava üfler; gaz doldurulunca kısa süre düzelip yeniden bozulur
+Alırken kontrol edin
+Klimayı en soğukta çalıştırıp çıkış havasını kontrol edin; yakın zamanda gaz dolumu yapıldıysa kaçak testi isteyin, kondenser değişip değişmediğini sorun
+Düşük Start-stop sisteminin çalışmaması ve akünün erken zayıflaması 2019–2021 Onarım maliyeti düşük
+Belirtiler
+Start-stop devreye girmez ya da ara sıra çalışır; kısa yol kullanımında akü çabuk zayıflar, araç birkaç gün bekleyince marş zorlanır
+Alırken kontrol edin
+Akü testi yaptırın; trafikte start-stop'un motoru durdurup durdurmadığına bakın, sorun sürerse yazılım güncellemesini serviste sorun
+HR-V II (RU) 2016–2019 8 sorun
+Kritik Amortisör kulesi üzerindeki kablo demetinin sürtünüp kısa devre yapması 2016–2018 Onarım maliyeti düşük
+Belirtiler
+Ön sol amortisör kulesi üzerinden geçen iç tesisat kablosu iyi sabitlenmemişse sürtünerek hasar görür; silecekler, elektrikli el freni ya da motor aniden çalışmayı bırakabilir, motor yolda stop edebilir
+Alırken kontrol edin
+Geri çağırma konusudur: yetkili serviste şasi numarasıyla kablo demeti geri çağırmasının yapılıp yapılmadığını sorun (2014–2018 üretimi, özellikle manuel şanzımanlılar)
+Kritik Depo içindeki yakıt pompasının arızalanması 2018–2019 Onarım maliyeti düşük
+Belirtiler
+Yakıt pompası pervanesi üretim hatası yüzünden çatlayabilir; motor tekler, çalışmaz ya da yolda aniden stop eder
+Alırken kontrol edin
+Geri çağırma konusudur: yetkili serviste şasi numarasıyla yakıt pompası geri çağırmasının (Honda 6FE) yapılıp yapılmadığını sorun
+Orta Multimedya ekranının donması ya da kararması 2016–2019 Onarım maliyeti düşük
+Belirtiler
+Dokunmatik ekran geç tepki verir, donar ya da kararır, kendi kendine yeniden başlar; Bluetooth ve telefon bağlantısı kopar
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu eşleyip arama yapın, geri görüş kamerasını birkaç kez açıp kapatın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+Orta Klima kondenserinin gaz kaçırması 2016–2019 Onarım maliyeti orta
+Belirtiler
+Klima zamanla zayıf soğutur, sonra ılık hava üfler; gaz doldurulunca kısa süre düzelip yeniden bozulur
+Alırken kontrol edin
+Klimayı en soğukta çalıştırıp çıkış havasını kontrol edin; yakın zamanda gaz dolumu yapıldıysa kaçak testi isteyin, kondenser değişip değişmediğini sorun
+Orta Elektrikli el freni arızası 2016–2019 Onarım maliyeti orta
+Belirtiler
+Gösterge panelinde el freni ya da fren sistemi uyarısı yanar, el freni çekmez ya da bırakmaz; el freni çekilirken arka kaliperden ses gelir
+Alırken kontrol edin
+El frenini birkaç kez çekip bırakın, uyarı lambası sönüyor mu bakın; arka kaliper ve el freni motoru için arıza kaydı okutun
+Düşük Start-stop sisteminin çalışmaması ve akünün erken zayıflaması 2016–2019 Onarım maliyeti düşük
+Belirtiler
+Start-stop devreye girmez ya da ara sıra çalışır; kısa yol kullanımında akü çabuk zayıflar, araç birkaç gün bekleyince marş zorlanır. Akü değişiminden sonra bile süren durumda yazılım güncellemesi gerekir
+Alırken kontrol edin
+Akü testi yaptırın; trafikte start-stop'un motoru durdurup durdurmadığına bakın, sorun sürerse start-stop yazılım güncellemesini serviste sorun
+Düşük Tavan ve kaputta boya ve verniğin atması 2016–2018 Onarım maliyeti orta
+Belirtiler
+Tavan ve kaputta vernik matlaşır, kabarır ve pul pul kalkar; boya kolay taş yer
+Alırken kontrol edin
+Tavanı ve kaputu güneş altında inceleyin; matlaşma, kabarma ve soyulma arayın, boya kalınlığını ölçtürün
+Düşük Ön takımdan tıkırtı ve vuruntu sesi 2016–2019 Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda ön taraftan tıkırtı ya da vuruntu gelir; kaynağı çoğu zaman zor bulunur
+Alırken kontrol edin
+Bozuk zeminde yavaş sürüp ses dinleyin; lifte viraj demiri bağlantı çubuklarını ve amortisör üst takozlarını kontrol ettirin
+Tüm nesillerde (motor ve şanzıman) 3 sorun
 L15B-1.5T motorunda · 1
 Orta Motor yağına yakıt karışması 2017–2018 Onarım maliyeti orta
 Belirtiler

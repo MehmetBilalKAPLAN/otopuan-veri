@@ -75,10 +75,96 @@ Ateca KH7 2016–2020 1.0 TSI
 1.6 TDI
 2.0 TDI
 Seat Ateca Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 14 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 30 Değerlendirmeler Dokümanlar
 Seat Ateca Kronik Sorunları
-14 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 3 yüksek 7 orta 3 düşük
+30 bilinen sorun · önem sırasıyla · nesle göre
+7 kritik 3 yüksek 15 orta 5 düşük
+Ateca KH7 makyajlı 2020– 6 Ateca KH7 2016–2020 10 Tüm nesiller 14
+Ateca KH7 makyajlı 2020– 6 sorun
+Kritik Direksiyon kutusu bağlantı cıvatasının paslanması (geri çağırma) 2020–2024 Onarım maliyeti düşük
+Belirtiler
+Çoğu zaman belirti vermez; tuzlu yollarda yıllar içinde paslanan cıvata kopabilir ve direksiyon kontrolü kaybedilebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 48T7 kodlu geri çağırma işleminin yapılıp yapılmadığını sorun; yapılmadıysa satın almadan önce yaptırın
+Kritik Fren pedalı basma plakasının kaynağının zayıf olması (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Belirtiler
+Belirti vermeyebilir; otomatik şanzımanlı araçlarda fren pedalının basma plakası ani frenlemede eğilip yerinden çıkabilir
+Alırken kontrol edin
+Fren pedalında oynama ya da esneme var mı elle kontrol edin; yetkili serviste şasi numarasıyla 46I9 kodlu geri çağırmayı sorun
+Orta Multimedya ekranının kendini sürekli yeniden başlatması 2020–2023 Onarım maliyeti orta
+Belirtiler
+Sürüş sırasında radyo kesilir, ekran kararıp marka logosuyla tekrar tekrar açılır, dijital gösterge ayarları sıfırlanır; bazı araçlarda ünite tamamen çalışmaz hale gelir
+Alırken kontrol edin
+Ekranı ve telefon bağlantısını 15-20 dakika kullanın, kullanıcı profilini değiştirin; serviste yazılım sürümünü ve güncellemelerin yapılıp yapılmadığını sorun
+Orta Sürücü destek sistemlerinin ara ara devre dışı kalması 2020– Onarım maliyeti orta
+Belirtiler
+Uyarlamalı hız sabitleyici, şerit takip ya da trafik işareti tanıma hata vererek kapanır; karda ön radar buzlanınca sistem çalışmaz
+Alırken kontrol edin
+Otoyolda hız sabitleyiciyi ve şerit asistanını açıp deneyin; ön radar ve ön cam kamerasının önünde hasar ya da kir olmadığına bakın; arıza kayıtlarını okutun
+Orta Acil çağrı (SOS) sisteminin hata vermesi 2020– Onarım maliyeti düşük
+Belirtiler
+Göstergede acil çağrı arızası uyarısı yanar, tavandaki SOS düğmesinin ışığı kırmızı kalır; kazada otomatik acil çağrı yapılamayabilir
+Alırken kontrol edin
+Kontak açıkken SOS düğmesi ışığının yeşile döndüğünü ve göstergede uyarı olmadığını kontrol edin; serviste iletişim ünitesinin yazılım güncellemesini sorun
+Orta Far açısı ayar beyninin yanlış ayarlanması (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Farlar yanlış açıyla ayarlanır; karşıdan gelenleri kamaştırır ya da yolu yeterince aydınlatmaz
+Alırken kontrol edin
+Farları duvara tutup iki tarafın aynı yükseklikte olduğuna bakın; yetkili serviste far beyni yeniden programlama geri çağırmasını sorun
+Ateca KH7 2016–2020 10 sorun
+Neslin tamamında · 9
+Kritik Direksiyon kutusu bağlantı cıvatasının paslanması (geri çağırma) 2016–2020 Onarım maliyeti düşük
+Belirtiler
+Çoğu zaman belirti vermez; tuzlu yollarda yıllar içinde paslanan cıvata kopabilir ve direksiyon kontrolü kaybedilebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 48T7 kodlu geri çağırma işleminin yapılıp yapılmadığını sorun; yapılmadıysa satın almadan önce yaptırın
+Kritik Ön hava yastığı şişiricisi arızası (geri çağırma) 2016–2018 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kaza anında sürücü ya da yolcu hava yastığı kontrolsüz açılıp metal parça saçabilir veya yeterince hızlı şişmeyebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla hava yastığı geri çağırmalarının (Takata şişirici ve sürücü hava yastığı) yapılıp yapılmadığını sorun; 2016-2018 üretimlerde mutlaka kontrol ettirin
+Kritik Arka orta baş desteği ve koltuk bağlantılarında üretim hatası (geri çağırma) 2018–2019 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; arka orta baş desteğinin kilit parçası eksik ya da arka koltuk sırtı kaynağı zayıf olabilir, kazada baş desteği koruma sağlamayabilir
+Alırken kontrol edin
+Arka orta baş desteğinin yerine oturup kilitlendiğini elle kontrol edin; yetkili serviste şasi numarasıyla baş desteği ve koltuk geri çağırmalarını sorun
+Orta Arka fren disklerinde paslanma ve düzensiz aşınma 2016–2020 Onarım maliyeti orta
+Belirtiler
+Frenlemede titreme ya da sürtünme sesi, disk yüzeyinde pas halkası; muayenede fren diski kusuru çıkar
+Alırken kontrol edin
+Jantların arasından arka disk yüzeyine bakın, kenarda pas ve basamak var mı kontrol edin; son muayene raporunda fren notu olup olmadığına bakın
+Orta Ön LED sinyal arızasının algılanmaması (gövde beyni yazılımı, geri çağırma) 2016–2018 Onarım maliyeti düşük
+Belirtiler
+Ön LED sinyal lambası yanmadığında gösterge uyarı vermez; sürücü sinyalin çalışmadığını fark etmez
+Alırken kontrol edin
+Dört sinyali ve dörtlüleri araç dışından kontrol edin; yetkili serviste gövde beyni (araç elektriğini yöneten beyin) yazılım güncellemesi geri çağırmasını sorun
+Orta Far yükseklik ayar beyninin yazılım hatası (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Belirtiler
+Sol far yanlış açıya ayarlanır; karşıdan gelen sürücüleri kamaştırır ya da yolu yeterince aydınlatmaz
+Alırken kontrol edin
+Farları duvara tutup iki tarafın aynı yükseklikte olduğuna bakın; yetkili serviste far beyni yazılım geri çağırmasının yapılıp yapılmadığını sorun
+Orta Multimedya sisteminde Bluetooth ve CarPlay bağlantısının kopması Onarım maliyeti orta
+Belirtiler
+Telefon bağlantısı kendiliğinden kopar ya da geç bağlanır, Apple CarPlay düşer, ekran donar; uzun basarak yeniden başlatınca düzelir
+Alırken kontrol edin
+Kendi telefonunuzu Bluetooth ve kabloyla bağlayıp 15 dakika müzik ve arama deneyin; geri görüş kamerasını birkaç kez açıp kapatın; serviste yazılım sürümünü sorun
+Düşük Park sensörü, ayna katlama ve anahtarsız giriş arızaları Onarım maliyeti orta
+Belirtiler
+Park sensörü engel yokken uyarır, elektrikli aynalar katlanmaz, bagaj kapağı düğmesi ya da anahtarsız giriş ara ara çalışmaz
+Alırken kontrol edin
+Park sensörlerini açık alanda deneyin, aynaları birkaç kez katlayıp açın, kapıları anahtarsız girişle defalarca kilitleyip açın
+Düşük Ön kapılardan tıkırtı sesi 2016–2017 Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda ön kapı içinden tıkırtı gelir; kapı açma koluna hafifçe bastırınca ses kesilir
+Alırken kontrol edin
+Test sürüşünü bozuk yolda yapın ve kapı açma koluna bastırarak sesin değişip değişmediğine bakın; giderilmesi ucuzdur
+1.0 TSI motorunda · 1
+Kritik Elektronik el freni yazılım hatası (geri çağırma) 2016–2018 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; vitesin boşta olduğunu bildiren sinyal yanlış okunabilir, soğukta park freni kendiliğinden çözülüp araç hareket edebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla el freni ve denge kontrol beyni yazılım geri çağırmasının yapılıp yapılmadığını sorun
+Tüm nesillerde (motor ve şanzıman) 14 sorun
 EA288-1.6TDI motorunda · 4
 Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta
 Belirtiler
@@ -127,18 +213,18 @@ Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA211-1.0TSI motorunda · 1
-Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
-Belirtiler
-Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
-Alırken kontrol edin
-Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
 EA211-1.5TSI-evo motorunda · 1
 Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük
 Belirtiler
 Soğuk motorla kalkışta ve yavaş seyirde kesik kesik çekiş, sarsıntı
 Alırken kontrol edin
 Soğuk motorla yavaş kalkış yapın; motor yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+EA211-1.0TSI motorunda · 1
+Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
+Belirtiler
+Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
+Alırken kontrol edin
+Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
 7 ileri DSG şanzımanında · 2
 Kritik Mekatronik ünitesi (şanzıman beyni) arızası 2008–2013 Onarım maliyeti yüksek
 Belirtiler

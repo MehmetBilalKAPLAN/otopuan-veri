@@ -90,10 +90,188 @@ Fabia I (6Y) makyajlı 2004–2009 1.2 12V
 1.4 16V
 1.4 TDI
 Skoda Fabia Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 29 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 63 Değerlendirmeler Dokümanlar
 Skoda Fabia Kronik Sorunları
-29 bilinen sorun · önem sırasıyla · nesle göre
-2 kritik 8 yüksek 11 orta 8 düşük
+63 bilinen sorun · önem sırasıyla · nesle göre
+10 kritik 12 yüksek 20 orta 21 düşük
+Fabia IV (PJ) 2022– 2 Fabia III (NJ) makyajlı 2018–2021 4 Fabia III (NJ) 2015–2018 6 Fabia II (5J) makyajlı 2010–2014 8 Fabia II (5J) 2007–2010 7 Fabia I (6Y) makyajlı 2004–2009 7 Tüm nesiller 29
+Fabia IV (PJ) 2022– 2 sorun
+Kritik Ön yolcu hava yastığının açılırken yırtılması (geri çağırma) 2022–2022 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; üretim hatası nedeniyle ön yolcu hava yastığı çarpışmada yırtılabilir ya da düzgün çalışmayabilir
+Alırken kontrol edin
+Eylül 2021 – Haziran 2022 üretimi araçlarda yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; düzeltme yolcu hava yastığının yenisiyle değişimidir
+Orta Multimedya ekranının kararması ve kendini yeniden başlatması Onarım maliyeti orta
+Belirtiler
+Ekran birkaç dakika kararıp geri gelir ya da açılış ekranında döngüye girer, Apple CarPlay bağlantısı kopar; araç park halindeyken ünite açılıp kapanarak aküyü tüketebilir
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu CarPlay / Android Auto ile bağlayıp birkaç kez kopup kopmadığına bakın; multimedya yazılım sürümünü ve güncelleme kaydını serviste sorun
+Fabia III (NJ) makyajlı 2018–2021 4 sorun
+Orta Multimedya ünitesinin donması ve kendini yeniden başlatması Onarım maliyeti orta
+Belirtiler
+Ekran donar ya da tamamen kararır, dokunmatik tepki vermez; Bluetooth ve telefon bağlantısı kopar
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu Bluetooth ve kabloyla bağlayıp birkaç kez arama yapın; yazılım sürümünü serviste sorun
+Orta Sebepsiz uyarı lambaları ve tekerlek hız sensörü arızası Onarım maliyeti düşük
+Belirtiler
+Gösterge panelinde ABS, ESP ya da başka uyarı lambaları belirgin bir neden olmadan yanıp söner; teşhis için servise birkaç kez gitmek gerekebilir
+Alırken kontrol edin
+Kontak açılınca tüm uyarı lambaları birkaç saniye içinde sönmeli; test sürüşünden sonra arıza kaydını cihazla okutun
+Düşük Gündüz farı ampulü ve duyunun arızalanması Onarım maliyeti düşük
+Belirtiler
+Bir taraftaki gündüz farı yanmaz, göstergede far kontrol uyarısı çıkar
+Alırken kontrol edin
+Kontağı açıp iki gündüz farının da yandığını, göstergede lamba uyarısı olmadığını kontrol edin
+Düşük Kalorifer fanı direncinin yanması Onarım maliyeti düşük
+Belirtiler
+Kalorifer fanı yalnız en yüksek (4.) kademede çalışır, 1-3 kademelerde hava gelmez
+Alırken kontrol edin
+Fanı tüm kademelerde tek tek deneyin; fandan uğultu ya da sürtünme sesi gelmemeli
+Fabia III (NJ) 2015–2018 6 sorun
+Kritik Takata sürücü hava yastığı şişiricisi (geri çağırma) 2015–2016 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; nem ve sıcaklık değişimiyle bozulan şişirici, hava yastığı açıldığında parçalanıp metal parça fırlatabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; sürücü hava yastığının değiştirilip değiştirilmediğini belgeyle görün
+Kritik Sürücü hava yastığının geç açılması (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; çarpışmada sürücü hava yastığı yeterince hızlı şişmeyebilir
+Alırken kontrol edin
+Ocak – Şubat 2018 üretimi araçlarda yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; düzeltme direksiyon hava yastığının değişimidir
+Orta Multimedya ünitesinin donması ve kendini yeniden başlatması Onarım maliyeti orta
+Belirtiler
+Ekran açılış görüntüsünde takılır ya da sürekli yeniden başlar, dokunmatik tepki vermez; Bluetooth ve telefon bağlantısı kopar
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu Bluetooth ve kabloyla bağlayıp birkaç kez arama yapın; yazılım sürümünü serviste sorun
+Orta Sebepsiz uyarı lambaları ve tekerlek hız sensörü arızası Onarım maliyeti düşük
+Belirtiler
+Gösterge panelinde ABS, ESP ya da başka uyarı lambaları belirgin bir neden olmadan yanıp söner; teşhis için servise birkaç kez gitmek gerekebilir
+Alırken kontrol edin
+Kontak açılınca tüm uyarı lambaları birkaç saniye içinde sönmeli; test sürüşünden sonra arıza kaydını cihazla okutun
+Düşük Gündüz farı ampulü ve duyunun arızalanması Onarım maliyeti düşük
+Belirtiler
+Bir taraftaki gündüz farı yanmaz, göstergede far kontrol uyarısı çıkar
+Alırken kontrol edin
+Kontağı açıp iki gündüz farının da yandığını, göstergede lamba uyarısı olmadığını kontrol edin
+Düşük Kalorifer fanı direncinin yanması Onarım maliyeti düşük
+Belirtiler
+Kalorifer fanı yalnız en yüksek (4.) kademede çalışır, 1-3 kademelerde hava gelmez
+Alırken kontrol edin
+Fanı tüm kademelerde tek tek deneyin; fandan uğultu ya da sürtünme sesi gelmemeli
+Fabia II (5J) makyajlı 2010–2014 8 sorun
+Kritik Takata sürücü hava yastığı şişiricisi (geri çağırma) 2013–2014 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; nem ve sıcaklık değişimiyle bozulan şişirici, hava yastığı açıldığında parçalanıp metal parça fırlatabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; sürücü hava yastığının değiştirilip değiştirilmediğini belgeyle görün
+Kritik Arka aks kirişinin paslanması ve amortisör bağlantısının kopması Onarım maliyeti yüksek
+Belirtiler
+Arkadan vuruntu ve tıkırtı gelir, aracın arkası yalpalar; ileri aşamada amortisörün alt bağlantısı paslanarak kirişten kopar
+Alırken kontrol edin
+Aracı lifte aldırın; arka aks kirişini özellikle amortisör alt bağlantısı ve yay yuvası çevresinde pas, delik ve çatlak açısından inceleyin
+Yüksek Elektrohidrolik direksiyon pompasının arızalanması Onarım maliyeti orta
+Belirtiler
+Sarı direksiyon uyarı lambası yanar, direksiyon aniden ağırlaşır; soğuk havada belirgin olur, aralıklı kesilip geri gelebilir
+Alırken kontrol edin
+Motor çalışırken park halinde direksiyonu iki yöne sonuna kadar birkaç kez çevirin; lamba yanmamalı, direksiyon ağırlaşmamalı. Arıza kaydını cihazla okutun
+Orta Ayak boşluğuna su girmesi Onarım maliyeti düşük
+Belirtiler
+Yağmurdan sonra sürücü arkasındaki ya da yolcu tarafındaki ayak boşluğunda halı ıslanır, torpido altından su damlar, camlar buğulanır
+Alırken kontrol edin
+Paspasları kaldırıp halıya bastırın; kapı altı tahliye deliklerinin ve silecek altındaki kanalın tıkalı olmadığına, polen filtresi yuvasının kuru olduğuna bakın
+Düşük Kapı kilit motoru ve kapı geçişindeki kabloların arızalanması Onarım maliyeti düşük
+Belirtiler
+Bir kapı kumandayla kilitlenmez ya da açılmaz, araç kendiliğinden kilitlenebilir; o kapıdaki cam düğmesi zaman zaman çalışmaz
+Alırken kontrol edin
+Kumanda ve anahtarla tüm kapıları birkaç kez kilitleyip açın, her kapının cam düğmesini deneyin; kapı ile gövde arasındaki körük içindeki kablolarda kopukluk arayın
+Düşük Arka silecek motorunun arızalanması Onarım maliyeti düşük
+Belirtiler
+Arka silecek çalışmaz, camın ortasında durup aralıklı devam eder ya da kapalıyken kendiliğinden çalışır
+Alırken kontrol edin
+Arka sileceği birkaç tur çalıştırıp kapatın; düzgün dönmeli ve durma konumuna geri gelmeli
+Düşük Kalorifer fanı direncinin yanması Onarım maliyeti düşük
+Belirtiler
+Kalorifer fanı yalnız en yüksek (4.) kademede çalışır, 1-3 kademelerde hava gelmez; direnç yenilense de kısa sürede tekrarlayabilir
+Alırken kontrol edin
+Fanı tüm kademelerde tek tek deneyin; fandan uğultu ya da sürtünme sesi gelmemeli. Yatağı yıpranmış fan motoru direnci yeniden yakar
+Düşük Torpido ve iç trimden gıcırtı ve tıkırtı Onarım maliyeti düşük
+Belirtiler
+Torpido ve kapı panellerinden gıcırtı ve tıkırtı gelir; cam düğmeleri yuvasında gevşeyebilir
+Alırken kontrol edin
+Test sürüşünde radyoyu kapatıp bozuk yolda dinleyin; düğmelerin yuvasında oynamadığına bakın
+Fabia II (5J) 2007–2010 7 sorun
+Kritik Perde hava yastığı kablo bağlantısı hatası (geri çağırma) 2007–2007 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; hava yastığı beynindeki soket kabloları ters takılı olduğundan çarpışmada perde hava yastığı darbenin tersi taraftan açılabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; yalnız perde hava yastıklı ve 2006 ortası – 2007 ortası üretilen araçlar kapsamda
+Kritik Arka aks kirişinin paslanması ve amortisör bağlantısının kopması Onarım maliyeti yüksek
+Belirtiler
+Arkadan vuruntu ve tıkırtı gelir, aracın arkası yalpalar; ileri aşamada amortisörün alt bağlantısı paslanarak kirişten kopar
+Alırken kontrol edin
+Aracı lifte aldırın; arka aks kirişini özellikle amortisör alt bağlantısı ve yay yuvası çevresinde pas, delik ve çatlak açısından inceleyin
+Yüksek Elektrohidrolik direksiyon pompasının arızalanması Onarım maliyeti orta
+Belirtiler
+Sarı direksiyon uyarı lambası yanar, direksiyon aniden ağırlaşır; soğuk havada ya da kısa yolculuk sonrası aralıklı kesilebilir
+Alırken kontrol edin
+Motor çalışırken park halinde direksiyonu iki yöne sonuna kadar birkaç kez çevirin; lamba yanmamalı, direksiyon ağırlaşmamalı. Arıza kaydını cihazla okutun
+Orta Ayak boşluğuna su girmesi Onarım maliyeti düşük
+Belirtiler
+Yağmurdan sonra sürücü arkasındaki ya da yolcu tarafındaki ayak boşluğunda halı ıslanır, camlar buğulanır, koku oluşur
+Alırken kontrol edin
+Paspasları kaldırıp halıya bastırın; kapı altı tahliye deliklerinin ve silecek altındaki kanalın tıkalı olmadığına, polen filtresi yuvasının kuru olduğuna bakın
+Düşük Kapı kilit motoru ve kapı geçişindeki kabloların arızalanması Onarım maliyeti düşük
+Belirtiler
+Bir kapı kumandayla kilitlenmez ya da açılmaz, araç kendiliğinden kilitlenebilir; o kapıdaki cam düğmesi zaman zaman çalışmaz
+Alırken kontrol edin
+Kumanda ve anahtarla tüm kapıları birkaç kez kilitleyip açın, her kapının cam düğmesini deneyin; kapı ile gövde arasındaki körük içindeki kablolarda kopukluk arayın
+Düşük Arka silecek motorunun arızalanması Onarım maliyeti düşük
+Belirtiler
+Arka silecek çalışmaz, camın ortasında durup aralıklı devam eder ya da kapalıyken kendiliğinden çalışır
+Alırken kontrol edin
+Arka sileceği birkaç tur çalıştırıp kapatın; düzgün dönmeli ve durma konumuna geri gelmeli
+Düşük Torpido ve iç trimden gıcırtı ve tıkırtı Onarım maliyeti düşük
+Belirtiler
+Torpido ve kapı panellerinden gıcırtı ve tıkırtı gelir; cam düğmeleri yuvasında gevşeyebilir
+Alırken kontrol edin
+Test sürüşünde radyoyu kapatıp bozuk yolda dinleyin; düğmelerin yuvasında oynamadığına bakın
+Fabia I (6Y) makyajlı 2004–2009 7 sorun
+Kritik Arka aks kirişinin paslanması ve amortisör bağlantısının kopması Onarım maliyeti yüksek
+Belirtiler
+Arkadan vuruntu ve tıkırtı gelir, aracın arkası yalpalar; ileri aşamada amortisörün alt bağlantısı yay yuvasıyla birlikte kirişten kopar
+Alırken kontrol edin
+Aracı lifte aldırın; arka aks kirişini özellikle amortisör alt bağlantısı ve yay yuvası çevresinde pas, delik ve çatlak açısından inceleyin. Muayeneden yeni geçmiş olması yeterli güvence değildir
+Yüksek Elektrohidrolik direksiyon pompasının arızalanması Onarım maliyeti orta
+Belirtiler
+Direksiyon uyarı lambası yanıp söner, direksiyon aniden ağırlaşır ya da hafifleyip ağırlaşarak dalgalanır; bazen kontak kapatıp açınca geçici düzelir
+Alırken kontrol edin
+Motor çalışırken park halinde direksiyonu iki yöne sonuna kadar birkaç kez çevirin; lamba yanmamalı, direksiyon ağırlaşmamalı. Pompa ve bağlantı soketlerinde yağ sızıntısı ve oksitlenme arayın, arıza kaydını cihazla okutun
+Yüksek ABS pompası ve beyninin arızalanması 2004–2007 Onarım maliyeti orta
+Belirtiler
+ABS ve ESP / patinaj lambaları kalıcı olarak yanar; normal fren çalışır ama ABS devre dışı kalır
+Alırken kontrol edin
+Kontak açılınca ABS lambası birkaç saniye içinde sönmeli; sürüşten sonra yeniden kontrol edin ve arıza kaydını cihazla okutun
+Orta Kapı izolasyon contasından ayak boşluğuna su girmesi Onarım maliyeti düşük
+Belirtiler
+Yağmurdan sonra özellikle arka ayak boşluklarında halı ıslanır, camlar içeriden buğulanır, küf kokusu oluşur
+Alırken kontrol edin
+Paspasları kaldırıp halıya bastırın, nem olmamalı; halı altında pas ve küf izi arayın. Kapı döşemesi içindeki contanın daha önce yenilenip yenilenmediğini sorun
+Orta Ön cam altı su tahliye kanalının tıkanıp polen filtresinden su girmesi Onarım maliyeti düşük
+Belirtiler
+Yolcu tarafında torpido altından su damlar, ön ayak boşluğu ıslanır, camlar buğulanır
+Alırken kontrol edin
+Kaputu açıp silecek altındaki plastik kanalda yaprak birikintisine bakın; polen filtresi yuvası ıslak olmamalı ve filtre kapağının contası yerine tam oturmalı
+Düşük Kalorifer fanı direncinin yanması Onarım maliyeti düşük
+Belirtiler
+Kalorifer fanı yalnız en yüksek (4.) kademede çalışır, 1-3 kademelerde hava gelmez
+Alırken kontrol edin
+Fanı tüm kademelerde tek tek deneyin; fandan uğultu ya da sürtünme sesi gelmemeli. Polen filtresinin tıkalı olmadığına bakın
+Düşük Kapı ve bagaj kilit motorlarının arızalanması Onarım maliyeti düşük
+Belirtiler
+Kumandayla bir kapı ya da bagaj kapağı kilitlenmez veya açılmaz; kilit motoru ses çıkarır ama mandal tutmaz
+Alırken kontrol edin
+Kumanda, anahtar ve içerideki düğmeyle tüm kapıları ve bagajı birkaç kez kilitleyip açın
+Tüm nesillerde (motor ve şanzıman) 29 sorun
 EA111-1.4TSI motorunda · 4
 Kritik Triger zincirinin uzaması ve atlaması 2005–2014 Onarım maliyeti yüksek
 Belirtiler
@@ -113,6 +291,22 @@ Test sürüşünde tam gazda güç kesilmesi ve uyarı lambası olup olmadığı
 Düşük Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti orta
 Belirtiler
 Rölanti düzensizleşir, gaza basınca tutukluk ve güç kaybı olur
+EA111-1.2-6V motorunda · 3
+Yüksek Egzoz supabı ve supap yuvasının yanması Onarım maliyeti yüksek
+Belirtiler
+Rölanti dengesizleşir, motor tekler ve zor çalışır, arıza lambası yanar; kompresyon düşer
+Alırken kontrol edin
+Soğuk ve sıcak motorda rölantiyi dinleyin; rölanti titrekse kompresyon ölçümü yaptırın
+Yüksek Triger zincirinin soğuk çalıştırmada diş atlaması Onarım maliyeti yüksek
+Belirtiler
+Sabah ilk çalıştırmada zincir tıkırtısı, düzensiz çalışma, arıza lambası; zincir fazla atlarsa supaplar pistona vurur
+Alırken kontrol edin
+Motoru soğukken ilk kez siz çalıştırıp ilk saniyeleri dinleyin; zincir ve gergi değişim kaydını sorun
+Düşük Ateşleme bobini arızası Onarım maliyeti düşük
+Belirtiler
+Rölantide ve hızlanırken tekleme, güç kaybı, zor çalışma
+Alırken kontrol edin
+Test sürüşünde gaz verirken tekleme olup olmadığına ve arıza lambasına bakın
 EA188-1.4TDI motorunda · 1
 Yüksek Yağ pompası ve denge mili zincirinin aşınması Onarım maliyeti yüksek
 Belirtiler
@@ -149,22 +343,6 @@ Motoru soğukken çalıştırıp ilk saniyeleri dinleyin; zincir setinin tam ola
 Düşük Ateşleme bobini arızası Onarım maliyeti düşük
 Belirtiler
 Tekleme, titreme ve çekiş kaybı, arıza lambası yanar
-EA111-1.2-6V motorunda · 3
-Yüksek Egzoz supabı ve supap yuvasının yanması Onarım maliyeti yüksek
-Belirtiler
-Rölanti dengesizleşir, motor tekler ve zor çalışır, arıza lambası yanar; kompresyon düşer
-Alırken kontrol edin
-Soğuk ve sıcak motorda rölantiyi dinleyin; rölanti titrekse kompresyon ölçümü yaptırın
-Yüksek Triger zincirinin soğuk çalıştırmada diş atlaması Onarım maliyeti yüksek
-Belirtiler
-Sabah ilk çalıştırmada zincir tıkırtısı, düzensiz çalışma, arıza lambası; zincir fazla atlarsa supaplar pistona vurur
-Alırken kontrol edin
-Motoru soğukken ilk kez siz çalıştırıp ilk saniyeleri dinleyin; zincir ve gergi değişim kaydını sorun
-Düşük Ateşleme bobini arızası Onarım maliyeti düşük
-Belirtiler
-Rölantide ve hızlanırken tekleme, güç kaybı, zor çalışma
-Alırken kontrol edin
-Test sürüşünde gaz verirken tekleme olup olmadığına ve arıza lambasına bakın
 EA189-1.6TDI motorunda · 3
 Yüksek Enjektör arızası 80.000–150.000 km 2009–2013 Onarım maliyeti yüksek
 Belirtiler
@@ -220,16 +398,16 @@ Belirtiler
 Soğutma suyu yavaşça eksilir; ihmal edilirse motor ısınır
 Alırken kontrol edin
 Su pompası çevresinde kurumuş antifriz izi arayın, soğutma suyu seviyesine bakın
+EA111-1.6-16V motorunda · 1
+Düşük Lambda sondası ve sıcaklık sensörü arızası Onarım maliyeti düşük
+Belirtiler
+Arıza lambası yanar, yakıt tüketimi artar, rölanti ve soğuk çalışma bozulur
 EA211-1.5TSI-evo motorunda · 1
 Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük
 Belirtiler
 Soğuk motorla kalkışta ve yavaş seyirde kesik kesik çekiş, sarsıntı
 Alırken kontrol edin
 Soğuk motorla yavaş kalkış yapın; motor yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-EA111-1.6-16V motorunda · 1
-Düşük Lambda sondası ve sıcaklık sensörü arızası Onarım maliyeti düşük
-Belirtiler
-Arıza lambası yanar, yakıt tüketimi artar, rölanti ve soğuk çalışma bozulur
 EA211-1.0TSI motorunda · 1
 Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
 Belirtiler

@@ -75,10 +75,54 @@ Ioniq 5 NE Elektrikli 2022–2024 58 kWh
 Hyundai Ioniq 5 ailesi
 Hyundai Ioniq 5 N
 Hyundai Ioniq 5 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 3 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 11 Değerlendirmeler Dokümanlar
 Hyundai Ioniq 5 Kronik Sorunları
-3 bilinen sorun · önem sırasıyla · nesle göre
-3 kritik
+11 bilinen sorun · önem sırasıyla · nesle göre
+4 kritik 1 yüksek 3 orta 3 düşük
+Ioniq 5 NE (makyajlı) 2024– 1 Ioniq 5 NE 2022–2024 7 Tüm nesiller 3
+Ioniq 5 NE (makyajlı) 2024– 1 sorun
+Düşük Kablosuz CarPlay ve Android Auto bağlantısının kopması 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Telefon bağlantısı sürüş sırasında kopar, harita donar ya da ekran gecikmeli tepki verir; aracı kapatıp açınca düzelir
+Alırken kontrol edin
+Kendi telefonunuzu kablosuz bağlayıp 15 dakika navigasyon ve müzik kullanın; multimedya yazılımının son sürüme güncellenip güncellenmediğini sorun
+Ioniq 5 NE 2022–2024 7 sorun
+Kritik Park konumunun kendiliğinden çözülmesi (vites kontrol ünitesi yazılımı) 2022–2022 Onarım maliyeti düşük
+Belirtiler
+Araç kapalı ve P konumundayken park kilidi bir anlığına bırakabilir; eğimli zeminde araç kendiliğinden yürüyebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla vites kontrol ünitesi yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun; güncelleme yapılmamışsa park ederken elektronik el frenini de çekin
+Yüksek Ön koltuk altındaki kablo demetlerine su girmesi Onarım maliyeti yüksek
+Belirtiler
+Kabine dökülen su ya da sızıntı sonrası gösterge panelinde çok sayıda uyarı yanar, sinyal ve bazı elektrikli sistemler çalışmaz; koltuk altı halı nemlidir
+Alırken kontrol edin
+Ön koltukların altındaki halıyı elle yoklayın, nem ya da küf kokusu var mı bakın; aynı anda yanan çok sayıda uyarı lambası varsa satın almayın
+Orta Klima ve kaloriferin tamamen çalışmaması 2022–2023 Onarım maliyeti orta
+Belirtiler
+Klima soğutmaz, kalorifer ısıtmaz; klima paneli komutlara tepki vermez, çoğunlukla aracın ilk aylarında görülür
+Alırken kontrol edin
+Klimayı hem soğutmada hem ısıtmada 10'ar dakika çalıştırın; serviste klima sistemi arıza kaydı ve yapılan onarımı sorun
+Orta Multimedya ekranının donması ve kararması 2022–2024 Onarım maliyeti orta
+Belirtiler
+Orta ekran ve gösterge birlikte kararır ya da sürüş sırasında yeniden başlar; klima ekran kontrolleri tepki vermez, kablolu CarPlay ve Android Auto bağlantısı kopar
+Alırken kontrol edin
+Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın, geri görüş kamerasını birkaç kez açıp kapatın; serviste yazılım sürümünü sorun
+Orta Şarj kapağı motorunun arızalanması 2022–2024 Onarım maliyeti düşük
+Belirtiler
+Elektrikli şarj kapağı açılmaz ya da şarj sırasında kablonun üzerine kapanır; soğukta takılır, kapağın elle açılan noktası işe yaramaz
+Alırken kontrol edin
+Şarj kapağını anahtarla ve kapak üzerindeki noktaya basarak birkaç kez açıp kapatın; kısa bir şarj başlatıp kapağın açık kaldığını görün
+Düşük Bagaj kapağından tıkırtı ve sürtünme sesi 2022–2024 Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda arkadan hızlı tıkırtı ya da gıcırtı gelir; ses bagaj kapağı yan tamponlarından ve kilit karşılığından kaynaklanır
+Alırken kontrol edin
+Bozuk zeminde arka koltuk tarafından sesi dinleyin; serviste bagaj kapağı tıkırtısı için yan tampon değişimi ve kilit ayarı yapılıp yapılmadığını sorun
+Düşük Ön tampondaki aktif hava klapesi motorunun arızası 2022–2022 Onarım maliyeti düşük
+Belirtiler
+Ön tampondaki hava kapakları açılıp kapanmaz, göstergede uyarı çıkar; özellikle donan havada ve karda görülür
+Alırken kontrol edin
+Gösterge panelinde uyarı olup olmadığına bakın; serviste hava klapesi motoru değişim kaydını sorun
+Tüm nesillerde (motor ve şanzıman) 3 sorun
 HMG-EGMP-125kW-RWD-58 motorunda · 1
 Kritik Şarj kontrol ünitesi (ICCU) arızası 2022–2024 Onarım maliyeti orta
 Belirtiler

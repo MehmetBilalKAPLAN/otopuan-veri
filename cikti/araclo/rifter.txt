@@ -72,10 +72,69 @@ Rifter K9 makyajlı 2024– 1.5 BlueHDi
 Rifter K9 2019–2024 1.6 BlueHDi
 1.5 BlueHDi
 Peugeot Rifter Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 8 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 19 Değerlendirmeler Dokümanlar
 Peugeot Rifter Kronik Sorunları
-8 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 3 yüksek 4 orta
+19 bilinen sorun · önem sırasıyla · nesle göre
+7 kritik 5 yüksek 6 orta 1 düşük
+Rifter K9 makyajlı 2024– 2 Rifter K9 2019–2024 9 Tüm nesiller 8
+Rifter K9 makyajlı 2024– 2 sorun
+Kritik Sürücü koltuğu sırtlığının yanlış tip takılması 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Kullanımda fark edilmez; arkadan çarpmada sırtlık aşırı geriye yatıp sürücüyü koruyamayabilir
+Alırken kontrol edin
+2024–2025 üretim araçlarda yetkili serviste şasi numarasıyla sürücü koltuğu geri çağırmasının yapılıp yapılmadığını sorun
+Yüksek Gösterge ekranının ve multimedyanın açılışta karanlık kalması 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Kontak açılınca gösterge ekranı ya da multimedya ekranı siyah kalır, hız ve uyarılar görünmez; sürücü destek sistemleri devre dışı kalabilir. Bazı araçlarda ekran sürüşte kendiliğinden kapanır
+Alırken kontrol edin
+Motoru birkaç kez kapatıp açın, gösterge ve multimedyanın her seferinde geldiğini görün. Yetkili serviste şasi numarasıyla yazılım geri çağırmasının yapılıp yapılmadığını sorun
+Rifter K9 2019–2024 9 sorun
+Kritik El freni kolunun kendiliğinden boşalması 2019–2019 Onarım maliyeti düşük
+Belirtiler
+El freni çekildiği halde kol yerinde kalmaz ya da kısa süre sonra kendiliğinden iner; eğimde park edilen araç kayabilir
+Alırken kontrol edin
+Aracı eğimde park edip el frenini birkaç kez çekin, kolun yerinde kaldığını görün. Yetkili serviste ya da Peugeot'nun geri çağırma sorgulama sayfasında şasi numarasıyla el freni geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Motor alt koruma sacında yaprak ve çerçöp birikmesi, yangın riski 2019–2021 Onarım maliyeti düşük
+Belirtiler
+Motorun altındaki metal koruma sacı yoldan gelen yaprak, ot gibi malzemeyi egzoz borusunun yanında tutar; biriken malzeme sıcak egzozla tutuşabilir. Sürücü çoğu zaman önceden bir belirti görmez, bazen yanık kokusu alınır
+Alırken kontrol edin
+Aracı kaldırıp motor altı koruma sacının yeni tip parçayla değiştirilip değiştirilmediğine bakın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
+Kritik Ön yolcu emniyet kemerinin standart dışı üretilmesi 2019–2020 Onarım maliyeti düşük
+Belirtiler
+Kullanımda fark edilmez; kaza anında kemer yolcuyu yeterince tutmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun; değiştirilmişse servis kaydını isteyin
+Kritik Direksiyon kolonu ve rot millerinin standart dışı üretilmesi 2019–2020 Onarım maliyeti düşük
+Belirtiler
+Çoğu zaman belirti vermez; ileri aşamada direksiyonda boşluk ya da tıkırtı hissedilebilir, en kötü durumda direksiyon hakimiyeti zayıflar
+Alırken kontrol edin
+2019 ortası ve 2019 sonu–2020 başı üretim araçlarda yetkili serviste şasi numarasıyla direksiyon kolonu ve rot mili geri çağırmalarını sorun; test sürüşünde direksiyonda boşluk olup olmadığına bakın
+Kritik Fren destek yazılımı hatası ve kusurlu ön fren diskleri 2023–2024 Onarım maliyeti düşük
+Belirtiler
+Fren pedalı sertleşir ya da fren beklenenden zayıf tutar; ön disklerde üretimden kalma kusur frenleme gücünü düşürebilir
+Alırken kontrol edin
+2023 sonu ve 2024 başı üretim araçlarda yetkili serviste şasi numarasıyla fren yazılımı ve ön fren diski geri çağırmalarını sorun; test sürüşünde sert frenleme yapın
+Yüksek Gösterge ekranının ve multimedyanın açılışta karanlık kalması 2023–2024 Onarım maliyeti düşük
+Belirtiler
+Kontak açılınca gösterge ekranı ya da multimedya ekranı siyah kalır, hız ve uyarılar görünmez; sürücü destek sistemleri devre dışı kalabilir
+Alırken kontrol edin
+Motoru birkaç kez kapatıp açın, gösterge ve multimedyanın her seferinde geldiğini görün. 2023 sonu üretim araçlarda yetkili serviste şasi numarasıyla yazılım geri çağırmasının yapılıp yapılmadığını sorun
+Orta Multimedya ekranının donması ve kendiliğinden yeniden başlaması 2019–2020 Onarım maliyeti düşük
+Belirtiler
+Dokunmatik ekran sürüş sırasında kararır, logo yanıp söner ve sistem yeniden açılır; saat ve tarih sıfırlanır. Bazı araçlarda yersiz lastik basıncı uyarısı da eşlik eder. Yazılım güncellemesiyle çoğunlukla düzelir
+Alırken kontrol edin
+Test sürüşünde ekranı, telefon bağlantısını ve geri görüşü 15 dakika kullanın; serviste multimedya yazılımının güncel olup olmadığını sorun
+Orta Fren disklerinin erken aşınması Onarım maliyeti düşük
+Belirtiler
+Frenlemede titreme ya da sürtünme sesi; muayenede disk aşınması ya da paslanma sık not edilir
+Alırken kontrol edin
+Jant arasından disk yüzeyine ve kenarındaki çıkıntıya bakın; test sürüşünde yüksek hızdan frenleyip direksiyonda titreme olup olmadığını kontrol edin
+Düşük Boyanın kalkması ve bagaj kapağı alt kenarında paslanma Onarım maliyeti orta
+Belirtiler
+Bagaj kapağının alt kenarında ve taş gelen yerlerde boya kabarır ya da atar, altından pas çıkar
+Alırken kontrol edin
+Bagaj kapağının alt kenarını, kapı altlarını ve çamurluk kenarlarını yakından inceleyin; kabarma ya da pas izi arayın
+Tüm nesillerde (motor ve şanzıman) 8 sorun
 DV5-1.5BlueHDi motorunda · 2
 Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
 Belirtiler

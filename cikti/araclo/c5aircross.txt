@@ -79,27 +79,70 @@ C5 Aircross 2019–2022 1.5 BlueHDi
 Citroen C5 ailesi
 Citroen C5
 Citroen C5 AirCross Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 13 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 23 Değerlendirmeler Dokümanlar
 Citroen C5 AirCross Kronik Sorunları
-13 bilinen sorun · önem sırasıyla · nesle göre
-4 kritik 6 yüksek 3 orta
+23 bilinen sorun · önem sırasıyla · nesle göre
+5 kritik 6 yüksek 7 orta 5 düşük
+C5 Aircross makyajlı 2022–2025 5 C5 Aircross 2019–2022 5 Tüm nesiller 13
+C5 Aircross makyajlı 2022–2025 5 sorun
+Orta Multimedya ekranının donması ve USB bağlantı hatası Onarım maliyeti düşük
+Belirtiler
+10 inç ekran donar ya da tepki vermez, USB ve telefon bağlantısı kopar; ekranda sürekli şebeke yok uyarısı görünebilir
+Alırken kontrol edin
+Ekranı, USB bağlantısını ve telefon eşleştirmesini en az 15 dakika kullanın; multimedya yazılım sürümünü serviste sorun
+Orta Hidrolik takozlu amortisörlerin erken yıpranması Onarım maliyeti yüksek
+Belirtiler
+Araç tümseklerde fazla salınır ya da sertleşir, ön ve arka takımdan ses gelir; lastikler düzensiz aşınır
+Alırken kontrol edin
+Bozuk yolda yavaş sürerek takırtı ve salınımı dinleyin; amortisörlerde yağ sızıntısına ve lastiklerin aşınma düzenine baktırın
+Düşük Tavan boyasının ve verniğin atması Onarım maliyeti orta
+Belirtiler
+Tavanda, özellikle tavan çıtalarının altındaki oluklarda ve çift renk tavanlarda boya ve vernik kendiliğinden kabarıp dökülür
+Alırken kontrol edin
+Tavanı ve tavan çıtalarının altını yüksekten, iyi ışıkta inceleyin; boya kalınlığını ölçtürün, tavan boyalıysa nedenini sorun
+Düşük Gövde beyni kodlama hatasıyla start-stop sisteminin çalışmaması (geri çağırma) 2023–2025 Onarım maliyeti düşük
+Belirtiler
+Start-stop devreye girmez ya da motor durması gereken yerde çalışmaya devam eder; yakıt tüketimi ve emisyon artar
+Alırken kontrol edin
+Trafikte durunca start-stopun çalıştığını kontrol edin; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
+Düşük Nedensiz uyarı mesajları ve park sensörü arızası Onarım maliyeti düşük
+Belirtiler
+Gösterge panelinde aralıklı uyarı mesajları çıkar, park sensörleri çalışmaz ya da sürekli öter; çoğunlukla yazılım güncellemesi ya da sensör değişimiyle giderilir
+Alırken kontrol edin
+Geri vitese takıp ön ve arka park sensörlerini deneyin; panelde kalıcı uyarı varsa arıza tespit cihazıyla kayıtlı arızaları okutun
+C5 Aircross 2019–2022 5 sorun
+Kritik Çeki demiri bağlantı cıvatası ya da kaynağının kırılması (geri çağırma) 2019–2020 Onarım maliyeti düşük
+Belirtiler
+Fabrika çeki demiri olan araçlarda bağlantı cıvataları ya da kaynak kırılabilir; römork ya da karavan çekerken bağlantı kopabilir
+Alırken kontrol edin
+Çeki demiri varsa yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; bağlantı noktalarını lifte kontrol ettirin
+Orta Multimedya ekranının donması ve Apple CarPlay bağlantısının kopması 2019–2022 Onarım maliyeti düşük
+Belirtiler
+Dokunmatik ekran donar, geç açılır ya da yeniden başlar; Apple CarPlay veya Android Auto bağlı göründüğü halde ekrana gelmez, ancak sistem yeniden başlatılınca düzelir
+Alırken kontrol edin
+Ekranı, navigasyonu ve telefon bağlantısını en az 15 dakika kullanın; multimedya yazılım sürümünü serviste sorun, güncel değilse güncellenmesini isteyin
+Orta Hidrolik takozlu amortisörlerin erken yıpranması Onarım maliyeti yüksek
+Belirtiler
+Araç tümseklerde fazla salınır ya da sertleşir, ön ve arka takımdan ses gelir; lastikler düzensiz aşınır
+Alırken kontrol edin
+Bozuk yolda yavaş sürerek takırtı ve salınımı dinleyin; amortisörlerde yağ sızıntısına ve lastiklerin aşınma düzenine baktırın
+Düşük Nedensiz uyarı mesajları ve park sensörü arızası Onarım maliyeti düşük
+Belirtiler
+Gösterge panelinde aralıklı uyarı mesajları çıkar, park sensörleri çalışmaz ya da sürekli öter; çoğunlukla yazılım güncellemesi ya da sensör değişimiyle giderilir
+Alırken kontrol edin
+Geri vitese takıp ön ve arka park sensörlerini deneyin; panelde kalıcı uyarı varsa arıza tespit cihazıyla kayıtlı arızaları okutun
+Düşük Tavan boyasının ve verniğin atması Onarım maliyeti orta
+Belirtiler
+Tavanda, özellikle tavan çıtalarının altındaki oluklarda ve çift renk tavanlarda boya ve vernik kendiliğinden kabarıp dökülür
+Alırken kontrol edin
+Tavanı ve tavan çıtalarının altını yüksekten, iyi ışıkta inceleyin; boya kalınlığını ölçtürün, tavan boyalıysa nedenini sorun
+Tüm nesillerde (motor ve şanzıman) 13 sorun
 EB-1.2PureTech-T-MHEV motorunda · 1
 Kritik 48V marş-şarj ünitesinde elektrik arkı (geri çağırma) 2023–2026 Onarım maliyeti düşük
 Belirtiler
 Islak havada ünitenin kutup kapağına su girer; ünite aşırı ısınır, en kötü durumda motor bölmesinde yangın çıkar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-DV5-1.5BlueHDi motorunda · 2
-Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
-Belirtiler
-Motordan anormal metalik ses gelir; zincir koparsa supaplar pistona çarpar ve motor ağır hasar görür
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla zincir kontrol kampanyası ve garanti uzatması kaydını sorun; soğuk çalıştırmada motoru dinleyin
-Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek
-Belirtiler
-AdBlue uyarısı yanar, depo dolu olsa da boş görünür; geri sayım bitince motor çalışmaz ya da güç kısılır
-Alırken kontrol edin
-AdBlue uyarı geçmişini ve depo değişim kaydını sorun; yetkili serviste özel kapsam kaydına baktırın
 EB-1.2PureTech-T motorunda · 2
 Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
 Belirtiler
@@ -111,6 +154,17 @@ Belirtiler
 Yağ seviyesi düşer, kısa mesafe kullanımda yağ yakıtla incelir ve kayışı bozar
 Alırken kontrol edin
 Yağ çubuğuna bakın; bakım arasında yağ eklenip eklenmediğini sorun
+DV5-1.5BlueHDi motorunda · 2
+Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
+Belirtiler
+Motordan anormal metalik ses gelir; zincir koparsa supaplar pistona çarpar ve motor ağır hasar görür
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla zincir kontrol kampanyası ve garanti uzatması kaydını sorun; soğuk çalıştırmada motoru dinleyin
+Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek
+Belirtiler
+AdBlue uyarısı yanar, depo dolu olsa da boş görünür; geri sayım bitince motor çalışmaz ya da güç kısılır
+Alırken kontrol edin
+AdBlue uyarı geçmişini ve depo değişim kaydını sorun; yetkili serviste özel kapsam kaydına baktırın
 EP6-1.6THP motorunda · 5
 Yüksek Triger zinciri uzaması ve gergi arızası 60.000–120.000 km Onarım maliyeti yüksek
 Belirtiler

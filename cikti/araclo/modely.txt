@@ -76,10 +76,75 @@ Model Y Elektrikli 2023–2025 RWD
 Long Range AWD
 Performance
 Tesla Model Y Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 12 Değerlendirmeler Dokümanlar
 Tesla Model Y Kronik Sorunları
-Kayıtlı sorun yok
-Bu araç için onaylanmış kronik sorun kaydı henüz yok.
+12 bilinen sorun · önem sırasıyla · nesle göre
+4 kritik 4 yüksek 2 orta 2 düşük
+Model Y (Juniper) 2025– 2 Model Y 2023–2025 10
+Model Y (Juniper) 2025– 2 sorun
+Neslin tamamında · 1
+Orta Geri vites lambasının yanmaması (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Belirtiler
+Geri vitese takınca arka tampondaki geri vites lambaları yanmaz; arkadaki sürücü ve yayalar aracın geri geldiğini fark etmeyebilir
+Alırken kontrol edin
+Geri vitese takıp arkadan lambalara bakın; şasi numarasıyla geri çağırma kaydını sorun. 6 Şubat - 26 Temmuz 2025 arası üretilen araçlar kapsamda
+Long Range AWD motorunda · 1
+Düşük Ön frenlerin soğuk ve nemli havada ötmesi 2025–2026 Onarım maliyeti düşük
+Belirtiler
+Soğuk ya da nemli havada frene basınca önden tiz bir ses gelir; Tesla önce normal dedi, sonra servis bülteniyle Berlin üretimi çift motorlu araçlarda ön diskleri değiştirmeye başladı
+Alırken kontrol edin
+Sabah soğukken ya da yağmurdan sonra birkaç yavaş fren yapıp ses dinleyin; servis kaydında ön disk değişimi yapılıp yapılmadığını sorun
+Model Y 2023–2025 10 sorun
+Kritik Elektrikli direksiyonun soğukta takılması ya da yardımın kesilmesi (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Belirtiler
+Soğuk havada direksiyon tırtıklı, sert ve takılır gibi döner; bazı 2023 üretimi araçlarda durup yeniden hareket ederken direksiyon yardımı kesilir, direksiyon ağırlaşır
+Alırken kontrol edin
+Tesla'nın şasi numarasıyla geri çağırma sorgusunda direksiyon yazılımı kampanyalarının yapıldığını görün; test sürüşünde dur-kalk yapıp düşük hızda direksiyonu tam çevirin
+Kritik Fren borularında korozyon (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Fren hidroliği kirlenir, fren borularında pas oluşur; uzun vadede fren performansı düşebilir. Berlin fabrikasında üretilen 2024-2025 araçları kapsar
+Alırken kontrol edin
+Şasi numarasıyla geri çağırma kaydını sorun; fren hidroliği değişimi ve boru kontrolünün yapıldığını servis kaydında görün
+Kritik Sürücü destek sisteminde sebepsiz fren (hayalet frenleme) Onarım maliyeti düşük
+Belirtiler
+Otomatik hız sabitleyici ya da Autopilot açıkken, önde engel yokken araç aniden sert fren yapar; arkadan çarpma riski doğar
+Alırken kontrol edin
+Otoyolda hız sabitleyiciyle 20-30 dakika sürün; yazılımın güncel olduğunu ekrandan kontrol edin
+Kritik Ön alt yan bağlantı kolunun yerinden çıkması 2023–2023 Onarım maliyeti orta
+Belirtiler
+Önce düşük hızda dönüşlerde gıcırtı duyulabilir; çoğu zaman uyarı olmadan ön tekerleği taşıyan alt kol bağlantısından ayrılır, direksiyon hâkimiyeti kaybolur ve araç çekiciyle taşınır. ABD'de 2021-2023 araçlar için soruşturma açıldı
+Alırken kontrol edin
+Ön alt kolların gövde bağlantı cıvatalarını ve burçlarını lifte kaldırıp kontrol ettirin; şasi numarasıyla geri çağırma kaydını sorun
+Yüksek Ön üst salıncak rotili ve burçlarının erken aşınması Onarım maliyeti orta
+Belirtiler
+Düşük hızda dönerken, park ederken ve rampadan geçerken önden gıcırtı ya da tıkırtı gelir; ilerleyince direksiyonda boşluk ve düzensiz lastik aşınması görülür. Almanya'daki ilk muayenede en sık bulunan kusurdur
+Alırken kontrol edin
+Direksiyonu dururken ve yürür halde sağa sola tam çevirip ses dinleyin; kasisli yolda yavaş sürün; lastiklerin iç kenarına bakın ve ön düzende salıncak boşluğunu bağımsız serviste kontrol ettirin
+Yüksek Fren disklerinin paslanması ve yüzeyinin bozulması Onarım maliyeti orta
+Belirtiler
+Rejeneratif frenleme yüzünden mekanik frenler az kullanılır; diskler paslanır, frenlemede titreşim ya da sürtünme sesi olur, fren gücü düşer. Muayenede sık kusur sebebidir
+Alırken kontrol edin
+Jantların arasından disk yüzeyine bakın: kenarlarda pas halkası, oyuk ya da çizgi olmamalı; test sürüşünde birkaç kez sert fren yapın; disk ve balataları serviste ölçtürün
+Yüksek Isı pompasının soğukta çalışmaması Onarım maliyeti yüksek
+Belirtiler
+Kışın kalorifer açıkken kabine soğuk hava gelir, ekranda klima sistemi uyarısı çıkar, camlar buğulanır ya da buzlanır; bazı araçlarda kompresör ya da ısı pompası valfi değişir
+Alırken kontrol edin
+Soğuk havada aracı soğukken çalıştırıp kaloriferin 5-10 dakikada ısındığını görün; servis kayıtlarında klima kompresörü ya da ısı pompası değişimi olup olmadığını sorun
+Yüksek Otonom sürüş bilgisayarında (HW4) kısa devre: geri görüş kamerasının kaybı 2023–2024 Onarım maliyeti yüksek
+Belirtiler
+Araç açılırken bilgisayar kartında kısa devre olur; geri görüş kamerası görüntü vermez, bazı araçlarda ekran, navigasyon ve sürücü destek sistemleri de çalışmaz
+Alırken kontrol edin
+Geri vitese takıp kameranın hemen açıldığını görün; şasi numarasıyla geri çağırma kaydını ve bilgisayar değişimi yapılıp yapılmadığını sorun
+Orta Bagaj kapağından bagaja su girmesi 2023–2023 Onarım maliyeti düşük
+Belirtiler
+Yağmurdan ya da yıkamadan sonra bagaj fitillerinde su, alt bagaj bölmesinde birikinti ve halıda ıslaklık görülür; sebep bagaj kapağı ve stop lambası contalarındaki eksik sızdırmazlık
+Alırken kontrol edin
+Alt bagaj bölmesinin kapağını kaldırıp ıslaklık, su lekesi ve koku arayın; stop lambalarının içinde buğu olup olmadığına bakın
+Düşük İç mekânda gıcırtı ve tıkırtılar Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda arka koltuk, bagaj kapağı, kapı ve torpido çevresinden tıkırtı ve gıcırtı gelir; birkaç bin kilometrede başlayabilir
+Alırken kontrol edin
+Bagajı boşaltıp bozuk yolda radyo kapalıyken sürün; arka koltuğu ve bagaj kapağını dinleyin
 Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.

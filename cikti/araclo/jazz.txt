@@ -77,10 +77,158 @@ Jazz GE (makyajlı) 2011–2012 1.4 i-VTEC
 Jazz GE 2008–2011 1.4 i-VTEC
 Jazz GD (makyajlı) 2005–2008 1.4 i-DSI
 Honda Jazz Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 4 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 32 Değerlendirmeler Dokümanlar
 Honda Jazz Kronik Sorunları
-4 bilinen sorun · önem sırasıyla · nesle göre
-2 orta 2 düşük
+32 bilinen sorun · önem sırasıyla · nesle göre
+8 kritik 3 yüksek 11 orta 10 düşük
+Jazz GR 2021–2023 4 Jazz GK (makyajlı) 2018–2020 3 Jazz GK 2015–2017 4 Jazz GE (makyajlı) 2011–2012 4 Jazz GE 2008–2011 5 Jazz GD (makyajlı) 2005–2008 8 Tüm nesiller 4
+Jazz GR 2021–2023 4 sorun
+Yüksek Ön kameranın açılışta düzgün başlamaması (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Belirtiler
+Kontak açıldıktan sonra ön camdaki kamera devreye girmez; çarpışma önleyici fren, şerit takip ve trafik işareti tanıma gibi sürüş destek sistemleri çalışmaz ya da uyarı verir
+Alırken kontrol edin
+Aracı birkaç kez çalıştırıp gösterge panelinde sürüş destek sistemlerine ait uyarı olup olmadığına bakın; yetkili serviste şasi numarasıyla ön kamera yazılım geri çağırmasını sorun
+Yüksek 12 V akünün park halinde boşalması 2021–2021 Onarım maliyeti düşük
+Belirtiler
+Araç birkaç gün kullanılmayınca çalışmaz, gösterge paneli kararır ya da güç kaybı uyarısı çıkar; tekrarlayan boşalmalar aküyü kalıcı olarak bozar
+Alırken kontrol edin
+Gövde beyni yazılım güncellemesinin yapılıp yapılmadığını yetkili serviste sorun; 12 V aküyü test ettirin
+Orta Klimanın gaz kaçırması ve kondenserin taş darbesiyle delinmesi 25.000–90.000 km Onarım maliyeti orta
+Belirtiler
+Klima yeterince soğutmaz, camlar geç açılır; gaz dolumu kısa sürede yeniden biter
+Alırken kontrol edin
+Klimayı en düşük sıcaklıkta 10 dakika çalıştırıp çıkış havasının soğuk kaldığını kontrol edin; ön tampon arkasındaki kondenserde ezik ya da yağlı iz arayın
+Düşük Multimedya ekranının donması ya da açılışta boş kalması Onarım maliyeti orta
+Belirtiler
+Ekran çalıştırmadan sonra boş kalır, donar ya da dokunuşlara geç tepki verir; kontak kapatılıp açılınca çoğu zaman düzelir
+Alırken kontrol edin
+Ekranı, telefon bağlantısını ve geri görüş kamerasını 15 dakika kullanın; yazılım güncellemelerinin yapılıp yapılmadığını serviste sorun
+Jazz GK (makyajlı) 2018–2020 3 sorun
+Kritik Yakıt pompası pervanesinin şişip pompanın durması (geri çağırma) 2018–2020 Onarım maliyeti düşük
+Belirtiler
+Motor seyir halinde aniden stop edebilir ya da hiç çalışmayabilir; öncesinde çalıştırmada zorlanma ve tekleme görülebilir
+Alırken kontrol edin
+Yetkili Honda servisinde şasi numarasıyla yakıt pompası geri çağırmasının yapılıp yapılmadığını sorun
+Orta Gösterge panelindeki dijital ekranın soğukta kararması Onarım maliyeti orta
+Belirtiler
+Soğuk havada yakıt göstergesi ve kilometre sayacının bulunduğu ekran kararır ya da anlamsız karakterler gösterir; araç ısınınca düzelir
+Alırken kontrol edin
+Aracı soğukken çalıştırıp gösterge panelindeki dijital ekranın hemen ve düzgün açıldığını kontrol edin
+Düşük Arka amortisör üst takozlarının dağılması 60.000–100.000 km Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda ve tümseklerde arkadan vuruntu ve tıkırtı gelir, arka taraf daha sert ve oynak hissedilir
+Alırken kontrol edin
+Bozuk yolda yavaş sürüp arkadan vuruntu dinleyin; aracı kaldırtıp arka amortisör üst takozlarını ve burçları kontrol ettirin
+Jazz GK 2015–2017 4 sorun
+Kritik Yakıt pompası pervanesinin şişip pompanın durması (geri çağırma) 2017–2017 Onarım maliyeti düşük
+Belirtiler
+Motor seyir halinde aniden stop edebilir ya da hiç çalışmayabilir; öncesinde çalıştırmada zorlanma ve tekleme görülebilir
+Alırken kontrol edin
+Yetkili Honda servisinde şasi numarasıyla yakıt pompası geri çağırmasının yapılıp yapılmadığını sorun
+Orta Multimedya ekranının donması ya da tepki vermemesi 2015–2017 Onarım maliyeti orta
+Belirtiler
+Dokunmatik ekran açılışta uyarı sayfasında takılı kalır, dokunuşlara geç tepki verir ya da tamamen donar; bazen ekran beyaz kalır
+Alırken kontrol edin
+Ekranı, Bluetooth bağlantısını ve geri görüş kamerasını 15 dakika kullanın; yazılımın güncellenip güncellenmediğini serviste sorun
+Orta Gösterge panelindeki dijital ekranın soğukta kararması Onarım maliyeti orta
+Belirtiler
+Soğuk havada yakıt göstergesi ve kilometre sayacının bulunduğu ekran kararır ya da anlamsız karakterler gösterir; araç ısınınca düzelir, zamanla sıklaşır
+Alırken kontrol edin
+Aracı soğukken çalıştırıp gösterge panelindeki dijital ekranın hemen ve düzgün açıldığını kontrol edin
+Düşük Arka amortisör üst takozlarının dağılması 60.000–100.000 km Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda ve tümseklerde arkadan vuruntu ve tıkırtı gelir, arka taraf daha sert ve oynak hissedilir
+Alırken kontrol edin
+Bozuk yolda yavaş sürüp arkadan vuruntu dinleyin; aracı kaldırtıp arka amortisör üst takozlarını ve burçları kontrol ettirin
+Jazz GE (makyajlı) 2011–2012 4 sorun
+Kritik Takata hava yastığı şişiricisinin patlama riski (geri çağırma) 2011–2012 Onarım maliyeti düşük
+Belirtiler
+Sürücü fark etmez; kaza anında sürücü ya da ön yolcu hava yastığının şişiricisi parçalanıp kabine metal parça savurabilir
+Alırken kontrol edin
+Yetkili Honda servisinde şasi numarasıyla sürücü ve yolcu hava yastığı geri çağırmalarının yapılıp yapılmadığını sorun
+Orta Bagaj kapağı fitilinden bagaj altı bölmeye su girmesi Onarım maliyeti düşük
+Belirtiler
+Şiddetli yağmurdan sonra bagaj tabanının altındaki saklama bölmesinde su birikir, bagajda küf kokusu olur
+Alırken kontrol edin
+Bagaj tabanını kaldırıp alttaki bölmede su, pas ya da su lekesi arayın; bagaj kapağı fitilinin yırtık ya da sertleşmiş olup olmadığına bakın
+Düşük Kalorifer fanı motoru ya da fan rezistansının arızalanması Onarım maliyeti düşük
+Belirtiler
+Fan yalnız en yüksek kademede çalışır ya da hiç çalışmaz; camlar buğu çözülmez
+Alırken kontrol edin
+Fanı tüm kademelerde tek tek çalıştırın, her kademede hava akışının değiştiğini kontrol edin
+Düşük Arka koltuk mekanizmasından gıcırtı ve tıkırtı Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda arka koltuklardan ya da koltuk tutucu çubuğundan tıkırtı ve gıcırtı gelir
+Alırken kontrol edin
+Arka koltukları katlayıp açın, kilitlerin tam oturduğunu kontrol edin; bozuk yolda arka taraftan gelen sesleri dinleyin
+Jazz GE 2008–2011 5 sorun
+Kritik Takata hava yastığı şişiricisinin patlama riski (geri çağırma) 2008–2011 Onarım maliyeti düşük
+Belirtiler
+Sürücü fark etmez; kaza anında sürücü ya da ön yolcu hava yastığının şişiricisi parçalanıp kabine metal parça savurabilir
+Alırken kontrol edin
+Yetkili Honda servisinde şasi numarasıyla sürücü ve yolcu hava yastığı geri çağırmalarının yapılıp yapılmadığını sorun
+Orta Bagaj kapağı fitilinden bagaj altı bölmeye su girmesi Onarım maliyeti düşük
+Belirtiler
+Şiddetli yağmurdan sonra bagaj tabanının altındaki saklama bölmesinde su birikir, bagajda küf kokusu olur
+Alırken kontrol edin
+Bagaj tabanını kaldırıp alttaki bölmede su, pas ya da su lekesi arayın; bagaj kapağı fitilinin yırtık ya da sertleşmiş olup olmadığına bakın
+Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta
+Belirtiler
+Klima soğuk üflemez ya da araç ısınınca soğutmayı keser; kompresör bölgesinden hırıltı gelebilir
+Alırken kontrol edin
+Klimayı en düşük sıcaklıkta 10 dakika çalıştırın, hava çıkışlarının soğuk kaldığını ve kompresörün devreye girip çıkarken ses yapmadığını kontrol edin
+Düşük Kalorifer fanı motoru ya da fan rezistansının arızalanması Onarım maliyeti düşük
+Belirtiler
+Fan yalnız en yüksek kademede çalışır ya da hiç çalışmaz; camlar buğu çözülmez
+Alırken kontrol edin
+Fanı tüm kademelerde tek tek çalıştırın, her kademede hava akışının değiştiğini kontrol edin
+Düşük Arka koltuk mekanizmasından gıcırtı ve tıkırtı Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda arka koltuklardan ya da koltuk tutucu çubuğundan tıkırtı ve gıcırtı gelir
+Alırken kontrol edin
+Arka koltukları katlayıp açın, kilitlerin tam oturduğunu kontrol edin; bozuk yolda arka taraftan gelen sesleri dinleyin
+Jazz GD (makyajlı) 2005–2008 8 sorun
+Kritik Takata hava yastığı şişiricisinin patlama riski (geri çağırma) 2005–2008 Onarım maliyeti düşük
+Belirtiler
+Sürücü fark etmez; kaza anında sürücü ya da ön yolcu hava yastığının şişiricisi parçalanıp kabine metal parça savurabilir
+Alırken kontrol edin
+Yetkili Honda servisinde şasi numarasıyla sürücü ve yolcu hava yastığı geri çağırmalarının yapılıp yapılmadığını sorun
+Kritik Sürücü kapısı cam düğmesinin su alıp aşırı ısınması (geri çağırma) 2005–2008 Onarım maliyeti düşük
+Belirtiler
+Cam düğmeleri ara ara çalışmaz, düğme bölgesinden yanık kokusu ya da duman gelir; en kötü durumda kapı panelinde yangın çıkabilir
+Alırken kontrol edin
+Sürücü kapısındaki tüm cam düğmelerini deneyin, düğme çevresinde erime ya da yanık izi arayın; yetkili serviste şasi numarasıyla cam düğmesi geri çağırmasını sorun
+Kritik Elektrikli direksiyon yardımının aniden kesilmesi Onarım maliyeti yüksek
+Belirtiler
+Direksiyon uyarı lambası yanar, direksiyon bir anda ağırlaşır, özellikle park ederken zor döner; motor kapatılıp açılınca geçici olarak düzelebilir
+Alırken kontrol edin
+Araç dururken ve manevrada direksiyonu iki yöne sonuna kadar çevirin, ağırlaşma ya da uyarı lambası olup olmadığına bakın; direksiyon beyninde arıza kaydını okutun
+Kritik Far düğmesi kablo bağlantısının ısınıp kısa farların sönmesi (geri çağırma) 2005–2007 Onarım maliyeti düşük
+Belirtiler
+Kısa farlar uyarı vermeden yanmaz ya da gidip gelir; uzun farlar ve sinyaller çalışmaya devam eder
+Alırken kontrol edin
+Kısa ve uzun farları birkaç kez açıp kapatın, far kolunu oynatırken kısa farın sönüp sönmediğine bakın; yetkili serviste şasi numarasıyla far kablosu geri çağırmasını sorun
+Yüksek ABS pompasının arızalanması Onarım maliyeti orta
+Belirtiler
+ABS uyarı lambası sürekli yanar; frenler normal çalışır ama ani frende tekerlekler kilitlenebilir
+Alırken kontrol edin
+Kontak açılınca ABS lambasının birkaç saniye sonra söndüğünü kontrol edin; arıza kaydı için ABS sistemini teşhis cihazıyla okutun
+Orta Tavan ve arka çamurluk birleşim yerindeki macunun çatlayıp bagaja su alması Onarım maliyeti düşük
+Belirtiler
+Yağmurdan sonra stepne yuvasında su birikir, bagaj ve arka ayak boşluğunda nem ve küf kokusu olur, stepne yuvası paslanabilir
+Alırken kontrol edin
+Bagaj halısını ve stepneyi kaldırıp yuvada su, pas ya da kurumuş su izi arayın; tavan çıtalarının altındaki birleşim macununda çatlak olup olmadığına baktırın
+Orta Kapı kilitlerinin sıkışması Onarım maliyeti orta
+Belirtiler
+Kapılar uzaktan kumandayla ya da anahtarla açılıp kilitlenmez, bazı kapılar tepki vermez
+Alırken kontrol edin
+Tüm kapıları kumandayla ve anahtarla birkaç kez kilitleyip açın, her kapının aynı anda tepki verdiğini kontrol edin
+Düşük Arka teker rulmanlarının erken aşınması 40.000–100.000 km Onarım maliyeti düşük
+Belirtiler
+Saatte 60 km üzerinde arkadan hıza göre artan uğultu gelir
+Alırken kontrol edin
+Test sürüşünde 60–100 km/sa arasında arkadan uğultu dinleyin; aracı kaldırtıp arka tekerleklerde boşluk kontrol ettirin
+Tüm nesillerde (motor ve şanzıman) 4 sorun
 L15B-1.5iVTEC motorunda · 2
 Orta Emme supaplarında kurum birikmesi 2015–2020 Onarım maliyeti orta
 Belirtiler

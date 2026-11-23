@@ -74,10 +74,58 @@ Yaris XP210 2020–2024 1.5 Dynamic Force
 Toyota Yaris ailesi
 Toyota Yaris
 Toyota Yaris Cross Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 5 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 13 Değerlendirmeler Dokümanlar
 Toyota Yaris Cross Kronik Sorunları
-5 bilinen sorun · önem sırasıyla · nesle göre
-2 kritik 2 yüksek 1 orta
+13 bilinen sorun · önem sırasıyla · nesle göre
+3 kritik 3 yüksek 4 orta 3 düşük
+Yaris XP210 (makyajlı) 2024– 2 Yaris XP210 2020–2024 6 Tüm nesiller 5
+Yaris XP210 (makyajlı) 2024– 2 sorun
+Neslin tamamında · 1
+Düşük Bagaj kapağı menteşe bağlantısında paslanma Onarım maliyeti orta
+Belirtiler
+Bagaj kapağı menteşelerinin gövdeye bağlandığı yerde ve altındaki pullarda kahverengi pas lekesi ve boya kabarması görülür; ileri durumda kapak sökülüp boyanması gerekir
+Alırken kontrol edin
+Bagaj kapağını açıp iki menteşenin gövdeye oturduğu yeri ve çevresindeki boyayı inceleyin; lekeyi serviste garanti kapsamında kaydettirin
+1.5 Hybrid motorunda · 1
+Orta Hibrit batarya soğutma filtresinin tozla tıkanması Onarım maliyeti düşük
+Belirtiler
+Göstergede çekiş bataryası soğutma parçalarının bakım istediğine dair uyarı çıkar; elektrikli sürüş azalır, tüketim artar, batarya ısınırsa güç kısılır
+Alırken kontrol edin
+Arka koltuğun sol altındaki batarya hava girişini ve filtresini açıp toz ve tüy birikimine bakın; filtrenin bakımda temizlenip temizlenmediğini sorun
+Yaris XP210 2020–2024 6 sorun
+Neslin tamamında · 5
+Kritik Ön radar sensörünün fabrikada etkinleştirilmemesi (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Belirtiler
+Çarpışma önleyici acil fren sistemi uyarı vermeden çalışmayabilir; uyarlamalı hız sabitleyicide hız artırılıp azaltılamaz, şerit ortalama çalışmaz
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın; test sürüşünde uyarlamalı hız sabitleyicinin hız ayarını deneyin
+Yüksek Acil çağrı sisteminin (eCall) çalışmaması (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; ağır kazada araç acil yardım merkezini otomatik olarak arayamayabilir
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Orta Çarpışma önleyici frenin gereksiz devreye girmesi Onarım maliyeti düşük
+Belirtiler
+Park etmiş araçların arasından, kavşak ve kavisli girişlerde göstergede fren uyarısı çıkar, araç kendiliğinden sert fren yapar
+Alırken kontrol edin
+Test sürüşünü dar ve araç park etmiş sokaklarda yapın; uyarı sıklığını izleyin, ön cam kamerasının ve radarın temiz ve hasarsız olduğunu kontrol edin
+Düşük Bagaj kapağı menteşe bağlantısında paslanma 2021–2024 Onarım maliyeti orta
+Belirtiler
+Bagaj kapağı menteşelerinin gövdeye bağlandığı yerde ve altındaki pullarda kahverengi pas lekesi ve boya kabarması görülür; ileri durumda kapak sökülüp boyanması gerekir
+Alırken kontrol edin
+Bagaj kapağını açıp iki menteşenin gövdeye oturduğu yeri ve çevresindeki boyayı inceleyin; lekeyi serviste garanti kapsamında kaydettirin
+Düşük Torpido ve kapı döşemelerinden tıkırtı Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda torpido üstünden, multimedya ekranının arkasından, torpido gözü kilidinden ve kapı döşemelerinden tıkırtı ve gıcırtı gelir
+Alırken kontrol edin
+Test sürüşünü bozuk zeminde müzik kapalıyken yapın; ekran çerçevesine ve kapı döşemelerine bastırarak sesin kesilip kesilmediğine bakın
+1.5 Hybrid motorunda · 1
+Orta Hibrit batarya soğutma filtresinin tozla tıkanması 2020–2024 Onarım maliyeti düşük
+Belirtiler
+Göstergede çekiş bataryası soğutma parçalarının bakım istediğine dair uyarı çıkar; elektrikli sürüş azalır, tüketim artar, batarya ısınırsa güç kısılır
+Alırken kontrol edin
+Arka koltuğun sol altındaki batarya hava girişini ve filtresini açıp toz ve tüy birikimine bakın; filtrenin bakımda temizlenip temizlenmediğini sorun
+Tüm nesillerde (motor ve şanzıman) 5 sorun
 Toyota-M15A-1.5 motorunda · 2
 Kritik Krank ve biyel yatağı sarması 2021–2022 Onarım maliyeti yüksek
 Belirtiler

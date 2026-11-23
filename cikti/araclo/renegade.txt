@@ -77,10 +77,87 @@ Renegade BU 2014–2019 1.4 MultiAir
 1.6 Multijet
 2.0 Multijet
 Jeep Renegade Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 19 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 33 Değerlendirmeler Dokümanlar
 Jeep Renegade Kronik Sorunları
-19 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 6 yüksek 12 orta
+33 bilinen sorun · önem sırasıyla · nesle göre
+6 kritik 7 yüksek 16 orta 4 düşük
+Renegade BU (makyajlı) 2019–2025 7 Renegade BU 2014–2019 7 Tüm nesiller 19
+Renegade BU (makyajlı) 2019–2025 7 sorun
+Neslin tamamında · 5
+Kritik Emniyet kemeri tokası sensörünün bağlantı hatası (geri çağırma) 2019–2023 Onarım maliyeti düşük
+Belirtiler
+Kemer takılı olduğu halde hava yastığı lambası yanar ve kemer uyarısı öter; kazada ön koltuk hava yastığı açılmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; iki ön kemeri takıp hava yastığı lambasının ve uyarı sesinin sönüp sönmediğine bakın
+Kritik Yan perde hava yastığının bağlanmamış olması (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Belirtiler
+Sürücü ve yolcu tarafı perde hava yastıklarının bağlantısı üretimde takılmamış olabilir; kazada perde hava yastığı açılmaz. Sürücü bunu fark etmez
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; Aralık 2020 ile Temmuz 2021 arasında üretilen araçlar kapsamda
+Orta Uconnect ekranında çizgiler çıkması ve kararması 2019–2022 Onarım maliyeti yüksek
+Belirtiler
+7 inç ekranda dikey çizgiler ya da gölgeli görüntü çıkar, zamanla ekranın bir kısmı ya da tamamı kararır; dokunmatik çalışsa bile geri görüş kamerası ve radyo kullanılamaz
+Alırken kontrol edin
+Ekranı soğuk çalıştırmadan itibaren 15 dakika kullanın, kenarlarda çizgi ya da gölge var mı bakın, vitesi geriye takıp kameranın açıldığını görün
+Düşük Start-stop sisteminin çalışmaması, akü şarj uyarısı 2019–2023 Onarım maliyeti düşük
+Belirtiler
+Motor trafikte durduğunda kendiliğinden kapanmaz, göstergede start-stop ya da akü şarj uyarısı yanar; akü sensörü şarj durumunu yanlış okur
+Alırken kontrol edin
+Isınmış motorla trafikte durup start-stop'un devreye girdiğine bakın; göstergede akü ya da start-stop uyarısı var mı kontrol edin, akü sensörü ile ilgili servis işlemini sorun
+Düşük Ön kapı cam fitillerinin şekil bozması ve çatlaması 2019–2022 Onarım maliyeti orta
+Belirtiler
+Ön kapı camlarının fitili sertleşir, çatlar ya da yerinden oynar; yüksek hızda rüzgar sesi ve ıslık sesi artar
+Alırken kontrol edin
+Ön kapı cam fitillerini gözle kontrol edin, camı açıp kapatın; 100 km/s üzerinde kapı üst kenarından ıslık sesi gelip gelmediğini dinleyin
+1.5 e-Hybrid motorunda · 1
+Kritik Fren pedalının kırılabilmesi (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Belirtiler
+Hafif hibritlerde kullanılan fren pedalı grubu sürüş sırasında kırılıp ayrılabilir; fren tutmaz. Önceden belirti vermeyebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; Temmuz 2023 ile Eylül 2024 arasında üretilen e-Hybrid araçlar kapsamda, pedalın güçlendirilmiş olması gerekir
+1.3 T4 4xe motorunda · 1
+Kritik Fren pedalının kırılabilmesi (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Belirtiler
+Şarj edilebilir hibritlerde kullanılan fren pedalı grubu sürüş sırasında kırılıp ayrılabilir; fren tutmaz. Önceden belirti vermeyebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; Temmuz 2023 sonrası üretilen 4xe araçlar kapsamda, pedalın güçlendirilmiş olması gerekir
+Renegade BU 2014–2019 7 sorun
+Kritik Çeki demiri bağlantı elemanlarının eksik olması (geri çağırma) 2014–2016 Onarım maliyeti düşük
+Belirtiler
+Fabrika çıkışlı çeki demirinde bazı bağlantı cıvataları eksik ya da gevşek takılmış olabilir; römork çekerken bağlantı zayıflar
+Alırken kontrol edin
+Fabrika çeki demiri varsa yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; altından bağlantı cıvatalarının tam olduğuna baktırın
+Yüksek Akünün park halinde boşalması, aracın çalışmaması 2015–2017 Onarım maliyeti düşük
+Belirtiler
+Araç bir süre durduktan sonra çalışmaz, anahtarsız giriş ve uzaktan kumanda tepki vermez; akü yeni ya da sağlam çıksa bile sorun tekrarlar, start-stop ve akü uyarısı yanabilir
+Alırken kontrol edin
+Akünün yaşını ve şarj durumunu ölçtürün, motor kapalıyken sızıntı akımı ölçtürün; akü sensörü ile ilgili servis işleminin yapılıp yapılmadığını sorun
+Orta Uconnect multimedya ekranının donması ya da kararması 2015–2018 Onarım maliyeti orta
+Belirtiler
+Ekran donar, kararır ya da üzerinde çizgiler çıkar; radyo kendiliğinden yeniden başlar, ses ayarlanamaz, geri görüş kamerası görüntü vermez. Kontak kapatılıp açılınca bir süre düzelebilir
+Alırken kontrol edin
+Ekranı, Bluetooth'u ve geri görüş kamerasını en az 15 dakika kullanın, vitesi geriye birkaç kez takıp çıkarın; 8,4 inç ekranda kabarcık ya da dokunmatik tepkisizliği var mı bakın, yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+Orta Klimanın soğutmaması, soğutucu gaz kaçağı 2015–2018 Onarım maliyeti orta
+Belirtiler
+Klima ılık üfler ya da kısa süre soğutup ılır; gaz doldurulduktan bir süre sonra soğutma yeniden azalır
+Alırken kontrol edin
+Sıcak bir günde araç dururken klimayı açın, birkaç saniyede soğuk hava gelmeli ve sürüşte de soğuk kalmalı; serviste gaz miktarını ve kaçak testini yaptırın
+Orta My Sky tavan panellerinde gıcırtı, tıkırtı ve conta boşluğu 2014–2015 Onarım maliyeti düşük
+Belirtiler
+Sökülebilir tavan panellerinden, özellikle ön kenardan bozuk yolda gıcırtı ve tıkırtı gelir; havaya göre artıp azalabilir, paneller arasındaki contada boşluk görülür
+Alırken kontrol edin
+My Sky tavanlı araçta bozuk yolda camlar kapalı sürün, tavana elle hafif yukarı bastırınca ses kesiliyorsa sorun paneldedir; panellerin ve contanın oturuşuna, tavan kenarında su izi olup olmadığına bakın
+Düşük Ön kapı cam fitillerinin şekil bozması ve çatlaması 2015–2018 Onarım maliyeti orta
+Belirtiler
+Ön kapı camlarının fitili sertleşir, çatlar ya da yerinden oynar; yüksek hızda rüzgar sesi ve ıslık sesi artar
+Alırken kontrol edin
+Ön kapı cam fitillerini gözle kontrol edin, camı açıp kapatın; 100 km/s üzerinde kapı üst kenarından ıslık sesi gelip gelmediğini dinleyin
+Düşük Ön frenlerde ötme, disklerin erken çizilmesi ve paslanması 2015–2016 Onarım maliyeti düşük
+Belirtiler
+Yeni sayılabilecek araçta frene basınca ötme ve gıcırtı olur, soğukta artar; ön diskler düşük kilometrede çizilir ya da paslanır, frenlemede sürtme hissedilir
+Alırken kontrol edin
+Test sürüşünde düşük hızda birkaç kez fren yapıp ses dinleyin; ön disklerde derin çizik ve pas olup olmadığına jantın arasından bakın
+Tüm nesillerde (motor ve şanzıman) 19 sorun
 GSE-1.3T4-PHEV motorunda · 1
 Kritik Şarj ünitesi kablosunun gevşek kalması geri çağırması 2021–2024 Onarım maliyeti düşük
 Belirtiler

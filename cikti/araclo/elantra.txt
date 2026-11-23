@@ -79,10 +79,118 @@ Elantra XD 2000–2007 1.6
 2.0
 2.0 CRDi
 Hyundai Elantra Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 19 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 39 Değerlendirmeler Dokümanlar
 Hyundai Elantra Kronik Sorunları
-19 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 8 yüksek 6 orta 4 düşük
+39 bilinen sorun · önem sırasıyla · nesle göre
+7 kritik 9 yüksek 15 orta 8 düşük
+Elantra CN7 2023– 3 Elantra CN7 2021–2023 5 Elantra AD 2019–2020 1 Elantra AD 2016–2019 2 Elantra MD 2011–2015 3 Elantra XD 2000–2007 6 Tüm nesiller 19
+Elantra CN7 2023– 3 sorun
+Kritik Çarpışma önleme sisteminin sebepsiz fren yapması Onarım maliyeti düşük
+Belirtiler
+Ön çarpışma önleme donanımlı araçlarda önde engel yokken uyarı verir ve sert fren yapar; bazen sistem arıza uyarısıyla kendini kapatır. Arkadan çarpılma riski doğurur
+Alırken kontrol edin
+Deneme sürüşünü otoyolda ve güneşli havada yapın, sebepsiz uyarı ya da fren olup olmadığını izleyin; ön kamera ve radar yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+Orta Kornanın çalmaması Onarım maliyeti düşük
+Belirtiler
+Korna aniden çalmaz ya da çok kısık çalar, özellikle soğuk havada; bir süre sonra kendiliğinden düzelip tekrar bozulabilir
+Alırken kontrol edin
+Kornayı soğuk motorla ve sürüş sonunda birkaç kez deneyin; korna ya da sigortasının daha önce değişip değişmediğini sorun
+Orta Ön camın kolay çatlaması Onarım maliyeti orta
+Belirtiler
+Küçük taş darbesi ya da görünür bir darbe olmadan ön camda çatlak oluşur ve soğukta hızla büyür
+Alırken kontrol edin
+Ön camı yakından inceleyin, özellikle sürücü görüş alanında çatlak ve taş izi arayın; camın daha önce değişip değişmediğini sorun
+Elantra CN7 2021–2023 5 sorun
+Kritik Çarpışma önleme sisteminin sebepsiz fren yapması Onarım maliyeti düşük
+Belirtiler
+Ön çarpışma önleme donanımlı araçlarda önde engel yokken uyarı verir ve sert fren yapar; bazen sistem arıza uyarısıyla kendini kapatır. Arkadan çarpılma riski doğurur
+Alırken kontrol edin
+Deneme sürüşünü otoyolda ve güneşli havada yapın, sebepsiz uyarı ya da fren olup olmadığını izleyin; ön kamera ve radar yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+Kritik Ön emniyet kemeri gergisinin kaza anında parçalanması 2021–2023 Onarım maliyeti düşük
+Belirtiler
+Kullanımda belirti vermez; çarpışmada ön emniyet kemeri gergisi patlayıp metal parçalar kabine saçılabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla emniyet kemeri gergisi geri çağırma kaydını sorun
+Orta Geri görüş kamerasının görüntü vermemesi 2021–2022 Onarım maliyeti orta
+Belirtiler
+Geri vitese takınca ekran siyah ya da beyaz kalır veya görüntü hiç gelmez; kameranın devre kartı arızalanır
+Alırken kontrol edin
+Geri vitese birkaç kez takıp kamera görüntüsünü kontrol edin; yetkili serviste şasi numarasıyla kamera geri çağırma kaydını sorun
+Orta Kornanın çalmaması Onarım maliyeti düşük
+Belirtiler
+Korna aniden çalmaz ya da çok kısık çalar, özellikle soğuk havada; bir süre sonra kendiliğinden düzelip tekrar bozulabilir
+Alırken kontrol edin
+Kornayı soğuk motorla ve sürüş sonunda birkaç kez deneyin; korna ya da sigortasının daha önce değişip değişmediğini sorun
+Orta Ön camın kolay çatlaması Onarım maliyeti orta
+Belirtiler
+Küçük taş darbesi ya da görünür bir darbe olmadan ön camda çatlak oluşur ve soğukta hızla büyür
+Alırken kontrol edin
+Ön camı yakından inceleyin, özellikle sürücü görüş alanında çatlak ve taş izi arayın; camın daha önce değişip değişmediğini sorun
+Elantra AD 2019–2020 1 sorun
+Düşük Elektrikli direksiyon kolonundan rulman sesi gelmesi Onarım maliyeti orta
+Belirtiler
+Araç dururken ya da yavaşken direksiyon sağa sola çevrilince direksiyon kolonundan, elektrikli direksiyon motorunun yanından hırıltılı bir rulman sesi gelir
+Alırken kontrol edin
+Motor çalışırken araç dururken direksiyonu iki yöne tam çevirip kolondan gelen sesi dinleyin; serviste direksiyon kolonu sonsuz dişli rulmanı değişim kaydını sorun
+Elantra AD 2016–2019 2 sorun
+Orta Multimedya ekranının kapanması ve açılmaması 2016–2018 Onarım maliyeti yüksek
+Belirtiler
+Multimedya ekranı donar, kendiliğinden kapanıp yeniden açılır ya da tamamen kararır; geri görüş kamerası görüntüsü gelmez veya donar
+Alırken kontrol edin
+Ekranı, radyoyu ve geri görüş kamerasını 15 dakika kullanın, kamerayı birkaç kez açıp kapatın; ünitenin onarım ya da değişim kaydını sorun
+Düşük Elektrikli direksiyon kolonundan rulman sesi gelmesi Onarım maliyeti orta
+Belirtiler
+Araç dururken ya da yavaşken direksiyon sağa sola çevrilince direksiyon kolonundan, elektrikli direksiyon motorunun yanından hırıltılı bir rulman sesi gelir
+Alırken kontrol edin
+Motor çalışırken araç dururken direksiyonu iki yöne tam çevirip kolondan gelen sesi dinleyin; serviste direksiyon kolonu sonsuz dişli rulmanı değişim kaydını sorun
+Elantra MD 2011–2015 3 sorun
+Yüksek Ön helezon yaylarının paslanıp kırılması 2011–2011 Onarım maliyeti düşük
+Belirtiler
+Ön takımdan tıkırtı ya da sürtünme sesi gelir, araç bir yana yatık durur; kırılan yay ucu lastiğe sürtüp lastiği kesebilir
+Alırken kontrol edin
+Ön yayların alt sarımlarında pas ve kırık arayın, araç yüksekliğinin iki yanda eşit olduğuna bakın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
+Orta Elektrikli direksiyon kaplininin aşınması 2011–2014 Onarım maliyeti düşük
+Belirtiler
+Direksiyon çevrilirken, özellikle düşük hızda ve park manevrasında tık ya da küt sesi gelir; aşınma ilerledikçe direksiyonda boşluk hissedilir
+Alırken kontrol edin
+Araç dururken ve yavaş giderken direksiyonu iki yöne çevirip kolondan gelen tıkırtıyı dinleyin; kaplinin değişip değişmediğini serviste sorun
+Düşük Direksiyon simidi kaplamasının soyulması 2011–2012 Onarım maliyeti orta
+Belirtiler
+Deri görünümlü direksiyon kaplaması tutulan yerlerden pul pul kalkar, altındaki malzeme açığa çıkar
+Alırken kontrol edin
+Direksiyonun saat 9 ve 3 yönündeki tutma yerlerine bakın; soyulma varsa simidin değişip değişmediğini sorun
+Elantra XD 2000–2007 6 sorun
+Kritik Ön salıncakların içten paslanıp delinmesi 2000–2003 Onarım maliyeti orta
+Belirtiler
+Ön takımdan vuruntu ve gıcırtı gelir, rot ayarı tutmaz; paslanma ilerlerse salıncak rotil bağlantısının yanından kırılır, tekerlek yerinden oynar ve araç yönlendirilemez
+Alırken kontrol edin
+Aracı lifte aldırıp ön salıncakların üst ve alt yüzeyinde pas, kabarma ve delik arayın; kışın tuzlu yolda kullanılmış araçlarda özellikle dikkat edin. Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
+Kritik Arka fren borularının direksiyon kutusu bağlantısına sürtüp delinmesi 2000–2002 Onarım maliyeti düşük
+Belirtiler
+Fren hidroliği azalır, fren pedalı derine gider ve fren uyarı lambası yanar; sızıntı büyürse frenleme gücü belirgin düşer
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; altta arka fren borularında sürtünme izi, pas ve hidrolik sızıntısı arayın, fren hidroliği seviyesine bakın
+Kritik Hava yastığı uyarı lambasının yanması 2000–2002 Onarım maliyeti düşük
+Belirtiler
+Göstergede hava yastığı lambası yanık kalır ya da yanıp söner; ön koltuk oynatılınca, koltuk altına eşya konunca ya da orta konsoldaki bardaklığa sıvı dökülünce ortaya çıkar. Lamba yanarken hava yastıkları açılmayabilir
+Alırken kontrol edin
+Kontağı açınca hava yastığı lambası birkaç saniye yanıp sönmeli; sönmüyorsa arıza kaydını okutun. Ön koltukları ileri geri oynatıp lambayı izleyin, yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
+Orta Ön kapı kablo soketinin oksitlenmesi 2000–2003 Onarım maliyeti orta
+Belirtiler
+Ön kapıdaki cam motoru, merkezi kilit ve hoparlör ara ara ya da tamamen çalışmaz; nemli ve yağışlı havada artar
+Alırken kontrol edin
+Tüm camları, merkezi kilidi ve ön hoparlörleri birkaç kez deneyin; kapı ile gövde arasındaki kablo soketinde yeşil oksit ve gevşek temas olup olmadığına baktırın
+Orta Radyatörün plastik haznesinin çatlaması Onarım maliyeti düşük
+Belirtiler
+Antifriz yavaş yavaş eksilir, radyatör kenarında kuruyan sıvı izi oluşur; fark edilmezse motor hararet yapar
+Alırken kontrol edin
+Motor soğukken antifriz seviyesine bakın, radyatörün üst ve yan haznelerinde çatlak ve sızıntı izi arayın; deneme sürüşünde hararet göstergesini izleyin
+Düşük Far ampullerinin sık sık yanması Onarım maliyeti düşük
+Belirtiler
+Kısa far ampulleri birkaç ayda bir yanar, çoğu zaman iki taraf art arda gider; sürücü tarafındaki ampul dar yerde olduğu için değişimi zahmetlidir
+Alırken kontrol edin
+Farları yakıp iki tarafı da kontrol edin; motor çalışırken şarj voltajını ölçtürün, yüksekse şarj dinamosunun voltaj ayarına baktırın
+Tüm nesillerde (motor ve şanzıman) 19 sorun
 D4EA-2.0CRDi motorunda · 4
 Kritik Triger kayışının süresinden önce kopması Onarım maliyeti yüksek
 Belirtiler
@@ -135,6 +243,22 @@ Belirtiler
 Soğuk çalıştırmada motordan metalik şakırtı gelir, ilerledikçe motor arıza lambası yanar
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir setinin değişip değişmediğini sorun
+U2-1.6CRDi motorunda · 3
+Yüksek Triger zincirinin uzaması 80.000–150.000 km Onarım maliyeti orta
+Belirtiler
+Soğuk çalıştırmada birkaç saniye metalik takırtı duyulur; ihmal edilirse zincir atlayıp motoru bozabilir
+Alırken kontrol edin
+Motoru soğukken çalıştırın, ilk saniyelerdeki sesi dinleyin; zincir değişim kaydını sorun
+Yüksek Turbonun değişken kanatçıklarının takılması 100.000–180.000 km Onarım maliyeti yüksek
+Belirtiler
+Hızlanırken güç aniden kesilir, araç acil moda geçer, arıza lambası yanar
+Alırken kontrol edin
+Yokuşta ve tam gazda güç kesilmesi olup olmadığını deneyin; turbodan ıslık ya da yağ kaçağına bakın
+Orta EGR valfi ve emme manifoldu kurumlanması 80.000–130.000 km Onarım maliyeti orta
+Belirtiler
+Çekiş düşer, rölanti dalgalanır, arıza lambası yanabilir; şehir içi kullanımda daha erken görülür
+Alırken kontrol edin
+Düşük devirde hızlanmayı deneyin; EGR ve emme temizliğinin ne zaman yapıldığını sorun
 ALPHA2-1.6 motorunda · 5
 Yüksek Triger kayışının kopması Onarım maliyeti yüksek
 Belirtiler
@@ -161,22 +285,6 @@ Belirtiler
 Rölanti devri dalgalanır, motor tekler
 Alırken kontrol edin
 Sıcak motorda rölantide devir göstergesini birkaç dakika izleyin
-U2-1.6CRDi motorunda · 3
-Yüksek Triger zincirinin uzaması 80.000–150.000 km Onarım maliyeti orta
-Belirtiler
-Soğuk çalıştırmada birkaç saniye metalik takırtı duyulur; ihmal edilirse zincir atlayıp motoru bozabilir
-Alırken kontrol edin
-Motoru soğukken çalıştırın, ilk saniyelerdeki sesi dinleyin; zincir değişim kaydını sorun
-Yüksek Turbonun değişken kanatçıklarının takılması 100.000–180.000 km Onarım maliyeti yüksek
-Belirtiler
-Hızlanırken güç aniden kesilir, araç acil moda geçer, arıza lambası yanar
-Alırken kontrol edin
-Yokuşta ve tam gazda güç kesilmesi olup olmadığını deneyin; turbodan ıslık ya da yağ kaçağına bakın
-Orta EGR valfi ve emme manifoldu kurumlanması 80.000–130.000 km Onarım maliyeti orta
-Belirtiler
-Çekiş düşer, rölanti dalgalanır, arıza lambası yanabilir; şehir içi kullanımda daha erken görülür
-Alırken kontrol edin
-Düşük devirde hızlanmayı deneyin; EGR ve emme temizliğinin ne zaman yapıldığını sorun
 IVT (CVT) şanzımanında · 1
 Yüksek Şanzıman beyni yazılım hatası ve şanzıman arızası Onarım maliyeti yüksek
 Belirtiler

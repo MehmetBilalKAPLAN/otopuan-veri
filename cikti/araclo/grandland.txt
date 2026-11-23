@@ -77,10 +77,51 @@ Grandland X 2017–2022 1.2 Turbo
 1.6 Dizel
 1.5 Dizel
 Opel Grandland Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 8 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 15 Değerlendirmeler Dokümanlar
 Opel Grandland Kronik Sorunları
-8 bilinen sorun · önem sırasıyla · nesle göre
-4 kritik 3 yüksek 1 orta
+15 bilinen sorun · önem sırasıyla · nesle göre
+8 kritik 3 yüksek 4 orta
+Grandland 2025– 4 Grandland (makyajlı) 2022–2024 3 Tüm nesiller 8
+Grandland 2025– 4 sorun
+Neslin tamamında · 3
+Kritik Ön salıncak rotil bağlantı cıvatalarının kırılması (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Belirtiler
+Ön takımdan vuruntu ve tıkırtı gelir; cıvatalar koparsa tekerlek yön değiştirip çamurluğa dayanabilir, direksiyon hakimiyeti kaybolabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; rotil bağlantılarının değiştirilip değiştirilmediğini servis geçmişinden doğrulayın, ön takımdan ses varsa aracı almayın
+Kritik Ön koltuk hava yastığı kablo demetinin sürtünüp hasar görmesi (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Belirtiler
+Koltuk sırtı en arkaya yatırıldığında yanlış döşenmiş kablo demeti koltuk iskeletine sürtünür; hava yastığı uyarı lambası yanabilir, yan hava yastığı çarpışmada açılmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; kontağı açınca hava yastığı uyarı lambasının söndüğünü kontrol edin
+Orta Yazılım kaynaklı elektronik hatalar ve yanlış uyarılar Onarım maliyeti düşük
+Belirtiler
+Araç kilitlendikten sonra ekranlar açık kalır; sürüş sırasında yanlış "bagaj açık" ya da "çarpışma önleme arızası" uyarısı çıkar; şerit takip asistanı çizgiden uzaktayken de direksiyona müdahale eder; bazı hatalar yazılım güncellemesiyle giderilir
+Alırken kontrol edin
+Test sürüşünde şerit asistanını ve tüm uyarıları gözleyin; aracı kilitleyip ekranların kapandığını görün; yazılım güncellemelerinin yapılıp yapılmadığını serviste sorun
+1.2 Hybrid motorunda · 1
+Kritik 48 V ısıtıcı kablo bağlantısının gevşemesi (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Belirtiler
+Ek ısıtıcı çalışmaz, kabin geç ısınır; gevşek bağlantı aşırı ısınıp kıvılcım yapabilir, en kötü durumda araç yangını riski vardır
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; soğuk havada kaloriferin motor ısınmadan da ılık hava verdiğini kontrol edin
+Grandland (makyajlı) 2022–2024 3 sorun
+Kritik Tekerlek bijonlarının yetersiz sıkılması (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Belirtiler
+Yolda titreşim ve tekerlekten gelen ses; en kötü durumda tekerlek yerinden çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; 2023 yaz sonu üretimi araçlarda bijonların kontrol edilip edilmediğini servis geçmişinden doğrulayın
+Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti orta
+Belirtiler
+Ekran donar ya da yavaş tepki verir, kendi kendine yeniden başlar; Apple CarPlay / Android Auto bağlantısı kopar
+Alırken kontrol edin
+Ekranı ve telefon bağlantısını 15 dakika kullanın; multimedya yazılımının güncel olup olmadığını serviste sorun
+Orta Nedensiz yanan uyarı lambaları ve sensör arızaları Onarım maliyeti orta
+Belirtiler
+Gösterge panelinde belirgin bir sebep olmadan uyarı lambaları ve mesajlar çıkar; park sensörleri ya da sürücü destek sistemleri devre dışı kaldığını bildirir
+Alırken kontrol edin
+Kontağı açıp tüm uyarı lambalarının söndüğünü görün; park sensörlerini ve şerit uyarısını deneyin; arıza kayıtlarını yetkili serviste okutun
+Tüm nesillerde (motor ve şanzıman) 8 sorun
 EB-1.2PureTech-T-MHEV motorunda · 1
 Kritik 48V marş-şarj ünitesinde elektrik arkı (geri çağırma) 2023–2026 Onarım maliyeti düşük
 Belirtiler

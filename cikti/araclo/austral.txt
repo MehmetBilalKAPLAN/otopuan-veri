@@ -73,10 +73,71 @@ E-Tech Full Hybrid Hibrit
 Austral 2023–2025 1.3 TCe Mild Hybrid
 E-Tech Full Hybrid Hibrit
 Renault Austral Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 10 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 21 Değerlendirmeler Dokümanlar
 Renault Austral Kronik Sorunları
-10 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 6 yüksek 3 orta
+21 bilinen sorun · önem sırasıyla · nesle göre
+4 kritik 10 yüksek 4 orta 3 düşük
+Austral (makyajlı) 2025– 3 Austral 2023–2025 8 Tüm nesiller 10
+Austral (makyajlı) 2025– 3 sorun
+Kritik Elektronik el freni motorundaki sensörün hatalı yerleşimi (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Belirtiler
+El freni kilitlenmiş görünse de tam kavramayabilir; eğimde park edilen araç hareket edebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını (kampanya 0EY9) sorun; Mayıs 2025'e kadar üretilen ilk makyajlı araçlar da kapsamda olabilir. Eğimli bir yerde el frenini çekip aracın kımıldamadığını deneyin
+Orta OpenR Link multimedya sisteminin güncelleme sonrası hataları 2025– Onarım maliyeti düşük
+Belirtiler
+Güncellemeden sonra klima sıcaklığı ve fan göstergesi ekrandan kaybolur; sistem kendiliğinden sıfırlanıp başka dile geçer ya da ekran dokunmadan başka menüye atlar
+Alırken kontrol edin
+Ekranı 15–20 dakika kullanın, klima menüsünü ve telefon bağlantısını deneyin; ayarlardan OpenR Link sürümüne bakın ve son güncellemenin yapılıp yapılmadığını serviste sorun
+Düşük Torpidodan gıcırtı ve tıkırtı 2025– Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda torpidonun yolcu tarafından ve torpido gözünden tıkırtı ya da çıtırtı gelir
+Alırken kontrol edin
+Test sürüşünü bozuk yolda ve kasislerde müziği kapalı yapın; ses varsa garanti kapsamında giderilip giderilmediğini sorun
+Austral 2023–2025 8 sorun
+Neslin tamamında · 7
+Kritik ABS / ESP beyninin arıza uyarısını göstermemesi (geri çağırma) 2023–2025 Onarım maliyeti düşük
+Belirtiler
+Fren pompası ya da ABS / ESP, acil fren desteği, otomatik acil fren (AEB) devre dışı kalsa bile gösterge panelinde uyarı çıkmaz; sürücü bu sistemlerin çalışmadığını fark etmez
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını (kampanya 0EN9) sorun; ABS / ESP beyninin yazılımının güncellenip güncellenmediğini servis kaydında görün. Mart 2023 ile Ocak 2025 arasında üretilen araçları kapsar
+Kritik Elektronik el freni motorundaki sensörün hatalı yerleşimi (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Belirtiler
+El freni kilitlenmiş görünse de tam kavramayabilir; eğimde park edilen araç hareket edebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını (kampanya 0EWQ / 0EY9) sorun; el freni motorunun değiştirilip değiştirilmediğini öğrenin. Eğimli bir yerde el frenini çekip aracın kımıldamadığını deneyin
+Yüksek OpenR Link multimedya ekranının kararması ya da donması 2023–2025 Onarım maliyeti orta
+Belirtiler
+Orta ekran siyah, beyaz kalır ya da donar; harita, radyo, Android Auto / CarPlay bağlantısı kopar. Klima ve buğu çözme ayarları ekrandan yapıldığı için bunlara da erişilemez. Bazı güncellemelerden sonra klima göstergesi ekrandan kaybolur ya da güncelleme yarıda kalır
+Alırken kontrol edin
+Ekranı 15–20 dakika kullanın: haritayı, telefon bağlantısını, geri görüş kamerasını ve klima menüsünü birkaç kez açıp kapatın. Ayarlardan OpenR Link sürümüne bakın ve son güncellemelerin yapılıp yapılmadığını, ekran ünitesinin değişip değişmediğini serviste sorun
+Yüksek Sürüş destek sistemlerinin sebepsiz fren yapması Onarım maliyeti düşük
+Belirtiler
+Adaptif hız sabitleyici (öndeki araca göre hız ayarlayan sistem) açıkken önde araç yokken ya da kamyon sollarken araç birden fren yapar; olmayan virajı ya da göbeği algılayıp yavaşlar, gereksiz çarpışma uyarısı verir
+Alırken kontrol edin
+Test sürüşünde otoyolda adaptif hız sabitleyiciyi açıp birkaç kez araç sollayın; sebepsiz fren olursa not edin. Sürüş destek yazılımının ve ön radar / kamera ayarının güncel olup olmadığını serviste sorun
+Yüksek Kolay geçiş özellikli ön koltuğun arka yolcuya çarpması (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Belirtiler
+Kolay geçiş özelliği açıkken ön koltuk kendiliğinden geri kayar ve koltuk sırtı arkada oturan yolcuya, özellikle çocuğa çarpabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını (kampanya 0E9W) sorun; koltuk kontrol yazılımının güncellenip güncellenmediğini öğrenin. Kasım 2023'e kadar üretilen araçları kapsar
+Düşük Kapılardan, torpidodan ve orta konsoldan gıcırtı ve tıkırtı 2023–2025 Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda torpido, torpido gözü ve konsoldan tıkırtı gelir; kapılar açılıp kapanırken gıcırdar
+Alırken kontrol edin
+Test sürüşünü bozuk yolda ve kasislerde müziği kapalı yapın; kapıları birkaç kez açıp kapatın. Servis kaydında menteşe yağlama ya da kapı gergisi değişimi olup olmadığına bakın
+Düşük Kablosuz telefon şarj yuvasının telefonu ısıtıp şarj etmemesi Onarım maliyeti düşük
+Belirtiler
+Telefon şarj yuvasında aşırı ısınır, şarj birkaç saniyede kesilip yeniden başlar ya da şarj seviyesi artmaz
+Alırken kontrol edin
+Test sürüşünde kendi telefonunuzu şarj yuvasına koyup 15 dakika bekleyin; ısınmaya ve şarj göstergesine bakın
+E-Tech Full Hybrid motorunda · 1
+Yüksek Park halinde 12 V akünün boşalması Onarım maliyeti düşük
+Belirtiler
+Birkaç gün ya da birkaç hafta bekleyen araç açılmaz ya da çalışmaz, ekranda akü uyarısı çıkar; takviye ya da akü değişimi gerekir. Akünün yerinden dolayı takviye ayrı bağlantı noktasından yapılır
+Alırken kontrol edin
+Satıcıya aküye takviye yapılıp yapılmadığını ve akünün değişip değişmediğini sorun; servis kaydında beyin yazılımı güncellemesi ve akü değişimi olup olmadığına bakın. Uzun süre bekletilecekse akü şarj cihazı kullanın
+Tüm nesillerde (motor ve şanzıman) 10 sorun
 HR12DDT-1.2-ETECH-HEV motorunda · 4
 Kritik Karter havalandırma hortumu arızası, yağa yakıt karışması 2022–2024 Onarım maliyeti düşük
 Belirtiler

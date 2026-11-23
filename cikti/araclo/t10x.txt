@@ -72,10 +72,61 @@ T10X Elektrikli 2023– RWD Standart Menzil
 RWD Uzun Menzil
 4More
 TOGG T10X Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 10 Değerlendirmeler Dokümanlar
 TOGG T10X Kronik Sorunları
-Kayıtlı sorun yok
-Bu araç için onaylanmış kronik sorun kaydı henüz yok.
+10 bilinen sorun · önem sırasıyla · nesle göre
+1 kritik 4 yüksek 4 orta 1 düşük
+T10X 2023– 10 sorun
+Kritik Seyir halinde "Enerji sistemi arızası" uyarısıyla aracın durması Onarım maliyeti orta
+Belirtiler
+Göstergede "Enerji sistemi arızası" (bazen "Termal sistem arızası" ile birlikte) uyarısı çıkar; araç çekişi keser, bazı durumlarda park freni kendiliğinden devreye girip araç yolda durur ya da araç yeniden Hazır moduna geçmez. Yol yardımın arıza kayıtlarını silip aracı yeniden başlatmasıyla geçici olarak düzelebilir, sonra tekrarlar
+Alırken kontrol edin
+Serviste şasi numarasıyla bu uyarı için açılmış kayıtları ve yapılan yazılım ya da parça işlemlerini sorun; test sürüşünde aracı birkaç kez kapatıp açın, gösterge uyarılarını izleyin
+Yüksek Araç içi şarj ünitesinin (OBC) arızalanması, AC şarj olmaması Onarım maliyeti yüksek
+Belirtiler
+Ev tipi kablo ya da AC istasyonda şarj başlamaz veya hemen kesilir; araç yalnız DC hızlı şarjla doldurulabilir. Onarım için ünite değişimi gerekir, parça bekleme süresi uzun olabilir
+Alırken kontrol edin
+Aracı hem ev tipi kabloyla hem bir AC istasyonda 15–20 dakika şarj edin; serviste daha önce şarj ünitesi değişip değişmediğini sorun
+Yüksek Yüksek gerilim bataryası arızası: şarjda hata ve batarya değişimi Onarım maliyeti yüksek
+Belirtiler
+Şarja takınca yüksek voltaj hatası çıkar, araç sıfırlama yapılmadan ya da bir süre beklenmeden şarj almaz; hızlı şarj gücü 80–85 kW civarında kalır. Bazı araçlarda servis batarya değişimine gider
+Alırken kontrol edin
+DC hızlı şarjda 10–15 dakika şarj gücünü izleyin; serviste batarya sağlık raporu ve şasi numarasıyla batarya değişim kaydı isteyin; araç altında bataryayı koruyan bölgede darbe izi olup olmadığına bakın (garanti reddine gerekçe yapılabiliyor)
+Yüksek 12 V akünün zayıflaması ve boşalması Onarım maliyeti düşük
+Belirtiler
+Uzun süre kullanılmayan ya da aküsü zayıflayan araçta çeşitli elektronik uyarılar çıkar; araç açılmaz veya Hazır moduna geçmez, yol yardım gerekir
+Alırken kontrol edin
+Serviste yüksek gerilim bataryasının yanında 12 V akünün de test edilmesini isteyin; akünün değişim tarihini sorun
+Yüksek Sürüş destek sistemlerinin yersiz uyarı vermesi ya da yersiz frenlemesi Onarım maliyeti düşük
+Belirtiler
+Sürücü dikkat asistanı sürekli uyarı verir ve kapatılamaz; çarpışma önleme sistemi önde engel yokken devreye girip frenleyebilir. İlk üretim araçlardaki hataların bir kısmı yazılımla giderildi
+Alırken kontrol edin
+Test sürüşünde adaptif hız sabitleyici ve şerit asistanını açık yolda deneyin, yersiz uyarı ya da frenleme olup olmadığını izleyin; yazılım sürümünü kontrol edin
+Orta Multimedya ve gösterge ekranlarının kararması ya da yeniden başlaması Onarım maliyeti düşük
+Belirtiler
+Seyir halinde multimedya ve gösterge ekranı birlikte kararır, müzik çalmaya devam edebilir; navigasyon kendiliğinden kapanır, menü geçişleri takılır. Araç yeniden başlatılınca düzelir. İlk üretim araçlarda daha sık, yazılım güncellemeleriyle büyük ölçüde azaldı
+Alırken kontrol edin
+Ekranları, navigasyonu ve kamerayı 15–20 dakika kullanın; yazılım sürümünün güncel olduğunu ve güncellemelerin hata vermeden yüklendiğini kontrol edin
+Orta İnternet ve acil çağrı (SOS) bağlantısının kopması Onarım maliyeti orta
+Belirtiler
+Araç internet bağlantısını kaybeder, göstergenin sol altında SOS uyarısı çıkar; navigasyon, şarj istasyonu bilgisi, uygulamalar ve telefondan uzaktan erişim çalışmaz, yazılım güncellemesi başarısız olur. Bazı araçlarda bu hata sırasında klima da devre dışı kalır. Serviste modem değişebiliyor
+Alırken kontrol edin
+Göstergede SOS uyarısı olup olmadığına bakın; araçta internet gerektiren bir uygulamayı açın, Trumore uygulamasından araca uzaktan bağlanmayı deneyin
+Orta Çevre görüş kamerası ve park sensörlerinin arızalanması Onarım maliyeti orta
+Belirtiler
+Çevre görüş kamerası görüntü vermez ya da geç açılır; ultrasonik park sensörü, lastik basıncı ve dış sıcaklık bilgisi birlikte hata verir. Kamera değişimi için parça bekleme uzun sürebilir
+Alırken kontrol edin
+Geri vitese takıp tüm kamera görünümlerini açın, birkaç kez açıp kapatın; park sensörlerini bir engele yaklaşarak deneyin, göstergede lastik basıncı uyarısı olup olmadığına bakın
+Orta Fren disklerinin bozulması ve frenlerin gıcırdaması Onarım maliyeti orta
+Belirtiler
+Frenlemede gıcırtı ya da sürtünme sesi gelir, fren pedalı da ses yapabilir; diskler tekrar tekrar bozulabilir, servis garanti dışı sayabiliyor
+Alırken kontrol edin
+Jant arasından disk yüzeyinde pas ya da çizik olup olmadığına bakın; test sürüşünde düşük hızda birkaç kez frenleyip sesi dinleyin; disk ve balata değişim kayıtlarını sorun
+Düşük Ön takımdan tıkırtı ve iç kaplama sesleri Onarım maliyeti düşük
+Belirtiler
+Bozuk zeminde ve kasislerde ön süspansiyondan tıkırtı gelir, torpido ve kapı kaplamalarından gıcırtı ve takırtı sesleri duyulur; her araçta görülmez
+Alırken kontrol edin
+Test sürüşünü bozuk asfalt ve kasislerde yapın, ön takımı ve iç kaplamaları dinleyin
 Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.

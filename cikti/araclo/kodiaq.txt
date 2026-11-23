@@ -78,10 +78,72 @@ Kodiaq I 2017–2021 1.4 TSI
 1.5 TSI
 2.0 TDI
 Skoda Kodiaq Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 9 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 20 Değerlendirmeler Dokümanlar
 Skoda Kodiaq Kronik Sorunları
-9 bilinen sorun · önem sırasıyla · nesle göre
-3 yüksek 4 orta 2 düşük
+20 bilinen sorun · önem sırasıyla · nesle göre
+6 kritik 4 yüksek 8 orta 2 düşük
+Kodiaq II 2024– 3 Kodiaq I makyajlı 2021–2024 3 Kodiaq I 2017–2021 5 Tüm nesiller 9
+Kodiaq II 2024– 3 sorun
+Kritik Ön koltuk iç çerçevesinin yan hava yastığına zarar verebilmesi (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Sürüş sırasında belirti vermez; kazada koltuk iç çerçevesinin kenarı yan hava yastığına zarar verip korumayı azaltabilir
+Alırken kontrol edin
+21 Ağustos 2024 – 8 Aralık 2025 arasında üretilen araçlarda yetkili serviste şasi numarasıyla 72SG geri çağırma kaydını sorun; iki ön koltuğa koruyucu kaplama yapılmış olmalı
+Kritik Sürüş destek ve yolcu koruma sistemlerinde yazılım hatası ve gereksiz acil frenleme 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Açık yolda sebepsiz acil fren; gösterge panelinde ön çarpışma asistanı, şerit asistanı, ESC ve yolcu koruma sistemi arıza uyarıları. "12 V akü kısıtlı" uyarısıyla koltuk ısıtma gibi donanımlar kapanır, sabah çalıştırma zorlaşabilir
+Alırken kontrol edin
+Deneme sürüşünde gösterge panelinde uyarı çıkıp çıkmadığına bakın; multimedya ekranındaki servis kampanyaları menüsünü açın ve yazılım güncellemesinin yapıldığını serviste şasi numarasıyla doğrulatın
+Orta Multimedya ekranının geç açılması, donması ve kapanıp açılması 2024–2026 Onarım maliyeti düşük
+Belirtiler
+Ekran geç açılır, dokunmaya tepki vermez ya da kendiliğinden kapanıp açılır; navigasyon haritası yüklenmez
+Alırken kontrol edin
+Ekranı ve navigasyonu 15 dakika kullanın, aracı birkaç kez kapatıp açın; yazılım sürümünü ve yapılan güncellemeleri serviste sorun
+Kodiaq I makyajlı 2021–2024 3 sorun
+Kritik Direksiyon kutusu bağlantı cıvatasının paslanıp kırılması (geri çağırma) 2021–2024 Onarım maliyeti düşük
+Belirtiler
+Direksiyonda boşluk, ön takımdan tıkırtı ya da direksiyon uyarı lambası; cıvata kırılırsa direksiyon kutusu yerinden oynar ve direksiyon kontrolü kaybedilebilir. Tuzlu yol ve nem gören araçlarda risk artar
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 48LS geri çağırma kampanyasının (paslanmaya dayanıklı yeni cıvata takılması) yapılıp yapılmadığını sorun
+Orta Direksiyondaki el algılama sensörünün arızası (Travel Assist uyarısı) 2021–2023 Onarım maliyeti orta
+Belirtiler
+Sürüş sırasında birkaç saniyede bir "Travel Assist kullanılamıyor" uyarısı ve ikaz sesi; şerit takip ve adaptif hız sabitleyici devreden çıkar. Isıtmalı direksiyonlu araçlarda ve serin havada daha sık görülür
+Alırken kontrol edin
+Travel Assist'i açıp en az 20 dakika kullanın; direksiyon simidinin yenisiyle değiştirilip değiştirilmediğini servis kaydından sorun
+Orta Yeni nesil multimedya sisteminin donması ya da açılmaması 2021–2024 Onarım maliyeti düşük
+Belirtiler
+Ekran açılışta takılı kalır ya da hiç açılmaz, ses kesilir, navigasyon çalışmaz; sistem sürüş sırasında kendini yeniden başlatır
+Alırken kontrol edin
+Aracı birkaç kez kapatıp açarak ekranın her seferinde açıldığını görün, radyo, navigasyon ve telefon bağlantısını deneyin; yazılım sürümünü serviste sorun
+Kodiaq I 2017–2021 5 sorun
+Neslin tamamında · 4
+Kritik Direksiyon kutusu bağlantı cıvatasının paslanıp kırılması (geri çağırma) 2017–2021 Onarım maliyeti düşük
+Belirtiler
+Direksiyonda boşluk, ön takımdan tıkırtı ya da direksiyon uyarı lambası; cıvata kırılırsa direksiyon kutusu yerinden oynar ve direksiyon kontrolü kaybedilebilir. Tuzlu yol ve nem gören araçlarda risk artar
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 48LS geri çağırma kampanyasının (paslanmaya dayanıklı yeni cıvata takılması) yapılıp yapılmadığını sorun
+Kritik Fren pedalı tablasının kaynağının yetersiz olması (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Belirtiler
+Ani ve sert frende pedal tablası eğilebilir ya da yerinden kopabilir; frenleme zayıflar
+Alırken kontrol edin
+29 Haziran – 31 Ağustos 2020 arasında üretilen araçlarda yetkili serviste şasi numarasıyla 46i5 geri çağırma kaydını sorun; pedal kontrol edilip gerekirse değiştirilmiş olmalı
+Kritik Sürücü hava yastığının gerektiği gibi şişmemesi (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Belirtiler
+Sürüş sırasında belirti vermez; kazada sürücü hava yastığı yavaş ya da eksik açılabilir
+Alırken kontrol edin
+Ocak – Şubat 2018 üretimi araçlarda yetkili serviste şasi numarasıyla sürücü hava yastığı geri çağırma kaydını sorun
+Orta Multimedya ekranının donması ve kendiliğinden yeniden başlaması 2017–2021 Onarım maliyeti orta
+Belirtiler
+Dokunmatik ekran tepki vermez ya da kararır, sistem sürüş sırasında kendini yeniden başlatır; Apple CarPlay ve Android Auto bağlantısı kopar, navigasyon kullanılamaz
+Alırken kontrol edin
+Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın, geri vitese takıp kameranın açıldığını görün; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+2.0 TDI motorunda · 1
+Yüksek AdBlue deposundaki seviye sensörü ve ısıtıcının arızası 2017–2019 Onarım maliyeti yüksek
+Belirtiler
+Depo dolu olduğu hâlde AdBlue uyarısı çıkar ve kalan kilometre geri sayımı başlar, motor arıza lambası yanabilir; geri sayım biterse motor yeniden çalıştırılamaz
+Alırken kontrol edin
+Gösterge panelinde AdBlue uyarısı olup olmadığına bakın ve arıza kaydını teşhis cihazıyla okutun; sensör, pompa ve ısıtıcı depoyla tek parça olduğundan onarım çoğu zaman depo değişimi demektir
+Tüm nesillerde (motor ve şanzıman) 9 sorun
 EA211-1.5eTSI-evo2 motorunda · 1
 Yüksek Geçici çalışmama ve 48 V sistem hata uyarısı Onarım maliyeti orta
 Belirtiler

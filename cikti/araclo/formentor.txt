@@ -75,10 +75,79 @@ Formentor KM7 2021–2024 1.5 TSI
 1.4 eHybrid Şarj edilebilir hibrit
 2.0 TSI
 Cupra Formentor Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 11 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 24 Değerlendirmeler Dokümanlar
 Cupra Formentor Kronik Sorunları
-11 bilinen sorun · önem sırasıyla · nesle göre
-2 kritik 4 yüksek 4 orta 1 düşük
+24 bilinen sorun · önem sırasıyla · nesle göre
+5 kritik 6 yüksek 11 orta 2 düşük
+Formentor KM7 makyajlı 2024– 3 Formentor KM7 2021–2024 10 Tüm nesiller 11
+Formentor KM7 makyajlı 2024– 3 sorun
+Kritik Elektrikli direksiyon yardımının yazılım hatasıyla kesilmesi (geri çağırma) 2024–2026 Onarım maliyeti düşük
+Belirtiler
+Belirli sürüş koşullarında direksiyon yardımı bir süreliğine devre dışı kalır, direksiyon aniden ağırlaşır; özellikle dönüşlerde aracı yönlendirmek zorlaşır
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla direksiyon yazılımı geri çağırmasının aracı kapsayıp kapsamadığını ve güncellemenin yapılıp yapılmadığını sorun
+Orta Elektrikli camların tam kapanmaması 2025–2025 Onarım maliyeti düşük
+Belirtiler
+Cam tamamen indirildikten sonra tek dokunuşla kapatılınca yukarı çıkıp kendiliğinden birkaç santim geri iner ya da hiç kalkmaz; sıkışma korumasının yanlış devreye girmesine benzer. Sıfırlama işlemi çoğu zaman kalıcı çözüm olmaz, bazı araçlar defalarca servise gider
+Alırken kontrol edin
+Dört camı da sonuna kadar indirip tek dokunuşla kapatın, bunu birkaç kez tekrarlayın; camın tam kapanıp kapanmadığına bakın
+Orta Yazılım kaynaklı geçici hata uyarıları ve ekran titremesi 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Sürüşe başladıktan birkaç dakika sonra "sensör kısıtlı" diyerek adaptif hız sabitleyici, Front Assist, Travel Assist ve SOS uyarıları çıkar, araç kapatılıp açılınca kaybolur; anahtarsız girişte stop lambası arıza uyarısı görülür; multimedya ekranı titreyebilir
+Alırken kontrol edin
+En az 20 dakikalık sürüşte sürücü destek sistemlerini açık tutup uyarıları izleyin; serviste son yazılım güncellemesinin yapılıp yapılmadığını sorun
+Formentor KM7 2021–2024 10 sorun
+Kritik Arka sol tekerlek taşıyıcısının kırılma riski (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Belirtiler
+Üretim hatasıyla içinde hava boşluğu kalan arka sol tekerlek taşıyıcısı erken çatlayıp kırılabilir; araç yol tutuşunu kaybedebilir. Kırılmadan önce belirgin bir uyarı vermeyebilir
+Alırken kontrol edin
+2023 üretimi araçlarda yetkili serviste şasi numarasıyla 42M7 kodlu geri çağırma kaydının yapılıp yapılmadığını sorun; servis kayıtlarında arka tekerlek taşıyıcısı değişimini arayın
+Kritik Ön emniyet kemerlerinin gövdeye bağlantı hatası (geri çağırma) 2021–2022 Onarım maliyeti düşük
+Belirtiler
+Kemer normal kullanımda sorunsuz takılıp çıkar; ancak bağlantı noktası üretimde yetersiz yapıldığı için kazada kemer koruma işlevini tam göremeyebilir
+Alırken kontrol edin
+2021–2022 model araçlarda yetkili serviste şasi numarasıyla emniyet kemeri bağlantısı geri çağırmasının yapılıp yapılmadığını sorun
+Yüksek Elektronik el freni arızası 2021–2024 Onarım maliyeti orta
+Belirtiler
+Çalıştırınca "park freni arızası" uyarısı çıkar, çoğu zaman yokuş kalkış desteği ve Travel Assist de devre dışı kalır; Auto Hold çalışmaz. Bazı araçlarda arka kaliperden sürtme sesi gelir ya da fren hiç bırakmaz ve araç hareket edemez
+Alırken kontrol edin
+Soğuk motorla birkaç kez el frenini çekip bırakın, uyarı çıkıp çıkmadığına ve arka tekerleklerden ses gelip gelmediğine bakın; servis kayıtlarında el freni motoru ya da düğme değişimini sorun
+Yüksek Sürücü destek sistemlerinde hata uyarıları ve sebepsiz frenleme 2021–2024 Onarım maliyeti orta
+Belirtiler
+Travel Assist, şerit takip, acil durum asistanı ve SOS acil çağrı için sık sık "kullanılamıyor" uyarısı çıkar; yağmurda, soğukta ya da sıcakta artar. Bazı araçlar engel yokken (otopark çıkışı, geri manevra) kendiliğinden sert fren yapar ya da kendiliğinden acil çağrı başlatır
+Alırken kontrol edin
+Test sürüşünde şerit takibini ve adaptif hız sabitleyiciyi açıp en az 20 dakika kullanın, gösterge panelindeki uyarıları izleyin; servis kayıtlarında direksiyon modülü ya da radar ile ilgili işlem ve yazılım güncellemesi sorun
+Orta Multimedya ekranının donması ve yeniden başlaması 2021–2024 Onarım maliyeti orta
+Belirtiler
+Orta ekran gecikir, donar, sürüş sırasında kararıp Cupra logosuyla yeniden açılır; radyo kayıtları ve kullanıcı ayarları silinebilir, ses kendiliğinden kesilir (park sensörü sesi de gider). Apple CarPlay ve Android Auto bağlantısı sık kopar. Dijital gösterge de zaman zaman sıfırlanır
+Alırken kontrol edin
+Ekranı, navigasyonu ve telefon bağlantısını 15–20 dakika kullanın, kullanıcı değiştirin, aracı birkaç kez kapatıp açın; serviste yazılım sürümünü ve multimedya ünitesi değişimi olup olmadığını sorun
+Orta Park sensörleri ve geri görüş kamerasının devre dışı kalması 2021–2024 Onarım maliyeti orta
+Belirtiler
+Çalıştırınca "park sensörlerini temizleyin" ve "manevra freni kullanılamıyor" uyarıları çıkar, sensörler temiz olsa da ön, yan ya da arka sensörler çalışmaz; olmayan engeller gösterilir. Geri görüş kamerası görüntü vermez ya da değişimden sonra da hata verir
+Alırken kontrol edin
+Park ederken önde ve arkada tüm sensörlerin tepki verdiğini, ekranda ünlem işareti olmadığını ve kameranın her geri vitese takışta açıldığını kontrol edin
+Orta Ayarlanabilir amortisörlü (DCC) araçlarda ön takımdan tıkırtı 2021–2024 Onarım maliyeti orta
+Belirtiler
+Kasis ve bozuk yolda ön sağ ya da sol taraftan boş bir tıkırtı ya da vuruntu gelir; amortisör değişse bile ses dönebilir. Bazı araçlarda direksiyon tam kırılıp kalkınca ya da geri manevrada da ses gelir
+Alırken kontrol edin
+Kasisli ve bozuk bir yolda pencereler açık yavaş sürün, Comfort ve Cupra modlarında ön takımdan ses gelip gelmediğini dinleyin; servis kayıtlarında ön amortisör ya da amortisör takozu değişimini sorun
+Orta Bagaja ve arka ayak boşluğuna su girmesi 2021–2024 Onarım maliyeti düşük
+Belirtiler
+Stop lambası contası, bagaj kapağı menteşe contası ya da sunroof tahliye borusu yüzünden yağmurdan sonra bagaj tabanı, stepne yuvası ya da arka ayak boşluğu ıslanır; araçta nem ve buğu olur
+Alırken kontrol edin
+Bagaj halısını ve stepne yuvasını kaldırıp ıslaklık, pas izi ya da küf kokusu arayın; arka ayak boşluğundaki halıyı elle bastırarak kontrol edin
+Orta Klima kondenserinin taş darbesiyle delinmesi 2021–2024 Onarım maliyeti orta
+Belirtiler
+Alt ızgaranın arkasındaki klima kondenseri yoldan sıçrayan taşla delinir, gaz yavaşça kaçar; klima önce zayıf soğutur, sonra sıcak hava üfler. Garanti çoğu zaman dış etken diyerek karşılamaz
+Alırken kontrol edin
+Klimayı en soğukta 10 dakika çalıştırıp havanın soğuk geldiğini kontrol edin; ön ızgaranın arkasından kondenser yüzeyinde ezik ya da yağlı leke arayın
+Düşük Torpido, kapı döşemesi ve sunroof kaynaklı gıcırtı ve tıkırtılar 2021–2024 Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda torpidodan, kapı döşemelerinden, hoparlör yuvalarından, güneşlikten ya da sunroof çerçevesinden tıkırtı gelir; tavan ve direksiyon kolonunda gıcırtı duyulur. Sunroof bazen ayar, bazen komple değişim ister
+Alırken kontrol edin
+Test sürüşünü bozuk ve parke taşlı yolda radyo kapalı yapın; sunroofu birkaç kez açıp kapatın ve kapanırken takılma olup olmadığına bakın
+Tüm nesillerde (motor ve şanzıman) 11 sorun
 EA211-1.4TSI-eHybrid motorunda · 3
 Kritik Yüksek gerilim sigortasında kısa devre ve yangın riski (geri çağırma) 2020–2022 Onarım maliyeti düşük
 Belirtiler

@@ -74,10 +74,54 @@ Scala 2020–2024 1.0 TSI
 1.5 TSI
 1.6 TDI
 Skoda Scala Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 8 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 16 Değerlendirmeler Dokümanlar
 Skoda Scala Kronik Sorunları
-8 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 1 yüksek 4 orta 2 düşük
+16 bilinen sorun · önem sırasıyla · nesle göre
+3 kritik 1 yüksek 8 orta 4 düşük
+Scala (makyajlı) 2024– 1 Scala 2020–2024 7 Tüm nesiller 8
+Scala (makyajlı) 2024– 1 sorun
+Orta Start-stop arızası ve akünün erken zayıflaması 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Start-stop bir süre sonra hiç çalışmaz hale gelir; multimedya ekranı zaman zaman kapanıp açılır. Serviste akü şarj edilince kısa süre düzelir, sonra tekrarlar
+Alırken kontrol edin
+Trafikte start-stopun çalışıp çalışmadığına bakın; serviste akü test sonucunu ve start-stop ile ilgili yazılım işlemi yapılıp yapılmadığını sorun
+Scala 2020–2024 7 sorun
+Kritik Koltuk kılıfı dikişlerinin yan hava yastığını engellemesi (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Belirtiler
+Sürücü bir şey fark etmez; hatalı dikilmiş ön koltuk kılıfı kazada yan hava yastığının düzgün açılmasını engelleyebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla koltuk kılıfı geri çağırmasının (74D7) yapılıp yapılmadığını sorun; özellikle 2019 üretimi araçlarda
+Kritik Ön çarpışma asistanının (Front Assist) sebepsiz fren yapması 2020–2023 Onarım maliyeti düşük
+Belirtiler
+Önde engel yokken, dar yolda ya da hafif virajda göstergede kırmızı çarpışma uyarısı çıkar, sesli ikaz verir; bazen araç sert ve ani fren yapar. Bazı araçlarda sensör kullanılamıyor uyarısı da görülür
+Alırken kontrol edin
+Test sürüşünde dar sokak, park etmiş araçlar ve virajlı yolda sürün; sebepsiz uyarı ya da fren olursa serviste arıza kaydını ve radar yazılımını kontrol ettirin
+Orta Multimedya ekranının donması ve kendiliğinden yeniden başlaması 2020–2023 Onarım maliyeti orta
+Belirtiler
+Ekran sürüş sırasında kararır, Skoda logosunda takılı kalır ya da kendi kendine yeniden açılır; Apple CarPlay / Android Auto ve Bluetooth bağlantısı kopar, geri görüş kamerası ve park sensörü görüntüsü gelmeyebilir. Ekrandan ayarlanan klima fanı da erişilemez olur
+Alırken kontrol edin
+Ekranı telefon bağlıyken 15-20 dakika kullanın, geri vitesi birkaç kez takıp kamerayı açın; yazılım sürümünü ve güncelleme kampanyalarının yapılıp yapılmadığını serviste sorun
+Orta Fren disklerinin paslanması ve erken bozulması 2020–2023 Onarım maliyeti orta
+Belirtiler
+Frenlemede titreme ya da sürtünme sesi, direksiyon veya pedalda vuruntu; disk yüzeyi paslı ve düzensiz görünür. Az kullanılan araçlarda arka disklerde daha belirgindir
+Alırken kontrol edin
+Jantların arasından disk yüzeyine bakın, düz yolda birkaç kez orta şiddette fren yapıp titreme olup olmadığını dinleyin; muayene raporunda fren uyarısı var mı kontrol edin
+Orta Yağmurdan sonra arka kapılardan içeri su damlaması 2020–2023 Onarım maliyeti düşük
+Belirtiler
+Yağmurdan sonra arka kapı açılınca kapı fitilinin üstünden arka koltuğa ve ayak boşluğuna su damlar; paspaslar ıslanır, camlar buğulanır. Ön kapılarda daha hafif görülebilir
+Alırken kontrol edin
+Arka paspasların altını ve halıyı ıslaklık ve küf kokusu için kontrol edin; mümkünse aracı yıkatıp kapıları açarak su damlayıp damlamadığına bakın
+Düşük Start-stop sisteminin devreye girmemesi 2020–2023 Onarım maliyeti düşük
+Belirtiler
+Motor çalıştırıldığında start-stop açılmaz ve göstergede start-stop hata uyarısı yanar; kontak kapatılıp açılınca bazen düzelir. Kısa yol kullanımında ilk çalıştırmada zorlanma eşlik edebilir
+Alırken kontrol edin
+Motor ısındıktan sonra trafikte durup start-stopun motoru kapatıp kapatmadığına bakın; uyarı varsa serviste yazılım güncellemesi ve akü testi sonucunu isteyin
+Düşük Torpido ve gösterge çevresinden gıcırtı ve tıkırtı 2020–2023 Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda, belli hız ve devirlerde dijital gösterge çevresinden, torpido altından ya da kapı panellerinden tıkırtı ve gıcırtı gelir; servis ziyaretinden sonra geri dönebilir
+Alırken kontrol edin
+Test sürüşünü radyo kapalıyken bozuk zeminde yapın; torpido, gösterge ve kapı panellerinden ses gelip gelmediğini dinleyin
+Tüm nesillerde (motor ve şanzıman) 8 sorun
 EA288-1.6TDI motorunda · 4
 Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta
 Belirtiler

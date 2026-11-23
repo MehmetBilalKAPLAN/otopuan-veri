@@ -79,10 +79,117 @@ i10 IA 2013–2016 1.0 D-CVVT
 i10 PA 2008–2011 1.1
 1.1 CRDi
 Hyundai i10 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 11 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 31 Değerlendirmeler Dokümanlar
 Hyundai i10 Kronik Sorunları
-11 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 1 yüksek 6 orta 3 düşük
+31 bilinen sorun · önem sırasıyla · nesle göre
+6 kritik 10 yüksek 10 orta 5 düşük
+i10 AC3 makyajlı 2023–2025 1 i10 AC3 2020–2023 4 i10 IA makyajlı 2016–2019 3 i10 IA 2013–2016 5 i10 PA 2008–2011 7 Tüm nesiller 11
+i10 AC3 makyajlı 2023–2025 1 sorun
+Kritik Yakıt deposunda üretim hatası (geri çağırma) 2024–2024 Onarım maliyeti orta
+Belirtiler
+Depodaki üretim hatası nedeniyle yakıt sızabilir; araç altında ya da depo çevresinde benzin kokusu ve damlama görülür, yangın riski oluşur
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 51DT09 kodlu geri çağırmanın yapılıp yapılmadığını sorun; 2–25 Ekim 2024 üretimi araçlar kapsamda. Araç altında yakıt izi ve koku olup olmadığına bakın
+i10 AC3 2020–2023 4 sorun
+Kritik Yakıt pompası arızası (geri çağırma) 2021–2023 Onarım maliyeti orta
+Belirtiler
+Yakıt pompasının içindeki pervane şişerek basınç düşer; motor arıza lambası yanar, motor seyir halinde stop edebilir ya da hiç çalışmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 61DT01 kodlu geri çağırmanın yapılıp yapılmadığını sorun; Kasım 2021 – Nisan 2023 arası üretilen araçlar kapsamda
+Kritik Emniyet kemeri gerdiricisinin kusurlu olması (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Belirtiler
+Günlük kullanımda belirti vermez; kaza anında emniyet kemeri gerdiricisi doğru çalışmayabilir ve yaralanma riski artar
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 21DT02 kodlu geri çağırmanın yapılıp yapılmadığını sorun; Eylül – Ekim 2020 üretimi araçlar kapsamda
+Yüksek El freninin zayıf tutması Onarım maliyeti düşük
+Belirtiler
+El freni çekildiğinde araç eğimde tam tutmaz, kol fazla yukarı kalkar; muayenede el freni etkisi yetersiz bulunur
+Alırken kontrol edin
+Eğimde el frenini çekip aracın kımıldamadığını kontrol edin; kolun kaç diş kalktığına bakın, gerekiyorsa el freni ayarı ve arka fren kontrolü yaptırın
+Yüksek Direksiyon sisteminde boşluk ve kusur Onarım maliyeti orta
+Belirtiler
+Muayenede direksiyon sisteminden kusur yazılır; direksiyonda boşluk ya da düşük hızda tıkırtı hissedilebilir
+Alırken kontrol edin
+Lifte kaldırtıp direksiyon kutusu körüklerini ve rot başlarını kontrol ettirin; muayene raporunda direksiyon notu olup olmadığına bakın
+i10 IA makyajlı 2016–2019 3 sorun
+Yüksek Fren disklerinin paslanması ve erken aşınması Onarım maliyeti orta
+Belirtiler
+Frenlemede sürtme ve gıcırtı sesi gelir, özellikle arka disklerde düşük kilometrede bile derin pas ve oyuklar oluşur
+Alırken kontrol edin
+Jant aralarından disk yüzeylerine bakın, kenarda kalın pas halkası ve oluk olup olmadığını kontrol edin; servis kayıtlarında fren değişimlerini sorun
+Yüksek El freninin yapışması ve sertleşmesi Onarım maliyeti düşük
+Belirtiler
+El freni indirildikten sonra arka tekerlekler sürtünür ya da kilitli kalır; el freni kolu sertleşir, nadiren el freni teli kopar
+Alırken kontrol edin
+El frenini birkaç kez çekip indirin, kolun rahat hareket ettiğine ve aracın serbestçe yuvarlandığına bakın; eğimde aracı tutup tutmadığını deneyin
+Yüksek Direksiyon kutusu ve körüğü arızası Onarım maliyeti orta
+Belirtiler
+Direksiyon kutusu körüğü yerinden çıkar ya da yırtılır, direksiyonda boşluk ya da tıkırtı hissedilir; araç muayeneden kusurla döner
+Alırken kontrol edin
+Lifte kaldırtıp direksiyon kutusu körüklerinin yerinde ve sağlam olduğunu, rot başlarında boşluk olmadığını kontrol ettirin
+i10 IA 2013–2016 5 sorun
+Yüksek Fren disklerinin paslanması ve erken aşınması 25.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Frenlemede sürtme ve gıcırtı sesi gelir, özellikle arka disklerde derin pas ve oyuklar oluşur; disk ve balatalar 25-30 bin km civarında değişim isteyebilir
+Alırken kontrol edin
+Jant aralarından disk yüzeylerine bakın, kenarda kalın pas halkası ve oluk olup olmadığını kontrol edin; servis kayıtlarında fren değişimlerini sorun
+Yüksek El freninin yapışması ve sertleşmesi Onarım maliyeti düşük
+Belirtiler
+El freni indirildikten sonra arka tekerlekler sürtünür ya da kilitli kalır, ilk harekette çatırtı duyulur; el freni kolu sertleşir, nadiren el freni teli kopar
+Alırken kontrol edin
+El frenini birkaç kez çekip indirin, kolun rahat hareket ettiğine ve aracın serbestçe yuvarlandığına bakın; eğimde aracı tutup tutmadığını deneyin
+Yüksek Direksiyon kutusu ve körüğü arızası Onarım maliyeti orta
+Belirtiler
+Direksiyonda boşluk ya da tıkırtı hissedilir; direksiyon kutusu körüğü yerinden çıkar ya da yırtılır, araç muayeneden kusurla döner
+Alırken kontrol edin
+Lifte kaldırtıp direksiyon kutusu körüklerini ve rot başlarını kontrol ettirin; düz yolda direksiyonda boşluk olup olmadığını deneyin
+Orta Akünün boşalması 2014–2015 Onarım maliyeti düşük
+Belirtiler
+Kısa mesafe kullanımında ya da birkaç gün beklemede araç çalışmaz; merkezi kilit tepki vermeyebilir
+Alırken kontrol edin
+Akünün üretim tarihine ve test sonucuna baktırın; araç bir süre bekledikten sonra ilk çalıştırmayı kendiniz yapın
+Düşük LED gündüz farının yanmaması Onarım maliyeti orta
+Belirtiler
+Ön tampondaki LED gündüz farlarından biri yanmaz; far ünite halinde değişir ve tampon sökülmeden ulaşılamaz
+Alırken kontrol edin
+Kontak açıkken iki gündüz farının da eşit yandığını kontrol edin; LED gündüz farı Türkiye'de üst donanımlarda (Elite) vardır
+i10 PA 2008–2011 7 sorun
+Kritik Fren borularının paslanması Onarım maliyeti orta
+Belirtiler
+Fren pedalı yumuşar ya da derine iner, fren hidroliği eksilir; ileri aşamada boru delinir ve fren etkisi kaybolur. Araç muayenede ağır kusurdan kalır
+Alırken kontrol edin
+Aracı lifte kaldırtıp alttaki metal fren borularını, özellikle arka aks ve yakıt deposu çevresinde pas, kabarma ve sızıntı için kontrol ettirin
+Kritik Elektrikli direksiyon desteğinin kesilmesi Onarım maliyeti yüksek
+Belirtiler
+Göstergede EPS (elektrikli direksiyon) uyarı lambası yanar, direksiyon birden ağırlaşır; kontak kapatılıp açılınca bir süre düzelebilir, sonra tekrarlar
+Alırken kontrol edin
+Kontak açılınca EPS lambasının söndüğünü görün; park manevrasında direksiyonu iki yöne tam çevirip ağırlaşma, takılma ya da ses olup olmadığını kontrol edin
+Yüksek Arka frenlerin yapışması ve fren etkisinin düşmesi Onarım maliyeti düşük
+Belirtiler
+Birkaç gün park halinde kalan araçta arka tekerlekler kilitli kalır, ilk harekette çatırtı duyulur; zamanla arka frenler tam bırakmaz, fren verimi düşer
+Alırken kontrol edin
+Bekletilmiş araçta ilk kalkışta arkadan ses gelip gelmediğine bakın; muayene raporundaki fren notlarını okuyun, arka kampanaları açtırıp pas ve yapışma kontrolü yaptırın
+Orta Rotil tozluklarının yırtılması ve aks bağlantılarında boşluk 90.000 km sonrası Onarım maliyeti düşük
+Belirtiler
+Ön takımdan tıkırtı ve vuruntu sesi gelir, direksiyonda boşluk hissedilir; yırtık tozluktan su ve toz girince rotil hızla aşınır
+Alırken kontrol edin
+Lifte kaldırtıp ön rotil tozluklarını, salıncak burçlarını ve aks bağlantılarını kontrol ettirin; bozuk yolda düşük hızda ses dinleyin
+Orta Akünün boşalması ve akü kutup başlarının temassızlığı Onarım maliyeti düşük
+Belirtiler
+Araç birkaç gün beklediğinde çalışmaz ya da marş zayıf döner; kutup başı temassızlığında gösterge lambaları titrer, araç yolda stop edebilir
+Alırken kontrol edin
+Akünün yaşına ve test cihazıyla şarj durumuna baktırın; kutup başlarının sıkı ve oksitsiz olduğunu kontrol edin
+Orta Stop, park ve plaka lambalarının yanmaması Onarım maliyeti düşük
+Belirtiler
+Arka stop, park ya da plaka lambası yanmaz; muayenede kusur olarak yazılır, ampul değişiminden sonra sorun tekrar edebilir
+Alırken kontrol edin
+Biri frene basarken tüm arka lambaları dışarıdan kontrol edin; park ve plaka lambalarını yakın, arka lamba soketlerinde kararma ve pas olup olmadığına bakın
+Düşük Far yükseklik ayarının kendiliğinden bozulması Onarım maliyeti düşük
+Belirtiler
+Kısa farlar fazla yukarı ya da aşağı bakar; karşıdan gelenleri rahatsız eder ya da yolu az aydınlatır, ayar düğmesi beklenen tepkiyi vermez
+Alırken kontrol edin
+Karanlıkta düz bir duvara karşı far yüksekliğine bakın; far ayar düğmesini tüm kademelerde deneyip farların hareket ettiğini görün
+Tüm nesillerde (motor ve şanzıman) 11 sorun
 EPSILON-1.1MPI motorunda · 4
 Kritik Krank dişlisi cıvatası ve kamasının gevşemesi 30.000–160.000 km 2004–2009 Onarım maliyeti yüksek
 Belirtiler

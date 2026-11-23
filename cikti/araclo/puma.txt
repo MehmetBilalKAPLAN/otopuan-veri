@@ -74,10 +74,79 @@ Puma II 2020–2024 1.0 EcoBoost
 1.0 EcoBoost Hybrid
 1.5 EcoBoost
 Ford Puma Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 6 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 18 Değerlendirmeler Dokümanlar
 Ford Puma Kronik Sorunları
-6 bilinen sorun · önem sırasıyla · nesle göre
-3 kritik 1 yüksek 2 orta
+18 bilinen sorun · önem sırasıyla · nesle göre
+10 kritik 2 yüksek 5 orta 1 düşük
+Puma II (makyajlı) 2024– 4 Puma II 2020–2024 8 Tüm nesiller 6
+Puma II (makyajlı) 2024– 4 sorun
+Neslin tamamında · 2
+Kritik Sağ ön aks milinin iç mafsalının kırılması (geri çağırma) 2025–2026 Onarım maliyeti düşük
+Belirtiler
+Önden alışılmadık ses ve titreşim, ardından çekiş kaybı: motor çalışır ama araç hareket etmez. Direksiyon etkilenmez
+Alırken kontrol edin
+Eylül 2025 – Şubat 2026 üretimi araçlarda (hibrit ve Gen-E) yetkili serviste şasi numarasıyla aks mili kontrolü geri çağırmasının yapıldığını sorun
+Orta Dijital gösterge panelinin kararması 2024–2024 Onarım maliyeti düşük
+Belirtiler
+Gösterge paneli kontak açılırken ya da sürüş sırasında aniden kararır; hız ve uyarı lambaları görünmez. Yazılım güncellemesiyle giderilir
+Alırken kontrol edin
+2024 ilk yarı üretimi araçlarda yetkili serviste gösterge yazılım güncellemesinin (24C18, ardından 25C81) yapıldığını sorun; test sürüşünde aracı birkaç kez kapatıp açın
+1.0 EcoBoost Hybrid motorunda · 2
+Kritik Yakıt hattının sürtünüp delinmesi ve yangın riski (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Belirtiler
+Motor bölmesinde benzin kokusu, motorun altında yakıt izi; sızan yakıt sıcak parçalara değerse yangın çıkabilir
+Alırken kontrol edin
+Eylül 2024 öncesi üretilen araçlarda yetkili serviste şasi numarasıyla 25S10 geri çağırmasının yapılıp yapılmadığını sorun
+Orta Hibrit sistemin devre dışı kalması (batarya yönetim yazılımı) 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Hibrit sistem uyarısı; elektrik motoru desteği, frenle şarj ve start-stop çalışmaz, yakıt tüketimi artar
+Alırken kontrol edin
+2024 – 2025 başı üretimi araçlarda yetkili serviste şasi numarasıyla 25E03 batarya yönetim yazılımı güncellemesinin yapıldığını sorun; test sürüşünde start-stopun devreye girdiğine bakın
+Puma II 2020–2024 8 sorun
+Neslin tamamında · 5
+Kritik Hava yastığı beyninin yanlış ayarla üretilmesi (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada hava yastıkları ve kemer gerdiricileri gerektiği gibi çalışmayabilir
+Alırken kontrol edin
+2023 üretimi araçlarda yetkili serviste şasi numarasıyla hava yastığı beyni yazılım güncellemesinin (23S52, ardından 25SF3) yapıldığını teyit ettirin
+Kritik Sürücü hava yastığı tutma yayının şartname dışı olması (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; hava yastığı direksiyona tam kilitlenmeyebilir ve kazada sürücüyü yeterince koruyamayabilir
+Alırken kontrol edin
+İlk üretim (2019 sonu – 2020 başı) araçlarda yetkili serviste şasi numarasıyla yay değişiminin yapıldığını sorun
+Yüksek 12 V akünün park halinde boşalması ve derin uyku modu 2020–2024 Onarım maliyeti orta
+Belirtiler
+FordPass uygulaması aracın derin uykuya geçtiğini bildirir, uzaktan özellikler kapanır, klima çalışmaz, start-stop devre dışı kalır; bazı araçlar sabah hiç çalışmaz. Akü 2–3 yılda ölebilir; bazı servisler internet bağlantı modülünün akü çektiğini tespit etmiştir
+Alırken kontrol edin
+Akünün yaşını ve ölçülen voltajını sorun; birkaç gün bekletilmiş aracı çalıştırıp klimanın ve start-stopun çalıştığına bakın; serviste akü yönetimi ve bağlantı modülü yazılımının güncel olup olmadığını sorun
+Orta SYNC 3 multimedya ekranının donması ve bağlantı kopmaları 2020–2024 Onarım maliyeti düşük
+Belirtiler
+Ekran donar ya da geç tepki verir, Bluetooth ve Apple CarPlay / Android Auto bağlantısı kopar, ses kendiliğinden kesilir; geri görüş kamerası geri vitesten çıkınca ekranda kalabilir. Çoğu yazılım güncellemesiyle düzelir
+Alırken kontrol edin
+Telefonu kablolu ve kablosuz bağlayıp 15 dakika müzik ve navigasyon kullanın, geri vitese birkaç kez takıp çıkın; serviste SYNC yazılım sürümünü sorun
+Düşük İç trimden tıkırtı ve gıcırtı Onarım maliyeti düşük
+Belirtiler
+Kapı panelleri, multimedya ekranı çerçevesi ve arka koltuk çevresinden bozuk yolda tıkırtı; servis ziyaretlerinde çoğu zaman tamamen giderilemez
+Alırken kontrol edin
+Test sürüşünü bozuk yolda, radyo kapalıyken yapın; kapı panellerine ve torpidoya bastırıp ses gelip gelmediğine bakın
+1.0 EcoBoost motorunda · 1
+Kritik Yakıt hattının sürtünüp delinmesi ve yangın riski (geri çağırma) 2021–2024 Onarım maliyeti düşük
+Belirtiler
+Motor bölmesinde benzin kokusu, motorun altında yakıt izi; sızan yakıt sıcak parçalara değerse yangın çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 25S10 geri çağırmasının (yakıt hattı koruma parçasının değişimi) yapılıp yapılmadığını sorun; kaput açıkken benzin kokusu olup olmadığına bakın
+1.0 EcoBoost Hybrid motorunda · 2
+Kritik Yakıt hattının sürtünüp delinmesi ve yangın riski (geri çağırma) 2021–2024 Onarım maliyeti düşük
+Belirtiler
+Motor bölmesinde benzin kokusu, motorun altında yakıt izi; sızan yakıt sıcak parçalara değerse yangın çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 25S10 geri çağırmasının (yakıt hattı koruma parçasının değişimi) yapılıp yapılmadığını sorun; kaput açıkken benzin kokusu olup olmadığına bakın
+Kritik 48 V hibrit bataryası bağlantılarının gevşemesi (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Belirtiler
+Hibrit sistem uyarısı, start-stop ve elektrik desteğinin kesilmesi; gevşek bağlantı ısınıp çevredeki parçaları eritebilir, yangın riski vardır
+Alırken kontrol edin
+2020 üretimi hibritlerde yetkili serviste şasi numarasıyla 20S46 geri çağırmasının (bağlantıların sıkılması) yapıldığını sorun
+Tüm nesillerde (motor ve şanzıman) 6 sorun
 Fox-1.0EcoBoost motorunda · 2
 Kritik Soğutma hortumu çatlağı ve aşırı ısınma (geri çağırma) 2011–2013 Onarım maliyeti yüksek
 Belirtiler

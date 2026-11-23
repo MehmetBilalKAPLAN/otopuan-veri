@@ -76,10 +76,49 @@ Hilux 8. nesil 2015–2020 2.4 D-4D
 Hilux 7. nesil (makyajlı) 2011–2015 2.5 D-4D
 3.0 D-4D
 Toyota Hilux Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 8 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 15 Değerlendirmeler Dokümanlar
 Toyota Hilux Kronik Sorunları
-8 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 1 yüksek 5 orta 1 düşük
+15 bilinen sorun · önem sırasıyla · nesle göre
+7 kritik 1 yüksek 5 orta 2 düşük
+Hilux 8. nesil 2015–2020 5 Hilux 7. nesil (makyajlı) 2011–2015 2 Tüm nesiller 8
+Hilux 8. nesil 2015–2020 5 sorun
+Kritik Şasinin içten paslanıp delinmesi 2015–2020 Onarım maliyeti yüksek
+Belirtiler
+Dışı sağlam görünen şasi kirişleri içeriden çürür; arka süspansiyon ve kasa bağlantılarının yakınında 5–7 yılda delinme görülür, araç muayeneden kalır
+Alırken kontrol edin
+Aracı kaldırıp şasiyi özellikle arka sağ bölümde ve kasa bağlantı braketlerinde çekiçle yoklayın; tuzlu yolda kullanılmış araçta endoskopla iç kontrol yaptırın; yetkili servise şasi değişim kampanyası kapsamını sorun
+Kritik Fren servosunun iç arızası (geri çağırma) 2018–2019 Onarım maliyeti düşük
+Belirtiler
+Fren servosundaki piston zayıflar; frene sürüş sırasında art arda basıldığında fren desteği kaybolur, pedal sertleşir ve duruş mesafesi uzar
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla fren servosu geri çağırmasının yapılıp yapılmadığını sorun; deneme sürüşünde frene art arda basıp pedal sertliğini kontrol edin
+Kritik Hava yastığı sensör beynindeki çipin bozulması (geri çağırma) 2015–2016 Onarım maliyeti düşük
+Belirtiler
+Hava yastığı uyarı lambası yanar; ön, yan ve perde hava yastıkları kazada açılmayabilir
+Alırken kontrol edin
+Kontak açıldığında hava yastığı lambasının söndüğünü görün; yetkili serviste şasi numarasıyla hava yastığı sensörü geri çağırmasını sorun
+Kritik Sürücü hava yastığı şişiricisinin patlama riski (Takata geri çağırması) 2015–2018 Onarım maliyeti düşük
+Belirtiler
+Önceden belirti vermez; nem çekici içermeyen şişirici yıllar içinde bozulup kazada patlayabilir ve kabine metal parça saçabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla sürücü hava yastığının değişip değişmediğini sorun
+Düşük Arka kardan milinden vuruntu sesi 2015–2016 Onarım maliyeti orta
+Belirtiler
+P konumundan D ya da R'ye geçerken ve duruştan kalkışta arkadan tok bir vuruntu duyulur; kardan kayar kama yağlanınca kısa süre geçer, kalıcı çözüm kardan milinin değişmesidir
+Alırken kontrol edin
+Deneme sürüşünde vitesi birkaç kez P'den D ve R'ye alın, duruştan yavaşça kalkın; servis kaydında kardan mili değişimi olup olmadığına bakın
+Hilux 7. nesil (makyajlı) 2011–2015 2 sorun
+Kritik Şasinin içten paslanıp delinmesi 2012–2015 Onarım maliyeti yüksek
+Belirtiler
+Dışı sağlam görünen şasi kirişleri içeriden çürür; özellikle arka süspansiyon ve kasa bağlantılarının yakınında delinme olur, muayeneden kalır, ileri aşamada şasi kırılabilir
+Alırken kontrol edin
+Aracı kaldırıp şasiyi özellikle arka sağ bölümde ve kasa bağlantı braketlerinde çekiçle yoklayın; tuzlu yolda kullanılmış araçta endoskopla iç kontrol yaptırın; yetkili servise şasi değişim kampanyası kapsamını sorun
+Kritik Sürücü hava yastığı şişiricisinin patlama riski (Takata geri çağırması) 2011–2015 Onarım maliyeti düşük
+Belirtiler
+Önceden belirti vermez; yıllar içinde bozulan şişirici kazada patlayıp kabine metal parça saçabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla sürücü hava yastığının değişip değişmediğini sorun
+Tüm nesillerde (motor ve şanzıman) 8 sorun
 Toyota-1KD-FTV-3.0D4D motorunda · 4
 Kritik Piston çatlaması 100.000–150.000 km Onarım maliyeti yüksek
 Belirtiler

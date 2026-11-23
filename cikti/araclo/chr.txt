@@ -74,10 +74,62 @@ C-HR (1. nesil, makyajlı) 2019–2023 1.2 Turbo
 C-HR (1. nesil) 2016–2019 1.2 Turbo
 1.8 Hybrid Hibrit
 Toyota C-HR Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 1 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 10 Değerlendirmeler Dokümanlar
 Toyota C-HR Kronik Sorunları
-1 bilinen sorun · önem sırasıyla · nesle göre
-1 orta
+10 bilinen sorun · önem sırasıyla · nesle göre
+5 kritik 3 orta 2 düşük
+C-HR (2. nesil) 2023– 2 C-HR (1. nesil, makyajlı) 2019–2023 3 C-HR (1. nesil) 2016–2019 4 Tüm nesiller 1
+C-HR (2. nesil) 2023– 2 sorun
+Kritik Dijital gösterge ekranının açılmaması (geri çağırma) 2023–2025 Onarım maliyeti düşük
+Belirtiler
+Araç çalıştırıldığında dijital gösterge kararık kalır; hız, uyarı ışıkları ve hibrit sistem bilgileri görünmez
+Alırken kontrol edin
+Aracı birkaç kez kapatıp çalıştırarak göstergenin her seferinde açıldığını kontrol edin; yetkili serviste şasi numarasıyla gösterge yazılımı geri çağırmasının yapıldığını sorun
+Orta Geri manevrada park destek freninin aracı gereksiz yere durdurması 2023–2024 Onarım maliyeti düşük
+Belirtiler
+Geri giderken, özellikle çeki demiri, bisiklet taşıyıcı ya da römork takılıyken arkada engel yokken araç birden fren yapıp durur
+Alırken kontrol edin
+Boş bir alanda birkaç metre geri gidin; çeki demiri varsa takılıyken de deneyin. Yetkili serviste park destek freni yazılım güncellemesinin yapılıp yapılmadığını sorun
+C-HR (1. nesil, makyajlı) 2019–2023 3 sorun
+Kritik Çarpışma önleme radarının ayarının tamamlanmamış olması (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Belirtiler
+Sürücüye çoğu zaman uyarı vermez; ön çarpışma uyarısı ve otomatik acil fren öndeki aracı algılamaz, adaptif hız sabitleyici öndeki aracı takip etmez
+Alırken kontrol edin
+20 Mart 2020 – 26 Temmuz 2021 arası üretilen araçlarda yetkili serviste şasi numarasıyla radar sensörü geri çağırmasını sorun; test sürüşünde adaptif hız sabitleyicinin öndeki aracı algılayıp mesafe koruduğunu deneyin
+Kritik Fren pedalı bağlantı braketi cıvatasının gevşek kalması (geri çağırma) 2019–2020 Onarım maliyeti düşük
+Belirtiler
+Başta belirti vermez. Cıvata gevşek kaldıysa zamanla pedalın bağlı olduğu bölge esneyip çatlayabilir; fren pedalının yeri değişir, pedal ayaktan uzaklaşır ya da çarpışmada sürücüye doğru kayabilir
+Alırken kontrol edin
+Haziran 2019 – Mayıs 2020 arası üretilen araçlarda yetkili serviste şasi numarasıyla fren pedalı braketi geri çağırmasının yapıldığını sorun; pedalı sertçe basarak oynama ya da ses olup olmadığını deneyin
+Düşük Torpido ve orta konsoldan tıkırtı ve gıcırtı Onarım maliyeti düşük
+Belirtiler
+Belirli yol yüzeylerinde torpidonun köşesinden, sürücü önündeki panelden ya da orta konsoldan tıkırtı ve vızıltı gelir; ses gelip gider, serviste yakalanması zordur
+Alırken kontrol edin
+Test sürüşünü radyo kapalıyken bozuk ve parke yolda yapın; panellere tek tek bastırarak sesin kaynağını arayın, önceki servis kayıtlarında ses şikayeti olup olmadığını sorun
+C-HR (1. nesil) 2016–2019 4 sorun
+Neslin tamamında · 3
+Kritik Fren pedalı bağlantı braketi cıvatasının gevşek kalması (geri çağırma) 2019–2019 Onarım maliyeti düşük
+Belirtiler
+Başta belirti vermez. Cıvata gevşek kaldıysa zamanla pedalın bağlı olduğu bölge esneyip çatlayabilir; fren pedalının yeri değişir, pedal ayaktan uzaklaşır ya da çarpışmada sürücüye doğru kayabilir
+Alırken kontrol edin
+Haziran 2019 sonrası üretilen son makyaj öncesi araçlarda yetkili serviste şasi numarasıyla fren pedalı braketi geri çağırmasının yapıldığını sorun; pedalı sertçe basarak oynama ya da ses olup olmadığını deneyin
+Orta Ön camın kendiliğinden çatlaması 2016–2019 Onarım maliyeti orta
+Belirtiler
+Taş darbesi olmadan, çoğunlukla camın üst kenarından başlayıp aşağı doğru ilerleyen çatlak oluşur; bazen araç park halindeyken gece içinde çatlar
+Alırken kontrol edin
+Ön camı özellikle üst kenar boyunca dikkatle inceleyin. Cam değiştiyse orijinal cam olup olmadığını ve camın arkasındaki kamera ile lazer sensörün (çarpışma önleme, şerit asistanı) yetkili serviste yeniden ayarlandığını belgeyle sorun
+Düşük Torpido, orta konsol ve kapılardan tıkırtı ve gıcırtı Onarım maliyeti düşük
+Belirtiler
+Bozuk ya da parke yolda torpidodan, sürücü önündeki panelden, orta konsoldan veya kapı içinden tıkırtı ve vızıltı gelir; sıcak havada arka kapı dış kolundan gıcırtı duyulur
+Alırken kontrol edin
+Test sürüşünü radyo kapalıyken bozuk ve parke yolda yapın; torpido ve kapı panellerine bastırarak sesin kesilip kesilmediğine bakın, arka kapı kollarını birkaç kez çekin
+1.8 Hybrid motorunda · 1
+Kritik Hibrit güç kontrol ünitesi kablo demetinin aşınması (yangın riski, geri çağırma) 2016–2018 Onarım maliyeti düşük
+Belirtiler
+Çoğu araçta önceden belirti vermez. Kablo yalıtımı aşınırsa motor bölmesinde kısa devre olur; hibrit sistem uyarısı yanabilir, yanık kokusu gelebilir, en kötü durumda yangın çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla hibrit kablo demeti geri çağırmasının yapılıp yapılmadığını sorun; servis kaydında kablo demeti kontrolü ya da koruyuculu yeni demetin takıldığı görünmeli
+Tüm nesillerde (motor ve şanzıman) 1 sorun
 Toyota-2ZR-FXE-1.8-HSD motorunda · 1
 Orta 12 V aküsünün erken bitmesi Onarım maliyeti düşük
 Belirtiler

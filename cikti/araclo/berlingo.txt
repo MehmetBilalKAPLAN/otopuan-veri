@@ -77,10 +77,211 @@ Berlingo B9 2008–2012 1.6 HDi
 Berlingo I 2002–2008 1.9 D
 2.0 HDi
 Citroen Berlingo Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 14 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 52 Değerlendirmeler Dokümanlar
 Citroen Berlingo Kronik Sorunları
-14 bilinen sorun · önem sırasıyla · nesle göre
-2 kritik 4 yüksek 8 orta
+52 bilinen sorun · önem sırasıyla · nesle göre
+15 kritik 9 yüksek 21 orta 7 düşük
+Berlingo K9 2024– 2 Berlingo K9 2019–2024 9 Berlingo B9 2012–2018 10 Berlingo B9 2008–2012 9 Berlingo I 2002–2008 8 Tüm nesiller 14
+Berlingo K9 2024– 2 sorun
+Kritik Tekerlek bijonlarının gevşemesi (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Belirti vermeyebilir; bijonlar gevşeyip tekerlek yolda çıkabilir
+Alırken kontrol edin
+Bijon geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun; tekerlek bölgesinden gelen tıkırtıya dikkat edin
+Kritik Koltuk sırtlığının yanlış tipte takılması (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; arkadan çarpmada koltuk sırtlığı aşırı geriye gidip sürücüyü yaralayabilir
+Alırken kontrol edin
+Koltuk sırtlığı geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun
+Berlingo K9 2019–2024 9 sorun
+Neslin tamamında · 8
+Kritik Direksiyon bağlantı rotlarının hatalı üretimi (geri çağırma) 2019–2020 Onarım maliyeti düşük
+Belirtiler
+Belirti vermeyebilir; yüklüyken rot kopabilir ve direksiyon kontrolü kaybedilir
+Alırken kontrol edin
+İç rot geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun
+Kritik Direksiyon kolonunun hatalı üretimi (geri çağırma) 2019–2019 Onarım maliyeti düşük
+Belirtiler
+Belirti vermeyebilir; direksiyon arızalanıp kontrol kaybına yol açabilir
+Alırken kontrol edin
+Direksiyon kolonu geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun
+Kritik El freni mandal mekanizmasının hatalı olması (geri çağırma) 2019–2019 Onarım maliyeti düşük
+Belirtiler
+El freni kolu çekildiğinde tutmayabilir, araç park halinde kayabilir
+Alırken kontrol edin
+Aracı eğimli yerde el freniyle bekletin; el freni geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun
+Kritik Motor altı koruma sacında yanıcı birikinti (geri çağırma) 2019–2021 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; motor altı metal koruma ile egzoz arasında yanıcı madde birikip yangın riski doğurabilir
+Alırken kontrol edin
+Motor altı koruma sacının yeni tasarımla değiştirilip değiştirilmediğini yetkili serviste şasi numarasıyla sorun; lifte koruma sacının üstünde yaprak ve yağ birikintisi arayın
+Kritik Tekerlek bijonlarının gevşemesi (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Belirtiler
+Belirti vermeyebilir; bijonlar gevşeyip tekerlek yolda çıkabilir
+Alırken kontrol edin
+Bijon geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun; tekerlek bölgesinden gelen tıkırtıya dikkat edin
+Orta Ön takımdan vuruntu ve tıkırtı Onarım maliyeti düşük
+Belirtiler
+Tümseklerde ve gaz kesince ön taraftan tok vuruntu gelir; viraj demiri bağlantı cıvataları gevşemiş ya da amortisör ve takozları yıpranmış olabilir
+Alırken kontrol edin
+Bozuk yolda ve kasislerde yavaş sürüp dinleyin; lifte viraj demiri bağlantı çubuklarının cıvatalarını, amortisör takozlarını ve salıncak burçlarını kontrol ettirin
+Düşük Multimedya ekranının takılması ve CarPlay bağlantı sorunu Onarım maliyeti düşük
+Belirtiler
+Ekran düzensiz davranır, telefon kabloyla bağlıyken CarPlay açılmaz ya da arada bir bağlanır
+Alırken kontrol edin
+Telefonunuzu kabloyla bağlayıp CarPlay veya Android Auto'yu 15 dakika kullanın; multimedya yazılım sürümünü serviste sorun
+Düşük Sürgülü kapının zor kapanması ve ayarının bozulması Onarım maliyeti düşük
+Belirtiler
+Sürgülü kapı kapanırken takılır, sert itmeden oturmaz ya da üst kenarı gövdeye tam yaslanmaz
+Alırken kontrol edin
+Her sürgülü kapıyı birkaç kez açıp kapatın, kapının zorlamadan kayıp tam oturduğuna ve kenar boşluklarının eşit olduğuna bakın
+Combi gövdesinde · 1
+Kritik Emniyet kemeri arızası (geri çağırma) 2019–2019 Onarım maliyeti düşük
+Belirtiler
+Belirti vermeyebilir; kazada emniyet kemeri yeterince tutmayabilir
+Alırken kontrol edin
+Emniyet kemeri geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun; bütün kemerleri sertçe çekip kilitlendiklerini deneyin
+Berlingo B9 2012–2018 10 sorun
+Kritik Motor bölmesindeki sigorta kutusuna su girmesi (geri çağırma) 2014–2018 Onarım maliyeti orta
+Belirtiler
+Göstergede uyarılar yanar, farlar, silecekler ve kilitler kendiliğinden çalışır; kısa devre olursa araç çalışmaz ve yangın riski doğar
+Alırken kontrol edin
+Akü yanındaki sigorta kutusunun kapağını açıp içinin kuru olduğuna, soketlerde pas olmadığına bakın; sigorta kutusu geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun
+Kritik Kaput kilidi bağlantısının hatalı olması (geri çağırma) 2016–2016 Onarım maliyeti düşük
+Belirtiler
+Belirti vermeyebilir; kaput zamanla tam kilitlenmez ve yolda açılabilir
+Alırken kontrol edin
+Kaputu kapatıp kenarlarından kaldırmayı deneyin, tam kilitlenmeli; kaput kilidi geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun
+Kritik Hava yastıklarının açılmama riski (geri çağırma) 2016–2017 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada hava yastıkları açılmayabilir
+Alırken kontrol edin
+Hava yastığı ve hava yastığı beyni geri çağırmalarının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun; kontak açıldığında hava yastığı ışığı yanıp sönmeli
+Yüksek Ön helezon yayların kırılması Onarım maliyeti düşük
+Belirtiler
+Araç bir taraftan basık durur, tümseklerde ön taraftan vuruntu gelir; kırık yay lastiğe zarar verebilir
+Alırken kontrol edin
+Ön yayları lifte kontrol ettirin; araç düz zeminde iki yanda aynı yükseklikte durmalı
+Orta Arka lastiklerin dış kenardan erken aşınması Onarım maliyeti orta
+Belirtiler
+Arka lastiklerin dış omzu hızla biter, iç kısımda diş kalır; lastikler ön lastiklerden önce değişir
+Alırken kontrol edin
+Arka lastiklerin dış kenarını iç kenarla karşılaştırın; rot balans raporunda arka tekerleklerin açı değerlerini isteyin, arka aksın ayarı yoktur
+Orta Ön takımdan vuruntu (viraj demiri bağlantıları ve amortisör takozları) Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda ve tümseklerde ön taraftan tok vuruntu gelir, direksiyon çevrilirken ses yapabilir
+Alırken kontrol edin
+Bozuk yolda yavaş sürüp dinleyin; araç yerdeyken tekerleği üstten itip çekin, amortisör takozunda boşluk varsa vuruntu hissedilir; lifte viraj demiri bağlantı çubuklarına bakın
+Orta Sürgülü kapı kilidi, kolu ve kapı kontağının arızalanması Onarım maliyeti düşük
+Belirtiler
+Sürgülü kapı dışarıdan açılmaz ya da açık konumda tutmaz; kapı kontağı temas etmezse merkezi kilit kilitler ama hemen geri açar, göstergede kapı açık uyarısı kalır
+Alırken kontrol edin
+Sürgülü kapıları ve arka kapıları içeriden ve dışarıdan birkaç kez açıp kapatın, kumandayla kilitleyip kilidin kalıcı olduğuna bakın; yakıt kapağı açıkken o taraftaki sürgülü kapının açılmaması bir güvenlik özelliğidir
+Orta Dokunmatik multimedya ekranının donması ve kendini yeniden başlatması Onarım maliyeti orta
+Belirtiler
+Ekran kararır, marka logosu gelip gider ve ünite kendini yeniden başlatır; telefon USB ile bağlanınca ekran donar ya da CarPlay sesi takılır
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonunuzu USB ve Bluetooth ile bağlayıp müzik ve navigasyon açın; yazılım sürümünü serviste sorun
+Orta Elektrikli direksiyonun sertleşmesi ve direksiyon kutusu boşluğu Onarım maliyeti yüksek
+Belirtiler
+Direksiyon yer yer sertleşir ya da ses yapar, dönüşlerde takırtı gelir; ileri durumda direksiyon kutusu değişir
+Alırken kontrol edin
+Araç dururken ve yavaş giderken direksiyonu iki yöne sonuna kadar çevirin; sertlik, takılma ve ses olmamalı; lifte rot ve rotillerde boşluk arayın
+Düşük Bagaj kapağı kablo demetinin kopması Onarım maliyeti düşük
+Belirtiler
+Arka silecek, arka cam rezistansı ya da plaka lambası çalışmaz, bazen kapak açılıp kapandıkça gelip gider
+Alırken kontrol edin
+Arka sileceği, arka cam ısıtmasını ve plaka lambasını bagaj kapağı açıkken ve kapalıyken deneyin; kapak menteşesi yanındaki lastik körüğün içindeki kabloları kontrol ettirin
+Berlingo B9 2008–2012 9 sorun
+Neslin tamamında · 8
+Yüksek Motor bölmesindeki sigorta kutusuna (BSM) su girmesi Onarım maliyeti orta
+Belirtiler
+Göstergede ABS ve STOP uyarıları yanar, araç kilitliyken farlar ve silecekler kendiliğinden çalışır, sinyaller hızlı yanar; ileri durumda araç çalışmaz
+Alırken kontrol edin
+Akü yanındaki sigorta kutusunun kapağını açıp içinin kuru olduğuna, soket ve sigorta ayaklarında yeşil pas olmadığına bakın; cam önü su kanalının tahliye deliklerini kontrol edin
+Yüksek Ön helezon yayların kırılması Onarım maliyeti düşük
+Belirtiler
+Araç bir taraftan basık durur, tümseklerde ön taraftan vuruntu gelir; kırık yay lastiğe zarar verebilir
+Alırken kontrol edin
+Ön yayları lifte kontrol ettirin; araç düz zeminde iki yanda aynı yükseklikte durmalı
+Orta Arka lastiklerin dış kenardan erken aşınması Onarım maliyeti orta
+Belirtiler
+Arka lastiklerin dış omzu hızla biter, iç kısımda diş kalır; lastikler ön lastiklerden önce değişir
+Alırken kontrol edin
+Arka lastiklerin dış kenarını iç kenarla karşılaştırın; rot balans raporunda arka tekerleklerin açı değerlerini isteyin, arka aksın ayarı yoktur
+Orta Sürgülü kapı kilidi ve dış kolunun kırılması Onarım maliyeti düşük
+Belirtiler
+Sürgülü kapı dışarıdan açılmaz, kol boşa düşer ya da kapı açık konumda tutmaz; arka kapı kilit dili kırılabilir
+Alırken kontrol edin
+Sürgülü kapıları ve arka kapıları içeriden ve dışarıdan birkaç kez açıp kapatın; yakıt kapağı açıkken o taraftaki sürgülü kapının açılmaması bir güvenlik özelliğidir, arıza değildir
+Orta Ön takımdan vuruntu (viraj demiri bağlantıları ve burçları) Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda ve tümseklerde ön taraftan tok vuruntu ve tıkırtı gelir
+Alırken kontrol edin
+Bozuk yolda yavaş sürüp dinleyin; lifte viraj demiri bağlantı çubuklarında, viraj demiri burçlarında ve rot başlarında boşluk arayın
+Düşük Kalorifer fanı direncinin yanması Onarım maliyeti düşük
+Belirtiler
+Kalorifer fanı yalnız en yüksek kademede çalışır, alt kademelerde hiç üflemez
+Alırken kontrol edin
+Fanı bütün kademelerde tek tek çalıştırın; her kademede hava akışı değişmeli
+Düşük Sürgülü kapı rayının boyasının atması ve paslanması Onarım maliyeti orta
+Belirtiler
+Sürgülü kapının raylarında boya soyulur, pas başlar; kapı makarası sıkışırsa ray hızla aşınır ve kapı zor kayar
+Alırken kontrol edin
+Sürgülü kapıları açıp üst ve alt raylardaki boya ve pası, kapının sonuna kadar rahat kaydığını kontrol edin
+Düşük Gövde ve iç döşemeden gıcırtı ve tıkırtı Onarım maliyeti düşük
+Belirtiler
+Yaş ve kilometre arttıkça gövdeden ve iç plastiklerden gıcırtı gelir, arka raf yerinden ayrılabilir, yan kapılar sertleşir
+Alırken kontrol edin
+Bozuk yolda radyo kapalı sürüp dinleyin; sürgülü kapıların rahat açılıp kapandığını kontrol edin
+Combi gövdesinde · 1
+Kritik Arka koltuk bağlantı kaynağının zayıf olması (geri çağırma) 2008–2009 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada arka koltuk bağlantısı yerinden kopabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla arka koltuk bağlantısı geri çağırma kaydının olup olmadığını ve yapılıp yapılmadığını sorun
+Berlingo I 2002–2008 8 sorun
+Kritik Ön helezon yayların paslanıp kırılması Onarım maliyeti düşük
+Belirtiler
+Dönüşlerde ve tümseklerde ön taraftan takırtı gelir, araç bir yana basık durur; kırılan yay ucu lastiğe sürtüp lastiği kesebilir
+Alırken kontrol edin
+Ön yayların alt ucunu ve yay yuvasındaki koruma parçasını lifte kontrol ettirin; yay koruması geri çağırmasının yapılıp yapılmadığını yetkili serviste şasi numarasıyla sorun
+Yüksek Arka aks salıncak rulmanlarının dağılması Onarım maliyeti orta
+Belirtiler
+Arka tekerleklerin üstü içe doğru yatar, arka taraf basık durur; tümseklerde gıcırtı ve vuruntu gelir, lastik iç kenardan aşınır
+Alırken kontrol edin
+Aracı düz zeminde arkadan izleyin, arka tekerlekler dik durmalı; lifte kaldırıp arka salıncakları elle zorlayın, boşluk ve aks borusunda pas arayın
+Yüksek Cam önü su kanalı tıkanınca kabine ve gövde beynine su girmesi Onarım maliyeti orta
+Belirtiler
+Ön ayak boşluğunda halı ıslanır, içeride rutubet ve küf kokusu olur; su gövde beynine (BSI) ulaşırsa farlar, silecekler ve göstergelerde rastgele arızalar, çalışmama görülür. Tavan anteni dibi ve ön kapı fitili de su alabilir
+Alırken kontrol edin
+Silecek altındaki plastik kapağı kaldırıp iki yandaki tahliye deliklerinin temiz olduğuna bakın; ön halıların altını elle yoklayın, tavan anteni dibinde ve kapı fitillerinde su izi arayın
+Orta Elektrikli cam mekanizması halatının kopması Onarım maliyeti düşük
+Belirtiler
+Cam inip kalkarken kapının içinden çıtırtı gelir, cam yamuk iner, takılır ya da açık kalır
+Alırken kontrol edin
+Bütün camları birkaç kez sonuna kadar indirip kaldırın; ses, yavaşlama ya da yamukluk olmamalı
+Orta Marşpiyel ve çamurluk paslanması Onarım maliyeti orta
+Belirtiler
+Sürgülü kapı altında, marşpiyelde, ön kapı arkasındaki panelin alt kısmında ve çamurluk kavislerinde boya kabarır, sac delinir
+Alırken kontrol edin
+Sürgülü kapıları açıp alt kenarları, marşpiyelleri ve çamurluk kavislerini inceleyin; halıyı kaldırıp taban sacında pas ve ıslaklık arayın
+Orta Sürgülü kapı dış kolunun ve kilit mekanizmasının arızalanması Onarım maliyeti düşük
+Belirtiler
+Sürgülü kapının dış kolu boşa düşer ve kapı dışarıdan açılmaz, bazen içeriden de açılmaz
+Alırken kontrol edin
+Her sürgülü kapıyı içeriden ve dışarıdan birkaç kez açıp kapatın; yakıt kapağı açıkken o taraftaki sürgülü kapının açılmaması bir güvenlik özelliğidir, arıza değildir
+Orta Hidrolik direksiyon pompasının arızalanması Onarım maliyeti orta
+Belirtiler
+Direksiyon özellikle park manevrasında ağırlaşır, pompadan uğultu gelir
+Alırken kontrol edin
+Motor çalışırken direksiyonu iki yöne sonuna kadar çevirin; uğultu, sertleşme ve hortumlarda yağ sızıntısı olmamalı
+Düşük Kalorifer fanı direncinin yanması Onarım maliyeti düşük
+Belirtiler
+Kalorifer fanı yalnız en yüksek kademede çalışır, alt kademelerde hiç üflemez
+Alırken kontrol edin
+Fanı bütün kademelerde tek tek çalıştırın; her kademede hava akışı değişmeli
+Tüm nesillerde (motor ve şanzıman) 14 sorun
 DV5-1.5BlueHDi motorunda · 2
 Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
 Belirtiler

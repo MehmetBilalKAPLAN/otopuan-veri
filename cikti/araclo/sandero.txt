@@ -78,10 +78,138 @@ Sandero II 2013–2016 1.2 16V
 Dacia Sandero ailesi
 Dacia Sandero Stepway
 Dacia Sandero Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 13 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 37 Değerlendirmeler Dokümanlar
 Dacia Sandero Kronik Sorunları
-13 bilinen sorun · önem sırasıyla · nesle göre
-3 kritik 4 yüksek 5 orta 1 düşük
+37 bilinen sorun · önem sırasıyla · nesle göre
+11 kritik 8 yüksek 15 orta 3 düşük
+Sandero III 2021–2025 6 Sandero II 2017–2020 9 Sandero II 2013–2016 9 Tüm nesiller 13
+Sandero III 2021–2025 6 sorun
+Neslin tamamında · 4
+Kritik Motor kaputu kilit tırnağının kusurlu olması (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Belirtiler
+Kaput tam kilitlenmeyebilir; yol giderken açılıp ön camı kapatabilir
+Alırken kontrol edin
+Kaputu kapatıp ön kenarından kaldırmayı deneyerek tam kilitlendiğini kontrol edin; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun (Eylül 2020-Ocak 2021 üretimi)
+Orta Kapı fitillerinden içeri su girmesi Onarım maliyeti düşük
+Belirtiler
+Yağmurdan sonra ön ya da arka kapı altında ve paspas altında su birikir; fitil yerine tam oturmamıştır
+Alırken kontrol edin
+Kapı fitillerinin oturmasını kontrol edin, paspasları kaldırıp halıda nem arayın; mümkünse araç yıkandıktan sonra bakın
+Orta Akünün boşalması ve 12 V akü zayıf uyarısı Onarım maliyeti düşük
+Belirtiler
+Göstergede akü zayıf, motoru çalıştırın uyarısı çıkar; araç birkaç gün beklerse akü boşalır ve marş basmaz
+Alırken kontrol edin
+Akünün start-stop uyumlu tipte olduğunu kontrol edin, serviste akü testi isteyin; geçmişte akü değişimi ya da yol yardımı kaydı olup olmadığını sorun
+Orta Acil çağrı (SOS) sisteminin arıza vermesi Onarım maliyeti orta
+Belirtiler
+Göstergede SOS çağrısını kontrol ettirin uyarısı çıkar, tavandaki SOS lambası kırmızı yanar; bazı araçlarda tümseklerde tetiklenir
+Alırken kontrol edin
+Kontak açıkken tavandaki SOS lambasının rengini kontrol edin; serviste arıza kaydını ve anten değişimi yapılıp yapılmadığını sorun
+1.0 SCe motorunda · 1
+Kritik Motor bölmesindeki yakıt hattından kaçak (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Belirtiler
+Motor bölmesinden benzin kokusu gelir, motor altında yakıt izi görülür; yangın riski oluşur
+Alırken kontrol edin
+Motor çalışırken kaputu açıp benzin kokusu ve ıslaklık arayın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun (2021 Eylül öncesi üretim)
+1.0 TCe motorunda · 1
+Kritik LPG'li (ECO-G) versiyonda LPG tankı kaynağının kusurlu olması (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Belirtiler
+Kabinde ya da bagajda gaz kokusu olabilir; kaçan gaz yangın riski doğurur
+Alırken kontrol edin
+Fabrika LPG'li araçta bagajı açıp gaz kokusu arayın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun (Şubat-Temmuz 2023 üretimi)
+Sandero II 2017–2020 9 sorun
+Kritik Sürücü hava yastığının düzgün açılmaması (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada sürücü hava yastığı yırtılabilir ya da doğru açılmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun (Nisan-Ağustos 2018 üretimi)
+Kritik Ön tekerlek göbeğinin çatlaması (geri çağırma) 2017–2017 Onarım maliyeti düşük
+Belirtiler
+Ön tekerlekten anormal ses gelir; en kötü durumda göbek kırılır ve tekerlek kontrolü kaybolur
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun (2017 sonbaharı üretimi)
+Yüksek Kontak anahtarının marş konumunda takılı kalması (geri çağırma) 2017–2018 Onarım maliyeti düşük
+Belirtiler
+Motor çalıştıktan sonra anahtar marş konumundan geri dönmez, marştan cızırtı gelir; marş motoru zarar görür ve araç çalışmaz hale gelebilir
+Alırken kontrol edin
+Aracı birkaç kez çalıştırıp anahtarın kendiliğinden geri döndüğünü kontrol edin; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun (Eylül 2017-Ekim 2018 üretimi)
+Yüksek Far ve korna kumanda kolunun arızalanması Onarım maliyeti düşük
+Belirtiler
+Kısa ya da uzun far yanmaz, selektör ve korna çalışmaz; sinyal kolu ara ara tepki vermez
+Alırken kontrol edin
+Tüm far konumlarını, selektörü, sinyalleri ve kornayı kolu hafifçe oynatarak tek tek deneyin
+Orta Ön viraj demiri rotu ve burçlarının aşınması Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda ve tümseklerde ön takımdan tok tıkırtı gelir; muayenede viraj demiri kusuru çıkar
+Alırken kontrol edin
+Bozuk yolda yavaş sürüp ön takımı dinleyin; lifte viraj demiri rotlarını ve burçlarını kontrol ettirin
+Orta Yakıt göstergesinin yanlış göstermesi 2017–2020 Onarım maliyeti orta
+Belirtiler
+Depo seviyesi yanlış görünür, gösterge birden düşer ya da dolu kalır; kalan menzil şaşar
+Alırken kontrol edin
+Depoyu doldurup göstergenin tam dolu gösterdiğini ve yol boyunca düzenli düştüğünü kontrol edin
+Orta Media Nav multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti düşük
+Belirtiler
+Ekran donar ya da dokunmaya tepki vermez, Bluetooth bağlantısı kopar, navigasyon konum kaybeder; kontak kapatıp açınca düzelir
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu bağlayıp arama ve müzik deneyin; yazılım sürümünü serviste sorun
+Orta Kapılardan su alma ve sac birleşim yerlerinde paslanma Onarım maliyeti orta
+Belirtiler
+Yağmurdan sonra arka kapı çerçevesinden içeri su girer; menteşelerde ve sac birleşim yerlerinde pas başlar
+Alırken kontrol edin
+Kapı fitillerini, menteşeleri ve kapı altlarını inceleyin; paspasları kaldırıp halıda nem arayın
+Düşük Far seviye ayar motoru arızası ve far ayarının bozulması Onarım maliyeti düşük
+Belirtiler
+Far ayar düğmesi farları oynatmaz, farlar yanlış yükseklikte yanar; muayenede far ayarı kusuru çıkar
+Alırken kontrol edin
+Far ayar düğmesini tüm kademelerde çevirip ışığın duvarda yukarı aşağı hareket ettiğini kontrol edin
+Sandero II 2013–2016 9 sorun
+Kritik Sürücü hava yastığının düzgün açılmaması (geri çağırma) 2013–2013 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada sürücü hava yastığı doğru açılmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; 2012 sonu ve 2013 üretimi araçlar kapsamda
+Kritik Rot çubuğunun kırılması (geri çağırma) 2015–2016 Onarım maliyeti düşük
+Belirtiler
+Direksiyonda boşluk ya da tıkırtı hissedilebilir; çubuk kırılırsa direksiyon hâkimiyeti kaybolur
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun (Eylül-Aralık 2015 üretimi)
+Kritik Ön fren kaliperinin kopması (geri çağırma) 2016–2016 Onarım maliyeti düşük
+Belirtiler
+Frenlemede ses gelir, araç bir yana çeker; kaliper koparsa fren gücü ciddi düşer
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun (Eylül-Ekim 2016 üretimi)
+Yüksek Far ve korna kumanda kolunun arızalanması Onarım maliyeti düşük
+Belirtiler
+Kısa ya da uzun far yanmaz, selektör ve korna çalışmaz; sinyal kolu ara ara tepki vermez
+Alırken kontrol edin
+Tüm far konumlarını, selektörü, sinyalleri ve kornayı kolu hafifçe oynatarak tek tek deneyin
+Yüksek Kontak kilidinin marş konumunda takılı kalması Onarım maliyeti orta
+Belirtiler
+Motor çalıştıktan sonra anahtar marş konumundan geri dönmez, marştan cızırtı gelir; marş motoru ve volan dişlisi zarar görür
+Alırken kontrol edin
+Aracı birkaç kez çalıştırın; anahtarın kendiliğinden geri döndüğünü ve marş sesinin hemen kesildiğini kontrol edin
+Orta Ön viraj demiri rotu ve burçlarının aşınması Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda ve tümseklerde ön takımdan tok tıkırtı gelir; muayenede viraj demiri kusuru çıkar
+Alırken kontrol edin
+Bozuk yolda yavaş sürüp ön takımı dinleyin; lifte viraj demiri rotlarını ve burçlarını kontrol ettirin
+Orta Kapı içinde su birikmesi ve sac birleşim yerlerinde paslanma Onarım maliyeti orta
+Belirtiler
+Kapı altındaki tahliye tapaları suyu boşaltmaz, kapının içinde su birikir; kapı altlarında, menteşelerde ve sac birleşim yerlerinde pas başlar
+Alırken kontrol edin
+Kapı altlarındaki tahliye tapalarını ve menteşeleri inceleyin; kapı döşemesinde ve halıda nem arayın
+Orta Fren disklerinin erken aşınması Onarım maliyeti orta
+Belirtiler
+Frenlemede titreme ve ses olur; diskler ve balatalar beklenenden erken değişir
+Alırken kontrol edin
+Disk yüzeyinde çapak ve derin çizgi olup olmadığına bakın; bakım kayıtlarında fren değişimlerini sorun
+Düşük Far seviye ayar motoru arızası ve far ayarının bozulması Onarım maliyeti düşük
+Belirtiler
+Far ayar düğmesi farları oynatmaz, farlar yanlış yükseklikte yanar; muayenede far ayarı kusuru çıkar
+Alırken kontrol edin
+Far ayar düğmesini tüm kademelerde çevirip ışığın duvarda yukarı aşağı hareket ettiğini kontrol edin
+Tüm nesillerde (motor ve şanzıman) 13 sorun
 K9K-1.5dCi motorunda · 5
 Kritik Biyel yatağı aşınması ve sarması (2006 öncesi motorlar) 2001–2006 Onarım maliyeti yüksek
 Belirtiler

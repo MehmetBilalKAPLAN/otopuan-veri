@@ -2604,7 +2604,9 @@
   "nesil_basliklari": [
    "First generation (ED; 2006)",
    "Second generation (JD; 2012)",
-   "Third generation (CD; 2018)"
+   "Third generation (CD; 2018)",
+   "2023 facelift",
+   "2026 facelift"
   ],
   "bilgi_kutulari": [
    {
@@ -5423,40 +5425,40 @@
    "class",
    "designer",
    "drivetrain",
-   "electric_range",
    "engine",
    "height",
    "image",
    "layout",
    "length",
    "manufacturer",
-   "model_code",
-   "model_years",
    "motor",
    "name",
    "platform",
    "powerout",
    "predecessor",
    "production",
-   "range",
-   "related"
+   "related",
+   "successor",
+   "transmission",
+   "weight",
+   "wheelbase"
   ],
-  "sayfa": "BYD Seal 05 DM-i",
-  "url": "https://en.wikipedia.org/wiki/BYD_Seal_05_DM-i",
-  "uretim": "January 2025 – present",
+  "sayfa": "BYD Seal 6 DM-i",
+  "url": "https://en.wikipedia.org/wiki/BYD_Seal_6_DM-i",
+  "uretim": "April 2024 – present",
   "uretim_yillari": [
-   2025
+   2024
   ],
-  "model_yillari": "2025–2026 (China)",
+  "model_yillari": "",
   "nesil_basliklari": [],
   "bilgi_kutulari": [
    {
-    "ad": "BYD Seal 05 DM-i",
-    "uretim": "January 2025 – present",
-    "model_yillari": "2025–2026 (China)"
+    "ad": "BYD Seal 6 DM-i",
+    "uretim": "April 2024 – present",
+    "model_yillari": ""
    }
   ],
-  "yedek_arama": "sayfa BYD_Seal yerine BYD Seal 05 DM-i kullanıldı",
+  "yedek_arama": "sayfa BYD_Seal yerine BYD Seal 6 DM-i kullanıldı",
   "id": "seal",
   "marka": "BYD",
   "model": "Seal"

@@ -76,10 +76,40 @@ Stonic YB 2018–2021 1.4 MPI
 1.0 T-GDI
 1.25 MPI
 Kia Stonic Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 9 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 14 Değerlendirmeler Dokümanlar
 Kia Stonic Kronik Sorunları
-9 bilinen sorun · önem sırasıyla · nesle göre
-2 yüksek 6 orta 1 düşük
+14 bilinen sorun · önem sırasıyla · nesle göre
+3 yüksek 10 orta 1 düşük
+Yeni Stonic (2026) 2026– 1 Stonic YB (makyajlı) 2021–2025 2 Stonic YB 2018–2021 2 Tüm nesiller 9
+Yeni Stonic (2026) 2026– 1 sorun
+Orta Gündüz farlarının yazılım hatasıyla sönmesi 2026–2026 Onarım maliyeti düşük
+Belirtiler
+Araç yakıt tasarrufu için boşta süzülme moduna geçtiğinde gündüz farları kendiliğinden söner; araç karşıdan gelenlerce daha zor görülür
+Alırken kontrol edin
+Bu yazılım hatası Avustralya'da geri çağırmayla ücretsiz giderildi; yetkili Kia servisinde şasi numarasıyla gündüz farı yazılım güncellemesinin araca uygulanıp uygulanmadığını sorun. Test sürüşünde gazdan ayak çekip süzülürken gündüz farlarının yanık kalıp kalmadığına bakın
+Stonic YB (makyajlı) 2021–2025 2 sorun
+Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti orta
+Belirtiler
+Ekran donar ya da kararır, dokunmatik tepki vermez; sistem kendiliğinden müzik açabilir ya da arama başlatabilir. Ekranı sıfırlamak çoğu zaman geçici çözümdür; kalıcı çözüm yazılım güncellemesi ya da ekran değişimidir
+Alırken kontrol edin
+Ekranı, navigasyonu ve telefon bağlantısını 15–20 dakika kullanın; ekran değişimi pahalı olduğundan yetkili serviste yazılım güncellemesinin yapılıp yapılmadığını ve ekranla ilgili arıza kaydı olup olmadığını sorun
+Orta Sürücü destek sistemleri ve park sensörlerinin yersiz uyarı vermesi Onarım maliyeti düşük
+Belirtiler
+Şerit uyarısı ve dikkat uyarısı gereksiz sık öter, hız sınırı tanıma yanlış değer gösterebilir; geri giderken kamera çalıştığı halde park sensörü arıza uyarısı çıkar. Seyrek olarak acil fren asistanı ortada engel yokken frene basar
+Alırken kontrol edin
+Test sürüşünü şehir içinde ve çok şeritli yolda yapın, birkaç kez geri manevra yapın; panelde sensör ya da kamera hata mesajı olup olmadığına bakın. Ön tampon, radar ya da arka tampon değişmişse sensör kalibrasyonu kaydını sorun
+Stonic YB 2018–2021 2 sorun
+Yüksek 12 V akünün erken zayıflaması ve park halinde boşalması Onarım maliyeti düşük
+Belirtiler
+Araç birkaç gün kullanılmayınca, özellikle kışın, marş zor basar ya da motor hiç çalışmaz; anahtarsız giriş tepki vermez. Fabrika aküsü küçük kaldığı için bazı araçlarda garanti içinde birden çok akü değişmiştir
+Alırken kontrol edin
+Akünün etiketindeki üretim tarihine bakın, serviste akü yük testi yaptırın; üç yaşından eski aküyü pazarlıkta hesaba katın. Soğuk motorla ilk çalıştırmada marşın hızına dikkat edin
+Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti orta
+Belirtiler
+Ekran kendiliğinden kararır ya da dokunmaya tepki vermez; kablosuz Apple CarPlay birkaç dakikada bir kopar, kablolu bağlanan iPhone tanınmaz. Çoğu araçta yazılım güncellemesiyle, bazılarında ekran değişimiyle giderilmiştir
+Alırken kontrol edin
+Telefonu bağlayıp navigasyonu ve müziği 15–20 dakika kullanın, ekranı ve geri görüş kamerasını birkaç kez açıp kapatın; yetkili serviste multimedya yazılımının güncellenip güncellenmediğini sorun
+Tüm nesillerde (motor ve şanzıman) 9 sorun
 KAPPA-1.4MPI motorunda · 2
 Orta Yüksek kilometrede segman aşınmasıyla yağ eksiltme 150.000 km sonrası Onarım maliyeti yüksek
 Belirtiler

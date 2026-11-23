@@ -71,10 +71,38 @@ Volkswagen T-Cross genel bakış
 T-Cross (makyajlı) 2024– 1.0 TSI
 T-Cross 2022–2024 1.0 TSI
 Volkswagen T-Cross Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 3 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 8 Değerlendirmeler Dokümanlar
 Volkswagen T-Cross Kronik Sorunları
-3 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 1 orta 1 düşük
+8 bilinen sorun · önem sırasıyla · nesle göre
+2 kritik 4 orta 2 düşük
+T-Cross 2022–2024 5 Tüm nesiller 3
+T-Cross 2022–2024 5 sorun
+Kritik Emniyet kemeri uyarısının çalışmaması (geri çağırma) 2022–2022 Onarım maliyeti düşük
+Belirtiler
+Arka koltukta kemer takılmadığında ya da yolda çözüldüğünde gösterge uyarı vermez veya uyarı sesi kesik kesik gelir; sürücü kemerin açık olduğunu fark etmez
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla gösterge yazılımı geri çağırmasının (90V6 / 90S4) yapılıp yapılmadığını sorun; arka koltukta kemeri yolda çözüp uyarının sürekli çaldığını deneyin
+Orta Multimedya ekranının donması ve geri görüş kamerasının görüntü vermemesi Onarım maliyeti orta
+Belirtiler
+Ekran donar ya da kendiliğinden yeniden başlar, geri vitese takınca kamera ekranı siyah kalır; Apple CarPlay / Android Auto ve Bluetooth bağlantısı kopar, saat ve yol bilgisayarı sıfırlanabilir
+Alırken kontrol edin
+Ekranı ve telefon bağlantısını 15 dakika kullanın, geri vitese birkaç kez takıp kamerayı deneyin; serviste yazılım güncellemesi yapılıp yapılmadığını sorun
+Orta Fren disklerinin erken bozulması Onarım maliyeti orta
+Belirtiler
+Az kullanılan araçta bile fren diskleri düzensiz aşınır, yüzeyi paslanır ya da çizilir; frenlemede ses ve titreme olur, araç muayeneden fren diski yüzünden kalabilir
+Alırken kontrol edin
+Jant arasından disk yüzeyine bakın, pas halkası ve derin çizgi arayın; test sürüşünde sert frenleyip titreme ve ses olup olmadığını kontrol edin
+Orta Start-stop sisteminin arızası ve akünün çabuk boşalması Onarım maliyeti orta
+Belirtiler
+Göstergede start-stop arıza mesajı çıkar, motor trafikte durmaz ya da durduktan sonra kendiliğinden çalışmaz; kısa yol kullanımında akü boşalır, "akü zayıf" uyarısı gelir
+Alırken kontrol edin
+Serviste akü ve akü sensörünü test ettirin; akü değiştiyse doğru tipte (AGM ya da EFB) olduğunu ve araca tanıtıldığını sorun; test sürüşünde start-stopun düzenli çalıştığını görün
+Düşük Torpido ve kapı plastiklerinin çizilmesi, iç donanımdan tıkırtı Onarım maliyeti düşük
+Belirtiler
+Sert torpido ve kapı kaplamaları yüzük, anahtar ya da çanta tokasıyla kolayca çizilir; bozuk yolda torpido ve konsoldan tıkırtı gelir, vites topuzu gevşeyebilir
+Alırken kontrol edin
+Torpido ve kapı kaplamalarını gün ışığında inceleyin; bozuk yolda radyo kapalıyken iç donanımdan ses gelip gelmediğini dinleyin
+Tüm nesillerde (motor ve şanzıman) 3 sorun
 EA211-1.0TSI motorunda · 1
 Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
 Belirtiler

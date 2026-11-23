@@ -89,16 +89,131 @@ S60 I (makyajlı) 2005–2009 2.0 T
 2.5 T
 2.4 D5
 Volvo S60 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 37 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 60 Değerlendirmeler Dokümanlar
 Volvo S60 Kronik Sorunları
-37 bilinen sorun · önem sırasıyla · nesle göre
-3 kritik 13 yüksek 16 orta 5 düşük
-Sigma-1.6EcoBoost motorunda · 1
-Kritik Yetersiz soğutma, silindir kapağı çatlağı ve yağ kaçağı (geri çağırma) Onarım maliyeti yüksek
+60 bilinen sorun · önem sırasıyla · nesle göre
+11 kritik 16 yüksek 23 orta 10 düşük
+S60 III 2021–2024 2 S60 II (makyajlı) 2014–2018 8 S60 II 2010–2013 7 S60 I (makyajlı) 2005–2009 6 Tüm nesiller 37
+S60 III 2021–2024 2 sorun
+Yüksek Geri görüş kamerasının görüntü vermemesi (geri çağırma) 2022–2024 Onarım maliyeti düşük
 Belirtiler
-Hararet, soğutma suyu eksilmesi; kapak çatlarsa yağ kaçar, motor bölmesinde duman ve yangın riski
+Geri vitese takınca ekranda kamera görüntüsü gelmez, 'Kamera geçici olarak kullanılamıyor' uyarısı çıkar ve sürüş boyunca böyle kalabilir; Google tabanlı multimedya sistemli araçlarda görülür
 Alırken kontrol edin
-Yetkili serviste şasi numarasıyla geri çağırmanın yapılıp yapılmadığını sorun; hararet geçmişini ve soğutma suyu seviyesini kontrol edin
+Geri vitese birkaç kez takıp kameranın her seferinde açıldığını kontrol edin; ayarlardan yazılım sürümüne bakın ve serviste şasi numarasıyla kamera yazılımı geri çağırmasının yapılıp yapılmadığını sorun
+Orta Orta ekranın donması ya da kendiliğinden yeniden başlaması 2021–2024 Onarım maliyeti orta
+Belirtiler
+Orta ekran donar ya da kararıp yeniden başlar; bu sırada radyo sesi, navigasyon, klima ayarları, park sensörü ve sinyal sesleri kesilebilir, telefon bağlantısı kopar
+Alırken kontrol edin
+Test sürüşünde ekranı, navigasyonu, telefon bağlantısını ve klima ayarlarını 15-20 dakika kullanın; yazılımın güncel olup olmadığını serviste sorun
+S60 II (makyajlı) 2014–2018 8 sorun
+Kritik Kapı kilit mandalının kırılması (geri çağırma) 2014–2016 Onarım maliyeti düşük
+Belirtiler
+Kapı zor kapanır, kapandı sanılır ama tam kilitlenmez, kapı açık uyarısı yanar; sıcak iklimde mandal içindeki parça zayıflayıp kırılır ve kapı yolda açılabilir
+Alırken kontrol edin
+Dört kapıyı da birkaç kez kapatıp tam oturduğunu kontrol edin; serviste şasi numarasıyla kapı kilidi geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Ön emniyet kemeri bağlantı kablosunun yorulması (geri çağırma) 2014–2018 Onarım maliyeti düşük
+Belirtiler
+Koltuğun dış yanındaki lastik kılıf içinde duran çelik kablo zamanla yıpranır, kaza anında kemerin tutma gücü azalabilir; sürücü genelde fark etmez
+Alırken kontrol edin
+Ön koltukların dış yanındaki kemer bağlantı kablosunda yıpranma arayın; serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Elektronik park freninin kendiliğinden çözülmesi (geri çağırma) 2014–2015 Onarım maliyeti düşük
+Belirtiler
+Manuel vitesli ve start-stoplu araçlarda motor çalışırken vitese takınca el freni sürücü dokunmadan çözülebilir; park freni modülünün yazılım hatasıdır
+Alırken kontrol edin
+Manuel vitesli araçta serviste şasi numarasıyla park freni yazılım güncellemesinin yapılıp yapılmadığını sorun; eğimde el frenini çekip vitese takarak deneyin
+Kritik Yakıt göstergesinin yanlış seviye göstermesi (geri çağırma) 2014–2015 Onarım maliyeti düşük
+Belirtiler
+Gösterge depoda yakıt var gösterirken yakıt biter, motor yolda teklemeye başlayıp durabilir
+Alırken kontrol edin
+Serviste şasi numarasıyla yakıt göstergesi geri çağırmasının yapılıp yapılmadığını sorun; depoyu doldurup göstergenin tam gösterdiğini ve yol bilgisayarının menzil hesabının tutarlı olduğunu kontrol edin
+Orta Kalorifer fanı güç modülünün arızalanması Onarım maliyeti orta
+Belirtiler
+Kalorifer fanı kendiliğinden tam devre çıkar, ayara tepki vermez ve araç kapatılıp kilitlendikten sonra da çalışarak aküyü boşaltır
+Alırken kontrol edin
+Fanı tüm kademelerde çalıştırın, aracı kapatıp kilitledikten sonra fanın durduğunu kontrol edin
+Orta Açılır tavandan araç içine su girmesi Onarım maliyeti düşük
+Belirtiler
+Yağmurdan ya da yıkamadan sonra ön ayak boşluğunda ve tavan döşemesinde ıslaklık görülür; rüzgar deflektörü çevresinde ve tahliye kanallarında biriken kir suyun yolunu tıkar
+Alırken kontrol edin
+Açılır tavan varsa ayak boşluğu halısının altını ve A direği döşemesini ıslaklık için kontrol edin; tavan çevresine su döküp tahliye borularından aktığını görün
+Düşük Otomatik klimanın düzensiz çalışması ve orta konsol tuşlarının tepkisiz kalması Onarım maliyeti orta
+Belirtiler
+Klima ayarlanan sıcaklığı tutmaz, istenenden sıcak ya da soğuk üfler; klima ve ses sistemi tuşları ayara geç ya da hiç tepki vermez
+Alırken kontrol edin
+Klimayı farklı sıcaklıklarda ve otomatik modda 15 dakika çalıştırın, orta konsoldaki tüm tuşları tek tek deneyin
+Düşük Arka cam rezistansının çalışmaması Onarım maliyeti düşük
+Belirtiler
+Arka cam ısıtma düğmesine basılınca buğu ve buz çözülmez ya da yalnız bir bölüm ısınır
+Alırken kontrol edin
+Soğuk camda arka cam ısıtmayı açıp birkaç dakika sonra camın tamamının ısındığını elle kontrol edin
+S60 II 2010–2013 7 sorun
+Kritik Kapı kilit mandalının kırılması (geri çağırma) 2010–2013 Onarım maliyeti düşük
+Belirtiler
+Kapı zor kapanır, kapandı sanılır ama tam kilitlenmez, kapı açık uyarısı yanar; sıcak iklimde mandal içindeki parça zayıflayıp kırılır ve kapı yolda açılabilir
+Alırken kontrol edin
+Dört kapıyı da birkaç kez kapatıp tam oturduğunu kontrol edin; serviste şasi numarasıyla kapı kilidi geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Ön emniyet kemeri bağlantı kablosunun yorulması (geri çağırma) 2010–2013 Onarım maliyeti düşük
+Belirtiler
+Koltuğun dış yanındaki lastik kılıf içinde duran çelik kablo zamanla yıpranır, kaza anında kemerin tutma gücü azalabilir; sürücü genelde fark etmez
+Alırken kontrol edin
+Ön koltukların dış yanındaki kemer bağlantı kablosunda yıpranma arayın; serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Elektronik park freninin kendiliğinden çözülmesi (geri çağırma) 2011–2013 Onarım maliyeti düşük
+Belirtiler
+Manuel vitesli ve start-stoplu araçlarda motor çalışırken vitese takınca el freni sürücü dokunmadan çözülebilir; park freni modülünün yazılım hatasıdır
+Alırken kontrol edin
+Manuel vitesli araçta serviste şasi numarasıyla park freni yazılım güncellemesinin yapılıp yapılmadığını sorun; eğimde el frenini çekip vitese takarak deneyin
+Orta Kalorifer fanı güç modülünün arızalanması Onarım maliyeti orta
+Belirtiler
+Kalorifer fanı kendiliğinden tam devre çıkar, ayara tepki vermez ve araç kapatılıp kilitlendikten sonra da çalışarak aküyü boşaltır
+Alırken kontrol edin
+Fanı tüm kademelerde çalıştırın, aracı kapatıp kilitledikten sonra fanın durduğunu kontrol edin
+Orta Açılır tavandan araç içine su girmesi Onarım maliyeti düşük
+Belirtiler
+Yağmurdan ya da yıkamadan sonra ön ayak boşluğunda ve tavan döşemesinde ıslaklık görülür; rüzgar deflektörü çevresinde ve tahliye kanallarında biriken kir suyun yolunu tıkar
+Alırken kontrol edin
+Açılır tavan varsa ayak boşluğu halısının altını ve A direği döşemesini ıslaklık için kontrol edin; tavan çevresine su döküp tahliye borularından aktığını görün
+Düşük Otomatik klimanın düzensiz çalışması Onarım maliyeti orta
+Belirtiler
+Klima ayarlanan sıcaklığı tutmaz, istenenden sıcak ya da soğuk üfler, ayar değişikliklerine geç ya da hiç tepki vermez
+Alırken kontrol edin
+Klimayı farklı sıcaklıklarda ve otomatik modda 15 dakika çalıştırıp hava çıkışlarının ayara uyduğunu kontrol edin
+Düşük Arka cam rezistansının çalışmaması Onarım maliyeti düşük
+Belirtiler
+Arka cam ısıtma düğmesine basılınca buğu ve buz çözülmez ya da yalnız bir bölüm ısınır
+Alırken kontrol edin
+Soğuk camda arka cam ısıtmayı açıp birkaç dakika sonra camın tamamının ısındığını elle kontrol edin
+S60 I (makyajlı) 2005–2009 6 sorun
+Kritik Sürücü hava yastığı şişiricisinin parçalanma riski (geri çağırma) 2005–2009 Onarım maliyeti düşük
+Belirtiler
+Sürücü fark etmez; uzun süre sıcak ve nemli ortamda kalan şişiricinin yakıtı bozulur, kaza anında şişirici parçalanıp metal parçalar kabine savrulabilir
+Alırken kontrol edin
+Yetkili Volvo servisinde şasi numarasıyla sürücü hava yastığı geri çağırmasının yapılıp yapılmadığını sorun; yapılmadıysa değişim ücretsizdir
+Yüksek Merkezi elektronik modüle (CEM) ön cam altından su girmesi 2005–2006 Onarım maliyeti yüksek
+Belirtiler
+Farlar kapanmaz, araç çalışmaz ya da gösterge, ses sistemi, kilit ve fren uyarılarında aynı anda rastgele arızalar başlar; modül ve kabloları paslanır
+Alırken kontrol edin
+Ön cam altındaki plastik kapak altında su izi ve pas olup olmadığına baktırın; Volvo arıza tespit cihazıyla iletişim arızalarını okutun, su yalıtım düzeltmesinin yapılıp yapılmadığını sorun
+Yüksek ABS beyninin lehim çatlağıyla arızalanması 2005–2007 Onarım maliyeti orta
+Belirtiler
+ABS, STC ve fren uyarı lambaları rastgele yanar, hız göstergesi durur; normal fren çalışır ama ABS devreden çıkar
+Alırken kontrol edin
+Test sürüşünde hız göstergesinin sürekli çalıştığını ve ABS lambasının yanmadığını kontrol edin; Volvo arıza tespit cihazıyla ABS beyni kayıtlarını okutun
+Orta Kalorifer fanı güç modülünün arızalanması Onarım maliyeti orta
+Belirtiler
+Fan kendiliğinden tam devre çıkar ve ayara tepki vermez, araç kapatıldıktan sonra da çalışmaya devam eder ya da hiç çalışmaz
+Alırken kontrol edin
+Fanı tüm kademelerde çalıştırın, kontak kapatıldıktan sonra fanın durduğunu kontrol edin
+Orta Ön salıncak burçları, amortisör takozları ve viraj demiri lastiklerinin erken aşınması Onarım maliyeti orta
+Belirtiler
+Bozuk yolda ön takımdan tıkırtı ve vuruntu gelir, direksiyon boşlaşır, ön lastikler düzensiz aşınır
+Alırken kontrol edin
+Bozuk yolda ve hız kesicilerde yavaş geçerek ön takımı dinleyin; lifte alıp salıncak burçlarını ve amortisör üst takozlarını kontrol ettirin
+Düşük Radyo ve CD çaların (HU-650 / HU-850) arızalanması 2005–2008 Onarım maliyeti orta
+Belirtiler
+Ekran açılır ama ses gelmez, hoparlörlerden cızırtı ve patlama sesi gelir, ekran aydınlatması söner ya da akü değişiminden sonra cihaz açılmaz
+Alırken kontrol edin
+Radyoyu ve CD'yi tüm hoparlörlerden ses gelene kadar 10-15 dakika çalıştırın, ekran aydınlatmasını gece kontrol edin
+Tüm nesillerde (motor ve şanzıman) 37 sorun
 VEA-2.0D motorunda · 4
 Kritik Plastik emme manifoldunun erimesi (geri çağırma) 2014–2019 Onarım maliyeti düşük
 Belirtiler
@@ -146,6 +261,12 @@ Belirtiler
 Hızlanırken üfleme sesi, ani güç kaybı ve arıza lambası; intercooler altında yağlı iz
 Alırken kontrol edin
 Intercooler altında ve hortum bağlantılarında yağ izi arayın, turbo basınç testi yaptırın
+Sigma-1.6EcoBoost motorunda · 1
+Kritik Yetersiz soğutma, silindir kapağı çatlağı ve yağ kaçağı (geri çağırma) Onarım maliyeti yüksek
+Belirtiler
+Hararet, soğutma suyu eksilmesi; kapak çatlarsa yağ kaçar, motor bölmesinde duman ve yangın riski
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırmanın yapılıp yapılmadığını sorun; hararet geçmişini ve soğutma suyu seviyesini kontrol edin
 VEA-2.0T motorunda · 1
 Yüksek Piston segmanı kusuruyla yüksek yağ tüketimi 70.000–100.000 km 2015–2016 Onarım maliyeti yüksek
 Belirtiler
@@ -163,53 +284,6 @@ Belirtiler
 Keçe ve contalardan yağ kaçağı başlar, emme tarafında ve turbo çevresinde yağ izi görülür, yağ tüketimi artar
 Alırken kontrol edin
 Motor üstünde, emme manifoldu ve turbo çevresinde yağ izi arayın; havalandırma sisteminin değişim kaydını sorun
-MZR-2.0EcoBoost motorunda · 4
-Yüksek Triger zinciri ve gergi aşınması 80.000–120.000 km Onarım maliyeti yüksek
-Belirtiler
-Soğuk çalıştırmada birkaç saniyeden yarım dakikaya kadar tıkırtı; zincir atlarsa motor hasar görür
-Alırken kontrol edin
-Soğuk motoru çalıştırıp ilk saniyeleri dinleyin
-Orta Turbo arızası 120.000 km sonrası Onarım maliyeti orta
-Belirtiler
-Güç kaybı, yükte ıslık sesi, mavi duman, motor arıza lambası
-Düşük Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti düşük
-Belirtiler
-Düzensiz rölanti, yükte tutukluk, güç kaybı, ara sıra tekleme
-Düşük Karter havalandırma valfi arızası Onarım maliyeti düşük
-Belirtiler
-Yağ kaçağı, yağ tüketiminde artış, buji kirlenmesi ve tekleme
-SI6-3.0T motorunda · 3
-Yüksek Piston segmanı kusuruyla yağ tüketimi 2010–2013 Onarım maliyeti yüksek
-Belirtiler
-Bin kilometrede yarım ila bir litre yağ eksilir, düşük yağ uyarısı yanar
-Alırken kontrol edin
-Servis kayıtlarında yağ ilavesi ya da piston ve segman değişimi olup olmadığını sorun; 2013 ortasından sonra üretilen motorlar revize parçalı
-Orta Yağ buharı tutucusunun (karter havalandırması) tıkanması 80.000–100.000 km Onarım maliyeti orta
-Belirtiler
-Motor bölmesinden ıslık sesi gelir, yağ tüketimi artar, arıza lambası yanabilir
-Alırken kontrol edin
-Rölantide motor bölmesinden ıslık sesi gelip gelmediğini dinleyin; parçanın değişim kaydını sorun
-Düşük Vakum pompasından yağ kaçağı 80.000–120.000 km Onarım maliyeti orta
-Belirtiler
-Motorun yan tarafında vakum pompası ve zincir kapağı çevresinde yağ sızıntısı görülür
-Alırken kontrol edin
-Motor altına ve zincir kapağı çevresine yağ izi için bakın
-DuratecST-2.5T motorunda · 3
-Yüksek Silindir gömleğinin çatlaması 2005–2008 Onarım maliyeti yüksek
-Belirtiler
-Tekleme, egzozdan beyaz duman, su eksilmesi; yağ kapağı altında mayonez görünümlü tortu
-Alırken kontrol edin
-Yağ kapağının altına ve su seviyesine bakın; motorun ayarlı olup olmadığını sorun
-Orta Yağ filtre yuvası diyaframının yırtılması 2005–2008 Onarım maliyeti orta
-Belirtiler
-Rölantide ıslık sesi duyulur; karter vakumu artar, keçelerden yağ kaçar, yağ trigere ulaşırsa motor hasar görebilir
-Alırken kontrol edin
-Rölantide yağ çubuğunu çekin; ıslık kesiliyorsa diyafram yırtıktır
-Orta Turbo basınç kontrol valfinin bozulması Onarım maliyeti düşük
-Belirtiler
-Güç kesilir, turbo basıncı düzensiz dalgalanır ya da yükselmez
-Alırken kontrol edin
-Basınç göstergesinin hızlanmada yarıyı rahatça geçtiğini kontrol edin
 DV6-1.6TDCi motorunda · 4
 Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek
 Belirtiler
@@ -229,6 +303,53 @@ Belirtiler
 Uyarı lambası yanar, güç kısılır; yakıt yağa karışır, yağ seviyesi yükselir ve rölanti devri artar
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına, filtre katkı sıvısının zamanında yenilendiğine bakın
+SI6-3.0T motorunda · 3
+Yüksek Piston segmanı kusuruyla yağ tüketimi 2010–2013 Onarım maliyeti yüksek
+Belirtiler
+Bin kilometrede yarım ila bir litre yağ eksilir, düşük yağ uyarısı yanar
+Alırken kontrol edin
+Servis kayıtlarında yağ ilavesi ya da piston ve segman değişimi olup olmadığını sorun; 2013 ortasından sonra üretilen motorlar revize parçalı
+Orta Yağ buharı tutucusunun (karter havalandırması) tıkanması 80.000–100.000 km Onarım maliyeti orta
+Belirtiler
+Motor bölmesinden ıslık sesi gelir, yağ tüketimi artar, arıza lambası yanabilir
+Alırken kontrol edin
+Rölantide motor bölmesinden ıslık sesi gelip gelmediğini dinleyin; parçanın değişim kaydını sorun
+Düşük Vakum pompasından yağ kaçağı 80.000–120.000 km Onarım maliyeti orta
+Belirtiler
+Motorun yan tarafında vakum pompası ve zincir kapağı çevresinde yağ sızıntısı görülür
+Alırken kontrol edin
+Motor altına ve zincir kapağı çevresine yağ izi için bakın
+MZR-2.0EcoBoost motorunda · 4
+Yüksek Triger zinciri ve gergi aşınması 80.000–120.000 km Onarım maliyeti yüksek
+Belirtiler
+Soğuk çalıştırmada birkaç saniyeden yarım dakikaya kadar tıkırtı; zincir atlarsa motor hasar görür
+Alırken kontrol edin
+Soğuk motoru çalıştırıp ilk saniyeleri dinleyin
+Orta Turbo arızası 120.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Güç kaybı, yükte ıslık sesi, mavi duman, motor arıza lambası
+Düşük Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti düşük
+Belirtiler
+Düzensiz rölanti, yükte tutukluk, güç kaybı, ara sıra tekleme
+Düşük Karter havalandırma valfi arızası Onarım maliyeti düşük
+Belirtiler
+Yağ kaçağı, yağ tüketiminde artış, buji kirlenmesi ve tekleme
+DuratecST-2.5T motorunda · 3
+Yüksek Silindir gömleğinin çatlaması 2005–2008 Onarım maliyeti yüksek
+Belirtiler
+Tekleme, egzozdan beyaz duman, su eksilmesi; yağ kapağı altında mayonez görünümlü tortu
+Alırken kontrol edin
+Yağ kapağının altına ve su seviyesine bakın; motorun ayarlı olup olmadığını sorun
+Orta Yağ filtre yuvası diyaframının yırtılması 2005–2008 Onarım maliyeti orta
+Belirtiler
+Rölantide ıslık sesi duyulur; karter vakumu artar, keçelerden yağ kaçar, yağ trigere ulaşırsa motor hasar görebilir
+Alırken kontrol edin
+Rölantide yağ çubuğunu çekin; ıslık kesiliyorsa diyafram yırtıktır
+Orta Turbo basınç kontrol valfinin bozulması Onarım maliyeti düşük
+Belirtiler
+Güç kesilir, turbo basıncı düzensiz dalgalanır ya da yükselmez
+Alırken kontrol edin
+Basınç göstergesinin hızlanmada yarıyı rahatça geçtiğini kontrol edin
 VEA-2.0T-MHEV motorunda · 1
 Orta 48 V batarya ve marş jeneratörü şarj arızası 2020–2024 Onarım maliyeti orta
 Belirtiler
@@ -247,6 +368,12 @@ Belirtiler
 Partikül filtresi ya da motor performansı düşük uyarısı yanar, araç çekişten düşer
 Alırken kontrol edin
 Aracın çoğunlukla şehir içinde mi kullanıldığını sorun; test sürüşünde uyarı mesajlarına bakın
+5 ileri Geartronic şanzımanında · 1
+Yüksek Sert vites geçişi, kayma ve şanzıman beyni arızası 2001–2007 Onarım maliyeti yüksek
+Belirtiler
+Kalkışta ve vites geçişlerinde vuruntu, gecikmeli ya da kayan vites; ilerlerse şanzıman tek viteste kalır
+Alırken kontrol edin
+Soğuk ve sıcak şanzımanla dur-kalk trafikte vites geçişlerini deneyin; yazılım güncellemesi ve şanzıman yağı değişim kaydını sorun
 6 ileri Geartronic şanzımanında · 2
 Yüksek Valf gövdesi ve selenoid aşınması 150.000 km sonrası Onarım maliyeti yüksek
 Belirtiler
@@ -274,12 +401,6 @@ Belirtiler
 Şanzıman altında yağ izi; yağ kavramaya ulaşınca kavrama kayar
 Alırken kontrol edin
 Şanzıman ile motor birleşim yerinde yağ izi arayın
-5 ileri Geartronic şanzımanında · 1
-Yüksek Sert vites geçişi, kayma ve şanzıman beyni arızası 2001–2007 Onarım maliyeti yüksek
-Belirtiler
-Kalkışta ve vites geçişlerinde vuruntu, gecikmeli ya da kayan vites; ilerlerse şanzıman tek viteste kalır
-Alırken kontrol edin
-Soğuk ve sıcak şanzımanla dur-kalk trafikte vites geçişlerini deneyin; yazılım güncellemesi ve şanzıman yağı değişim kaydını sorun
 8 ileri Geartronic şanzımanında · 1
 Düşük Park, geri ve sürüşe alırken sert geçiş (yazılım) 2017–2021 Onarım maliyeti düşük
 Belirtiler

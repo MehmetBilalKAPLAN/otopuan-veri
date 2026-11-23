@@ -75,10 +75,52 @@ Kona OS 2018–2020 1.0 T-GDI
 1.6 T-GDI
 1.6 CRDi
 Hyundai Kona Elektrik Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 4 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 11 Değerlendirmeler Dokümanlar
 Hyundai Kona Elektrik Kronik Sorunları
-4 bilinen sorun · önem sırasıyla · nesle göre
-2 kritik 2 orta
+11 bilinen sorun · önem sırasıyla · nesle göre
+4 kritik 1 yüksek 5 orta 1 düşük
+Kona SX2 2023– 5 Kona OS (makyajlı) 2020–2023 2 Tüm nesiller 4
+Kona SX2 2023– 5 sorun
+Neslin tamamında · 4
+Kritik Arka emniyet kemeri makarası ve orta kemer tokasının arızası (geri çağırma) 2023–2026 Onarım maliyeti düşük
+Belirtiler
+Arka yan koltuklarda kemer çekilemez ya da geri sarılmaz; arka orta koltuğun kemer tokası kaza anında yolcuyu tutmayabilir
+Alırken kontrol edin
+Arka üç kemeri de sonuna kadar çekip bırakın ve tokaya takıp çıkarın; yetkili serviste şasi numarasıyla arka kemer makarası ve orta kemer tokası geri çağırmalarının yapılıp yapılmadığını sorun
+Yüksek Dijital göstergenin sürüş sırasında kararması (geri çağırma) 2025–2026 Onarım maliyeti düşük
+Belirtiler
+Sürüş sırasında gösterge paneli kendini yeniden başlatır ve bir süre kapkara kalır; hız ve uyarı mesajları görünmez
+Alırken kontrol edin
+Test sürüşünde göstergenin hiç kararmadığını kontrol edin; yetkili serviste şasi numarasıyla gösterge yazılımı güncelleme geri çağırmasının yapılıp yapılmadığını sorun
+Orta Park halinde 12 V akünün boşalması (yazılım) 2023–2025 Onarım maliyeti düşük
+Belirtiler
+Araç birkaç gün park edildiğinde 12 V akü biter, araç açılmaz ya da çalışmaz. Multimedya tuş takımı ve gövde beyni araç kapandıktan sonra uyku moduna geçmediği için akü boşalır
+Alırken kontrol edin
+Satıcıya akü takviyesi ya da akü değişimi geçmişini sorun; serviste multimedya tuş takımı ve gövde beyni yazılım güncellemelerinin yapılıp yapılmadığını şasi numarasıyla kontrol ettirin
+Düşük Bluetooth ve kablosuz telefon yansıtma bağlantısının kurulamaması 2023–2024 Onarım maliyeti orta
+Belirtiler
+Telefon Bluetooth'a bağlanmaz ya da araç adı listede görünmez; kablosuz Android Auto ve Apple CarPlay ancak birkaç denemeden sonra bağlanır ya da hiç bağlanmaz
+Alırken kontrol edin
+Kendi telefonunuzu hem kablolu hem kablosuz bağlayıp birkaç kez deneyin; sorun sürekliyse serviste multimedya ünitesi değişimi bülteninin aracı kapsayıp kapsamadığını sorun
+Elektrik gövdesinde · 1
+Orta AC şarjın yarıda kesilmesi ya da yavaşlaması 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Ev ya da halka açık AC istasyonda şarj başladıktan sonra kesilir ya da gücü yarıya düşer ve geri yükselmez; şarj soketi ısındığında araç şarjı kısar
+Alırken kontrol edin
+AC istasyonda en az 30 dakika şarj ederek gücün sabit kaldığını izleyin; serviste şarj yönetim yazılımı güncellemesinin yapılıp yapılmadığını sorun
+Kona OS (makyajlı) 2020–2023 2 sorun
+Elektrik gövdesinde · 2
+Kritik Hava yastığı kontrol ünitesi yazılımının hava yastıklarını devre dışı bırakması (geri çağırma) 2021–2023 Onarım maliyeti düşük
+Belirtiler
+Kontrol ünitesi hafızaya yazarken yazılım bozulur; gösterge panelinde hava yastığı uyarı lambası yanar ve kaza anında hava yastıkları ile emniyet kemeri gergileri çalışmayabilir
+Alırken kontrol edin
+Kontak açıldığında hava yastığı lambasının birkaç saniye sonra söndüğünü kontrol edin. Geri çağırma ABD'de duyuruldu; yetkili serviste şasi numarasıyla hava yastığı kontrol ünitesi yazılım güncellemesinin aracınızı kapsayıp kapsamadığını sorun
+Orta Batarya ve güç elektroniği soğutma devresinde tortu birikmesi 2021–2022 Onarım maliyeti orta
+Belirtiler
+Soğutma sıvısındaki tortu akışı kısıtlar; elektrikli su pompası sürekli yüksek devirde çalışır, gösterge panelinde soğutma sıvısı ekleyin ya da elektrikli araç sistemini kontrol edin uyarısı çıkar
+Alırken kontrol edin
+Gösterge panelinde soğutma sıvısı ya da elektrikli araç sistemi uyarısı olup olmadığını kontrol edin; serviste soğutma devresi temizliği ve soğutma sıvısı değişimi kampanyasının yapılıp yapılmadığını şasi numarasıyla sorun
+Tüm nesillerde (motor ve şanzıman) 4 sorun
 HMG-EV-100kW-FWD-39 motorunda · 2
 Kritik Batarya yönetim yazılımı hatası, yangın riski geri çağırması 2021–2023 Onarım maliyeti düşük
 Belirtiler

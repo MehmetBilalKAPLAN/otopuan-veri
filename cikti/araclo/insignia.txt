@@ -81,10 +81,124 @@ Insignia A (makyajlı) 2013–2017 1.4 Turbo
 2.0 CDTI
 2.0 BiTurbo CDTI
 Opel Insignia Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 21 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 42 Değerlendirmeler Dokümanlar
 Opel Insignia Kronik Sorunları
-21 bilinen sorun · önem sırasıyla · nesle göre
-4 kritik 5 yüksek 9 orta 3 düşük
+42 bilinen sorun · önem sırasıyla · nesle göre
+14 kritik 7 yüksek 17 orta 4 düşük
+Insignia B (makyajlı) 2020–2022 5 Insignia B 2017–2020 9 Insignia A (makyajlı) 2013–2017 7 Tüm nesiller 21
+Insignia B (makyajlı) 2020–2022 5 sorun
+Kritik Fren pedalı plakasının yük altında yerinden çıkması 2021–2021 Onarım maliyeti düşük
+Belirtiler
+Sert frenlemede pedal plakası yerinden çıkabilir, frene tam basılamaz ve fren mesafesi uzar
+Alırken kontrol edin
+5 Şubat - 7 Nisan 2021 üretimi araçlarda yetkili serviste şasi numarasıyla fren pedalı geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Hidrolik fren desteğinin devreye girmemesi 2020–2020 Onarım maliyeti düşük
+Belirtiler
+Ani frende pedal beklenen tepkiyi vermez, fren mesafesi uzar
+Alırken kontrol edin
+2020 üretimi araçlarda yetkili serviste şasi numarasıyla fren kontrol ünitesi yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Bijon somunlarının yeterince sıkılmamış olması 2020–2020 Onarım maliyeti düşük
+Belirtiler
+Tekerlekten vuruntu ve titreşim gelir; somunlar gevşerse sürüş sırasında tekerlek çıkabilir
+Alırken kontrol edin
+Temmuz 2019 - Kasım 2020 üretimi araçlarda yetkili serviste şasi numarasıyla bijon geri çağırmasının yapılıp yapılmadığını sorun
+Orta Multimedya ekranının donması ve yeniden başlaması 2020–2022 Onarım maliyeti orta
+Belirtiler
+Ekran donar, kararır ya da yarım görüntü verir, dokunmaya tepki vermez; radyo ve navigasyon kendiliğinden yeniden başlar
+Alırken kontrol edin
+Multimedya ekranını, navigasyonu ve telefon bağlantısını 15 dakika kullanın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+Orta Akünün boşalması Onarım maliyeti düşük
+Belirtiler
+Araç birkaç gün park halinde bekledikten sonra marş basmaz, elektronik sistemlerde rastgele uyarılar çıkar
+Alırken kontrol edin
+Akü testi yaptırın; aracı kilitledikten sonra multimedya ekranının ve iç aydınlatmanın kapandığını kontrol edin
+Insignia B 2017–2020 9 sorun
+Neslin tamamında · 8
+Kritik Arka emniyet kemerlerinin yanlış bağlantı noktasına takılması 2017–2018 Onarım maliyeti düşük
+Belirtiler
+Belirgin bir belirti vermez; sert önden çarpmada arka yolcuları yeterince korumayabilir
+Alırken kontrol edin
+Haziran 2017 - Şubat 2018 üretimi araçlarda yetkili serviste şasi numarasıyla kemer geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Merkezi kilit kontrol ünitesine nem girmesi 2017–2018 Onarım maliyeti düşük
+Belirtiler
+Merkezi kilit düzensiz çalışır, kapılar kilitlenmez ya da açılmaz; nem kaynaklı kısa devre yangına yol açabilir
+Alırken kontrol edin
+Şubat 2017 - Mart 2018 üretimi araçlarda yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; ön sütun dibindeki halıda nem arayın
+Kritik Hidrolik fren desteğinin devreye girmemesi 2018–2020 Onarım maliyeti düşük
+Belirtiler
+Ani frende pedal beklenen tepkiyi vermez, fren mesafesi uzar
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla fren kontrol ünitesi yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Ön camın hatalı yapıştırılması 2017–2018 Onarım maliyeti düşük
+Belirtiler
+Ön cam kenarından rüzgâr sesi ya da su sızıntısı olabilir; hatalı yapıştırılmış cam kazada yerinden çıkabilir
+Alırken kontrol edin
+2018 başı üretimi araçlarda yetkili serviste şasi numarasıyla ön cam geri çağırmasının yapılıp yapılmadığını sorun; cam kenarındaki fitil ve yapıştırma hattını kontrol edin
+Orta Multimedya ekranının (Navi Pro) donması ve yeniden başlaması 2017–2020 Onarım maliyeti düşük
+Belirtiler
+Ekran donar ya da kararır, radyo ve navigasyon kendiliğinden yeniden başlar, bölünmüş ana ekranda çöker; kablosuz şarj zaman zaman çalışmaz
+Alırken kontrol edin
+Multimedya ekranını, navigasyonu ve telefon bağlantısını 15 dakika kullanın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+Orta Akünün boşalması Onarım maliyeti düşük
+Belirtiler
+Araç park halinde bekledikten sonra marş basmaz; zaman zaman multimedya ünitesi kontak kapalıyken açık kalarak aküyü tüketir
+Alırken kontrol edin
+Akü testi yaptırın; aracı kilitledikten sonra multimedya ekranının kapandığını kontrol edin
+Orta Fren disklerinin erken aşınması Onarım maliyeti orta
+Belirtiler
+Frenlemede direksiyonda titreme, disk yüzeyinde basamak ve pas; muayenede fren diski kusuru çıkar
+Alırken kontrol edin
+Jant arasından disk yüzeyine ve kenarındaki basamağa bakın; deneme sürüşünde frenlemede titreşim olup olmadığını kontrol edin
+Düşük Torpido ve kapı panellerinde tıkırtı ve gıcırtı Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda torpido, orta konsol ve kapı panellerinden tıkırtı, çıtırtı gelir
+Alırken kontrol edin
+Deneme sürüşünü bozuk yolda yapın, radyo kapalıyken iç mekân seslerini dinleyin; kapıların gövdeyle aynı hizada kapandığına bakın
+2.0 BiTurbo CDTI motorunda · 1
+Kritik Yakıt hattının kelepçeye sürtünüp delinmesi 2017–2018 Onarım maliyeti düşük
+Belirtiler
+Motor bölümünde mazot kokusu ve sızıntı izi görülür; sızan yakıt sıcak parçalara değerse yangın çıkabilir
+Alırken kontrol edin
+Temmuz 2016 - Kasım 2018 üretimi 2.0 dizel araçlarda yetkili serviste şasi numarasıyla yakıt hattı geri çağırmasının yapılıp yapılmadığını sorun; motor bölümünde mazot kokusu arayın
+Insignia A (makyajlı) 2013–2017 7 sorun
+Neslin tamamında · 6
+Kritik Direksiyon bağlantı parçalarının yanlış sıkılması 2016–2016 Onarım maliyeti düşük
+Belirtiler
+Direksiyondan boşluk ve tıkırtı gelir, araç düz giderken yön tutmaz; bağlantı çözülürse direksiyon hakimiyeti kaybolur
+Alırken kontrol edin
+2016 üretimi araçlarda yetkili serviste şasi numarasıyla direksiyon geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Ön emniyet kemeri tokası bağlantısının gevşek olması 2016–2017 Onarım maliyeti düşük
+Belirtiler
+Belirgin bir belirti vermez; kazada kemer tokası koltuk iskeletinden ayrılabilir
+Alırken kontrol edin
+2017 model yılı araçlarda yetkili serviste şasi numarasıyla kemer tokası geri çağırmasının yapılıp yapılmadığını sorun
+Yüksek Elektronik el freninin arızalanması Onarım maliyeti yüksek
+Belirtiler
+El freni geç ya da hiç devreye girmez veya çözülmez, gösterge panelinde el freni uyarısı yanar; kontrol ünitesi bozulursa araç park yerinde kalabilir
+Alırken kontrol edin
+El frenini düz zeminde ve yokuşta birkaç kez çekip bırakın, tepki süresine ve uyarı lambasına bakın; servis geçmişinde el freni ünitesi değişimi olup olmadığını sorun
+Orta Amortisör kaçağı (FlexRide dahil) ve helezon yay kırılması 150.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Kasisten geçerken tok ses ve vuruntu, araç bir köşeye çöker; FlexRide'lı (ayarlanabilir süspansiyon) araçlarda amortisörden yağ sızar, süspansiyon uyarısı çıkabilir
+Alırken kontrol edin
+Lifte kaldırıp amortisörlerde yağ izi ve yaylarda kırık uç arayın; FlexRide'lı araçta Sport ve Tour modlarının farkının hissedildiğini deneyin
+Orta Şerit değiştirme asistanı radar sensörüne su girmesi 2013–2015 Onarım maliyeti orta
+Belirtiler
+Park sensörü, radyo, klima, elektrikli bagaj kapağı ve gösterge panelinde aynı anda ya da sırayla arızalar görülür; şerit değiştirme ve kör nokta uyarısı devre dışı kalır
+Alırken kontrol edin
+Şerit değiştirme asistanlı araçta tüm bu sistemleri sırayla deneyin; serviste arıza taraması yaptırıp sol arka tampondaki radar sensörü ve soketinde nem ve oksit olup olmadığını sorun
+Orta Akünün erken zayıflaması Onarım maliyeti düşük
+Belirtiler
+Soğuk sabahlarda marş zor basar ya da hiç basmaz, start-stop devre dışı kalır, elektronik sistemlerde rastgele uyarılar çıkar
+Alırken kontrol edin
+Akünün yaşını ve tipine bakın (start-stop'lu araçta AGM olmalı); akü testi yaptırın
+Sports Tourer gövdesinde · 1
+Yüksek Elektrikli bagaj kapağı amortisörünün basınç kaybetmesi 2013–2015 Onarım maliyeti düşük
+Belirtiler
+Bagaj kapağı açık konumda durmaz, yavaşça ya da aniden kendiliğinden kapanır
+Alırken kontrol edin
+Bagaj kapağını tam açıp bir süre bekleyin, kendiliğinden inip inmediğine bakın; Mart 2015'e kadar üretilen araçlarda yetkili serviste şasi numarasıyla amortisör geri çağırmasının yapılıp yapılmadığını sorun
+Tüm nesillerde (motor ve şanzıman) 21 sorun
 MDE-1.6CDTI motorunda · 3
 Kritik Zincir gergisinin yağ kaçırması ve zincir uzaması 80.000–130.000 km Onarım maliyeti yüksek
 Belirtiler
@@ -155,6 +269,17 @@ Belirtiler
 Soğutma suyu eksilir, hararet yükselir
 Alırken kontrol edin
 Soğutma suyu seviyesine ve pompa çevresinde antifriz izine bakın
+LTG-2.0T motorunda · 2
+Yüksek Düşük devirde ön ateşleme ile piston hasarı Onarım maliyeti yüksek
+Belirtiler
+Tekleme, vuruntu, yağ eksilmesi ve egzozdan duman
+Alırken kontrol edin
+Kompresyon testi yaptırın, üreticinin onayladığı yağın kullanıldığını ve yazılım değişikliği olmadığını sorun
+Orta Emme supaplarında kurum birikmesi 60.000–100.000 km Onarım maliyeti orta
+Belirtiler
+Rölanti dalgalanır, soğukta tekleme olur
+Alırken kontrol edin
+Soğuk çalıştırmada rölantiyi dinleyin, tekleme kaydına bakın
 HFV6-2.8T motorunda · 4
 Yüksek Triger zinciri, gergi ve kılavuzlarının aşınması 100.000–150.000 km 2009–2010 Onarım maliyeti yüksek
 Belirtiler
@@ -176,17 +301,6 @@ Belirtiler
 Tekleme ve arıza lambası, motor sarsıntılı çalışır
 Alırken kontrol edin
 Arıza kayıtlarında tekleme koduna bakın, rölantide titreşimi gözleyin
-LTG-2.0T motorunda · 2
-Yüksek Düşük devirde ön ateşleme ile piston hasarı Onarım maliyeti yüksek
-Belirtiler
-Tekleme, vuruntu, yağ eksilmesi ve egzozdan duman
-Alırken kontrol edin
-Kompresyon testi yaptırın, üreticinin onayladığı yağın kullanıldığını ve yazılım değişikliği olmadığını sorun
-Orta Emme supaplarında kurum birikmesi 60.000–100.000 km Onarım maliyeti orta
-Belirtiler
-Rölanti dalgalanır, soğukta tekleme olur
-Alırken kontrol edin
-Soğuk çalıştırmada rölantiyi dinleyin, tekleme kaydına bakın
 F20SH-2.0T motorunda · 2
 Orta Soğutma suyu kontrol valfi arızası ve kaçağı Onarım maliyeti orta
 Belirtiler

@@ -64,15 +64,263 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 Derslere Başla
 Giriş Yap
 Suzuki Vitara Kronik Sorunları
-Detaylar, kullanıcı değerlendirmeleri ve dokümanlar
+4 nesil · 8 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
 Model
 Suzuki Vitara
 Suzuki Vitara genel bakış
+Vitara LY (makyajlı) 2019– 1.4 Boosterjet
+1.4 Boosterjet Hibrit
+Vitara LY 2016–2019 1.6 VVT
+1.6 DDiS
+1.4 Boosterjet
+Vitara (1. nesil, makyajlı) 1996–2004 1.6 8V
+1.6 16V
+2.0 V6
+2.0 TD
+Vitara (1. nesil) 1988–1995 1.6 8V
+2.0 V6
 Suzuki Vitara Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 43 Değerlendirmeler Dokümanlar
 Suzuki Vitara Kronik Sorunları
-Kayıtlı sorun yok
-Bu araç için onaylanmış kronik sorun kaydı henüz yok.
+43 bilinen sorun · önem sırasıyla · nesle göre
+7 kritik 10 yüksek 17 orta 9 düşük
+Vitara LY (makyajlı) 2019– 6 Vitara LY 2016–2019 6 Vitara (1. nesil, makyajlı) 1996–2004 8 Vitara (1. nesil) 1988–1995 8 Tüm nesiller 15
+Vitara LY (makyajlı) 2019– 6 sorun
+Kritik Elektrikli direksiyon desteğinin devreden çıkması (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Belirtiler
+Direksiyon beyninin kendi kendini denetleyen yazılımı olmayan bir arızayı algılayıp direksiyon desteğini kapatabilir; direksiyon aniden ağırlaşır, gösterge panelinde direksiyon uyarısı yanar
+Alırken kontrol edin
+2024 üretimlerde yetkili serviste şasi numarasıyla direksiyon yazılımı geri çağırma kaydını sorun; test sürüşünde park manevrasında direksiyonun hafif kaldığını ve uyarı lambası yanmadığını kontrol edin
+Kritik Sol arka fren borusunun montajda hasar görmesi (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Belirtiler
+Montajda ezilen fren borusu zamanla paslanıp delinebilir; fren hidroliği eksilir, fren pedalı uzar, fren mesafesi artar ve araç frende dengesizleşir
+Alırken kontrol edin
+2023 üretimlerde yetkili serviste şasi numarasıyla fren borusu geri çağırma kaydını sorun; aracı kaldırıp sol arka fren borusunda ezik, pas ve hidrolik sızıntısı arayın
+Orta Yakıt buharı karbon filtresinden buhar kaçağı (geri çağırma) 2019–2024 Onarım maliyeti düşük
+Belirtiler
+Yakıt deposu havalandırmasındaki aktif karbon kutusunda kalan boşluktan benzin buharı dışarı kaçabilir; araç çevresinde benzin kokusu duyulabilir
+Alırken kontrol edin
+Eylül 2019-Mayıs 2024 üretimlerde yetkili serviste şasi numarasıyla karbon filtresi değişim kaydını sorun; yakıt ikmalinden sonra arka tekerlek çevresinde benzin kokusu olup olmadığına dikkat edin
+Orta Multimedya ekranı arızaları ve geri görüş kamerasının su alması 2019– Onarım maliyeti orta
+Belirtiler
+Türkiye'de takılan multimedya ünitesi direksiyon tuşu ayarını kendiliğinden siler, Bluetooth ve CarPlay bağlantısı kopar, radyo kararsız çalışır; geri görüş kamerası su alıp görüntüyü bulanık ya da karlı verir, zamanla hiç görüntü vermez
+Alırken kontrol edin
+Direksiyon tuşlarıyla ses ve kanal değiştirin, telefonu bağlayıp CarPlay ya da Android Auto ile 15 dakika kullanın; geri vitese takıp kamera görüntüsünde buğu, nem ya da karlanma olup olmadığına bakın
+Orta Sürücü destek sistemlerinin hata vermesi ve yanlış uyarısı 2019– Onarım maliyeti orta
+Belirtiler
+Adaptif hız sabitleyici "sistemi kontrol ettirin" uyarısıyla devreden çıkar, şerit takip sistemi arıza verir; çarpışma uyarısı gereksiz erken öter, hız sınırı tanıma yanlış değer gösterir
+Alırken kontrol edin
+Otoyolda adaptif hız sabitleyiciyi ve şerit asistanını en az 15 dakika kullanın, gösterge panelinde arıza uyarısı çıkıp çıkmadığına bakın; ön cam kamerası ve ön radar çevresinde darbe ya da onarım izi arayın
+Düşük Elektrikli cam düğmesi ve cam mekanizmasının takılması Onarım maliyeti düşük
+Belirtiler
+Cam düğmesine basınca cam tepki vermez, yarıda durur ya da kendiliğinden geri iner
+Alırken kontrol edin
+Dört camı da sürücü ve yolcu tarafındaki düğmelerden ayrı ayrı tam açıp kapatın, tek dokunuşla açma kapamayı deneyin
+Vitara LY 2016–2019 6 sorun
+Neslin tamamında · 5
+Kritik Arka aks bağlantı cıvatalarının gevşemesi (geri çağırma) 2016–2016 Onarım maliyeti düşük
+Belirtiler
+Kaplaması eksik cıvatalar karışmış olduğu için arka aks cıvataları gevşeyebilir, kırılabilir ya da yerinden çıkabilir; arkadan tıkırtı, yol tutuşunda bozulma, en kötü durumda aracın yürümez hale gelmesi
+Alırken kontrol edin
+29 Ekim-17 Aralık 2015 arasında üretilen (çoğu 2016 tescilli) araçlarda yetkili serviste şasi numarasıyla arka aks cıvatası geri çağırma kaydını sorun
+Orta Multimedya ekranının donması ve geri görüş kamerasının görüntü vermemesi 2016–2018 Onarım maliyeti orta
+Belirtiler
+Ekran açılmaz, donar ya da dokunmaya tepki vermez; navigasyon ve uygulamalar çalışmaz, telefon bağlantısı kopar, geri vitese takınca kamera görüntüsü gelmez
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu Bluetooth ile eşleyip arama yapın, kamerayı birkaç kez açıp kapatın; serviste yazılım sürümünü ve multimedya arıza kaydını sorun
+Orta Arka lastiklerin dış kenarlarının erken aşınması 20.000 km sonrası 2016–2018 Onarım maliyeti düşük
+Belirtiler
+Arka lastiklerin dış omzu, içi hâlâ dişliyken sınıra iner; ön lastikler düzgün aşınırken arkalar kısa sürede değişim ister
+Alırken kontrol edin
+Arka lastiklerin iç ve dış diş derinliğini karşılaştırın; dengesizse dört tekerlek rot-balans ölçümü yaptırın ve arka aks geri çağırma kaydını sorun
+Düşük Süspansiyon burçları ve amortisörlerin erken aşınması Onarım maliyeti orta
+Belirtiler
+Kasislerde ön ve arka takımdan vuruntu, gıcırtı ve tıkırtı; sürüş beklenenden sertleşir
+Alırken kontrol edin
+Bozuk yolda ve kasislerde yavaş geçerek takımları dinleyin; burçlarda çatlak, amortisörlerde yağ sızıntısı arayın
+Düşük Klimanın soğutmaması Onarım maliyeti orta
+Belirtiler
+Klima zamanla ılık üfler, sıcak havada yetersiz kalır; genellikle gaz kaçağı, daha seyrek kondenser ya da fan arızası
+Alırken kontrol edin
+Sıcak günde klimayı en düşük derecede 10 dakika çalıştırıp hava çıkışının soğukluğunu kontrol edin; ön tampon arkasındaki kondenserde darbe ve yağlı kaçak izi arayın
+1.6 DDiS motorunda · 1
+Orta Dizel emisyon yazılımının güncellenmesi (geri çağırma) 2016–2016 Onarım maliyeti düşük
+Belirtiler
+Bu araca özel motor yazılımı emisyon değerlerini doğru tutmuyor ve arızayı bildirmeyebiliyor; güncelleme yapılmamış araçta emisyon artışı ve güç düşüşü görülebilir
+Alırken kontrol edin
+2015-2016 üretimi dizellerde yetkili serviste şasi numarasıyla motor yazılımı güncelleme kaydını sorun
+Vitara (1. nesil, makyajlı) 1996–2004 8 sorun
+Neslin tamamında · 6
+Kritik Sürücü hava yastığının fazla güçle açılması (geri çağırma) 1997–1998 Onarım maliyeti düşük
+Belirtiler
+Üretimde itici yakıta nem karışmış hava yastığı çarpışmada tasarlanandan sert açılabilir ve sürücüyü yaralayabilir; sürüşte belirti vermez
+Alırken kontrol edin
+1997 sonu-1998 başı üretimlerde yetkili serviste şasi numarasıyla hava yastığı geri çağırma kaydını sorun
+Yüksek Kapı altları, taban ve arka stop yuvalarında paslanma Onarım maliyeti orta
+Belirtiler
+Kapı alt kenarlarında, taban saclarında, çamurluk ve marşpiyellerde kabarma ve delinme; arka stop lambalarının önündeki boşluklarda tahliye delikleri tekerlek çamuruyla dolduğu için içten çürüme
+Alırken kontrol edin
+Aracı kaldırıp taban, marşpiyel, arka stop lambası arkası ve yakıt deposu çevresine bakın; boya çatlaklarının altını kontrol edin, arazide kullanılmışsa alt takımda darbe izi arayın
+Yüksek Ön fren kaliperlerinin sıkışması ve el freni tellerinin paslanması Onarım maliyeti düşük
+Belirtiler
+Uzun süre bekleyen araçta ön kaliper pistonu sıkışır; araç frende bir yana çeker, jant ısınır, fren kendiliğinden tutar. El freni telleri çürüyüp el freni zayıflar ya da boşa çıkar
+Alırken kontrol edin
+Test sürüşünde sert frenleyip aracın bir yana çekip çekmediğine bakın, sürüşten sonra jantların sıcaklığını karşılaştırın; el frenini rampada deneyin
+Orta Marş motoru ve alternatör arızası 80.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Araç geç çalışır ya da hiç çalışmaz, marş tık sesi verir; şarj lambası yanar, akü kendiliğinden boşalır
+Alırken kontrol edin
+Soğuk motorla birkaç kez çalıştırın; motor çalışırken akü kutuplarında şarj gerilimini ölçtürün, akü klemenslerinde oksitlenme olup olmadığına bakın
+Orta Ön göbek rulmanı aşınması ve elle kilitlenen ön göbeklerin sıkışması Onarım maliyeti orta
+Belirtiler
+Ön tekerleklerden hızla artan uğultu ya da hırıltı; hiç kullanılmamış elle kilitlenen ön göbekler (4x4 için çevrilen düğme) dönmez, dört çeker devreye alınamaz
+Alırken kontrol edin
+Ön göbek düğmelerini kilitleyip açın, 4x4'ü düşük viteste kısa mesafe deneyin; aracı kaldırıp ön tekerlekte boşluk ve rulman sesi kontrol edin
+Orta Ön amortisör ve süspansiyon burçlarının aşınması 100.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Kasis ve bozuk yolda ön takımdan vuruntu, gövdede belirgin yalpalama ve öne-arkaya sallanma; lastiklerde düzensiz aşınma
+Alırken kontrol edin
+Bozuk yolda sürüp ön takımı dinleyin; salıncak ve viraj demiri burçlarında çatlak, amortisörlerde yağ sızıntısı arayın, ön lastiklerin aşınmasına bakın
+5 kapı gövdesinde · 1
+Kritik Ön amortisör kulesi bağlantı saplamalarının kopması (geri çağırma) 1996–1999 Onarım maliyeti düşük
+Belirtiler
+Amortisör kulesi esnedikçe üst bağlantı saplamaları kesilebilir; hepsi koparsa ön amortisör yerinden çıkar, araç yönlendirilemez hale gelir
+Alırken kontrol edin
+1999 sonuna kadar üretilen 5 kapılılarda servisten geri çağırma kaydını sorun; kaputu açıp amortisör kulesinde takviye plakası olup olmadığına ve saplamalarda çatlak olup olmadığına bakın
+3 kapı gövdesinde · 1
+Düşük Branda tavanın yıpranması ve plastik arka camların matlaşması Onarım maliyeti orta
+Belirtiler
+Brandalı (yumuşak tavanlı) versiyonda kumaş yırtılır, dikişler açılır, su alır; plastik arka ve yan camlar sararıp matlaşır ve çatlar. Branda bağlantı noktalarında sac paslanır
+Alırken kontrol edin
+Brandalı araçta tavanı açıp kapatın, yağmurda ya da yıkamada içeri su girip girmediğine bakın; plastik camların berraklığını ve branda altındaki sac kenarlarını kontrol edin
+Vitara (1. nesil) 1988–1995 8 sorun
+Neslin tamamında · 6
+Kritik Ön emniyet kemeri tokasının kırılması (geri çağırma) 1991–1993 Onarım maliyeti düşük
+Belirtiler
+Ön koltuk kemer tokasının bağlı olduğu sap aşırı yük altında çatlayıp kırılabilir; çarpışmada kemer tutmayabilir
+Alırken kontrol edin
+1991-1993 üretimlerde yetkili serviste şasi numarasıyla kemer geri çağırma kaydını sorun; kemer saplarında çatlak ve gevşeklik olup olmadığına bakın
+Yüksek Kapı altları, taban ve arka stop yuvalarında paslanma Onarım maliyeti orta
+Belirtiler
+Kapı alt kenarlarında, taban saclarında, çamurluk ve marşpiyellerde kabarma ve delinme; arka stop lambalarının önündeki boşluklarda tahliye delikleri tekerlek çamuruyla dolduğu için içten çürüme
+Alırken kontrol edin
+Aracı kaldırıp taban, marşpiyel, arka stop lambası arkası ve yakıt deposu çevresine bakın; boya çatlaklarının altını kontrol edin, arazide kullanılmışsa alt takımda darbe izi arayın
+Yüksek Ön fren kaliperlerinin sıkışması ve el freni tellerinin paslanması Onarım maliyeti düşük
+Belirtiler
+Uzun süre bekleyen araçta ön kaliper pistonu sıkışır; araç frende bir yana çeker, jant ısınır, fren kendiliğinden tutar. El freni telleri çürüyüp el freni zayıflar ya da boşa çıkar
+Alırken kontrol edin
+Test sürüşünde sert frenleyip aracın bir yana çekip çekmediğine bakın, sürüşten sonra jantların sıcaklığını karşılaştırın; el frenini rampada deneyin
+Orta Marş motoru ve alternatör arızası 80.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Araç geç çalışır ya da hiç çalışmaz, marş tık sesi verir; şarj lambası yanar, akü kendiliğinden boşalır
+Alırken kontrol edin
+Soğuk motorla birkaç kez çalıştırın; motor çalışırken akü kutuplarında şarj gerilimini ölçtürün, akü klemenslerinde oksitlenme olup olmadığına bakın
+Orta Ön göbek rulmanı aşınması ve elle kilitlenen ön göbeklerin sıkışması Onarım maliyeti orta
+Belirtiler
+Ön tekerleklerden hızla artan uğultu ya da hırıltı; hiç kullanılmamış elle kilitlenen ön göbekler (4x4 için çevrilen düğme) dönmez, dört çeker devreye alınamaz
+Alırken kontrol edin
+Ön göbek düğmelerini kilitleyip açın, 4x4'ü düşük viteste kısa mesafe deneyin; aracı kaldırıp ön tekerlekte boşluk ve rulman sesi kontrol edin
+Orta Ön amortisör ve süspansiyon burçlarının aşınması 100.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Kasis ve bozuk yolda ön takımdan vuruntu, gövdede belirgin yalpalama ve öne-arkaya sallanma; lastiklerde düzensiz aşınma
+Alırken kontrol edin
+Bozuk yolda sürüp ön takımı dinleyin; salıncak ve viraj demiri burçlarında çatlak, amortisörlerde yağ sızıntısı arayın, ön lastiklerin aşınmasına bakın
+5 kapı gövdesinde · 1
+Kritik Ön amortisör kulesi bağlantı saplamalarının kopması (geri çağırma) 1995–1995 Onarım maliyeti düşük
+Belirtiler
+Amortisör kulesi esnedikçe üst bağlantı saplamaları kesilebilir; hepsi koparsa ön amortisör yerinden çıkar, araç yönlendirilemez hale gelir
+Alırken kontrol edin
+1995 ortası ve sonrası üretilen 5 kapılılarda servisten geri çağırma kaydını sorun; kaputu açıp amortisör kulesinde takviye plakası olup olmadığına ve saplamalarda çatlak olup olmadığına bakın
+3 kapı gövdesinde · 1
+Düşük Branda tavanın yıpranması ve plastik arka camların matlaşması Onarım maliyeti orta
+Belirtiler
+Brandalı (yumuşak tavanlı) versiyonda kumaş yırtılır, dikişler açılır, su alır; plastik arka ve yan camlar sararıp matlaşır ve çatlar. Branda bağlantı noktalarında sac paslanır
+Alırken kontrol edin
+Brandalı araçta tavanı açıp kapatın, yağmurda ya da yıkamada içeri su girip girmediğine bakın; plastik camların berraklığını ve branda altındaki sac kenarlarını kontrol edin
+Tüm nesillerde (motor ve şanzıman) 15 sorun
+MAZDA-RF-2.0TD motorunda · 3
+Yüksek Silindir kapağı çatlağı ve conta arızası 80.000 km sonrası Onarım maliyeti yüksek
+Belirtiler
+Hararet yükselir, soğutma suyu eksilir; suda yağ, yağ çubuğunda su görülür, kapakta egzoz kokusu olur
+Alırken kontrol edin
+Radyatör kapağını açıp egzoz kokusu ve yağ izi arayın, yağ çubuğunda su damlası olup olmadığına bakın
+Orta Enjeksiyon pompası elektronik kontrol arızası Onarım maliyeti orta
+Belirtiler
+Düşük yükte ve şehir içinde tekleme, devir dalgalanması; motor bazen çalışmaz ya da yolda durur
+Alırken kontrol edin
+Sıcak motorda rölantide ve yavaş trafikte devrin sabit kalıp kalmadığını, ilk marşta çalışıp çalışmadığını deneyin
+Düşük Silindir kapağı çevresinden yağ kaçağı Onarım maliyeti orta
+Belirtiler
+Motorun üstünde ve altında yağ izi, park yerinde damlama, yağ seviyesi düşer
+Alırken kontrol edin
+Motor bloğunu ve karter altını yağ izi için kontrol edin
+Suzuki-M16A-1.6 motorunda · 1
+Yüksek Hararet sonrası silindir kapak contası yanması Onarım maliyeti orta
+Belirtiler
+Motor hararet yapar, egzozdan beyaz duman çıkar, antifriz eksilir, yağ kapağında süt gibi köpük görülür
+Alırken kontrol edin
+Yağ kapağının altına ve antifriz deposuna bakın; hararet geçmişini ve soğutma bakımını sorun
+Suzuki-H20A-2.0-V6 motorunda · 2
+Yüksek Zincir gergisi sıkışması ve zincir atlaması Onarım maliyeti yüksek
+Belirtiler
+Soğuk çalıştırmada ve gaz bırakınca zincir şakırtısı; ihmalde motor hasarı
+Alırken kontrol edin
+Soğuk motorda ilk saniyelerde ve rölantide zincir sesini dinleyin; yağ değişim kayıtlarını sorun
+Düşük Zincir ön kapağı ve krank keçelerinden yağ kaçağı Onarım maliyeti orta
+Belirtiler
+Motor altında yağ izi, yağ seviyesi düşer
+Alırken kontrol edin
+Motorun önünde ve şanzıman birleşiminde yağ sızıntısı arayın
+MJT-1.6 motorunda · 4
+Yüksek Triger kayışı gergisi ve devirdaim arızası Onarım maliyeti orta
+Belirtiler
+Gergi ve makaralardan ses, devirdaimden sızıntı; kayış koparsa motor hasarı
+Alırken kontrol edin
+Triger seti, gergi ve devirdaim değişim faturasını isteyin; 100 bin km civarında yenileyin
+Orta EGR soğutucusu ve termostat yuvasından antifriz kaçağı Onarım maliyeti orta
+Belirtiler
+Antifriz yavaşça eksilir, çoğu zaman uyarı vermeden; genleşme kabında yağ görülebilir
+Alırken kontrol edin
+Antifriz seviyesini ve EGR soğutucusu çevresinde kalıntı olup olmadığını kontrol edin
+Orta Kısa yol kullanımında partikül filtresi tıkanması Onarım maliyeti yüksek
+Belirtiler
+Yağ seviyesi yükselir, yakıt tüketimi artar, güç kaybı ve uyarı lambası
+Alırken kontrol edin
+Yağ seviyesini ve kurum doluluğunu cihazla okutun; kullanım profilini sorun
+Orta EGR valfi tıkanması Onarım maliyeti orta
+Belirtiler
+Çekiş düşer, rölanti dalgalanır, arıza lambası yanar
+Alırken kontrol edin
+Arıza kayıtlarını okutun
+Suzuki-K14C-1.4-Boosterjet motorunda · 1
+Orta Yanma odası ve supaplarda karbon (yağ koku) birikmesi Onarım maliyeti orta
+Belirtiler
+2500 devir civarında hızlanırken takılma ya da silkeleme, ardından çekiş geri gelir
+Alırken kontrol edin
+Yol testinde 2000-3000 devir arasında yavaşça hızlanıp takılma olup olmadığına bakın; bakım aralıklarını sorun
+Suzuki-G16A-1.6-8V motorunda · 1
+Düşük Egzoz manifoldu çatlağı 1988–1994 Onarım maliyeti düşük
+Belirtiler
+Motor bölmesinden tıkırtı ya da üfleme sesi, egzoz kokusu, yakıt tüketimi artar
+Alırken kontrol edin
+Soğuk motorda manifold çevresinde üfleme sesi dinleyin
+Suzuki-G16B-1.6-16V motorunda · 1
+Düşük Egzoz manifoldu çatlağı Onarım maliyeti düşük
+Belirtiler
+Motor bölmesinden tıkırtı ya da üfleme sesi, egzoz kokusu, yakıt tüketimi artar
+Alırken kontrol edin
+Soğuk motorda manifold çevresinde üfleme sesi dinleyin
+6 ileri DCT şanzımanında · 2
+Yüksek Kuru kavrama aşınması ve kalkışta titreme 40.000–120.000 km Onarım maliyeti yüksek
+Belirtiler
+Kalkışta titreme, düşük hızda tereddüt ve kavrama kayması
+Alırken kontrol edin
+Dur-kalk trafikte ve yokuşta kalkış deneyin; kavrama aşınma değerini cihazla okutun
+Yüksek Hidrolik ünite ve şanzıman beyni arızası Onarım maliyeti yüksek
+Belirtiler
+Şanzıman arıza uyarısı, boşta ya da tek viteste kalma, trafikte aşırı ısınma uyarısı
+Alırken kontrol edin
+Uzun ve sıcak deneme sürüşü yapın, şanzıman beynindeki arıza kayıtlarını okutun, hidrolik kaçağına bakın
 Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.

@@ -83,10 +83,92 @@ Rio III (UB) 2011–2014 1.25 CVVT
 Rio II (JB) makyajlı 2010–2011 1.4
 1.5 CRDi
 Kia Rio Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 19 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 34 Değerlendirmeler Dokümanlar
 Kia Rio Kronik Sorunları
-19 bilinen sorun · önem sırasıyla · nesle göre
-4 yüksek 12 orta 3 düşük
+34 bilinen sorun · önem sırasıyla · nesle göre
+6 kritik 6 yüksek 14 orta 8 düşük
+Rio IV (YB) makyajlı 2020–2023 1 Rio IV (YB) 2017–2020 3 Rio III (UB) makyajlı 2015–2017 3 Rio III (UB) 2011–2014 5 Rio II (JB) makyajlı 2010–2011 3 Tüm nesiller 19
+Rio IV (YB) makyajlı 2020–2023 1 sorun
+Düşük Ön viraj demiri bağlantı çubukları (z-rot) ve amortisör üst takozlarının erken aşınması Onarım maliyeti düşük
+Belirtiler
+Kasis ve bozuk yolda ön taraftan tok vuruntu sesi gelir; ilerleyen aşamada ön lastiklerin iç kenarı erken aşınır
+Alırken kontrol edin
+Kasislerden yavaşça geçip ön taraftan gelen sesleri dinleyin; lifte z-rot mafsallarını ve amortisör üst takozlarını kontrol ettirin, ön lastiklerin iç kenarına bakın
+Rio IV (YB) 2017–2020 3 sorun
+Kritik Hava yastığı beyninin arızalanması (geri çağırma) 2017–2019 Onarım maliyeti düşük
+Belirtiler
+Airbag uyarı lambası yanar; arıza durumunda çarpışmada hava yastıkları ve kemer gergileri devreye girmeyebilir
+Alırken kontrol edin
+Kontak açıldığında airbag lambasının birkaç saniyede söndüğünü kontrol edin; yetkili serviste şasi numarasıyla hava yastığı beyni geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Arka kapı çocuk kilidinin çalışmaması (geri çağırma) 2017–2017 Onarım maliyeti düşük
+Belirtiler
+Çocuk kilidi kapalı görünse de arka kapılar içeriden açılabilir
+Alırken kontrol edin
+Arka kapılarda çocuk kilidini kapatıp kapıyı içeriden açmayı deneyin; yetkili serviste şasi numarasıyla kilit kablosu değişimi geri çağırmasının yapılıp yapılmadığını sorun
+Düşük Ön viraj demiri bağlantı çubukları (z-rot) ve amortisör üst takozlarının erken aşınması Onarım maliyeti düşük
+Belirtiler
+Kasis ve bozuk yolda ön taraftan tok vuruntu sesi gelir; ilerleyen aşamada ön lastiklerin iç kenarı erken aşınır
+Alırken kontrol edin
+Kasislerden yavaşça geçip ön taraftan gelen sesleri dinleyin; lifte z-rot mafsallarını ve amortisör üst takozlarını kontrol ettirin, ön lastiklerin iç kenarına bakın
+Rio III (UB) makyajlı 2015–2017 3 sorun
+Kritik ABS / ESP hidrolik beyninde kısa devre ve yangın riski (geri çağırma) 2015–2017 Onarım maliyeti düşük
+Belirtiler
+ABS, ESP ve lastik basıncı uyarı lambaları yanar, motor bölmesinden yanık kokusu ya da duman gelebilir; araç park halindeyken de yangın çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ABS beyni sigortası değişimi geri çağırmasının yapılıp yapılmadığını sorun
+Orta Denge kontrol sistemi (ESP) ve yokuş kalkış desteğinin arızalanması Onarım maliyeti orta
+Belirtiler
+ESP uyarı lambası yanar, yokuşta kalkışta araç geri kaçar; sistem zaman zaman devreden çıkar
+Alırken kontrol edin
+Gösterge panelinde ESP lambasının söndüğünü kontrol edin, yokuşta frenden ayağınızı çekip aracın birkaç saniye tutulduğunu deneyin; arıza kayıtlarını cihazla okutun
+Düşük Torpido ve direksiyon kolonundan tıkırtı Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda torpido ya da direksiyon kolonu çevresinden tıkırtı ve gıcırtı gelir; giderilmesi için torpidonun sökülmesi gerekebilir
+Alırken kontrol edin
+Test sürüşünü radyo kapalıyken bozuk yolda yapın, torpido ve direksiyon çevresinden gelen sesleri dinleyin
+Rio III (UB) 2011–2014 5 sorun
+Kritik ABS / ESP hidrolik beyninde kısa devre ve yangın riski (geri çağırma) 2011–2014 Onarım maliyeti düşük
+Belirtiler
+ABS, ESP ve lastik basıncı uyarı lambaları yanar, motor bölmesinden yanık kokusu ya da duman gelebilir; araç park halindeyken de yangın çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ABS beyni sigortası değişimi geri çağırmasının yapılıp yapılmadığını sorun
+Kritik Direksiyon airbag spiral kablosunun arızalanması 2011–2013 Onarım maliyeti orta
+Belirtiler
+Airbag uyarı lambası yanık kalır, korna ve direksiyon tuşları çalışmayabilir; arızalıyken sürücü hava yastığı açılmayabilir
+Alırken kontrol edin
+Kontak açıkken airbag lambasının birkaç saniyede söndüğünü, korna ve direksiyon tuşlarının direksiyon her iki yöne çevrilirken çalıştığını kontrol edin; spiral kablonun değişip değişmediğini serviste sorun
+Orta Denge kontrol sistemi (ESP) ve yokuş kalkış desteğinin arızalanması Onarım maliyeti orta
+Belirtiler
+ESP uyarı lambası yanar, yokuşta kalkışta araç geri kaçar; sistem zaman zaman devreden çıkar
+Alırken kontrol edin
+Gösterge panelinde ESP lambasının söndüğünü kontrol edin, yokuşta frenden ayağınızı çekip aracın birkaç saniye tutulduğunu deneyin; arıza kayıtlarını cihazla okutun
+Düşük Torpido ve direksiyon kolonundan tıkırtı Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda torpido ya da direksiyon kolonu çevresinden tıkırtı ve gıcırtı gelir; giderilmesi için torpidonun sökülmesi gerekebilir
+Alırken kontrol edin
+Test sürüşünü radyo kapalıyken bozuk yolda yapın, torpido ve direksiyon çevresinden gelen sesleri dinleyin
+Düşük Ön viraj demiri bağlantı çubuklarından (z-rot) ses Onarım maliyeti düşük
+Belirtiler
+Kasis ve bozuk zeminde ön taraftan tok vuruntu ve tıkırtı sesi gelir
+Alırken kontrol edin
+Kasislerden yavaşça geçip ön taraftan gelen sesleri dinleyin; lifte z-rot mafsallarında boşluk olup olmadığına baktırın
+Rio II (JB) makyajlı 2010–2011 3 sorun
+Kritik ABS / ESP hidrolik beyninde kısa devre ve yangın riski (geri çağırma) 2010–2011 Onarım maliyeti düşük
+Belirtiler
+ABS ve ESP uyarı lambaları yanar, motor bölmesinden yanık kokusu ya da duman gelebilir; araç park halindeyken de yangın çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ABS beyni sigortası değişimi geri çağırmasının yapılıp yapılmadığını sorun
+Yüksek Alt takımda paslanma: arka aks kirişi, fren ve yakıt boruları, yakıt deposu 120.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Fren pedalı yumuşar, yakıt kokusu gelir ya da depo altından sızıntı olur; muayenede fren borusu ve depo paslı diye not düşülür
+Alırken kontrol edin
+Lifte kaldırıp arka aks kirişini, fren ve yakıt borularını ve yakıt deposunu pas açısından inceletin; tuzlu yolda kullanılmış araçlarda daha dikkatli bakın
+Yüksek Ön helezon yayın kırılması 2010–2011 Onarım maliyeti düşük
+Belirtiler
+Ön taraftan çatırtı ya da vuruntu sesi gelir, araç bir yana yatar; kırık yay ucu lastiğe sürtüp lastiği kesebilir
+Alırken kontrol edin
+Ön yayları tekerlek içinden el feneriyle kontrol edin, kırık ya da çatlak uç olup olmadığına ve aracın yatay durup durmadığına bakın
+Tüm nesillerde (motor ve şanzıman) 19 sorun
 U-1.5CRDi motorunda · 2
 Yüksek Eksantrik zincirlerinin uzaması 100.000 km sonrası Onarım maliyeti orta
 Belirtiler

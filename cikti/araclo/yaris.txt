@@ -94,26 +94,207 @@ Yaris XP10 (makyajlı) 2003–2005 1.0 VVT-i
 Toyota Yaris ailesi
 Toyota Yaris Cross
 Toyota Yaris Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 23 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 59 Değerlendirmeler Dokümanlar
 Toyota Yaris Kronik Sorunları
-23 bilinen sorun · önem sırasıyla · nesle göre
-3 kritik 6 yüksek 8 orta 6 düşük
-Toyota-M15A-FXE-1.5-HSD motorunda · 3
-Kritik Aktarma sönümleyicisi kayması, hibrit sistemin kapanması 2019–2021 Onarım maliyeti düşük
+59 bilinen sorun · önem sırasıyla · nesle göre
+17 kritik 8 yüksek 19 orta 15 düşük
+Yaris XP210 (makyajlı) 2024– 2 Yaris XP210 2020–2024 6 Yaris XP130 (makyajlı) 2014–2020 6 Yaris XP130 2011–2014 4 Yaris XP90 (makyajlı) 2009–2011 6 Yaris XP90 2006–2009 8 Yaris XP10 (makyajlı) 2003–2005 4 Tüm nesiller 23
+Yaris XP210 (makyajlı) 2024– 2 sorun
+Neslin tamamında · 1
+Düşük Bagaj kapağı menteşe bağlantısında paslanma Onarım maliyeti orta
 Belirtiler
-Sert hızlanmada sarsıntı, uyarı lambaları yanar, hibrit sistem kapanır ve araç güç keser
+Bagaj kapağı menteşelerinin gövdeye bağlandığı yerde ve altındaki pullarda kahverengi pas lekesi ve boya kabarması görülür; ileri durumda kapak sökülüp boyanması gerekir
 Alırken kontrol edin
-Yetkili serviste şasi numarasıyla sönümleyici ve yazılım geri çağırmasının yapıldığını sorun
-Yüksek EGR soğutucusunun içten su kaçırması Onarım maliyeti yüksek
+Bagaj kapağını açıp iki menteşenin gövdeye oturduğu yeri ve çevresindeki boyayı inceleyin; lekeyi serviste garanti kapsamında kaydettirin
+1.5 Hybrid motorunda · 1
+Orta Hibrit batarya soğutma filtresinin tozla tıkanması Onarım maliyeti düşük
 Belirtiler
-Soğutma suyu eksilir, soğuk çalıştırmada beyaz duman ve tekleme, arıza lambası yanar
+Göstergede çekiş bataryası soğutma parçalarının bakım istediğine dair uyarı çıkar; elektrikli sürüş azalır, tüketim artar, batarya ısınırsa güç kısılır
 Alırken kontrol edin
-Soğutma suyu seviyesine ve eksilme geçmişine bakın; soğuk çalıştırmada egzozu izleyin
-Orta 12 V akünün boşalması 2020–2024 Onarım maliyeti düşük
+Arka koltuğun sol altındaki batarya hava girişini ve filtresini açıp toz ve tüy birikimine bakın; filtrenin bakımda temizlenip temizlenmediğini sorun
+Yaris XP210 2020–2024 6 sorun
+Neslin tamamında · 5
+Kritik Ön radar sensörünün fabrikada etkinleştirilmemesi (geri çağırma) 2020–2021 Onarım maliyeti düşük
 Belirtiler
-Birkaç gün park sonrası araç hazır konumuna geçmez, çalışmaz
+Çarpışma önleyici acil fren sistemi uyarı vermeden çalışmayabilir; uyarlamalı hız sabitleyicide hız artırılıp azaltılamaz, şerit ortalama çalışmaz
 Alırken kontrol edin
-Akünün yaşını ve markasını kontrol edin; aracın kısa mesafede mi kullanıldığını sorun
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın; test sürüşünde uyarlamalı hız sabitleyicinin hız ayarını deneyin
+Yüksek Acil çağrı sisteminin (eCall) çalışmaması (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; ağır kazada araç acil yardım merkezini otomatik olarak arayamayabilir
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Orta Çarpışma önleyici frenin gereksiz devreye girmesi Onarım maliyeti düşük
+Belirtiler
+Park etmiş araçların arasından, kavşak ve kavisli girişlerde göstergede fren uyarısı çıkar, araç kendiliğinden sert fren yapar
+Alırken kontrol edin
+Test sürüşünü dar ve araç park etmiş sokaklarda yapın; uyarı sıklığını izleyin, ön cam kamerasının ve radarın temiz ve hasarsız olduğunu kontrol edin
+Düşük Bagaj kapağı menteşe bağlantısında paslanma 2021–2024 Onarım maliyeti orta
+Belirtiler
+Bagaj kapağı menteşelerinin gövdeye bağlandığı yerde ve altındaki pullarda kahverengi pas lekesi ve boya kabarması görülür; ileri durumda kapak sökülüp boyanması gerekir
+Alırken kontrol edin
+Bagaj kapağını açıp iki menteşenin gövdeye oturduğu yeri ve çevresindeki boyayı inceleyin; lekeyi serviste garanti kapsamında kaydettirin
+Düşük Torpido ve kapı döşemelerinden tıkırtı Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda torpido üstünden, multimedya ekranının arkasından, torpido gözü kilidinden ve kapı döşemelerinden tıkırtı ve gıcırtı gelir
+Alırken kontrol edin
+Test sürüşünü bozuk zeminde müzik kapalıyken yapın; ekran çerçevesine ve kapı döşemelerine bastırarak sesin kesilip kesilmediğine bakın
+1.5 Hybrid motorunda · 1
+Orta Hibrit batarya soğutma filtresinin tozla tıkanması 2020–2024 Onarım maliyeti düşük
+Belirtiler
+Göstergede çekiş bataryası soğutma parçalarının bakım istediğine dair uyarı çıkar; elektrikli sürüş azalır, tüketim artar, batarya ısınırsa güç kısılır
+Alırken kontrol edin
+Arka koltuğun sol altındaki batarya hava girişini ve filtresini açıp toz ve tüy birikimine bakın; filtrenin bakımda temizlenip temizlenmediğini sorun
+Yaris XP130 (makyajlı) 2014–2020 6 sorun
+Neslin tamamında · 5
+Kritik Arka poyra cıvatalarının gevşek sıkılması (geri çağırma) 2014–2015 Onarım maliyeti düşük
+Belirtiler
+Arkadan vuruntu ya da uğultu gelir, fren etkisi azalır; cıvata çıkarsa arka teker kilitlenebilir
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Kritik Ön amortisör üst yatağının hasar görmesi (geri çağırma) 2015–2015 Onarım maliyeti düşük
+Belirtiler
+Direksiyon çevrilirken önden tıkırtı ya da gıcırtı gelir; ilerlerse amortisör mili ayrılıp araç dengesini kaybedebilir
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Kritik Arka emniyet kemeri kayışının yırtılma riski (geri çağırma) 2015–2016 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada arka kemer kayışı yırtılıp yolcuyu tutmayabilir
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Orta Multimedya ekranının (Toyota Touch 2) donması ve Bluetooth kopması 2014–2020 Onarım maliyeti düşük
+Belirtiler
+Ekran ve yan tuşlar tepki vermez ya da sistem kendiliğinden yeniden başlar; telefon Bluetooth ile eşleşmez veya bağlantı kopar; kontak kapatılıp açılınca düzelir
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu eşleştirip arama ve müzik deneyin; yazılım sürümünü yetkili serviste sorun, güncelleme çoğu zaman sorunu giderir
+Düşük Bagaj kapağında plaka çıtası altından paslanma Onarım maliyeti orta
+Belirtiler
+Arka plaka üstündeki trim çıtasının altından ve bagaj kapağının alt kenarından pas lekesi çıkar, boya kabarır
+Alırken kontrol edin
+Bagaj kapağını açıp plaka lambası ve çıta çevresini, kapağın alt kenarını pas ve boya kabarması için inceleyin
+1.5 Hybrid motorunda · 1
+Orta Hibrit batarya soğutma fanının ve filtresinin tozla tıkanması 2014–2020 Onarım maliyeti düşük
+Belirtiler
+Benzinli motor beklenenden sık ve uzun çalışır, elektrikli sürüş azalır, tüketim artar; ileri durumda hibrit batarya soğutma uyarısı çıkar
+Alırken kontrol edin
+Arka koltuk altındaki batarya hava girişini ve filtresini açtırıp toz ve tüy birikimine bakın; batarya sıcaklığını teşhis cihazıyla okutun
+Yaris XP130 2011–2014 4 sorun
+Neslin tamamında · 3
+Kritik Elektrikli direksiyon beyninde kısa devre (geri çağırma) 2011–2012 Onarım maliyeti düşük
+Belirtiler
+Direksiyon aniden ağırlaşır, uyarı lambası yanar ve sesli uyarı gelir; araç döndürülebilir ama düşük hızda büyük güç gerekir
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Kritik Arka fren bağlantılarından hidrolik kaçağı (geri çağırma) 2013–2013 Onarım maliyeti düşük
+Belirtiler
+Fren pedalının hissi değişir, pedal yumuşar, duruş mesafesi uzar ve fren uyarı lambası yanar
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın; arka fren hortumu bağlantısında ıslaklık arayın
+Düşük Bagaj kapağında plaka çıtası altından paslanma Onarım maliyeti orta
+Belirtiler
+Arka plaka üstündeki trim çıtasının altından ve bagaj kapağının alt kenarından pas lekesi çıkar, boya kabarır
+Alırken kontrol edin
+Bagaj kapağını açıp plaka lambası ve çıta çevresini, kapağın alt kenarını pas ve boya kabarması için inceleyin
+1.5 Hybrid motorunda · 1
+Orta Hibrit batarya soğutma fanının ve filtresinin tozla tıkanması 2012–2014 Onarım maliyeti düşük
+Belirtiler
+Benzinli motor beklenenden sık ve uzun çalışır, elektrikli sürüş azalır, tüketim artar; ileri durumda hibrit batarya soğutma uyarısı çıkar
+Alırken kontrol edin
+Arka koltuk altındaki batarya hava girişini ve filtresini açtırıp toz ve tüy birikimine bakın; batarya sıcaklığını teşhis cihazıyla okutun
+Yaris XP90 (makyajlı) 2009–2011 6 sorun
+Kritik Sürücü kapısı cam açma ana düğmesinin erimesi (geri çağırma) 2009–2010 Onarım maliyeti düşük
+Belirtiler
+Sürücü kapısındaki cam düğmesi sert, takılarak ya da tırtıklı çalışır; ileri durumda düğme ısınıp erir, duman ve yanık kokusu çıkar, yangın riski doğar
+Alırken kontrol edin
+Sürücü kapısındaki tüm cam düğmelerini birkaç kez çalıştırıp takılma ve yanık kokusu arayın; Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın. Düğmeye piyasada satılan yağlayıcı sıkılmamalı
+Kritik Elektrikli direksiyon desteğinin kesilmesi Onarım maliyeti yüksek
+Belirtiler
+Direksiyon aniden ağırlaşır ve direksiyon uyarı lambası yanar; bazen motor kapatılıp açılınca geçici olarak düzelir
+Alırken kontrol edin
+Test sürüşünde park hızında direksiyonu iki yöne sonuna kadar çevirin, ağırlaşma ve uyarı lambası olup olmadığını izleyin; arıza kayıtlarını teşhis cihazıyla okutun
+Kritik Ön koltuk rayı kilit yayının kırılması (geri çağırma) 2009–2010 Onarım maliyeti düşük
+Belirtiler
+Sürücü koltuğu (3 kapılıda ön yolcu koltuğu da) ayarlanan yerde kilitlenmez, oynar ya da yalnız bir yöne kayar; kazada koltuk yerinden kayabilir
+Alırken kontrol edin
+Koltuğu birkaç kez ileri geri kaydırıp her konumda sağlam kilitlendiğini kontrol edin; Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Orta Arka teker hız (ABS) sensörünün paslanması Onarım maliyeti orta
+Belirtiler
+ABS ve fren uyarı lambaları birlikte yanar, bazen kendiliğinden söner; bu sırada ABS devre dışı kalır
+Alırken kontrol edin
+Kontak açılınca ABS lambasının birkaç saniyede söndüğünü ve sürüşte tekrar yanmadığını kontrol edin; arıza kaydı okutun. Sensör arka poyraya gömülü olduğundan çoğu zaman rulmanla birlikte değişir
+Orta Yakıt doldurma borusu ve arka alt gövdede paslanma Onarım maliyeti orta
+Belirtiler
+Arka çamurluk içindeki yakıt doldurma ve havalandırma borusunda, fren borularında ve arka alt gövdede pas oluşur; ileri durumda yakıt kokusu gelir ve araç muayeneden kalır
+Alırken kontrol edin
+Lifte arka çamurluk içindeki yakıt doldurma borusunu, fren borularını ve arka alt gövdeyi kontrol ettirin
+Düşük Direksiyon ara milinden tıkırtı Onarım maliyeti orta
+Belirtiler
+Düşük hızda ve park manevrasında direksiyon çevrilirken direksiyondan hissedilen hafif tıkırtı ya da takırtı gelir
+Alırken kontrol edin
+Araç dururken ve yavaş giderken direksiyonu iki yana çevirip tıkırtı dinleyin
+Yaris XP90 2006–2009 8 sorun
+Kritik Sürücü kapısı cam açma ana düğmesinin erimesi (geri çağırma) 2006–2009 Onarım maliyeti düşük
+Belirtiler
+Sürücü kapısındaki cam düğmesi sert, takılarak ya da tırtıklı çalışır; ileri durumda düğme ısınıp erir, duman ve yanık kokusu çıkar, yangın riski doğar
+Alırken kontrol edin
+Sürücü kapısındaki tüm cam düğmelerini birkaç kez çalıştırıp takılma ve yanık kokusu arayın; Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın. Düğmeye piyasada satılan yağlayıcı sıkılmamalı
+Kritik Takata yolcu hava yastığı şişiricisi (geri çağırma) 2006–2008 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; şişiricideki yakıt nem ve sıcaklıkla bozulduğu için kazada yolcu hava yastığı düzgün açılmayabilir ya da şişirici parçalanıp kabine parça savurabilir
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Kritik Elektrikli direksiyon desteğinin kesilmesi Onarım maliyeti yüksek
+Belirtiler
+Direksiyon aniden ağırlaşır ve direksiyon uyarı lambası yanar; bazen motor kapatılıp açılınca geçici olarak düzelir
+Alırken kontrol edin
+Test sürüşünde park hızında direksiyonu iki yöne sonuna kadar çevirin, ağırlaşma ve uyarı lambası olup olmadığını izleyin; arıza kayıtlarını teşhis cihazıyla okutun
+Kritik Ön koltuk rayı kilit yayının kırılması (geri çağırma) 2006–2009 Onarım maliyeti düşük
+Belirtiler
+Sürücü koltuğu (3 kapılıda ön yolcu koltuğu da) ayarlanan yerde kilitlenmez, oynar ya da yalnız bir yöne kayar; kazada koltuk yerinden kayabilir
+Alırken kontrol edin
+Koltuğu birkaç kez ileri geri kaydırıp her konumda sağlam kilitlendiğini kontrol edin; Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Orta Arka teker hız (ABS) sensörünün paslanması Onarım maliyeti orta
+Belirtiler
+ABS ve fren uyarı lambaları birlikte yanar, bazen kendiliğinden söner; bu sırada ABS devre dışı kalır
+Alırken kontrol edin
+Kontak açılınca ABS lambasının birkaç saniyede söndüğünü ve sürüşte tekrar yanmadığını kontrol edin; arıza kaydı okutun. Sensör arka poyraya gömülü olduğundan çoğu zaman rulmanla birlikte değişir
+Orta Yakıt doldurma borusu ve arka alt gövdede paslanma Onarım maliyeti orta
+Belirtiler
+Arka çamurluk içindeki yakıt doldurma ve havalandırma borusunda, fren borularında ve arka alt gövdede pas oluşur; ileri durumda yakıt kokusu gelir ve araç muayeneden kalır
+Alırken kontrol edin
+Lifte arka çamurluk içindeki yakıt doldurma borusunu, fren borularını ve arka alt gövdeyi kontrol ettirin
+Düşük Direksiyon ara milinden tıkırtı Onarım maliyeti orta
+Belirtiler
+Düşük hızda ve park manevrasında direksiyon çevrilirken direksiyondan hissedilen hafif tıkırtı ya da takırtı gelir
+Alırken kontrol edin
+Araç dururken ve yavaş giderken direksiyonu iki yana çevirip tıkırtı dinleyin
+Düşük Klima tahliye hortumunun tıkanması: koku ve ayak boşluğuna su 2006–2008 Onarım maliyeti düşük
+Belirtiler
+Klima açılınca kabine küf kokusu gelir; tahliye hortumu tıkanınca yoğuşan su ön yolcu ayak boşluğuna akar, halı ıslanır
+Alırken kontrol edin
+Klimayı çalıştırıp kokuyu kontrol edin; ön yolcu tarafında halının altını ıslaklık için yoklayın
+Yaris XP10 (makyajlı) 2003–2005 4 sorun
+Kritik Takata sürücü ve yolcu hava yastığı şişiricisi (geri çağırma) 2003–2005 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada sürücü ya da yolcu hava yastığı düzgün açılmayabilir veya şişirici parçalanıp kabine parça savurabilir
+Alırken kontrol edin
+Toyota yetkili servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yapılmamışsa almadan önce yaptırın
+Yüksek Alt şasi, marşpiye ve arka çamurluklarda paslanma Onarım maliyeti orta
+Belirtiler
+Arka çamurluk kenarlarında ve bagaj kapağı altında boya kabarır; altta alt şasi, marşpiye içi, fren boruları ve yakıt doldurma borusu çürür, araç muayeneden ağır kusurla kalabilir
+Alırken kontrol edin
+Aracı lifte kaldırtıp alt şasiyi, marşpiye içini, fren borularını ve arka çamurluk içindeki yakıt doldurma borusunu kontrol ettirin; arka çamurluk kenarlarına bastırarak çürük ve macun arayın
+Orta Dijital gösterge ekranının arızalanması Onarım maliyeti orta
+Belirtiler
+Torpidonun ortasındaki dijital göstergede hız rakamları ya da devir çubukları kısmen veya tamamen kaybolur, ekran kararır ya da yakıt göstergesi çalışmaz
+Alırken kontrol edin
+Kontağı açıp tüm hız rakamlarının, devir çubuklarının ve yakıt göstergesinin eksiksiz yandığını kontrol edin; test sürüşünde göstergenin titremeden çalıştığını izleyin
+Düşük Ön viraj demiri bağlantılarının ve salıncak burçlarının erken aşınması Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda ve kasislerde önden tok tıkırtı gelir; ileri aşınmada salıncak burçlarında ve rotillerde boşluk oluşur, muayenede kusur yazılır
+Alırken kontrol edin
+Test sürüşünde kasislerden yavaş geçip önden gelen tıkırtıyı dinleyin; lifte viraj demiri bağlantılarını, salıncak burçlarını ve rotilleri kontrol ettirin
+Tüm nesillerde (motor ve şanzıman) 23 sorun
 Toyota-1NZ-FXE-1.5-HSD motorunda · 4
 Kritik DC dönüştürücü arızası (2018-2019 üretimi) 2018–2019 Onarım maliyeti düşük
 Belirtiler
@@ -135,6 +316,22 @@ Belirtiler
 Bir iki hafta park sonrası araç hazır konumuna geçmez, uyarı lambaları titrer
 Alırken kontrol edin
 Akü tarihine bakın ve yük testi yaptırın; düzenli kullanılmış aracı tercih edin
+Toyota-M15A-FXE-1.5-HSD motorunda · 3
+Kritik Aktarma sönümleyicisi kayması, hibrit sistemin kapanması 2019–2021 Onarım maliyeti düşük
+Belirtiler
+Sert hızlanmada sarsıntı, uyarı lambaları yanar, hibrit sistem kapanır ve araç güç keser
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla sönümleyici ve yazılım geri çağırmasının yapıldığını sorun
+Yüksek EGR soğutucusunun içten su kaçırması Onarım maliyeti yüksek
+Belirtiler
+Soğutma suyu eksilir, soğuk çalıştırmada beyaz duman ve tekleme, arıza lambası yanar
+Alırken kontrol edin
+Soğutma suyu seviyesine ve eksilme geçmişine bakın; soğuk çalıştırmada egzozu izleyin
+Orta 12 V akünün boşalması 2020–2024 Onarım maliyeti düşük
+Belirtiler
+Birkaç gün park sonrası araç hazır konumuna geçmez, çalışmaz
+Alırken kontrol edin
+Akünün yaşını ve markasını kontrol edin; aracın kısa mesafede mi kullanıldığını sorun
 Toyota-M15A-1.5 motorunda · 2
 Kritik Krank ve biyel yatağı sarması 2021–2022 Onarım maliyeti yüksek
 Belirtiler

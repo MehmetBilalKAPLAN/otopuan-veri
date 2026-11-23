@@ -84,36 +84,208 @@ A Serisi W169 (makyajlı) 2009–2012 1.5
 A Serisi W169 2004–2008 1.5
 2.0
 Mercedes-Benz A Serisi Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 31 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 69 Değerlendirmeler Dokümanlar
 Mercedes-Benz A Serisi Kronik Sorunları
-31 bilinen sorun · önem sırasıyla · nesle göre
-4 kritik 11 yüksek 12 orta 4 düşük
-K9K-1.5dCi motorunda · 5
-Kritik Biyel yatağı aşınması ve sarması (2006 öncesi motorlar) 2001–2006 Onarım maliyeti yüksek
+69 bilinen sorun · önem sırasıyla · nesle göre
+21 kritik 18 yüksek 24 orta 6 düşük
+A Serisi W177 (makyajlı) 2023– 3 A Serisi W177 2018–2022 9 A Serisi W176 (makyajlı) 2016–2018 8 A Serisi W176 2012–2015 9 A Serisi W169 (makyajlı) 2009–2012 3 A Serisi W169 2004–2008 6 Tüm nesiller 31
+A Serisi W177 (makyajlı) 2023– 3 sorun
+Kritik Arka fren hortumlarının uzun takılıp sürtünmesi (geri çağırma) 2024–2024 Onarım maliyeti düşük
 Belirtiler
-Soğukta motordan vuruntu, yağ basıncı uyarısı; ihmal edilirse motor kilitlenir
+Belirti vermez; hortum çevredeki parçalara sürtünüp delinebilir, fren hidroliği kaçar ve frenleme zayıflar
 Alırken kontrol edin
-Soğuk çalıştırmada motoru dinleyin, yağ değişim kayıtlarını (10–15 bin km aralık) isteyin
-Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; lifte arka fren hortumlarında sürtünme ve sızıntı izi arayın
+Kritik Pirotek sigortanın yerinden oynaması (geri çağırma) 2024–2024 Onarım maliyeti düşük
 Belirtiler
-Motor aniden stop eder; supaplar eğilir, ağır motor hasarı olur
+Gevşeyen sigorta yürürken kabloları zedeleyebilir, motor durabilir; kazada akımı kesme işlevi çalışmayabilir
 Alırken kontrol edin
-Triger seti, devirdaim ve V kayışı değişim faturasını isteyin; 120 bin km'yi geçmişse değiştirin
-Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+Kritik Ön emniyet kemeri bağlantı pulunun dayanıksız olması (geri çağırma) 2025–2025 Onarım maliyeti düşük
 Belirtiler
-Zor çalışma, siyah duman, tekleme, güç kaybı ve arıza lambası
+Belirti vermez; kazada ön kemerler tam koruma sağlamayabilir
 Alırken kontrol edin
-Enjektör geri dönüş testi ve enjektör / pompa değişim faturasını sorun
-Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+A Serisi W177 2018–2022 9 sorun
+Kritik Sürücü hava yastığı bağlantı somunlarının eksik sıkılması (geri çağırma) 2019–2019 Onarım maliyeti düşük
 Belirtiler
-Gaz verince ıslık sesi, mavi duman, çekiş kaybı, motor kısıtlı moda geçer
+Belirti vermez; kazada sürücü hava yastığı taban plakasından ayrılabilir
 Alırken kontrol edin
-Yükte ıslık sesi dinleyin; turbo değiştiyse yağ besleme ve dönüş borularının da yenilenip yenilenmediğini sorun
-Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+Kritik Fren pedalı kaynağının hatalı yapılması (geri çağırma) 2018–2019 Onarım maliyeti düşük
 Belirtiler
-Rölanti dalgalanır, çekiş düşer, partikül filtresi uyarısı yanar
+Belirti vermez; frene yandan basıldığında pedal plakası yatabilir
 Alırken kontrol edin
-Arıza kayıtlarını cihazla okutun; yalnız kısa şehir içi kullanılmış araçta dikkatli olun
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+Kritik ABS / ESP hidrolik ünitesinde metal talaş (geri çağırma) 2018–2018 Onarım maliyeti yüksek
+Belirtiler
+Fren pedalı uzun gider, zorlu koşulda fren mesafesi uzar
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; fren pedalının sert ve kısa olduğunu deneyin
+Kritik Arka fren kaliper cıvatalarının gevşemesi ve fren hortumlarının zorlanması (geri çağırma) 2018–2021 Onarım maliyeti düşük
+Belirtiler
+Çok bağlantılı arka akslı araçlarda sert çökmede fren hortumu zorlanır, kaliper cıvataları gevşer; frenleme zayıflar
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; lifte arka fren hortumlarında sürtünme ve sızıntı izi arayın
+Yüksek Klima yoğuşma suyu hortumunun yanlış takılması ve ayak boşluğuna su girmesi (geri çağırma) 2018–2019 Onarım maliyeti orta
+Belirtiler
+Ön ayak boşluğunda ıslaklık; hava yastığı uyarısı, aracın çalışmaması, motor arıza modu ve acil çağrı arızası gibi elektrik dertleri
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; ön paspasların altında ıslaklık ve küf kokusu arayın
+Yüksek Arka koltuk sırtlığı kilidi ve ISOFIX bağlantılarının hatalı üretimi (geri çağırma) 2018–2020 Onarım maliyeti düşük
+Belirtiler
+Arka koltuk sırtlığı yerine tam kilitlenmez; ISOFIX bağlantısı kazada dayanmayabilir ya da çocuk koltuğu bağlanamaz
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; arka sırtlıkların yerine kilitlendiğini ve ISOFIX noktalarını kontrol edin
+Orta MBUX ekranının kararması ya da kendiliğinden yeniden başlaması 2018–2021 Onarım maliyeti düşük
+Belirtiler
+Orta ekran açılmaz ya da donar, kamera ve ses gelmez, sistem kendi kendine yeniden başlar; gösterge çalışmaya devam eder
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, geri görüş kamerasını birkaç kez açıp kapatın; serviste MBUX yazılım sürümünün güncel olup olmadığını sorun
+Orta Uzun far asistanının ve Multibeam LED farların yanlış çalışması (geri çağırma) 2018–2019 Onarım maliyeti düşük
+Belirtiler
+Uzun far kapanmaz ya da karşıdan gelenleri kör eder, kolla kapatılamaz
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; gece uzun far asistanını açıp kapatarak deneyin
+Orta Acil çağrı (eCall) yazılım hatası (geri çağırma) 2018–2020 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kaza anında yanlış konum gönderebilir ya da şebeke dışında çağrı gitmeyebilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yazılım güncellemesinin uzaktan yüklenip yüklenmediğini sorun
+A Serisi W176 (makyajlı) 2016–2018 8 sorun
+Kritik Direksiyon kolon anahtarından statik boşalmayla hava yastığının kendiliğinden açılması (geri çağırma) 2016–2017 Onarım maliyeti düşük
+Belirtiler
+Göstergede hava yastığı uyarısı ve kırmızı hava yastığı lambası; kolon anahtarı arızalıysa sürücü hava yastığı çarpışma olmadan açılabilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; göstergede hava yastığı uyarısı olup olmadığına bakın
+Kritik Direksiyon ara mili kardan mafsalının hatalı üretimi (geri çağırma) 2016–2017 Onarım maliyeti düşük
+Belirtiler
+Zamanla direksiyonda boşluk ve takılma; ileri durumda direksiyon hakimiyeti bozulabilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; direksiyonda boşluk olup olmadığını kontrol edin
+Kritik Ön yolcu hava yastığı ateşleyicisinin hatalı karışımı (geri çağırma) 2016–2017 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada hava yastığı tasarlandığı gibi açılmayabilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+Kritik Marş akım sınırlayıcısının aşırı ısınması (geri çağırma) 2016–2017 Onarım maliyeti düşük
+Belirtiler
+Marş motoru takıldığında art arda çalıştırma denemesinde sınırlayıcı ısınır; yangın riski
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+Yüksek Panoramik tavan ile ön cam arasındaki panelin ayrılması (geri çağırma) 2016–2018 Onarım maliyeti düşük
+Belirtiler
+Önceki serviste yapıştırma doğru yapılmadıysa tavan ile ön cam arasındaki panel kısmen ya da tamamen yerinden çıkabilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; panoramik tavanın ön kenarındaki paneli elle kontrol edin
+Orta Acil çağrı (eCall) sisteminin şebeke aramasını kapatması (geri çağırma) 2016–2018 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kaza anında şebeke kapsamı dışında acil çağrı gitmeyebilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; yazılım güncellemesinin uzaktan yüklenip yüklenmediğini sorun
+Orta Ön salıncak burçları ve viraj demiri bağlantı çubuklarının aşınması Onarım maliyeti orta
+Belirtiler
+Bozuk yolda ön takımdan takırtı, yüksek kilometrede arka teker rulmanından uğultu
+Alırken kontrol edin
+Parke taşlı yolda camlar açık sürün; lifte burçlarda ve bağlantı çubuklarında boşluk arayın
+Düşük Arka hava tahliye klapelerinden bagaja su girmesi Onarım maliyeti düşük
+Belirtiler
+Stepne yuvasında ya da bagaj zemininde su birikintisi, nem kokusu; çoğu zaman fark edilmez
+Alırken kontrol edin
+Bagaj halısını ve stepne yuvasının kapağını kaldırıp su ya da pas izi arayın
+A Serisi W176 2012–2015 9 sorun
+Kritik Direksiyon kolon anahtarından statik boşalmayla hava yastığının kendiliğinden açılması (geri çağırma) 2013–2015 Onarım maliyeti düşük
+Belirtiler
+Göstergede hava yastığı uyarısı ve kırmızı hava yastığı lambası; kolon anahtarı arızalıysa sürücü hava yastığı çarpışma olmadan açılabilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; göstergede hava yastığı uyarısı olup olmadığına bakın
+Kritik Fren servosu vakum hortumu bağlantısının kırılması (geri çağırma) 2012–2013 Onarım maliyeti düşük
+Belirtiler
+Fren pedalı sertleşir, fren desteği azalır
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; motor çalışırken fren pedalının yumuşak ve hafif olduğunu kontrol edin
+Kritik Ön yolcu hava yastığının gösterge paneline takılması (geri çağırma) 2012–2012 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kazada ön yolcu hava yastığı tam açılamayabilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+Kritik Marş akım sınırlayıcısının aşırı ısınması (geri çağırma) 2014–2015 Onarım maliyeti düşük
+Belirtiler
+Marş motoru takıldığında art arda çalıştırma denemesinde sınırlayıcı ısınır; yangın riski
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+Yüksek Elektrikli direksiyon arıza uyarısı 2012–2014 Onarım maliyeti orta
+Belirtiler
+Çalıştırınca göstergede direksiyon arızası uyarısı ve sesli ikaz, direksiyon ağırlaşır; kontak kapatıp açınca kimi zaman düzelir
+Alırken kontrol edin
+Aracı birkaç kez soğuk çalıştırıp uyarı çıkıp çıkmadığına bakın; servis kaydında direksiyon besleme ya da direksiyon ünitesi işlemi sorun
+Yüksek Panoramik tavan ile ön cam arasındaki panelin ayrılması (geri çağırma) 2015–2015 Onarım maliyeti düşük
+Belirtiler
+Önceki serviste yapıştırma doğru yapılmadıysa tavan ile ön cam arasındaki panel kısmen ya da tamamen yerinden çıkabilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun; panoramik tavanın ön kenarındaki paneli elle kontrol edin
+Orta Xenon farların içten buğulanması Onarım maliyeti yüksek
+Belirtiler
+Nemli havada ya da yıkamadan sonra farların içinde buğu ve damla, uzun süre kurumaz; muayenede sorun çıkarabilir
+Alırken kontrol edin
+Farların iç yüzeyinde su damlası ve buğu izi arayın; yıkamadan sonra ya da yağmurlu günde bakın
+Orta Ön salıncak burçları ve viraj demiri bağlantı çubuklarının aşınması Onarım maliyeti orta
+Belirtiler
+Bozuk yolda ön takımdan takırtı, yüksek kilometrede arka teker rulmanından uğultu
+Alırken kontrol edin
+Parke taşlı yolda camlar açık sürün; lifte burçlarda ve bağlantı çubuklarında boşluk arayın
+Düşük Arka hava tahliye klapelerinden bagaja su girmesi Onarım maliyeti düşük
+Belirtiler
+Stepne yuvasında ya da bagaj zemininde su birikintisi, nem kokusu; çoğu zaman fark edilmez
+Alırken kontrol edin
+Bagaj halısını ve stepne yuvasının kapağını kaldırıp su ya da pas izi arayın
+A Serisi W169 (makyajlı) 2009–2012 3 sorun
+Kritik Takata sürücü hava yastığı şişiricisi (geri çağırma) Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kaza anında şişirici parçalanıp kabine metal parça savurabilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+Yüksek Ön yayların kırılması Onarım maliyeti düşük
+Belirtiler
+Ön taraf bir yana çöker, çukurda metal sesi; kırık yay lastiğe sürtebilir
+Alırken kontrol edin
+Ön teker yuvalarından yayların alt ucunda kırık arayın; aracın düz durduğuna bakın
+Orta Kapı kilit motorlarının arızası Onarım maliyeti düşük
+Belirtiler
+Merkezi kilitte kapı kilitlenmez ya da tırtıklı ses çıkararak tekrar açılır; soğukta kötüleşir
+Alırken kontrol edin
+Merkezi kilidi birkaç kez kilitleyip açın; her kapının kilitlendiğini elle kontrol edin
+A Serisi W169 2004–2008 6 sorun
+Kritik Takata sürücü hava yastığı şişiricisi (geri çağırma) Onarım maliyeti düşük
+Belirtiler
+Belirti vermez; kaza anında şişirici parçalanıp kabine metal parça savurabilir
+Alırken kontrol edin
+Yetkili Mercedes-Benz servisinde şasi numarasıyla bu geri çağırmanın yapılıp yapılmadığını sorun
+Yüksek Ön yayların kırılması Onarım maliyeti düşük
+Belirtiler
+Ön taraf bir yana çöker, çukurda metal sesi; kırık yay lastiğe sürtebilir
+Alırken kontrol edin
+Ön teker yuvalarından yayların alt ucunda kırık arayın; aracın düz durduğuna bakın
+Orta Kapı altlarında, bagaj kapağında ve kaputta paslanma 2004–2006 Onarım maliyeti orta
+Belirtiler
+Kapı alt kenarlarında ve kıvrımlarında, bagaj kapağında, kaput ve çamurluklarda kabarma ve pas
+Alırken kontrol edin
+Kapıları açıp alt kenarlara ve kıvrımlara bakın; bagaj kapağının iç ve alt kenarını kontrol edin
+Orta Kapı kilit motorlarının arızası Onarım maliyeti düşük
+Belirtiler
+Merkezi kilitte kapı kilitlenmez ya da tırtıklı ses çıkararak tekrar açılır; soğukta kötüleşir
+Alırken kontrol edin
+Merkezi kilidi birkaç kez kilitleyip açın; her kapının kilitlendiğini elle kontrol edin
+Orta Elektrikli direksiyonda ağırlaşma ve direksiyon açı sensörü arızası Onarım maliyeti orta
+Belirtiler
+Park manevrasında direksiyon ağırlaşır, ESP ya da direksiyon uyarısı yanar
+Alırken kontrol edin
+Duruşta direksiyonu tam sağa ve sola çevirin; arıza kaydını serviste okutun
+Orta Arka fren disklerinin paslanması ve kaliperlerin eşit tutmaması 2004–2006 Onarım maliyeti düşük
+Belirtiler
+Arka disklerde pas halkası, frenlemede araç bir yana çeker; muayenede arka fren dengesizliği
+Alırken kontrol edin
+Fren test cihazında arka tekerleklerin eşit frenlediğini kontrol ettirin; arka disk yüzeyine bakın
+Tüm nesillerde (motor ve şanzıman) 31 sorun
 H5Ht-1.3TCe motorunda · 5
 Kritik Termostat gövdesinden soğutma suyu kaçağı 60.000–100.000 km 2018–2020 Onarım maliyeti yüksek
 Belirtiler
@@ -140,22 +312,32 @@ Belirtiler
 Rölanti düzensizleşir, gaz tepkisi tembelleşir, tüketim artar
 Alırken kontrol edin
 Sıcak motorda rölantiyi ve gaz tepkisini izleyin
-H5Ht-1.3TCe-MHEV motorunda · 3
-Yüksek Plastik termostat gövdesinden soğutma suyu kaçağı Onarım maliyeti orta
+K9K-1.5dCi motorunda · 5
+Kritik Biyel yatağı aşınması ve sarması (2006 öncesi motorlar) 2001–2006 Onarım maliyeti yüksek
 Belirtiler
-Soğutma suyu eksilir, motor altında ıslaklık ve tatlı koku olur; fark edilmezse hararet ve motor hasarı uyarısı çıkar
+Soğukta motordan vuruntu, yağ basıncı uyarısı; ihmal edilirse motor kilitlenir
 Alırken kontrol edin
-Genleşme kabındaki su seviyesine ve termostat gövdesi çevresinde kuruyup kalmış su izine bakın
-Orta Enjeksiyon beyni yazılım hatası 2023–2024 Onarım maliyeti düşük
+Soğuk çalıştırmada motoru dinleyin, yağ değişim kayıtlarını (10–15 bin km aralık) isteyin
+Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek
 Belirtiler
-Enjeksiyon arıza lambası ya da motor hasarı riski uyarısı yanar, güç düşebilir; yazılım güncellemesiyle düzelir
+Motor aniden stop eder; supaplar eğilir, ağır motor hasarı olur
 Alırken kontrol edin
-Yetkili serviste şasi numarasıyla motor beyni güncellemesinin yapılıp yapılmadığını sorun
-Orta Emme supaplarında karbon birikmesi 60.000–120.000 km Onarım maliyeti orta
+Triger seti, devirdaim ve V kayışı değişim faturasını isteyin; 120 bin km'yi geçmişse değiştirin
+Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek
 Belirtiler
-Rölantide titreme, ara gazda tekleme, soğukta uzun marş ve tüketimde artış
+Zor çalışma, siyah duman, tekleme, güç kaybı ve arıza lambası
 Alırken kontrol edin
-Soğuk motoru çalıştırıp rölantiyi ve düşük devirde yavaş hızlanmayı deneyin
+Enjektör geri dönüş testi ve enjektör / pompa değişim faturasını sorun
+Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek
+Belirtiler
+Gaz verince ıslık sesi, mavi duman, çekiş kaybı, motor kısıtlı moda geçer
+Alırken kontrol edin
+Yükte ıslık sesi dinleyin; turbo değiştiyse yağ besleme ve dönüş borularının da yenilenip yenilenmediğini sorun
+Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Rölanti dalgalanır, çekiş düşer, partikül filtresi uyarısı yanar
+Alırken kontrol edin
+Arıza kayıtlarını cihazla okutun; yalnız kısa şehir içi kullanılmış araçta dikkatli olun
 M133-2.0 motorunda · 2
 Yüksek Turbo yatağı ve wastegate arızası (ilk üretim) 2013–2014 Onarım maliyeti yüksek
 Belirtiler
@@ -167,27 +349,6 @@ Belirtiler
 Yağ kablo boyunca motor beynine ilerler; arıza lambası ve düzensiz çalışma
 Alırken kontrol edin
 Eksantrik mıknatısı soketlerinde ve kablo demetinde yağ izi arayın
-M270-1.6 motorunda · 4
-Yüksek Triger zinciri uzaması ve gergi arızası 80.000–130.000 km 2012–2015 Onarım maliyeti yüksek
-Belirtiler
-Soğuk çalıştırmada ilk birkaç saniye tıkırtı, arıza lambası, rölantide düzensizlik ve hafif güç kaybı
-Alırken kontrol edin
-Motor tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir setinin değişip değişmediğini sorun
-Orta Turbo ve wastegate (basınç tahliye) arızası Onarım maliyeti yüksek
-Belirtiler
-Yük altında ıslık ya da tıkırtı, güç kaybı, araç acil moda geçer
-Alırken kontrol edin
-Yolda tam gazda ıslık ve güç düşüşüne bakın; egzozdan mavi duman olmamalı
-Orta Eksantrik ayar mıknatısından kablo demetine yağ sızması Onarım maliyeti orta
-Belirtiler
-Yağ kablo içinden motor beynine kadar ilerler; arıza lambası, düzensiz çalışma, beyin hasarı
-Alırken kontrol edin
-Eksantrik mıknatısı soketlerinde ve kablo demetinde yağ izi arayın
-Düşük Termostat arızası 110.000–160.000 km Onarım maliyeti düşük
-Belirtiler
-Motor geç ısınır ya da hararet dalgalanır, kalorifer zayıf ısıtır, arıza lambası yanar
-Alırken kontrol edin
-Çalışma sıcaklığına ne kadar sürede çıktığına ve hararet göstergesine bakın
 M270-2.0 motorunda · 4
 Yüksek Triger zinciri uzaması ve gergi arızası 80.000–130.000 km 2012–2015 Onarım maliyeti yüksek
 Belirtiler
@@ -209,6 +370,43 @@ Belirtiler
 Motor geç ısınır ya da hararet dalgalanır, kalorifer zayıf ısıtır, arıza lambası yanar
 Alırken kontrol edin
 Çalışma sıcaklığına ne kadar sürede çıktığına ve hararet göstergesine bakın
+M270-1.6 motorunda · 4
+Yüksek Triger zinciri uzaması ve gergi arızası 80.000–130.000 km 2012–2015 Onarım maliyeti yüksek
+Belirtiler
+Soğuk çalıştırmada ilk birkaç saniye tıkırtı, arıza lambası, rölantide düzensizlik ve hafif güç kaybı
+Alırken kontrol edin
+Motor tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir setinin değişip değişmediğini sorun
+Orta Turbo ve wastegate (basınç tahliye) arızası Onarım maliyeti yüksek
+Belirtiler
+Yük altında ıslık ya da tıkırtı, güç kaybı, araç acil moda geçer
+Alırken kontrol edin
+Yolda tam gazda ıslık ve güç düşüşüne bakın; egzozdan mavi duman olmamalı
+Orta Eksantrik ayar mıknatısından kablo demetine yağ sızması Onarım maliyeti orta
+Belirtiler
+Yağ kablo içinden motor beynine kadar ilerler; arıza lambası, düzensiz çalışma, beyin hasarı
+Alırken kontrol edin
+Eksantrik mıknatısı soketlerinde ve kablo demetinde yağ izi arayın
+Düşük Termostat arızası 110.000–160.000 km Onarım maliyeti düşük
+Belirtiler
+Motor geç ısınır ya da hararet dalgalanır, kalorifer zayıf ısıtır, arıza lambası yanar
+Alırken kontrol edin
+Çalışma sıcaklığına ne kadar sürede çıktığına ve hararet göstergesine bakın
+H5Ht-1.3TCe-MHEV motorunda · 3
+Yüksek Plastik termostat gövdesinden soğutma suyu kaçağı Onarım maliyeti orta
+Belirtiler
+Soğutma suyu eksilir, motor altında ıslaklık ve tatlı koku olur; fark edilmezse hararet ve motor hasarı uyarısı çıkar
+Alırken kontrol edin
+Genleşme kabındaki su seviyesine ve termostat gövdesi çevresinde kuruyup kalmış su izine bakın
+Orta Enjeksiyon beyni yazılım hatası 2023–2024 Onarım maliyeti düşük
+Belirtiler
+Enjeksiyon arıza lambası ya da motor hasarı riski uyarısı yanar, güç düşebilir; yazılım güncellemesiyle düzelir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla motor beyni güncellemesinin yapılıp yapılmadığını sorun
+Orta Emme supaplarında karbon birikmesi 60.000–120.000 km Onarım maliyeti orta
+Belirtiler
+Rölantide titreme, ara gazda tekleme, soğukta uzun marş ve tüketimde artış
+Alırken kontrol edin
+Soğuk motoru çalıştırıp rölantiyi ve düşük devirde yavaş hızlanmayı deneyin
 M260-2.0 motorunda · 1
 Orta Emme supaplarında kurum birikmesi 95.000–130.000 km Onarım maliyeti orta
 Belirtiler

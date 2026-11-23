@@ -80,10 +80,147 @@ X1 E84 LCI 2012–2015 20d
 20i
 16i
 BMW X1 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 20 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 45 Değerlendirmeler Dokümanlar
 BMW X1 Kronik Sorunları
-20 bilinen sorun · önem sırasıyla · nesle göre
-4 kritik 4 yüksek 9 orta 3 düşük
+45 bilinen sorun · önem sırasıyla · nesle göre
+11 kritik 5 yüksek 18 orta 11 düşük
+X1 U11 2022– 4 X1 F48 LCI 2019–2022 4 X1 F48 2015–2019 8 X1 E84 LCI 2012–2015 9 Tüm nesiller 20
+X1 U11 2022– 4 sorun
+Kritik Entegre fren ünitesinin arızası ve fren servo milinin kaynak hatası (geri çağırma) 2022–2024 Onarım maliyeti düşük
+Belirtiler
+Fren pedalı aniden sertleşir ya da pedal hissi değişir, fren mesafesi uzar; göstergede fren, ABS ya da denge kontrolü uyarısı yanar. Bazı araçlarda fren servo motorunun içi boş mili hatalı kaynaklandığı için sert frenlemede dayanmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla entegre fren ünitesi ve fren servo motoru geri çağırmalarının ikisini de sorun; ünite değişmişse servis kaydını isteyin
+Kritik B direği güçlendirme saclarının yetersiz dayanımı (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Belirtiler
+Kullanımda belirti yok; 2024 sonbaharında üretilen bir kısım araçta orta direği (B direği) güçlendiren saclar yanlış malzemeden yapılmış olabilir, yandan çarpmada koruma azalır
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla B direği geri çağırma kaydını ve kontrolün yapılıp yapılmadığını sorun
+Kritik Emniyet kemeri makaralarının üretim hatası (geri çağırma) 2025–2026 Onarım maliyeti düşük
+Belirtiler
+Kullanımda belirti olmayabilir; ön kemer makaralarındaki burulma çubuğu ya da arka kemer makarasındaki pim üretimde hasar görmüş olabilir, kazada kemer yolcuyu tutamayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ön ve arka emniyet kemeri geri çağırma kayıtlarını sorun; her kemeri sertçe çekip kilitlendiğini deneyin
+Orta Multimedya yazılımının donması, yeniden başlaması ve telefon bağlantısının kopması Onarım maliyeti düşük
+Belirtiler
+Kavisli ekran geç tepki verir, donar ya da ilk çalıştırmada kendiliğinden yeniden başlar; Apple CarPlay ve Android Auto kopar, sesli asistan ve navigasyon sesi çalışmaz; yazılım güncellemesinden sonra kişisel ayarlar silinebilir
+Alırken kontrol edin
+Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın, aracı birkaç kez kapatıp açın; serviste yazılım sürümünü ve güncellemelerin yapılıp yapılmadığını sorun
+X1 F48 LCI 2019–2022 4 sorun
+Orta Ön salıncak burçlarının ve rotillerin erken aşınması Onarım maliyeti orta
+Belirtiler
+Kasis ve çukurda önden tok vuruntu, frenlemede titreme, direksiyonda boşluk ve aracın yolda kayması; lastiklerde düzensiz aşınma
+Alırken kontrol edin
+Kasisli yolda yavaş sürüp ön takımı dinleyin; lifte kaldırıp salıncağın arka burcunda yırtık ve rotilde boşluk arayın; salıncaklar çift olarak değişir
+Orta Elektrikli bagaj kapağının kendiliğinden açılması ya da yarıda durması 2019–2021 Onarım maliyeti orta
+Belirtiler
+Bagaj kapağı düğmeyle kumanda edilirken yarıda durur, kapandıktan hemen sonra yeniden açılır ya da anahtar arkadayken biri kapıyı açınca kendiliğinden açılır; ayakla açma çalışmaz
+Alırken kontrol edin
+Bagaj kapağını düğmeden, kumandadan ve ayakla birkaç kez açıp kapatın; serviste ayakla açma (Smart Opener) beyni ve sensörünün yenisiyle değişip değişmediğini sorun
+Orta Ön ayak boşluğuna su girmesi ve küf kokusu Onarım maliyeti düşük
+Belirtiler
+Ön yolcu ya da sürücü ayak halısı ıslanır, kabinde küf kokusu olur; sebebi klimanın yoğuşma suyu hortumunun ezilmesi ya da yerinden çıkması veya panoramik cam tavanın su giderlerinin tıkanması
+Alırken kontrol edin
+Ön halıların altına elle bastırıp nem arayın; panoramik tavan varsa tavan kanalına biraz su döküp aracın altından aktığını görün; klimayı çalıştırıp yoğuşma suyunun dışarı damladığını kontrol edin
+Düşük Multimedya ekranının donması ve yeniden başlaması Onarım maliyeti düşük
+Belirtiler
+iDrive ekranı geç tepki verir, donar ya da kendiliğinden yeniden başlar; navigasyon boş ekran gösterir, Bluetooth ve Apple CarPlay bağlantısı kopar; yazılım güncellemesiyle çoğunlukla düzelir
+Alırken kontrol edin
+Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın; serviste yazılım sürümünü ve güncelleme geçmişini sorun
+X1 F48 2015–2019 8 sorun
+Kritik Ön yolcu hava yastığının açılmama riski (geri çağırma) 2016–2017 Onarım maliyeti düşük
+Belirtiler
+Kullanımda belirti yok; üretimde torpidodaki hava yastığı açılma çizgileri işlenmediği için kazada ön yolcu hava yastığı doğru açılmayabilir. 2016 sonbaharı ile 2017 başı arası üretilen bir kısım araç etkilenir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ön yolcu hava yastığı geri çağırma kaydını ve işlemin yapılıp yapılmadığını sorun
+Kritik Ön aks başı yataklarının üretim hatası (geri çağırma) Onarım maliyeti düşük
+Belirtiler
+Kullanımda belirti olmayabilir; tedarikçi üretim hatası nedeniyle ön tekerleği taşıyan aks başı yatakları şartnameye uymayabilir, ileride ön takımda boşluk ve ses yapabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 2018 ön aks geri çağırma kaydını ve işlemin yapılıp yapılmadığını sorun
+Kritik Sonradan takılan Sport / M Sport direksiyonda Takata hava yastığı riski — geri çağırma Onarım maliyeti düşük
+Belirtiler
+Kullanımda belirti yok; araç fabrikadan bu hava yastığıyla gelmez ama sonradan değiştirilmiş direksiyonla Takata şişirici gelmiş olabilir. Kazada şişirici patlayıp metal parça fırlatabilir
+Alırken kontrol edin
+Direksiyonun orijinal mi, sonradan değişmiş mi olduğunu sorun; yetkili serviste şasi numarasıyla Takata direksiyon kontrolü geri çağırma kaydını sorun
+Orta Ön salıncak burçlarının ve rotillerin erken aşınması Onarım maliyeti orta
+Belirtiler
+Kasis ve çukurda önden tok vuruntu, frenlemede titreme, direksiyonda boşluk ve aracın yolda kayması; lastiklerde düzensiz aşınma
+Alırken kontrol edin
+Kasisli yolda yavaş sürüp ön takımı dinleyin; lifte kaldırıp salıncağın arka burcunda yırtık ve rotilde boşluk arayın; salıncaklar çift olarak değişir
+Orta Elektrikli bagaj kapağının kendiliğinden kapanması ya da yarıda durması Onarım maliyeti orta
+Belirtiler
+Ayakla açma sensörlü araçlarda bagaj kapağı yük koyarken kendiliğinden kapanmaya başlar ya da araç yanından geçerken açılır; kapak yarıda durur; yüksek kilometrede kapak motoru zayıflar
+Alırken kontrol edin
+Bagaj kapağını düğmeden, kumandadan ve ayakla birkaç kez açıp kapatın; kapak açıkken aracın arkasında durup kendiliğinden hareket edip etmediğini izleyin
+Orta Ön ayak boşluğuna su girmesi ve küf kokusu Onarım maliyeti düşük
+Belirtiler
+Ön yolcu ya da sürücü ayak halısı ıslanır, kabinde küf kokusu olur; sebebi klimanın yoğuşma suyu hortumunun ezilmesi ya da çıkması veya panoramik cam tavanın su giderlerinin tıkanması
+Alırken kontrol edin
+Ön halıların altına elle bastırıp nem arayın; panoramik tavan varsa tavan kanalına biraz su döküp aracın altından aktığını görün; klimayı çalıştırıp yoğuşma suyunun dışarı damladığını kontrol edin
+Düşük Multimedya ekranının donması ve yeniden başlaması Onarım maliyeti düşük
+Belirtiler
+iDrive ekranı geç tepki verir, donar ya da kendiliğinden yeniden başlar; navigasyon boş ekran gösterir, Bluetooth ve Apple CarPlay bağlantısı kopar; yazılım güncellemesiyle çoğunlukla düzelir
+Alırken kontrol edin
+Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın; serviste yazılım sürümünü ve güncelleme geçmişini sorun
+Düşük Arka stop lambası bağlantı somunlarının hatalı olması (geri çağırma) Onarım maliyeti düşük
+Belirtiler
+Kullanımda belirti olmayabilir; arka lambayı tutan somunlar şartnameye uymadığından lamba gevşeyebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla 2019 arka lamba geri çağırma kaydını sorun; arka lambaları elle yoklayıp oynayıp oynamadığına bakın
+X1 E84 LCI 2012–2015 9 sorun
+Kritik Sürücü hava yastığı şişiricisinin (Takata) parçalanma riski — geri çağırma Onarım maliyeti düşük
+Belirtiler
+Kullanımda belirti yok; kaza anında şişirici patlayıp metal parça fırlatabilir. Bazı pazarlarda fabrika çıkışı, diğerlerinde sonradan Sport ya da M Sport direksiyon takılmış araçlar etkilenir
+Alırken kontrol edin
+Direksiyonun orijinal mi, sonradan değişmiş mi olduğunu sorun; yetkili serviste şasi numarasıyla Takata hava yastığı geri çağırma kaydını ve yapılıp yapılmadığını sorun
+Yüksek xDrive dört çeker aktarma kutusunun motoru ve kavramasının arızalanması 130.000 km sonrası Onarım maliyeti yüksek
+Belirtiler
+Yalnız xDrive (dört çeker) araçlarda: göstergede dört çeker ya da çekiş arızası uyarısı, dar virajda ve manevrada sarsıntı, alttan uğultu; çekiş öne aktarılmaz
+Alırken kontrol edin
+Ruhsatta ve şasi numarasında xDrive olup olmadığına bakın; tam kilit manevrada sarsıntı ya da tıklama olup olmadığını deneyin, arıza kayıtlarını okutun, aktarma kutusu yağının değişip değişmediğini sorun
+Orta Ön alt salıncak hidrolik burcu ve arka salıncak burçlarının erken aşınması 60.000–100.000 km Onarım maliyeti orta
+Belirtiler
+Tümsek ve bozuk yolda önden tok vuruntu, frenlemede direksiyonda titreme, yol tutuşta belirsizlik; ön burcun içindeki sıvı sızınca burç çatlar
+Alırken kontrol edin
+Kasisli yolda yavaş sürün ve ses dinleyin; lifte kaldırıp ön alt salıncağın arka burcunda yağ izi, çatlak ve arka salıncak burçlarında yırtık arayın; lastiklerin iç kenarında düzensiz aşınmaya bakın
+Orta Ayak boşluğu modülünün (FRM) akü boşalınca ya da akü sökülünce arızalanması Onarım maliyeti orta
+Belirtiler
+Farlar, sinyaller, stop lambaları ya da elektrikli camlar birden çalışmaz; bazen farlar sönmez, kumandayla kilit açılmaz; genelde akü bittikten, takviye yapıldıktan ya da akü değiştikten sonra başlar
+Alırken kontrol edin
+Tüm dış lambaları, sinyalleri, dört camı ve aynaları tek tek deneyin; arıza kaydında ayak boşluğu modülüne (far, sinyal ve camları yöneten beyin) ait kısa devre ya da iletişim hatası olup olmadığını okutun
+Düşük Far içine nem girmesi ve far camının çatlaması Onarım maliyeti orta
+Belirtiler
+Farın içi buğulanır, su damlası ve toz birikir; plastik far camında ince çatlak ağı oluşur, ışık zayıflar
+Alırken kontrol edin
+Yağmurdan ya da yıkamadan sonra iki farın içine bakın; camda çatlak, iç yüzde kireç ya da su lekesi varsa far değişimi gerekebilir
+Düşük Kapı kilit motorlarının aşınması ve kilit göbeğinin kışın sıkışması Onarım maliyeti orta
+Belirtiler
+Merkezi kilit bir kapıyı açmaz ya da kilitlemez, kilit düzensiz çalışır; soğukta anahtarla kilit göbeği dönmez
+Alırken kontrol edin
+Kumandayla ve kapı kolundan dört kapıyı ve bagajı birkaç kez kilitleyip açın; sürücü kapısını anahtarla da deneyin
+Düşük Arka park sensörlerinin arızalanması Onarım maliyeti düşük
+Belirtiler
+Park uyarı sistemi arıza verir ya da engel yokken sürekli öter; çoğunlukla egzozun üstündeki arka sensörler bozulur
+Alırken kontrol edin
+Geri vitese takıp elinizi her arka sensörün önüne tek tek tutun; ekranda ve seste tüm sensörlerin tepki verdiğini görün
+Düşük Torpido, orta konsol ve koltuklardan gıcırtı; koltuk ve direksiyon kaplamasının aşınması Onarım maliyeti düşük
+Belirtiler
+Özellikle kışın torpido, orta konsol, direksiyon kolonu, koltuk kilitleri ve kapılardan tıkırtı ve gıcırtı; kadife döşeme çabuk aşınır, suni deri sürücü koltuğu yanağında çatlar, direksiyon derisi parlar
+Alırken kontrol edin
+Bozuk yolda radyo kapalı sürüp sesleri dinleyin; sürücü koltuğunun yan yanağına ve direksiyon derisine bakın
+Düşük Kalorifer fan motorunun ses yapması 100.000 km sonrası Onarım maliyeti düşük
+Belirtiler
+Torpido arkasından, özellikle düşük fan kademesinde ve soğuk havada vızıltı, ıslık ya da cırcır sesi; zamanla fan durabilir
+Alırken kontrol edin
+Klimayı ve fanı tüm kademelerde birkaç dakika çalıştırıp torpido gözü tarafını dinleyin
+Tüm nesillerde (motor ve şanzıman) 20 sorun
+N20-1.6 motorunda · 1
+Kritik Triger zinciri plastik kızağının kırılması (2015 başı öncesi üretim) 80.000 km sonrası 2013–2015 Onarım maliyeti yüksek
+Belirtiler
+Özellikle 4.000 devir civarında ıslık, tıkırtı ve şıngırtı; tekleme; zincir atlarsa motor ağır hasar görür ve araç yolda kalır
+Alırken kontrol edin
+Motoru soğukken çalıştırıp dinleyin, devri yükseltince ıslık var mı bakın; üretim tarihini ve zincir kızağı değişim kaydını sorun
 N47-2.0d motorunda · 2
 Kritik Motorun arkasındaki triger zincirinin aşınıp kopması 100.000–190.000 km Onarım maliyeti yüksek
 Belirtiler
@@ -101,12 +238,6 @@ Belirtiler
 Motorun önünden sürekli ince ıslık ya da vınlama sesi; zincir atlarsa supaplar ve pistonlar çarpışır, motor ağır hasar görür
 Alırken kontrol edin
 Motor çalışırken önden ıslık sesi gelip gelmediğini dinleyin; zincir ve kılavuzların yenilenip yenilenmediğini fatura ile sorun
-N20-1.6 motorunda · 1
-Kritik Triger zinciri plastik kızağının kırılması (2015 başı öncesi üretim) 80.000 km sonrası 2013–2015 Onarım maliyeti yüksek
-Belirtiler
-Özellikle 4.000 devir civarında ıslık, tıkırtı ve şıngırtı; tekleme; zincir atlarsa motor ağır hasar görür ve araç yolda kalır
-Alırken kontrol edin
-Motoru soğukken çalıştırıp dinleyin, devri yükseltince ıslık var mı bakın; üretim tarihini ve zincir kızağı değişim kaydını sorun
 B47-2.0d motorunda · 3
 Yüksek EGR soğutucusunun içten çatlayıp soğutma suyu kaçırması 80.000 km sonrası 2015–2017 Onarım maliyeti orta
 Belirtiler

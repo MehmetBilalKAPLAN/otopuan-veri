@@ -74,10 +74,64 @@ Kamiq 2020–2023 1.0 TSI
 1.5 TSI
 1.6 TDI
 Skoda Kamiq Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 8 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 18 Değerlendirmeler Dokümanlar
 Skoda Kamiq Kronik Sorunları
-8 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 1 yüksek 4 orta 2 düşük
+18 bilinen sorun · önem sırasıyla · nesle göre
+2 kritik 3 yüksek 8 orta 5 düşük
+Kamiq (makyajlı) 2024– 2 Kamiq 2020–2023 8 Tüm nesiller 8
+Kamiq (makyajlı) 2024– 2 sorun
+Yüksek Yolcu koltuğu oturma algılayıcısı kaynaklı hava yastığı uyarısı 2024–2024 Onarım maliyeti düşük
+Belirtiler
+Göstergede hava yastığı arıza lambası rastgele yanar; servis hatayı silse de geri gelir. Neden ön yolcu koltuğundaki oturma algılayıcısının hatalı sinyal vermesi; uyarı yanarken hava yastığı sistemi tam çalışmayabilir
+Alırken kontrol edin
+Kontağı açınca hava yastığı lambasının birkaç saniyede söndüğünü kontrol edin, test sürüşünde ön koltuğa yolcu alın; serviste 69VL servis kampanyasının (yazılım güncellemesi) yapılıp yapılmadığını sorun
+Orta Multimedya ekranının donması ya da açılmaması 2024–2024 Onarım maliyeti düşük
+Belirtiler
+Ekran anlamsız bir görüntüde takılır ya da hiç açılmaz, bazı araçlarda sürekli yeniden başlar; Apple CarPlay bağlantısı zaman zaman kurulmaz. Motor kapatılıp açılınca düzelir
+Alırken kontrol edin
+Ekranı ve CarPlay ya da Android Auto bağlantısını 15 dakika kullanın, motoru birkaç kez kapatıp açın; serviste son multimedya yazılımının yüklü olup olmadığını sorun
+Kamiq 2020–2023 8 sorun
+Kritik Ön koltuk kılıfı dikişlerinin yan hava yastığını engellemesi (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Belirtiler
+Belirti vermez. Kusurlu koltuk kılıfı dikişi çarpışmada ön yan hava yastığının düzgün açılmasını engelleyebilir. Temmuz–Eylül 2019 üretimi az sayıda aracı kapsar
+Alırken kontrol edin
+Yetkili Skoda servisinde şasi numarasıyla 74D7 kodlu geri çağırmanın yapılıp yapılmadığını sorun
+Yüksek Acil çağrı (eCall) sisteminin çalışmayabilmesi (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Belirtiler
+Multimedya açılış ekranı donar, tavandaki SOS düğmesinin ışığı sarı yanıp söner; kaza sonrası otomatik acil çağrı yapılamayabilir
+Alırken kontrol edin
+Kontak açıkken SOS düğmesi ışığının sürekli sarı yanıp sönmediğini kontrol edin; yetkili serviste şasi numarasıyla acil çağrı geri çağırmalarının (yazılım güncellemesi ya da çevrim içi bağlantı ünitesi değişimi) yapılıp yapılmadığını sorun
+Orta Multimedya ekranının donması ve kendi kendine yeniden başlaması 2020–2023 Onarım maliyeti orta
+Belirtiler
+Ekran navigasyon sırasında donar ya da kararıp yeniden açılır; "Bileşen koruması etkin" uyarısı çıkar, radyo, telefon ve park sensörü görüntüsü bir süre kullanılamaz. Soğukta ve aşırı sıcakta sıklaşır; Apple CarPlay ve Android Auto bağlantısı kopabilir
+Alırken kontrol edin
+Ekranı, navigasyonu ve telefon bağlantısını 15–20 dakika kullanın; serviste multimedya yazılım sürümünü ve servis geçmişinde ünite değişimi olup olmadığını sorun
+Orta Fren disklerinin erken aşınması ve paslanması 2020–2023 Onarım maliyeti orta
+Belirtiler
+Frenlemede titreme ya da ses, disk yüzeyinde pas ve kenarda basamak oluşur. Almanya'daki araç muayenesinde (TÜV) disk kusuru ilk muayenede ortalamanın yaklaşık dört katı çıkıyor
+Alırken kontrol edin
+Jant aralarından disk yüzeyine bakın, kenarda basamak ve yoğun pas olmamalı; test sürüşünde sert frenleyin, direksiyonda ve pedalda titreme olmamalı
+Orta Amortisör ve ön takım bağlantılarının erken aşınması 2020–2023 Onarım maliyeti orta
+Belirtiler
+Kasis ve bozuk yolda ön taraftan gıcırtı ve tok vuruntu, direksiyon çevrilirken ses, amortisörde yağ kaçağı. Almanya muayenesinde 5 yaşa kadar araçlarda aks bağlantısı ve amortisör kusuru ortalamanın üzerinde
+Alırken kontrol edin
+Test sürüşünü kasisli ve bozuk yolda yapın, dururken direksiyonu sağa sola tam çevirin; aracı lifte kaldırtıp amortisör kaçağını, salıncak burçlarını ve viraj demiri bağlantılarını kontrol ettirin
+Düşük Üst stop lambasının çatlaması ve içine su girmesi 2020–2023 Onarım maliyeti orta
+Belirtiler
+Bagaj kapağı üstündeki üçüncü stop lambasının içinde buğu ve su damlaları oluşur, plastikte kılcal çatlaklar görülür; zamanla lamba yanmaz. Değişim için bagaj kapağı spoyleri sökülür, değişen lambada dert tekrarlayabilir
+Alırken kontrol edin
+Arka camın üstündeki stop lambasına yakından bakın, içinde nem ya da çatlak olmamalı; frene bastırıp lambanın tam yandığını kontrol edin
+Düşük Start-stop sisteminin çalışmaması 2020–2023 Onarım maliyeti orta
+Belirtiler
+Göstergede "güç tüketimi çok yüksek" mesajıyla start-stop devreye girmez ya da motor durup hemen yeniden çalışır; çoğunlukla akü şarjı düşük ya da akü yıpranmışken görülür
+Alırken kontrol edin
+Motor ısındıktan sonra trafikte start-stop'un çalıştığını görün; akünün yaşını ve değişen akünün araca tanıtılıp tanıtılmadığını sorun
+Düşük Gösterge paneli ve havalandırma ızgarasından tıkırtı 2020–2023 Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda torpido içinden, direksiyon arkasındaki kaplamadan ya da havalandırma ızgarasından tıkırtı ve cırcır sesi gelir; elle bastırınca kesilir
+Alırken kontrol edin
+Test sürüşünü parke taşlı ve bozuk yolda radyo kapalıyken yapın
+Tüm nesillerde (motor ve şanzıman) 8 sorun
 EA288-1.6TDI motorunda · 4
 Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta
 Belirtiler

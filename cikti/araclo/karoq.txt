@@ -73,10 +73,74 @@ Karoq (NU7) 2018–2022 1.0 TSI
 1.5 TSI
 1.6 TDI
 Skoda Karoq Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 8 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 20 Değerlendirmeler Dokümanlar
 Skoda Karoq Kronik Sorunları
-8 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 1 yüksek 4 orta 2 düşük
+20 bilinen sorun · önem sırasıyla · nesle göre
+7 kritik 1 yüksek 9 orta 3 düşük
+Karoq (NU7) makyajlı 2022– 3 Karoq (NU7) 2018–2022 9 Tüm nesiller 8
+Karoq (NU7) makyajlı 2022– 3 sorun
+Kritik Direksiyon kutusu bağlantı cıvatasının paslanıp kopması (geri çağırma) 2022–2026 Onarım maliyeti düşük
+Belirtiler
+Direksiyon kutusunu alt şasiye bağlayan cıvata nem ve yol tuzuyla paslanıp çatlayabilir; kopunca direksiyonda ani boşluk oluşur, araç yolu tutmaz ve yön kontrolü kaybolabilir. Çoğu zaman önceden belirti vermez
+Alırken kontrol edin
+Yetkili Skoda servisinde şasi numarasıyla direksiyon cıvatası geri çağırmasının (48LS) yapılıp yapılmadığını sorun; yapılmadıysa ücretsiz olarak paslanmaya dayanıklı yeni cıvata takılır
+Orta Sürüş destek sistemlerinin sık sık "kullanılamıyor" uyarısı vermesi 2022– Onarım maliyeti orta
+Belirtiler
+Yolda gösterge sık sık uyarı sesiyle "Travel Assist kullanılamıyor", şerit asistanı, uzun far asistanı ya da adaptif hız sabitleyici kullanılamıyor uyarısı verir ve sistem devreden çıkar. Sebep çoğunlukla direksiyondaki el algılama sensörü ya da yazılımı; bazı araçlarda direksiyon simidi değiştirildikten sonra da tekrarlıyor
+Alırken kontrol edin
+Test sürüşünde adaptif hız sabitleyiciyi ve şerit asistanını yolda 15-20 dakika kullanın, uyarı çıkıp çıkmadığına bakın; serviste direksiyon simidi değişimi ya da yazılım güncellemesi kaydını sorun
+Düşük Multimedya sisteminde bağlantı kopması ve kararlılık hataları 2022– Onarım maliyeti düşük
+Belirtiler
+Bluetooth ve telefon yansıtma bağlantısı kopar, radyo zaman zaman kesilir, ekran geç açılır ya da takılır, geri görüş kamerası görüntüsü gecikir; çoğu yazılım güncellemesiyle azalıyor
+Alırken kontrol edin
+Telefonu bağlayıp test sürüşü boyunca telefon yansıtma ve navigasyonu kullanın, geri vitese birkaç kez geçin; serviste multimedya ve çevrimiçi bağlantı ünitesi yazılımlarının güncel olup olmadığını sorun
+Karoq (NU7) 2018–2022 9 sorun
+Kritik Direksiyon kutusu bağlantı cıvatasının paslanıp kopması (geri çağırma) 2018–2022 Onarım maliyeti düşük
+Belirtiler
+Direksiyon kutusunu alt şasiye bağlayan cıvata nem ve yol tuzuyla paslanıp çatlayabilir; kopunca direksiyonda ani boşluk oluşur, araç yolu tutmaz ve yön kontrolü kaybolabilir. Çoğu zaman önceden belirti vermez
+Alırken kontrol edin
+Yetkili Skoda servisinde şasi numarasıyla direksiyon cıvatası geri çağırmasının (48LS) yapılıp yapılmadığını sorun; yapılmadıysa ücretsiz olarak paslanmaya dayanıklı yeni cıvata takılır
+Kritik Fren pedalı plakasının kaynak hatası (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Belirtiler
+Otomatik vitesli araçlarda fren pedalı plakasının kaynağı yetersiz olabilir; plaka eğilir ya da yerinden çıkar, frenleme zayıflar. 29 Haziran - 31 Ağustos 2020 arasında üretilen araçlar
+Alırken kontrol edin
+2020 üretimi otomatik vitesli araçta yetkili serviste şasi numarasıyla fren pedalı geri çağırmasının (46i5) yapılıp yapılmadığını sorun
+Kritik Sürücü hava yastığının tam açılmaması (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Belirtiler
+Hava yastığı muhafazasındaki üretim hatası nedeniyle çarpışmada sürücü hava yastığı tam şişmeyebilir. Sürüşte belirti vermez. Ocak - Ağustos 2018 arasında üretilen araçlar
+Alırken kontrol edin
+2018 üretimi araçta yetkili serviste şasi numarasıyla sürücü hava yastığı geri çağırmasının (69Y9) yapılıp yapılmadığını sorun
+Kritik Ön koltuk bağlantısında çatlak (geri çağırma) 2019–2019 Onarım maliyeti düşük
+Belirtiler
+Ön koltuğun gövdeye bağlantı parçasında çatlak olabilir; çarpışmada koltuk yeterince tutmaz, yaralanma riski artar. Sürüşte belirti vermez. 2019 üretimi sınırlı sayıda araç
+Alırken kontrol edin
+2019 üretimi araçta yetkili serviste şasi numarasıyla ön koltuk geri çağırmasının (72J6) yapılıp yapılmadığını sorun
+Kritik A sütunu kaplamasının perde hava yastığı açılırken parçalanması (geri çağırma) Onarım maliyeti düşük
+Belirtiler
+A sütunu kaplamasının içindeki keçenin yapıştırıcısı dondurucu soğukta çözülebilir; perde hava yastığı açılınca kaplama parçaları kabine savrulabilir. Sürüşte belirti vermez. Yalnız ilk üretim, 19 Kasım 2017'ye kadar üretilen araçlar
+Alırken kontrol edin
+Satışın ilk aylarına ait araçta yetkili serviste şasi numarasıyla A sütunu kaplaması geri çağırmasının yapılıp yapılmadığını sorun; iki kaplama ücretsiz değiştirilir
+Orta Multimedya ekranının donması ve kendi kendine yeniden başlaması 2018–2021 Onarım maliyeti orta
+Belirtiler
+Ekran donar, kararır ya da sürüş sırasında yeniden başlar; Bluetooth ve telefon yansıtma (CarPlay / Android Auto) bağlantısı kopar, geri görüş kamerası açılmayabilir. Donanım arızasında ünite park halinde açılıp kapanarak aküyü boşaltabilir
+Alırken kontrol edin
+Test sürüşünde ekranı en az 15 dakika kullanın, telefonu bağlayın, geri vitese birkaç kez geçip kamerayı deneyin; serviste multimedya yazılım güncellemelerinin yapılıp yapılmadığını ve ünite değişimi olup olmadığını sorun
+Orta Ön amortisör sızıntısı ve ön takımdan vuruntu Onarım maliyeti orta
+Belirtiler
+Ön takımdan düşük hızda, tam dönüşte ya da çukura girerken tıkırtı ve vuruntu gelir; amortisörlerde yağ terlemesi görülür, araç tümseklerden sonra fazla yaylanır. Muayenede aks bağlantıları, yaylar ve amortisörler 4-5 yaşında ortalamadan sık not alıyor
+Alırken kontrol edin
+Amortisörlerde yağ izi olup olmadığına bakın; düşük hızda direksiyonu tam kırarak manevra yapın ve kasisten geçin, ön takımdan ses gelip gelmediğini dinleyin; amortisör üst takozu, salıncak burcu ve rotil kontrol ettirin
+Orta Elektrikli bagaj kapağı itici motorunun arızası 20.000 km sonrası 2018–2021 Onarım maliyeti orta
+Belirtiler
+Elektrikli bagaj kapağı butona tepki vermez, biraz kalkıp durur ya da yarıda kalır ve uyarı sesi verir; soğuk havada daha sık görülür. Sebep çoğunlukla itici motor (elektrikli amortisör), sensörü ya da kablosu
+Alırken kontrol edin
+Bagaj kapağını butondan, anahtardan ve kapak üzerindeki tuştan birkaç kez açıp kapatın; tam açılıp kapandığını ve takılmadan çalıştığını görün
+Orta Ayak boşluğuna ve bagaja su girmesi 2018–2021 Onarım maliyeti orta
+Belirtiler
+Yağmurdan sonra ön ayak boşluğunda (çoğunlukla yolcu tarafı) ya da bagaj ve stepne yuvasında su birikir; içeride nem, küf kokusu ve camlarda buğu olur. Kaynak çoğunlukla ön cam alt fitili, cam tavan tahliye boruları ya da stop lambası contası; sızıntı yerini bulmak zaman alabilir
+Alırken kontrol edin
+Paspasları kaldırıp halıyı ve altını elle yoklayın, stepne yuvasına bakın; cam tavanlıysa tahliye kanallarına su döküp akışı kontrol ettirin; serviste su alma şikayeti kaydı olup olmadığını sorun
+Tüm nesillerde (motor ve şanzıman) 8 sorun
 EA288-1.6TDI motorunda · 4
 Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta
 Belirtiler
@@ -98,18 +162,18 @@ Belirtiler
 AdBlue uyarısı ve geri sayım; sonunda araç çalışmaz
 Alırken kontrol edin
 AdBlue uyarısı geçmişini sorun; serviste sistem arıza kaydını okutun
-EA211-1.0TSI motorunda · 1
-Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
-Belirtiler
-Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
-Alırken kontrol edin
-Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
 EA211-1.5TSI-evo motorunda · 1
 Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük
 Belirtiler
 Soğuk motorla kalkışta ve yavaş seyirde kesik kesik çekiş, sarsıntı
 Alırken kontrol edin
 Soğuk motorla yavaş kalkış yapın; motor yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
+EA211-1.0TSI motorunda · 1
+Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
+Belirtiler
+Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
+Alırken kontrol edin
+Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
 7 ileri DSG şanzımanında · 2
 Kritik Mekatronik ünitesi (şanzıman beyni) arızası 2008–2013 Onarım maliyeti yüksek
 Belirtiler

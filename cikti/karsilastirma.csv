@@ -49,7 +49,7 @@ tucson,Hyundai,Tucson,"[2021, 2026, 'W']",2004–present,2004 | 2009 | 2015 | 20
 kona,Hyundai,Kona Elektrik,"[2019, 2026, 'D']",2017–present,2017 | 2023,aralikta,"başlangıç 2019 Wikipedia üretim aralığında (2017-günümüz); nesil başlangıcıyla eşleşmiyor [2017, 2023] (Türkiye lansmanı sonradan olabilir)"
 ioniq5,Hyundai,Ioniq 5,"[2022, 2026, 'W']",March 2021 – present,2021 | 2024,uyumlu,"başlangıç 2022, bir nesil başlangıcıyla (±1) uyumlu: [2021, 2024]"
 i10,Hyundai,i10,"[2020, 2026, 'W']",2007–present,2007 | 2013 | 2019,uyumlu,"başlangıç 2020, bir nesil başlangıcıyla (±1) uyumlu: [2007, 2013, 2019]"
-ceed,Kia,Ceed / XCeed,"[2018, 2026, 'W']",2006–present,2006 | 2012 | 2018,uyumlu,"başlangıç 2018, bir nesil başlangıcıyla (±1) uyumlu: [2006, 2012, 2018]"
+ceed,Kia,Ceed / XCeed,"[2018, 2026, 'W']",2006–present,2006 | 2012 | 2018 | 2023 | 2026,uyumlu,"başlangıç 2018, bir nesil başlangıcıyla (±1) uyumlu: [2006, 2012, 2018, 2023, 2026]"
 sportage,Kia,Sportage,"[2016, 2026, 'W']",1993–present,1993 | 2004 | 2010 | 2015 | 2021 | 2024,uyumlu,"başlangıç 2016, bir nesil başlangıcıyla (±1) uyumlu: [1993, 2004, 2010, 2015, 2021, 2024]"
 stonic,Kia,Stonic,"[2018, 2026, 'W']",2017–present,2017,uyumlu,"başlangıç 2018, bir nesil başlangıcıyla (±1) uyumlu: [2017]"
 niro,Kia,Niro,"[2017, 2026, 'W']",2016–present,2013 | 2016 | 2021 | 2026,uyumlu,"başlangıç 2017, bir nesil başlangıcıyla (±1) uyumlu: [2013, 2016, 2021, 2026]"
@@ -104,7 +104,7 @@ t10f,TOGG,T10F,"[2025, 2026, 'V']",2025–present,2025,uyumlu,"başlangıç 2025
 modely,Tesla,Model Y,"[2023, 2026, 'V']",January 2020 – present,2020,aralikta,başlangıç 2023 Wikipedia üretim aralığında (2020-günümüz); nesil başlangıcıyla eşleşmiyor [2020] (Türkiye lansmanı sonradan olabilir)
 model3,Tesla,Model 3,"[2023, 2026, 'D']",2017–present,2017,aralikta,başlangıç 2023 Wikipedia üretim aralığında (2017-günümüz); nesil başlangıcıyla eşleşmiyor [2017] (Türkiye lansmanı sonradan olabilir)
 sealu,BYD,Seal U,"[2024, 2026, 'V']",September 2020 – 2026 (China) ; 2023–present (export),2020 | 2023,uyumlu,"başlangıç 2024, bir nesil başlangıcıyla (±1) uyumlu: [2020, 2023]"
-seal,BYD,Seal,"[2024, 2026, 'D']",January 2025 – present,2025,celiski,"bizim başlangıç 2024, Wikipedia üretim başlangıcı 2025"
+seal,BYD,Seal,"[2024, 2026, 'D']",April 2024 – present,2024,uyumlu,"başlangıç 2024, bir nesil başlangıcıyla (±1) uyumlu: [2024]"
 atto3,BYD,Atto 3,"[2023, 2026, 'V']",January 2022 – present,2022 | 2025,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2022, 2025]"
 tiggo7,Chery,Tiggo 7,"[2023, 2026, 'V']",2016–present,2016 | 2018 | 2020 | 2021 | 2023 | 2024 | 2025 | 2026,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2016, 2018, 2020, 2021, 2023, 2024, 2025, 2026]"
 tiggo8,Chery,Tiggo 8 Pro,"[2023, 2026, 'V']",2017–present,2017 | 2020 | 2024 | 2025,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2017, 2020, 2024, 2025]"

@@ -80,52 +80,136 @@ Captur I 2013–2017 0.9 TCe
 1.2 TCe
 1.5 dCi
 Renault Captur Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 32 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 55 Değerlendirmeler Dokümanlar
 Renault Captur Kronik Sorunları
-32 bilinen sorun · önem sırasıyla · nesle göre
-5 kritik 9 yüksek 14 orta 4 düşük
-K9K-1.5dCi motorunda · 5
-Kritik Biyel yatağı aşınması ve sarması (2006 öncesi motorlar) 2001–2006 Onarım maliyeti yüksek
+55 bilinen sorun · önem sırasıyla · nesle göre
+9 kritik 12 yüksek 27 orta 7 düşük
+Captur II (makyajlı) 2024– 2 Captur II 2020–2024 5 Captur I (makyajlı) 2017–2020 6 Captur I 2013–2017 10 Tüm nesiller 32
+Captur II (makyajlı) 2024– 2 sorun
+Kritik Elektrikli park freni konum sensörünün yanlış takılması (geri çağırma) 2024–2025 Onarım maliyeti düşük
 Belirtiler
-Soğukta motordan vuruntu, yağ basıncı uyarısı; ihmal edilirse motor kilitlenir
+P düğmesine basıldığında, motor kapatıldığında, kemer çözüldüğünde ya da sürücü kapısı açıldığında park freni doğru devreye girmeyebilir ya da beklenmedik anda kilitlenebilir; araç yokuşta kayabilir
 Alırken kontrol edin
-Soğuk çalıştırmada motoru dinleyin, yağ değişim kayıtlarını (10–15 bin km aralık) isteyin
-Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; eğimli yerde P konumunda aracın kımıldamadığını deneyin
+Orta openR link multimedya ekranının kararması, beyaz kalması ya da donması 2024–2025 Onarım maliyeti düşük
 Belirtiler
-Motor aniden stop eder; supaplar eğilir, ağır motor hasarı olur
+Ekran siyah ya da beyaz kalır veya donar; navigasyon, radyo ve geri görüş kamerası görüntüsü gelmez, bazen ses kesilir; uzun süre kapatıp açınca geçici olarak düzelir
 Alırken kontrol edin
-Triger seti, devirdaim ve V kayışı değişim faturasını isteyin; 120 bin km'yi geçmişse değiştirin
-Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek
+Ekranı 15 dakika kullanın, geri vitese takıp kamerayı birkaç kez açın; openR link yazılım sürümünü kontrol edin, serviste uzaktan güncellemenin (3.2.0 ve sonrası) yüklenip yüklenmediğini sorun
+Captur II 2020–2024 5 sorun
+Yüksek 12 V akünün boşalması, ardı ardına uyarı mesajları 2020–2024 Onarım maliyeti düşük
 Belirtiler
-Zor çalışma, siyah duman, tekleme, güç kaybı ve arıza lambası
+Araç kartla açılmaz ya da çalışmaz; fren, şanzıman ve sürüş destek sistemi uyarıları birlikte yanar
 Alırken kontrol edin
-Enjektör geri dönüş testi ve enjektör / pompa değişim faturasını sorun
-Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek
+Aküyü test ettirin ve aracın birkaç gün bekledikten sonra sorunsuz çalıştığını görün; satıcıya akü değişimi ve yol yardımı geçmişini sorun
+Orta Easy Link multimedya ekranının kararması ya da donması 2020–2024 Onarım maliyeti orta
 Belirtiler
-Gaz verince ıslık sesi, mavi duman, çekiş kaybı, motor kısıtlı moda geçer
+Ekran siyah kalır, donar ya da görüntü ikiye bölünür; navigasyon, geri görüş kamerası ve bazı araç ayarları kullanılamaz, bazen klima kontrolü de kesilir
 Alırken kontrol edin
-Yükte ıslık sesi dinleyin; turbo değiştiyse yağ besleme ve dönüş borularının da yenilenip yenilenmediğini sorun
-Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta
+Ekranı 15 dakika kullanın, geri vitese takıp kamerayı birkaç kez açın; serviste yazılım güncellemesi ve teknik kampanya kaydını sorun
+Orta Klima kompresörünün iç arızası 2020–2020 Onarım maliyeti yüksek
 Belirtiler
-Rölanti dalgalanır, çekiş düşer, partikül filtresi uyarısı yanar
+Klima zaman zaman soğutmaz, sıcak hava üfler; kompresör devreye girip çıkar
 Alırken kontrol edin
-Arıza kayıtlarını cihazla okutun; yalnız kısa şehir içi kullanılmış araçta dikkatli olun
-H5Ft-1.2TCe motorunda · 3
-Kritik Aşırı yağ tüketimi ve motor hasarı 40.000 km sonrası 2012–2016 Onarım maliyeti yüksek
+Klimayı 10 dakika en soğukta çalıştırıp havalandırma çıkışındaki sıcaklığı kontrol edin; serviste kompresör değişimi ya da klima yazılım güncellemesi yapılıp yapılmadığını sorun
+Orta Anahtarsız kartın tanınmaması, aracın çalışmaması 2020–2024 Onarım maliyeti düşük
 Belirtiler
-Yağ seviyesi hızla düşer, egzozdan mavi duman, çekiş kaybı; yağ uyarısı geç yanar, motor sarabilir
+Kart algılanmadı uyarısı çıkar, araç kilitlenmez ya da çalışmaz; hırsızlık önleyici kilit sistemi (immobilizer) yeniden programlanınca düzelir
 Alırken kontrol edin
-Üretim tarihine bakın; yazılım güncellemesi, segman ya da motor değişimi faturasını isteyin, yağ çubuğunu kontrol edin
-Yüksek Triger zinciri uzaması ve gergi arızası Onarım maliyeti orta
+İki kartla da aracı birkaç kez açıp kilitleyin ve çalıştırın; serviste immobilizer yazılım güncellemesinin yapılıp yapılmadığını sorun
+Düşük Dijital gösterge panelinde görüntü ve sayaç hataları 2020–2024 Onarım maliyeti düşük
 Belirtiler
-Soğuk çalıştırmada ya da hızlanırken zincir şakırtısı; ilerlerse zincir atlar
+Gösterge ekranında görüntü bozulur ya da kararır, günlük kilometre sayacı kendi kendine sıfırlanır
 Alırken kontrol edin
-Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir değişimi ve yağ bakım kayıtlarını sorun
-Orta Emme supaplarında kurum birikmesi Onarım maliyeti orta
+Sürüş boyunca göstergeyi izleyin; serviste gösterge yazılımının güncel olup olmadığını sorun
+Captur I (makyajlı) 2017–2020 6 sorun
+Neslin tamamında · 5
+Kritik Sol ön emniyet kemeri sarıcısının bağlantı cıvatasının eksik ya da gevşek olması (geri çağırma) 2018–2018 Onarım maliyeti düşük
 Belirtiler
-Rölanti dalgalanır, tekleme ve stop etme görülür
+Belirti vermeyebilir; kemer sarıcısı yuvasından oynayabilir ve kaza anında kemer görevini yapamayabilir
 Alırken kontrol edin
-Sıcak motorda rölantinin düzgünlüğünü izleyin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
+Orta Multimedya ekranının (MediaNav / R-Link 2) donması, navigasyon hataları 2017–2019 Onarım maliyeti orta
+Belirtiler
+Ekran donar ya da kendi kendine kapanıp açılır; navigasyon takılır, Bluetooth bağlantısı kopar
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu bağlayıp navigasyonu açın; serviste yazılım güncellemesinin yapılıp yapılmadığını sorun
+Orta Kısa farların otomatik yükseklik ayarının bozulup aşağı bakması (geri çağırma) 2017–2017 Onarım maliyeti düşük
+Belirtiler
+Kısa farlar yolu yeterince aydınlatmaz, ışık hüzmesi fazla aşağıda kalır; gece görüş mesafesi düşer
+Alırken kontrol edin
+Karanlıkta düz bir duvara karşı far yüksekliğine bakın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
+Orta 12 V akünün erken bitmesi, start-stop sisteminin çalışmaması Onarım maliyeti düşük
+Belirtiler
+Start-stop devreye girmez ya da düzensiz çalışır; akü zayıfladığında göstergede uyarılar çıkar, aksesuarlar düzensiz çalışır
+Alırken kontrol edin
+Akünün yaşını ve test sonucunu kontrol ettirin; trafikte start-stop sisteminin motoru durdurup yeniden çalıştırdığına bakın
+Düşük Anahtarsız girişli araçlarda bagaj kapağının açılmaması Onarım maliyeti düşük
+Belirtiler
+Bagaj kapağı kart ya da kapak düğmesiyle açılmaz, kilit takılı kalır; bazen bagaj açık uyarısı yanlış verilir
+Alırken kontrol edin
+Bagaj kapağını kartla ve kapak düğmesiyle birkaç kez açıp kapatın
+1.5 dCi motorunda · 1
+Yüksek Soğuk ve nemli havada ara soğutucuda biriken buzun eriyip motora su olarak girmesi Onarım maliyeti orta
+Belirtiler
+Soğuk ve nemli havada yol yapıp park edilen araç sonraki çalıştırmada çalışmaz, marş sigortası atabilir; zorlanırsa motor zarar görebilir
+Alırken kontrol edin
+Serviste şasi numarasıyla ara soğutucu koruma maskesinin takılıp takılmadığını sorun; satıcıya kışın çalışmama yaşanıp yaşanmadığını sorun
+Captur I 2013–2017 10 sorun
+Neslin tamamında · 8
+Kritik Ön fren hortumunun çamurluk davlumbazına sürtüp sızdırması (geri çağırma) 2013–2015 Onarım maliyeti düşük
+Belirtiler
+Fren hidroliği azalır, fren pedalı yumuşar ve uzar; ileri durumda hortum patlayıp fren gücü düşebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; ön fren hortumlarında sürtme izi olup olmadığına ve hidrolik seviyesine baktırın
+Orta Multimedya ekranının (MediaNav / R-Link) donması ya da kendi kendine yeniden başlaması 2013–2017 Onarım maliyeti orta
+Belirtiler
+Ekran Renault logosunda takılır ya da sık sık kapanıp açılır; navigasyon, Bluetooth ve radyo kullanılamaz, bazen radyo açık görünür ama ses gelmez
+Alırken kontrol edin
+Ekranı 15 dakika kullanın, telefonu bağlayıp navigasyonu ve radyoyu açın; serviste yazılım güncellemesinin yapılıp yapılmadığını sorun
+Orta Kısa farların otomatik yükseklik ayarının bozulup aşağı bakması (geri çağırma) 2013–2017 Onarım maliyeti düşük
+Belirtiler
+Kısa farlar yolu yeterince aydınlatmaz, ışık hüzmesi fazla aşağıda kalır; gece görüş mesafesi düşer
+Alırken kontrol edin
+Karanlıkta düz bir duvara karşı far yüksekliğine bakın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
+Orta 12 V akünün erken bitmesi, start-stop sisteminin çalışmaması 2013–2017 Onarım maliyeti düşük
+Belirtiler
+Start-stop devreye girmez ya da düzensiz çalışır; akü zayıfladığında göstergede uyarılar çıkar, aksesuarlar düzensiz çalışır
+Alırken kontrol edin
+Akünün yaşını ve test sonucunu kontrol ettirin; trafikte start-stop sisteminin motoru durdurup yeniden çalıştırdığına bakın
+Orta Ön kapı kablo demetinin kopması: ayna, cam ve kilit arızaları 2013–2015 Onarım maliyeti orta
+Belirtiler
+Elektrikli ayna, cam ya da merkezi kilit zaman zaman çalışmaz; kapı açılıp kapandıkça arıza gelip gider
+Alırken kontrol edin
+Her iki ön kapıda camları, aynaları ve kilidi kapı açıkken ve kapalıyken birkaç kez deneyin
+Orta Ön viraj demiri burçlarından ve amortisörlerden ses 2013–2016 Onarım maliyeti orta
+Belirtiler
+Kasis ve bozuk yolda önden gıcırtı ve tıkırtı, arkadan vuruntu sesi gelir
+Alırken kontrol edin
+Bozuk yolda ve kasislerde camlar kapalı sürün; ön takım burçlarını, viraj demiri bağlantı çubuklarını ve amortisörleri lifte kontrol ettirin
+Orta Kapı fitilleri ve tahliye deliklerinden kabine su girmesi Onarım maliyeti düşük
+Belirtiler
+Yağmurdan sonra özellikle arka ayak boşluğunda halı ıslanır, camlar buğulanır, rutubet kokusu olur
+Alırken kontrol edin
+Halıların altına elinizle bakın; kapı fitillerini ve kapı altı tahliye deliklerini kontrol edin, gerekirse hortumla su testi yaptırın
+Düşük Anahtarsız girişli araçlarda bagaj kapağının açılmaması Onarım maliyeti düşük
+Belirtiler
+Bagaj kapağı kart ya da kapak düğmesiyle açılmaz, kilit takılı kalır; bazen bagaj açık uyarısı yanlış verilir
+Alırken kontrol edin
+Bagaj kapağını kartla ve kapak düğmesiyle birkaç kez açıp kapatın
+0.9 TCe motorunda · 1
+Kritik Akü artı kutup başının alternatöre değip kısa devre yapması (geri çağırma) 2013–2017 Onarım maliyeti düşük
+Belirtiler
+Motor bölmesinde kısa devre, yanık kokusu ve elektrik arızaları; en kötü durumda motor bölmesinde yangın çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; kaput altında akü artı kablosunun alternatöre değmediğine baktırın
+1.5 dCi motorunda · 1
+Yüksek Soğuk ve nemli havada ara soğutucuda biriken buzun eriyip motora su olarak girmesi 2013–2017 Onarım maliyeti orta
+Belirtiler
+Soğuk ve nemli havada yol yapıp park edilen araç sonraki çalıştırmada çalışmaz, marş sigortası atabilir; zorlanırsa motor zarar görebilir
+Alırken kontrol edin
+Serviste şasi numarasıyla ara soğutucu koruma maskesinin takılıp takılmadığını sorun; satıcıya kışın çalışmama yaşanıp yaşanmadığını sorun
+Tüm nesillerde (motor ve şanzıman) 32 sorun
 H5Ht-1.3TCe motorunda · 5
 Kritik Termostat gövdesinden soğutma suyu kaçağı 60.000–100.000 km 2018–2020 Onarım maliyeti yüksek
 Belirtiler
@@ -152,6 +236,48 @@ Belirtiler
 Rölanti düzensizleşir, gaz tepkisi tembelleşir, tüketim artar
 Alırken kontrol edin
 Sıcak motorda rölantiyi ve gaz tepkisini izleyin
+H5Ft-1.2TCe motorunda · 3
+Kritik Aşırı yağ tüketimi ve motor hasarı 40.000 km sonrası 2012–2016 Onarım maliyeti yüksek
+Belirtiler
+Yağ seviyesi hızla düşer, egzozdan mavi duman, çekiş kaybı; yağ uyarısı geç yanar, motor sarabilir
+Alırken kontrol edin
+Üretim tarihine bakın; yazılım güncellemesi, segman ya da motor değişimi faturasını isteyin, yağ çubuğunu kontrol edin
+Yüksek Triger zinciri uzaması ve gergi arızası Onarım maliyeti orta
+Belirtiler
+Soğuk çalıştırmada ya da hızlanırken zincir şakırtısı; ilerlerse zincir atlar
+Alırken kontrol edin
+Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir değişimi ve yağ bakım kayıtlarını sorun
+Orta Emme supaplarında kurum birikmesi Onarım maliyeti orta
+Belirtiler
+Rölanti dalgalanır, tekleme ve stop etme görülür
+Alırken kontrol edin
+Sıcak motorda rölantinin düzgünlüğünü izleyin
+K9K-1.5dCi motorunda · 5
+Kritik Biyel yatağı aşınması ve sarması (2006 öncesi motorlar) 2001–2006 Onarım maliyeti yüksek
+Belirtiler
+Soğukta motordan vuruntu, yağ basıncı uyarısı; ihmal edilirse motor kilitlenir
+Alırken kontrol edin
+Soğuk çalıştırmada motoru dinleyin, yağ değişim kayıtlarını (10–15 bin km aralık) isteyin
+Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek
+Belirtiler
+Motor aniden stop eder; supaplar eğilir, ağır motor hasarı olur
+Alırken kontrol edin
+Triger seti, devirdaim ve V kayışı değişim faturasını isteyin; 120 bin km'yi geçmişse değiştirin
+Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek
+Belirtiler
+Zor çalışma, siyah duman, tekleme, güç kaybı ve arıza lambası
+Alırken kontrol edin
+Enjektör geri dönüş testi ve enjektör / pompa değişim faturasını sorun
+Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek
+Belirtiler
+Gaz verince ıslık sesi, mavi duman, çekiş kaybı, motor kısıtlı moda geçer
+Alırken kontrol edin
+Yükte ıslık sesi dinleyin; turbo değiştiyse yağ besleme ve dönüş borularının da yenilenip yenilenmediğini sorun
+Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Rölanti dalgalanır, çekiş düşer, partikül filtresi uyarısı yanar
+Alırken kontrol edin
+Arıza kayıtlarını cihazla okutun; yalnız kısa şehir içi kullanılmış araçta dikkatli olun
 H4M-1.6-ETECH-HEV motorunda · 2
 Yüksek Elektrik motoruna yağ kaçması, motor aşırı ısınması 2019–2024 Onarım maliyeti yüksek
 Belirtiler
@@ -232,6 +358,12 @@ Belirtiler
 Soğukta birinci viteste kalkış sarsıntılı, dur-kalkta titreme
 Alırken kontrol edin
 Soğuk motorla dur-kalk trafikte ve hafif yokuşta deneyin; yazılım güncelleme geçmişini serviste sorun
+6 ileri EDC şanzımanında · 1
+Yüksek Kuru kavrama titremesi ve şanzıman beyni arızası 2011–2018 Onarım maliyeti yüksek
+Belirtiler
+Kalkışta titreme ve sarsıntı, vites geçişlerinde vuruntu, kayma; araç aniden boşa düşebilir, uyarı lambası yanar
+Alırken kontrol edin
+Soğuk ve sıcak şanzımanla dur-kalk trafikte deneyin; kavrama, keçe ve şanzıman beyni değişim kayıtlarını ve uzatılmış garanti işlemlerini yetkili serviste şasi numarasıyla sorun
 E-Tech multi-mode otomatik şanzımanında · 3
 Yüksek Elektrik motoru mili contasından şanzıman yağı kaçağı 2019–2024 Onarım maliyeti yüksek
 Belirtiler
@@ -248,12 +380,6 @@ Belirtiler
 Geçişlerde sarsıntı, yokuşta motor bağırır, römork çekerken güç kaybı
 Alırken kontrol edin
 Yarım saatten uzun ve dik yokuş içeren bir test sürüşü yapın
-6 ileri EDC şanzımanında · 1
-Yüksek Kuru kavrama titremesi ve şanzıman beyni arızası 2011–2018 Onarım maliyeti yüksek
-Belirtiler
-Kalkışta titreme ve sarsıntı, vites geçişlerinde vuruntu, kayma; araç aniden boşa düşebilir, uyarı lambası yanar
-Alırken kontrol edin
-Soğuk ve sıcak şanzımanla dur-kalk trafikte deneyin; kavrama, keçe ve şanzıman beyni değişim kayıtlarını ve uzatılmış garanti işlemlerini yetkili serviste şasi numarasıyla sorun
 Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.

@@ -80,10 +80,99 @@ Mini Cooper ailesi
 Mini Cooper Clubman
 Mini Cooper Electric
 Mini Cooper Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 13 Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 29 Değerlendirmeler Dokümanlar
 Mini Cooper Kronik Sorunları
-13 bilinen sorun · önem sırasıyla · nesle göre
-1 kritik 3 yüksek 7 orta 2 düşük
+29 bilinen sorun · önem sırasıyla · nesle göre
+4 kritik 3 yüksek 16 orta 6 düşük
+Mini F66 2024– 3 Mini F56 (makyajlı) 2018–2024 5 Mini F56 2014–2018 8 Tüm nesiller 13
+Mini F66 2024– 3 sorun
+Kritik Entegre fren ünitesi geri çağırması 2024–2024 Onarım maliyeti düşük
+Belirtiler
+Fren güçlendirmesini, ABS'yi ve denge kontrolünü tek gövdede toplayan fren ünitesinin elektroniği arızalanabilir; fren pedalı birden sertleşir, daha çok basmak gerekir, ABS ve denge kontrolü devre dışı kalabilir. Frenler mekanik olarak çalışmaya devam eder
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla entegre fren sistemi geri çağırmasının yapılıp yapılmadığını sorun; göstergede fren ya da denge kontrolü uyarısı olmamalı
+Kritik Ön emniyet kemeri makarası geri çağırması 2025–2025 Onarım maliyeti düşük
+Belirtiler
+Sürücü bir şey fark etmez. Üretimde ön emniyet kemeri makaralarındaki burulma çubuğu hasar görmüş olabilir; kemer çarpışmada yolcuyu doğru tutmayabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun
+Orta Yuvarlak multimedya ekranının yazılım hataları 2024–2026 Onarım maliyeti düşük
+Belirtiler
+Multimedya kendi kendine yeniden başlar, geç açılır; navigasyon, Bluetooth, ses ve sesli komut ara ara çalışmaz, bazı ekranlar ve uygulamalar görünmez; güncelleme sonrası telefon otomatik bağlanmayabilir. Çözümü aracın tüm yazılımının güncellenmesidir
+Alırken kontrol edin
+Telefonu bağlayıp 15 dakika navigasyon, müzik ve sesli komut kullanın; aracın yazılım sürümünü ve son güncellemenin yapılıp yapılmadığını serviste sorun
+Mini F56 (makyajlı) 2018–2024 5 sorun
+Neslin tamamında · 4
+Orta Klima yoğuşma suyu tahliyesinden ayak boşluğuna su girmesi 2018–2024 Onarım maliyeti düşük
+Belirtiler
+Ön ayak boşluğu halısı ıslanır, içeride rutubet ve küf kokusu olur; klima çalıştıkça artar. Klima ünitesinin altındaki yoğuşma suyu hortumunun contası ezilir ya da yerinden çıkar ve su kabine akar
+Alırken kontrol edin
+Ön ayak boşluklarında halıyı bastırıp nem olup olmadığına bakın, küf kokusuna dikkat edin; klima çalıştıktan sonra ıslanıyorsa tahliye hortumu kontrol ettirilmeli
+Orta Apple CarPlay / Android Auto bağlantısının kopması 2018–2024 Onarım maliyeti düşük
+Belirtiler
+Telefon bağlantısı ara ara kopar, CarPlay açılmaz ya da donar, Bluetooth yeniden bağlanmaz; navigasyon ve multimedya yavaşlar, bazen sistem yeniden başlar. Çoğu zaman yazılım güncellemesi ya da yeniden başlatma düzeltir
+Alırken kontrol edin
+Telefonu bağlayıp 15 dakika CarPlay ya da Android Auto ile navigasyon ve müzik kullanın; yazılım sürümünü serviste sorun
+Orta Ön salıncak burçlarının aşınıp ses yapması 100.000–160.000 km Onarım maliyeti düşük
+Belirtiler
+Yaşla birlikte ön takımdan kasiste ve bozuk yolda tok ses ya da gıcırtı gelir; arka amortisör takozları da çatlayabilir
+Alırken kontrol edin
+Kasis ve bozuk yoldan yavaşça geçip ön taraftan ses dinleyin; burç ve takozları lift üstünde kontrol ettirin
+Düşük Kapı fitilinin orta direkte boyayı aşındırması 2018–2024 Onarım maliyeti düşük
+Belirtiler
+Kapı fitili orta direğin alt kısmında boyaya sürtünür, boya incelir ve metal görünür; bakımsız kalırsa paslanma başlar
+Alırken kontrol edin
+Kapıları açıp orta direğin alt kısmında ve kapı kenarlarında boya aşınmasına bakın
+Cabrio gövdesinde · 1
+Orta Elektrikli kumaş tavanın yarıda kalması ya da kapanmaması 2018–2024 Onarım maliyeti yüksek
+Belirtiler
+Tavan kapanmaz, yarıda durur ya da yerine tam oturmaz ve su alır; göstergede tavan güvenli değil uyarısı çıkar. Neden çoğu zaman konum sensörü, tavan beyni ya da mekanizmadır; onarımı pahalıdır
+Alırken kontrol edin
+Tavanı birkaç kez tam açıp kapatın, her seferinde uyarı çıkmadan bitmeli; tavanın kenarlarında ve iç döşemede su izi arayın
+Mini F56 2014–2018 8 sorun
+Neslin tamamında · 7
+Kritik Ön yolcu hava yastığı geri çağırması 2014–2016 Onarım maliyeti düşük
+Belirtiler
+Sürücü bir şey fark etmez. Üretim hatası yüzünden ön yolcu hava yastığı düşük hızlı çarpışmada doğru açılmayabilir; ayrıca koltuk minderi değişmiş araçlarda yolcu algılama minderi yanlış programlanmış olabilir ve hava yastığı gerektiğinde devreye girmeyebilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ön yolcu hava yastığı ve yolcu algılama minderi geri çağırmalarının yapılıp yapılmadığını sorun
+Orta Klima yoğuşma suyu tahliyesinden ayak boşluğuna su girmesi 2014–2018 Onarım maliyeti düşük
+Belirtiler
+Ön ayak boşluğu halısı ıslanır, içeride rutubet ve küf kokusu olur; klima çalıştıkça artar. Klima ünitesinin altındaki yoğuşma suyu hortumunun contası ezilir, hortum ısı kalkanına dayanır ya da yerinden çıkar ve su dışarı yerine kabine akar
+Alırken kontrol edin
+Ön ayak boşluklarında halıyı bastırıp nem olup olmadığına bakın, küf kokusuna dikkat edin; yağmurdan sonra değil klima çalıştıktan sonra ıslanıyorsa tahliye hortumu kontrol ettirilmeli
+Orta Ön salıncak burçlarından ses gelmesi 2014–2016 Onarım maliyeti düşük
+Belirtiler
+Bozuk yolda, kasiste ve hemzemin geçitte ön takımdan çıtırtı ya da gıcırtı gelir; sıcak havada ve düşük hızda belirginleşir. Erken üretimde salıncak burcu ve bağlantı braketi değiştirilerek giderilir
+Alırken kontrol edin
+Test sürüşünde kasis ve bozuk yoldan yavaşça geçin, ön taraftan ses dinleyin; burç değişiminin yapılıp yapılmadığını servis kaydından sorun
+Orta Multimedya ve navigasyon yazılım hataları 2014–2018 Onarım maliyeti orta
+Belirtiler
+Bluetooth telefon bağlantısı kopar, navigasyon donar ya da yavaş çalışır, sistem kendi kendine yeniden başlar ya da yeniden başlatma döngüsüne girer; ekranda ölü pikseller çıkabilir. Apple CarPlay 2017 ortası üretimle geldi, ilk sürümlerde bağlantı kopuyordu
+Alırken kontrol edin
+Telefonu bağlayıp 15 dakika müzik ve navigasyon kullanın, ekranı ölü piksel için kontrol edin; yazılım sürümünü serviste sorun
+Düşük Kapı fitilinin orta direkte boyayı aşındırması 2014–2018 Onarım maliyeti düşük
+Belirtiler
+Kapı fitili orta direğin alt kısmında boyaya sürtünür, boya incelir ve metal görünür; bakımsız kalırsa paslanma başlar
+Alırken kontrol edin
+Kapıları açıp orta direğin alt kısmında ve kapı kenarlarında boya aşınmasına bakın
+Düşük Parlak siyah dış trim parçalarının solması 2014–2018 Onarım maliyeti düşük
+Belirtiler
+Ön plaka arkasındaki ve çevresindeki parlak siyah plastikler morumsu renge döner, dış plastikler zamanla sertleşip kırılganlaşır
+Alırken kontrol edin
+Ön tampon ve plaka çevresindeki siyah trimlere gün ışığında bakın
+Düşük Direksiyon korna butonu ve küçük kumandaların arızası 2014–2018 Onarım maliyeti düşük
+Belirtiler
+Korna çalmaz ya da ara ara çalışır; klima kanal kapakçığı motorları ve bazı küçük düğmeler çalışmayabilir
+Alırken kontrol edin
+Kornayı direksiyonun farklı noktalarından deneyin; klimada hava yönünü ve sıcaklığı değiştirip tüm çıkışlardan hava geldiğini kontrol edin
+Cabrio gövdesinde · 1
+Orta Elektrikli kumaş tavanın yarıda kalması ya da kapanmaması 2016–2018 Onarım maliyeti yüksek
+Belirtiler
+Tavan kapanmaz, yarıda durur ya da yerine tam oturmaz ve su alır; göstergede tavan güvenli değil uyarısı çıkar. Neden çoğu zaman konum sensörü, tavan beyni ya da mekanizmadır; onarımı pahalıdır
+Alırken kontrol edin
+Tavanı birkaç kez tam açıp kapatın, her seferinde uyarı çıkmadan bitmeli; tavanın kenarlarında ve iç döşemede su izi arayın
+Tüm nesillerde (motor ve şanzıman) 13 sorun
 B47-2.0d motorunda · 3
 Yüksek EGR soğutucusunun içten çatlayıp soğutma suyu kaçırması 80.000 km sonrası 2015–2017 Onarım maliyeti orta
 Belirtiler
