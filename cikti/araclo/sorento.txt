@@ -64,15 +64,251 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 Derslere Başla
 Giriş Yap
 Kia Sorento Kronik Sorunları
-Detaylar, kullanıcı değerlendirmeleri ve dokümanlar
+6 nesil · 4 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
 Model
 Kia Sorento
 Kia Sorento genel bakış
+Sorento MQ4 (makyajlı) Hibrit 2024– 1.6 T-GDI HEV
+Sorento MQ4 Hibrit 2021–2024 1.6 T-GDI HEV
+Sorento UM 2015–2019 2.0 CRDi
+Sorento XM 2010–2014 2.2 CRDi
+Sorento BL (makyajlı) 2007–2010 2.5 CRDi
+Sorento BL 2003–2006 2.5 CRDi
 Kia Sorento Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar Değerlendirmeler Dokümanlar
+Detaylar Kronik Sorunlar 44 Değerlendirmeler Dokümanlar
 Kia Sorento Kronik Sorunları
-Kayıtlı sorun yok
-Bu araç için onaylanmış kronik sorun kaydı henüz yok.
+44 bilinen sorun · önem sırasıyla · nesle göre
+13 kritik 6 yüksek 13 orta 12 düşük
+Sorento MQ4 (makyajlı) 2024– 1 Sorento MQ4 2021–2024 3 Sorento UM 2015–2019 4 Sorento XM 2010–2014 11 Sorento BL (makyajlı) 2007–2010 5 Sorento BL 2003–2006 4 Tüm nesiller 16
+Sorento MQ4 (makyajlı) 2024– 1 sorun
+Kritik Gövde beyni yazılım hatasıyla farların ve stop lambalarının sönmesi (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Belirtiler
+Sürüş sırasında kısa farlar ve arka lambalar bir anlığına söner, sonra kendiliğinden yanar
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla gövde beyni yazılım güncellemesinin yapılıp yapılmadığını sorun
+Sorento MQ4 2021–2024 3 sorun
+Kritik Ön emniyet kemeri gerdiricisinin patlayarak parça fırlatması (geri çağırma) 2021–2022 Onarım maliyeti düşük
+Belirtiler
+Kaza anına kadar belirti vermez; çarpışmada gerdirici patlayıp kabine metal parça fırlatabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ön emniyet kemeri gerdiricisi geri çağırmasının yapılıp yapılmadığını sorun
+Orta Geri görüş kamerası bağlantı klipslerinin kırılması (geri çağırma) 2022–2023 Onarım maliyeti düşük
+Belirtiler
+Geri viteste kamera görüntüsü kayık, titrek gelir ya da ekranda düzgün görünmez
+Alırken kontrol edin
+Geri vitese birkaç kez takıp kamera görüntüsünün düz ve net geldiğini kontrol edin; şasi numarasıyla kamera geri çağırmasının yapılıp yapılmadığını sorun
+Düşük Multimedya ekranının donması ve Apple CarPlay bağlantı sorunları 2021–2023 Onarım maliyeti düşük
+Belirtiler
+Multimedya ekranı donar, navigasyon geç tepki verir; kablosuz ya da kablolu CarPlay bağlantısı kopar, radyo ve Bluetooth zaman zaman çalışmaz
+Alırken kontrol edin
+Telefonunuzu kablolu ve kablosuz bağlayıp navigasyonu 15 dakika kullanın; multimedya yazılımının güncel olup olmadığını serviste sorun
+Sorento UM 2015–2019 4 sorun
+Neslin tamamında · 3
+Orta Direksiyon kolonundan vuruntu, gıcırtı ve boşluk 50.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Düşük hızda ya da dururken direksiyon çevrilince direksiyon simidinde hissedilen tıkırtı ve gıcırtı; zamanla direksiyonda boşluk oluşur
+Alırken kontrol edin
+Araç dururken ve yürüme hızında direksiyonu iki yana çevirip tıkırtı ve boşluk olup olmadığını kontrol edin; elektrikli direksiyon için uzatılmış garantinin geçerli olup olmadığını serviste sorun
+Düşük Elektronik donanım arızaları: anahtarsız giriş, multimedya, cam motorları Onarım maliyeti orta
+Belirtiler
+Anahtarsız giriş kapıyı açmaz ya da Start düğmesi anahtarı görmez; multimedya ekranı takılır, cam otomatik modu ya da gösterge aydınlatması çalışmaz, sis farları arızalanır
+Alırken kontrol edin
+Tüm kumandaları, ekran fonksiyonlarını, camları ve aydınlatmaları tek tek deneyin; yanıt vermeyen düğmeleri not edin
+Düşük Boyanın kolay çizilmesi ve krom aksamın bozulması Onarım maliyeti düşük
+Belirtiler
+Boya yumuşaktır, kolay çizilir ve solabilir; krom çıtalar ve süsler zamanla matlaşıp atar
+Alırken kontrol edin
+Gün ışığında boyayı, özellikle kapı kenarları ve kaput önünü inceleyin; krom çıtalarda kabarma ve lekeye bakın
+2.0 CRDi motorunda · 1
+Kritik Kalorifer ek ısıtıcısı (PTC) soketinin aşırı ısınması, yangın riski (geri çağırma) 2015–2019 Onarım maliyeti düşük
+Belirtiler
+Çoğu zaman önceden belirti vermez; kalorifer çalışırken torpido altından yanık plastik kokusu gelebilir, ileri durumda soket erir ve yangın çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ek ısıtıcı geri çağırmasının (klima beyni yazılım güncellemesi, ısıtıcı ve soket kontrolü) yapılıp yapılmadığını sorun; kaloriferi en sıcakta çalıştırıp koku olup olmadığına bakın
+Sorento XM 2010–2014 11 sorun
+Kritik ABS beyninde kısa devre, yangın riski (geri çağırma) 2011–2014 Onarım maliyeti düşük
+Belirtiler
+Çoğu zaman önceden belirti vermez; araç kapalı ve park halindeyken bile motor bölmesinde duman ya da yanık kokusu çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ABS beyni geri çağırmasının (sigorta değişimi) yapılıp yapılmadığını sorun; motor bölmesinde ABS ünitesi çevresinde yanık ya da erime izi arayın
+Kritik Kalorifer ek ısıtıcısı (PTC) soketinin aşırı ısınması, yangın riski (geri çağırma) 2012–2014 Onarım maliyeti düşük
+Belirtiler
+Çoğu zaman önceden belirti vermez; kalorifer çalışırken yanık plastik kokusu gelebilir, ileri durumda soket erir ve yangın çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ek ısıtıcı geri çağırmasının (kalorifer rölesi değişimi, ısıtıcı ve soket kontrolü) yapılıp yapılmadığını sorun
+Kritik Direksiyon hava yastığı kablo makarasının (spiral) kopması 2011–2014 Onarım maliyeti düşük
+Belirtiler
+Hava yastığı uyarı lambası yanık kalır; korna ve direksiyondaki ses, telefon ve hız sabitleyici tuşları çalışmaz ya da aralıklı çalışır
+Alırken kontrol edin
+Kontağı açınca hava yastığı lambası birkaç saniyede sönmeli; direksiyonu iki yana sonuna kadar çevirirken korna ve direksiyon tuşlarını deneyin
+Kritik Fren lambası müşürünün takılması (geri çağırma) 2010–2011 Onarım maliyeti düşük
+Belirtiler
+Frene basınca stop lambaları aralıklı yanar ya da hiç yanmaz; ESP arıza lambası yanabilir, otomatik vites kolu P konumundan çıkmayabilir
+Alırken kontrol edin
+Birine stop lambalarını izletirken frene birkaç kez basın; yetkili serviste şasi numarasıyla fren lambası müşürü geri çağırmasının doğru parçayla yapılıp yapılmadığını sorun
+Yüksek Alt gövde, traversler ve arka salıncak bağlantılarının paslanması Onarım maliyeti orta
+Belirtiler
+Ön ve arka travers dikişlerinde, arka salıncak ve yay yuvalarında kabaran pas; ileri durumda arkadan vuruntu gelir, salıncak bağlantıları zayıflar
+Alırken kontrol edin
+Aracı lifte aldırıp traverslere, arka salıncak bağlantılarına, yay yuvası kenarlarına ve marşpiyel arkasına bakın; tuzlu yol bölgesinden gelen araçta pas derinliğini ustaya kontrol ettirin
+Orta Porya rulmanlarının erken bozulması 60.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Hızla artan uğultu duyulur, virajda ses değişir; 18-19 inç jantlı araçlarda daha erken başlar
+Alırken kontrol edin
+Test sürüşünde 60-100 km/s arasında uğultuya kulak verin; lifte tekerlekleri elle sallayıp boşluk arayın
+Orta Elektrikli direksiyon bağlantı kaplininin aşınması 2013–2014 Onarım maliyeti düşük
+Belirtiler
+Düşük hızda ya da dururken direksiyon çevrilince direksiyon simidinde hissedilen tok bir tıkırtı gelir
+Alırken kontrol edin
+Araç dururken ve yürüme hızında direksiyonu iki yana çevirip tıkırtı olup olmadığını dinleyin
+Düşük Ön amortisör üst yatakları ve viraj demiri bağlantılarından ses 40.000–60.000 km Onarım maliyeti düşük
+Belirtiler
+Yavaşta direksiyon hızlıca çevrilince önden gıcırtı ya da hırıltı gelir; bozuk yolda önden tok vuruntu duyulur
+Alırken kontrol edin
+Park ederken direksiyonu iki yana çevirip önden gelen sesi dinleyin; bozuk yolda yavaş sürüp vuruntu olup olmadığına bakın
+Düşük Multimedya cihazının takılması ve geri görüş kamerasının görüntü vermemesi Onarım maliyeti düşük
+Belirtiler
+Soğukta multimedya ekranı donar ya da tepki vermez; geri viteste kamera görüntüsü gelmez ya da bozuk gelir, yıkamadan sonra kesilebilir
+Alırken kontrol edin
+Multimedyayı birkaç dakika kullanın, geri vitese birkaç kez takıp kamera görüntüsünü kontrol edin
+Düşük Anahtarsız giriş ve merkezi kilit arızaları Onarım maliyeti düşük
+Belirtiler
+Kapı kolu düğmeleri ya da Start düğmesi anahtarı algılamaz; soğukta merkezi kilit takılır, uzun süre kullanılmayan kilit göbeği sıkışıp anahtarla açılmaz
+Alırken kontrol edin
+Tüm kapıları kol düğmesiyle ve kumandayla kilitleyip açın, anahtarı kapı kilidinde de deneyin
+Düşük İç trimin çabuk aşınması: direksiyon kaplaması ve boyalı plastikler 100.000 km sonrası Onarım maliyeti düşük
+Belirtiler
+Direksiyon kaplaması soyulur, boyalı plastikler kolay çizilir; soğukta ve bozuk yolda klips gıcırtıları ve ikinci sıra koltuk sırtından tıkırtı gelir
+Alırken kontrol edin
+Direksiyon simidi ve orta konsol plastiklerindeki aşınmaya bakın, bozuk yolda iç ses dinleyin
+Sorento BL (makyajlı) 2007–2010 5 sorun
+Neslin tamamında · 4
+Kritik Arka aks salıncak bağlantı braketlerinin paslanıp kopması 2007–2010 Onarım maliyeti yüksek
+Belirtiler
+Arkadan vuruntu ve tıkırtı gelir, araç düz giderken yalpalar; ileri durumda salıncak bağlantısı aks ya da şasiden kopar, arka aks yerinden oynar
+Alırken kontrol edin
+Aracı lifte aldırıp arka aks üzerindeki salıncak braketlerine ve şasinin arka traverslerine bakın; kabarmış pas, delik ya da yeni kaynak izi varsa almayın
+Kritik ABS beynine nem girip kısa devre yapması, yangın riski (geri çağırma) 2007–2009 Onarım maliyeti düşük
+Belirtiler
+Çoğu zaman önceden belirti vermez; araç kapalı ve park halindeyken bile motor bölmesinde duman ya da yanık kokusu çıkabilir
+Alırken kontrol edin
+Yetkili serviste şasi numarasıyla ABS beyni geri çağırmasının (beslemeyi kesen röle eklenmesi) yapılıp yapılmadığını sorun; motor bölmesinde ABS ünitesi çevresinde yanık ya da erime izi arayın
+Kritik Fren lambası müşürünün takılması (geri çağırma) 2007–2010 Onarım maliyeti düşük
+Belirtiler
+Frene basınca stop lambaları yanmaz ya da pedal bırakılınca yanık kalır; ESP arıza lambası yanar, hız sabitleyici frenle kapanmaz, otomatik vites kolu P konumundan çıkmayabilir
+Alırken kontrol edin
+Birine stop lambalarını izletirken frene birkaç kez basın; yetkili serviste şasi numarasıyla fren lambası müşürü geri çağırmasının yapılıp yapılmadığını sorun
+Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük
+Belirtiler
+Kalorifer ve klima fanı yalnız en yüksek kademede çalışır, alt kademelerde hava gelmez
+Alırken kontrol edin
+Fanı tüm kademelerde tek tek açıp hava akışının kademeyle değiştiğini kontrol edin
+2.5 CRDi motorunda · 1
+Yüksek Yakıt deposu iç kaplamasının dökülüp yakıt sistemini tıkaması Onarım maliyeti yüksek
+Belirtiler
+Özellikle yüklü hızlanmada motor tekler ya da stop eder; yakıt filtresi sık sık tıkanır, filtre değişince sorun kısa süre geçip geri gelir
+Alırken kontrol edin
+Test sürüşünde yokuşta ve otoyol girişinde tam gaz deneyin; servis kayıtlarında sık yakıt filtresi değişimi ya da depo değişimi olup olmadığına bakın
+Sorento BL 2003–2006 4 sorun
+Neslin tamamında · 3
+Kritik Arka aks salıncak bağlantı braketlerinin paslanıp kopması 2003–2006 Onarım maliyeti yüksek
+Belirtiler
+Arkadan vuruntu ve tıkırtı gelir, araç düz giderken yalpalar; ileri durumda salıncak bağlantısı aks ya da şasiden kopar, arka aks yerinden oynar ve fren borusu zarar görebilir
+Alırken kontrol edin
+Aracı lifte aldırıp arka aks üzerindeki salıncak braketlerine ve şasinin arka traverslerine bakın; kabarmış pas, delik ya da yeni kaynak izi varsa almayın
+Kritik Fren lambası müşürünün takılması (geri çağırma) 2006–2006 Onarım maliyeti düşük
+Belirtiler
+Frene basınca stop lambaları yanmaz ya da pedal bırakılınca yanık kalır; ESP arıza lambası yanar, hız sabitleyici frenle kapanmaz, otomatik vites kolu P konumundan çıkmayabilir
+Alırken kontrol edin
+Birine stop lambalarını izletirken frene birkaç kez basın; yetkili serviste şasi numarasıyla fren lambası müşürü geri çağırmasının yapılıp yapılmadığını sorun
+Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük
+Belirtiler
+Kalorifer ve klima fanı yalnız en yüksek kademede çalışır, alt kademelerde hava gelmez
+Alırken kontrol edin
+Fanı tüm kademelerde tek tek açıp hava akışının kademeyle değiştiğini kontrol edin
+2.5 CRDi motorunda · 1
+Yüksek Yakıt deposu iç kaplamasının dökülüp yakıt sistemini tıkaması Onarım maliyeti yüksek
+Belirtiler
+Özellikle yüklü hızlanmada ve otoyola katılırken motor tekler ya da stop eder; yakıt filtresi sık sık tıkanır, filtre değişince sorun kısa süre geçip geri gelir
+Alırken kontrol edin
+Test sürüşünde yokuşta ve otoyol girişinde tam gaz deneyin; servis kayıtlarında sık yakıt filtresi değişimi, enjektör ya da depo değişimi olup olmadığına bakın
+Tüm nesillerde (motor ve şanzıman) 16 sorun
+A-2.5CRDi motorunda · 4
+Kritik Alt triger zincirinin aşınıp kopması Onarım maliyeti yüksek
+Belirtiler
+Önden zincir sesi; yağ pompası ve denge millerini çeviren alt zincir koparsa ana zincir de zarar görür, motor durur
+Alırken kontrol edin
+Soğuk çalıştırmada zincir sesi dinleyin, zincir değişim kaydını sorun
+Yüksek Enjektör altındaki bakır pulların yanması Onarım maliyeti orta
+Belirtiler
+Enjektör çevresinden kompresyon kaçar, motor üstünde kurum ve yağda çamurlaşma oluşur; ihmal edilirse motor zarar görür
+Alırken kontrol edin
+Enjektörlerin çevresinde kurum ve kaçak izi arayın
+Yüksek Yağ emme süzgecinin tıkanması Onarım maliyeti yüksek
+Belirtiler
+Yağ basıncı düşer, yataklar sarar ve motordan vuruntu gelir
+Alırken kontrol edin
+Yağ değişim aralıklarını sorun; çalışırken yağ lambasının yanmadığını kontrol edin
+Orta Turbo arızası Onarım maliyeti orta
+Belirtiler
+Güç kaybı, turbodan alışılmadık ses ve aşırı duman
+R-2.0CRDi motorunda · 5
+Yüksek Enjektör ve yüksek basınç yakıt pompası arızası 100.000 km sonrası Onarım maliyeti yüksek
+Belirtiler
+Zor çalışma, tekleme ve duman; pompa dağılırsa tüm yakıt sistemi değişir
+Alırken kontrol edin
+Kaliteli yakıt ve yakıt filtresi değişim geçmişini sorun
+Orta Dizel partikül filtresinin tıkanması ve yağ seviyesinin yükselmesi 100.000–160.000 km Onarım maliyeti yüksek
+Belirtiler
+Partikül filtresi uyarısı, güç kısıtlı mod; rejenerasyon tamamlanamazsa yağ seviyesi yükselir
+Alırken kontrol edin
+Yağ çubuğunda seviyenin üst sınırı aşmadığını kontrol edin, aracın kullanım şeklini sorun
+Orta EGR valfinin kurumlanması ve takılması 60.000–150.000 km Onarım maliyeti orta
+Belirtiler
+Arıza lambası yanar, çekiş düşer, güç kısıtlı moda geçer
+Orta Krank kasnağı titreşim sönümleyicisinin bozulması 80.000–100.000 km Onarım maliyeti orta
+Belirtiler
+Motor önünden tıkırtı ya da takırtı gelir; ses çoğu zaman zincir sanılır
+Alırken kontrol edin
+Rölantide motor önünden gelen sesi dinleyin, kasnağın değişip değişmediğini sorun
+Orta Değişken kanatlı turbo aktüatörünün takılması 100.000–180.000 km Onarım maliyeti orta
+Belirtiler
+Turbo basıncı düşer, güç kaybı ve güç kısıtlı mod
+R-2.2CRDi motorunda · 3
+Orta EGR valfi ve dizel partikül filtresi tıkanması 100.000 km sonrası Onarım maliyeti orta
+Belirtiler
+Arıza lambası, sarsıntılı çalışma, güç kaybı ve devir kısıtlaması
+Alırken kontrol edin
+Kısa mesafede kullanılmış araçta filtre durumunu cihazla kontrol ettirin
+Orta Turbo ayar mekanizmasının takılması Onarım maliyeti orta
+Belirtiler
+Güç kaybı, arıza lambası, araç güç kısıtlamasına geçer
+Düşük Triger zinciri gergisi ve kılavuzlarından ses Onarım maliyeti orta
+Belirtiler
+Çalıştırmada önden tıkırtı; bu bölgedeki ses çoğu zaman krank kasnağının titreşim sönümleyicisinden gelir
+Alırken kontrol edin
+Soğuk çalıştırmada önden gelen sesin zincirden mi kasnaktan mı geldiğini ayırt ettirin
+GAMMA2-1.6TGDI-HEV motorunda · 4
+Orta Motor yağına yakıt ve nem karışması Onarım maliyeti düşük
+Belirtiler
+Yağ seviyesi yükselir, yağ tüketimi ve beyaz duman görülebilir; kışın ve kısa yolda belirgin
+Alırken kontrol edin
+Yağ çubuğunda seviyenin üst sınırı aşmadığını kontrol edin, motor ve hibrit yazılım güncellemelerini sorun
+Orta 12 V akünün boşalması Onarım maliyeti orta
+Belirtiler
+Kapı açılmaz ya da araç çalışmaz, hibrit sistem uyarısı ve güç kısıtlaması görülür
+Alırken kontrol edin
+Hibrit sistem uyarısı geçmişini ve batarya yönetim yazılımı güncellemesini serviste sorun
+Düşük İnverter soğutma suyu uyarısı ve su pompası zorlanması 2021–2022 Onarım maliyeti orta
+Belirtiler
+Gösterge yanlışlıkla soğutma suyu eksik uyarısı verir; ihmal edilirse elektrikli su pompası aşınır
+Alırken kontrol edin
+İnverter soğutma sisteminin yıkanıp sıvısının değiştirildiğini serviste sorun
+Düşük Kalkışta motor ile elektrik motoru geçişinde gecikme Onarım maliyeti düşük
+Belirtiler
+Duruştan kalkarken 1-3 saniye tereddüt ya da sarsıntı
+Alırken kontrol edin
+Test sürüşünde dur-kalk trafikte birkaç kez kalkış yapın
 Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.

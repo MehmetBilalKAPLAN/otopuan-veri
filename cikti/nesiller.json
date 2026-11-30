@@ -700,6 +700,7 @@
    "battery",
    "body_style",
    "caption",
+   "chassis",
    "class",
    "designer",
    "drivetrain",
@@ -718,8 +719,7 @@
    "predecessor",
    "production",
    "related",
-   "sp",
-   "transmission"
+   "sp"
   ],
   "sayfa": "Toyota Corolla Cross",
   "url": "https://en.wikipedia.org/wiki/Toyota_Corolla_Cross",
@@ -5425,40 +5425,40 @@
    "class",
    "designer",
    "drivetrain",
+   "electric_range",
    "engine",
    "height",
    "image",
    "layout",
    "length",
    "manufacturer",
+   "model_code",
+   "model_years",
    "motor",
    "name",
    "platform",
    "powerout",
    "predecessor",
    "production",
-   "related",
-   "successor",
-   "transmission",
-   "weight",
-   "wheelbase"
+   "range",
+   "related"
   ],
-  "sayfa": "BYD Seal 6 DM-i",
-  "url": "https://en.wikipedia.org/wiki/BYD_Seal_6_DM-i",
-  "uretim": "April 2024 – present",
+  "sayfa": "BYD Seal 05 DM-i",
+  "url": "https://en.wikipedia.org/wiki/BYD_Seal_05_DM-i",
+  "uretim": "January 2025 – present",
   "uretim_yillari": [
-   2024
+   2025
   ],
-  "model_yillari": "",
+  "model_yillari": "2025–2026 (China)",
   "nesil_basliklari": [],
   "bilgi_kutulari": [
    {
-    "ad": "BYD Seal 6 DM-i",
-    "uretim": "April 2024 – present",
-    "model_yillari": ""
+    "ad": "BYD Seal 05 DM-i",
+    "uretim": "January 2025 – present",
+    "model_yillari": "2025–2026 (China)"
    }
   ],
-  "yedek_arama": "sayfa BYD_Seal yerine BYD Seal 6 DM-i kullanıldı",
+  "yedek_arama": "sayfa BYD_Seal yerine BYD Seal 05 DM-i kullanıldı",
   "id": "seal",
   "marka": "BYD",
   "model": "Seal"
@@ -5843,7 +5843,7 @@
    },
    {
     "ad": "Second generation",
-    "uretim": "August 2022–present",
+    "uretim": "2022–2027 (China); 2024–present (Export)",
     "model_yillari": ""
    }
   ],

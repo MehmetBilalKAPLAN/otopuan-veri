@@ -1,1 +1,1 @@
-Counter({'tamam': 94, 'kayit_yok': 23})
+Counter({'tamam': 96, 'kayit_yok': 21})
