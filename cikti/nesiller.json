@@ -1055,7 +1055,8 @@
   "nesil_basliklari": [
    "First generation (2017)",
    "Cabriolet (AC7) (2020)",
-   "Second generation (2025)",
+   "Global (2025)",
+   "South America (2027)",
    "Battery electric (2028)"
   ],
   "bilgi_kutulari": [
@@ -1071,7 +1072,17 @@
    },
    {
     "ad": "Second generation",
-    "uretim": "November 2025–present",
+    "uretim": "November 2025 – present",
+    "model_yillari": ""
+   },
+   {
+    "ad": "T-Roc L (China)",
+    "uretim": "",
+    "model_yillari": ""
+   },
+   {
+    "ad": "T-Roc (South America)",
+    "uretim": "",
     "model_yillari": ""
    }
   ],
@@ -2024,7 +2035,8 @@
    "manufacturer",
    "model_years",
    "name",
-   "production"
+   "production",
+   "sp"
   ],
   "sayfa": "Audi Q3",
   "url": "https://en.wikipedia.org/wiki/Audi_Q3",
@@ -2032,20 +2044,14 @@
   "uretim_yillari": [
    2011
   ],
-  "model_yillari": "2012–present; 2015–present (North America)",
+  "model_yillari": "2012–present ; 2015–present (North America)",
   "nesil_basliklari": [
    "First generation (Typ 8U; 2011)",
-   "Concept Vehicle: Audi Cross Coupé quattro (2007)",
+   "Concept vehicle: Audi Cross Coupé quattro (2007)",
    "Audi Q3 (2011)",
-   "Audi Q3 Vail (2012)",
-   "Audi RS Q3 concept (2012)",
-   "Audi Q3 Jinlong Yufeng (2012)",
-   "Audi Q3 red track (2012)",
-   "Audi RS Q3 (2013-2016)",
-   "Audi Q3 (2014–2016)",
-   "Audi Q3, RS Q3 (2015–2018)",
-   "Audi connected mobility concept (2016)",
-   "RS Q3 performance (2016)",
+   "Concept variants (2012–2016)",
+   "Audi RS Q3 (2013–2016)",
+   "2015 facelift",
    "Second generation (Typ F3; 2018)",
    "Third generation (Typ FJ; 2025)"
   ],
@@ -2053,16 +2059,16 @@
    {
     "ad": "Audi Q3",
     "uretim": "2011–present",
-    "model_yillari": "2012–present; 2015–present (North America)"
+    "model_yillari": "2012–present ; 2015–present (North America)"
    },
    {
     "ad": "First generation",
-    "uretim": "June 2011–2018",
-    "model_yillari": "2012–2018; 2015–2018 (North America)"
+    "uretim": "June 2011 – 2018",
+    "model_yillari": "2012–2018 ; 2015–2018 (North America)"
    },
    {
     "ad": "Second generation",
-    "uretim": "August 2018– June 2025",
+    "uretim": "August 2018 – June 2025",
     "model_yillari": "2019–2025"
    },
    {
@@ -4502,12 +4508,11 @@
   "model_yillari": "",
   "nesil_basliklari": [
    "First generation (1995)",
-   "Second generation (2002)",
-   "Third generation (2007)",
-   "Fourth generation (2012)",
-   "Fifth generation (2017)",
-   "Sixth generation (2023)",
-   "Seventh generation (2028)"
+   "Second generation (2001)",
+   "Third generation (2006)",
+   "Fourth generation (2011)",
+   "Fifth generation (2016)",
+   "Sixth generation (2022)"
   ],
   "bilgi_kutulari": [
    {
@@ -4524,11 +4529,6 @@
     "ad": "Second generation",
     "uretim": "2001–2006",
     "model_yillari": "2002–2006"
-   },
-   {
-    "ad": "Seventh generation",
-    "uretim": "2027 (to commence)",
-    "model_yillari": "2028"
    }
   ],
   "id": "crv",
@@ -5387,9 +5387,9 @@
    "predecessor",
    "production",
    "related",
+   "sp",
    "successor",
-   "transmission",
-   "weight"
+   "transmission"
   ],
   "sayfa": "BYD Song Plus",
   "url": "https://en.wikipedia.org/wiki/BYD_Song_Plus",
@@ -5425,40 +5425,40 @@
    "class",
    "designer",
    "drivetrain",
-   "electric_range",
    "engine",
    "height",
    "image",
    "layout",
    "length",
    "manufacturer",
-   "model_code",
-   "model_years",
    "motor",
    "name",
    "platform",
    "powerout",
    "predecessor",
    "production",
-   "range",
-   "related"
+   "related",
+   "successor",
+   "transmission",
+   "weight",
+   "wheelbase"
   ],
-  "sayfa": "BYD Seal 05 DM-i",
-  "url": "https://en.wikipedia.org/wiki/BYD_Seal_05_DM-i",
-  "uretim": "January 2025 – present",
+  "sayfa": "BYD Seal 6 DM-i",
+  "url": "https://en.wikipedia.org/wiki/BYD_Seal_6_DM-i",
+  "uretim": "April 2024 – present",
   "uretim_yillari": [
-   2025
+   2024
   ],
-  "model_yillari": "2025–2026 (China)",
+  "model_yillari": "",
   "nesil_basliklari": [],
   "bilgi_kutulari": [
    {
-    "ad": "BYD Seal 05 DM-i",
-    "uretim": "January 2025 – present",
-    "model_yillari": "2025–2026 (China)"
+    "ad": "BYD Seal 6 DM-i",
+    "uretim": "April 2024 – present",
+    "model_yillari": ""
    }
   ],
-  "yedek_arama": "sayfa BYD_Seal yerine BYD Seal 05 DM-i kullanıldı",
+  "yedek_arama": "sayfa BYD_Seal yerine BYD Seal 6 DM-i kullanıldı",
   "id": "seal",
   "marka": "BYD",
   "model": "Seal"
@@ -6675,6 +6675,7 @@
    "Third generation (K50/K60/K70; 1996)",
    "Fourth generation (KA/KB; 2005)",
    "Fifth generation (KJ/KK/KL; 2014)",
+   "Facelift (2019)",
    "Sixth generation (LC/MV; 2023)"
   ],
   "bilgi_kutulari": [

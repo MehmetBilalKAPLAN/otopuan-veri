@@ -19,7 +19,7 @@ rav4,Toyota,RAV4,"[2019, 2026, 'W']",1994–present,1994 | 1997 | 2000 | 2003 | 
 yariscross,Toyota,Yaris Cross,"[2021, 2026, 'W']",2020–present (XP210) ; 2023–present (AC200),2020 | 2023 | 2026,uyumlu,"başlangıç 2021, bir nesil başlangıcıyla (±1) uyumlu: [2020, 2023, 2026]"
 golf,Volkswagen,Golf,"[2013, 2026, 'W']",1974–present,1974 | 1983 | 1997 | 2003 | 2012 | 2019,uyumlu,"başlangıç 2013, bir nesil başlangıcıyla (±1) uyumlu: [1974, 1983, 1997, 2003, 2012, 2019]"
 polo,Volkswagen,Polo,"[2018, 2026, 'W']",1975–present,1975 | 1981 | 1990 | 1994 | 1996 | 2001 | 2009 | 2017 | 2026,uyumlu,"başlangıç 2018, bir nesil başlangıcıyla (±1) uyumlu: [1975, 1981, 1990, 1994, 1996, 2001, 2009, 2017, 2026]"
-troc,Volkswagen,T-Roc,"[2018, 2026, 'W']",2017–present,2017 | 2020 | 2025 | 2028,uyumlu,"başlangıç 2018, bir nesil başlangıcıyla (±1) uyumlu: [2017, 2020, 2025, 2028]"
+troc,Volkswagen,T-Roc,"[2018, 2026, 'W']",2017–present,2017 | 2020 | 2025 | 2027 | 2028,uyumlu,"başlangıç 2018, bir nesil başlangıcıyla (±1) uyumlu: [2017, 2020, 2025, 2027, 2028]"
 passat,Volkswagen,Passat,"[2015, 2026, 'D']",1973–present,1973 | 1993 | 2001 | 2005 | 2010 | 2019,aralikta,"başlangıç 2015 Wikipedia üretim aralığında (1973-günümüz); nesil başlangıcıyla eşleşmiyor [1973, 1993, 2001, 2005, 2010, 2019] (Türkiye lansmanı sonradan olabilir)"
 tiguan,Volkswagen,Tiguan,"[2016, 2026, 'W']",2007–present,2007 | 2012 | 2016 | 2017 | 2024,uyumlu,"başlangıç 2016, bir nesil başlangıcıyla (±1) uyumlu: [2007, 2012, 2016, 2017, 2024]"
 tcross,Volkswagen,T-Cross,"[2019, 2026, 'W']",December 2018 – present,2018,uyumlu,"başlangıç 2019, bir nesil başlangıcıyla (±1) uyumlu: [2018]"
@@ -39,7 +39,7 @@ formentor,Cupra,Formentor,"[2021, 2026, 'W']",September 2020–present,2020,uyum
 leon_c,Cupra,Leon (Cupra),"[2021, 2026, 'W']",October 1999 – present,1999 | 2005 | 2012 | 2020,uyumlu,"başlangıç 2021, bir nesil başlangıcıyla (±1) uyumlu: [1999, 2005, 2012, 2020]"
 a3,Audi,A3,"[2013, 2026, 'W']",1996–present,1996 | 1999 | 2003 | 2004 | 2006 | 2008 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2020,uyumlu,"başlangıç 2013, bir nesil başlangıcıyla (±1) uyumlu: [1996, 1999, 2003, 2004, 2006, 2008, 2011, 2012, 2013, 2014, 2015, 2016, 2020]"
 a4,Audi,A4,"[2016, 2026, 'W']",1994–2025,1994 | 1999 | 2000 | 2004 | 2008 | 2012 | 2015 | 2020,uyumlu,"başlangıç 2016, bir nesil başlangıcıyla (±1) uyumlu: [1994, 1999, 2000, 2004, 2008, 2012, 2015, 2020]"
-q3,Audi,Q3,"[2018, 2026, 'W']",2011–present,2007 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2018 | 2025,uyumlu,"başlangıç 2018, bir nesil başlangıcıyla (±1) uyumlu: [2007, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2025]"
+q3,Audi,Q3,"[2018, 2026, 'W']",2011–present,2007 | 2011 | 2012 | 2013 | 2015 | 2018 | 2025,uyumlu,"başlangıç 2018, bir nesil başlangıcıyla (±1) uyumlu: [2007, 2011, 2012, 2013, 2015, 2018, 2025]"
 q5,Audi,Q5,"[2017, 2026, 'W']",2008–present,2007 | 2008 | 2009 | 2012 | 2013 | 2016 | 2018 | 2021 | 2024 | 2025,uyumlu,"başlangıç 2017, bir nesil başlangıcıyla (±1) uyumlu: [2007, 2008, 2009, 2012, 2013, 2016, 2018, 2021, 2024, 2025]"
 i20,Hyundai,i20,"[2020, 2026, 'W']",2008–present,2008 | 2014 | 2020 | 2026,uyumlu,"başlangıç 2020, bir nesil başlangıcıyla (±1) uyumlu: [2008, 2014, 2020, 2026]"
 bayon,Hyundai,Bayon,"[2021, 2026, 'W']",2021–present,2021 | 2024 | 2026 | 2027,uyumlu,"başlangıç 2021, bir nesil başlangıcıyla (±1) uyumlu: [2021, 2024, 2026, 2027]"
@@ -84,7 +84,7 @@ micra,Nissan,Micra,"[2017, 2023, 'W']",1982–present,1982 | 1992 | 1997 | 2002 
 xtrail,Nissan,X-Trail,"[2014, 2026, 'W']",2000–present,2000 | 2007 | 2013 | 2017 | 2021 | 2025 | 2026 | 2027,uyumlu,"başlangıç 2014, bir nesil başlangıcıyla (±1) uyumlu: [2000, 2007, 2013, 2017, 2021, 2025, 2026, 2027]"
 civic,Honda,Civic,"[2016, 2026, 'W']",1972–present,1972 | 1979 | 1983 | 1987 | 1991 | 1995 | 2000 | 2005 | 2011 | 2015 | 2021,uyumlu,"başlangıç 2016, bir nesil başlangıcıyla (±1) uyumlu: [1972, 1979, 1983, 1987, 1991, 1995, 2000, 2005, 2011, 2015, 2021]"
 city,Honda,City,"[2020, 2026, 'W']",1981–1995; 1996–present,1981 | 1986 | 1996 | 2002 | 2008 | 2013 | 2019,uyumlu,"başlangıç 2020, bir nesil başlangıcıyla (±1) uyumlu: [1981, 1986, 1996, 2002, 2008, 2013, 2019]"
-crv,Honda,CR-V,"[2019, 2026, 'D']",1995–present,1995 | 2001 | 2002 | 2007 | 2012 | 2017 | 2023 | 2027 | 2028,aralikta,"başlangıç 2019 Wikipedia üretim aralığında (1995-günümüz); nesil başlangıcıyla eşleşmiyor [1995, 2001, 2002, 2007, 2012, 2017, 2023, 2027, 2028] (Türkiye lansmanı sonradan olabilir)"
+crv,Honda,CR-V,"[2019, 2026, 'D']",1995–present,1995 | 2001 | 2006 | 2011 | 2016 | 2022,aralikta,"başlangıç 2019 Wikipedia üretim aralığında (1995-günümüz); nesil başlangıcıyla eşleşmiyor [1995, 2001, 2006, 2011, 2016, 2022] (Türkiye lansmanı sonradan olabilir)"
 hrv,Honda,HR-V,"[2015, 2026, 'D']",1999–2006; 2013–present,1999 | 2013 | 2021,aralikta,"başlangıç 2015 Wikipedia üretim aralığında (1999-günümüz); nesil başlangıcıyla eşleşmiyor [1999, 2013, 2021] (Türkiye lansmanı sonradan olabilir)"
 jazz,Honda,Jazz,"[2020, 2026, 'W']",June 2001 – present,2001 | 2007 | 2013 | 2020,uyumlu,"başlangıç 2020, bir nesil başlangıcıyla (±1) uyumlu: [2001, 2007, 2013, 2020]"
 b1,BMW,1 Serisi,"[2011, 2026, 'W']",2004–present,2004 | 2011 | 2019 | 2024,uyumlu,"başlangıç 2011, bir nesil başlangıcıyla (±1) uyumlu: [2004, 2011, 2019, 2024]"
@@ -104,7 +104,7 @@ t10f,TOGG,T10F,"[2025, 2026, 'V']",2025–present,2025,uyumlu,"başlangıç 2025
 modely,Tesla,Model Y,"[2023, 2026, 'V']",January 2020 – present,2020,aralikta,başlangıç 2023 Wikipedia üretim aralığında (2020-günümüz); nesil başlangıcıyla eşleşmiyor [2020] (Türkiye lansmanı sonradan olabilir)
 model3,Tesla,Model 3,"[2023, 2026, 'D']",2017–present,2017,aralikta,başlangıç 2023 Wikipedia üretim aralığında (2017-günümüz); nesil başlangıcıyla eşleşmiyor [2017] (Türkiye lansmanı sonradan olabilir)
 sealu,BYD,Seal U,"[2024, 2026, 'V']",September 2020 – 2026 (China) ; 2023–present (export),2020 | 2023,uyumlu,"başlangıç 2024, bir nesil başlangıcıyla (±1) uyumlu: [2020, 2023]"
-seal,BYD,Seal,"[2024, 2026, 'D']",January 2025 – present,2025,celiski,"bizim başlangıç 2024, Wikipedia üretim başlangıcı 2025"
+seal,BYD,Seal,"[2024, 2026, 'D']",April 2024 – present,2024,uyumlu,"başlangıç 2024, bir nesil başlangıcıyla (±1) uyumlu: [2024]"
 atto3,BYD,Atto 3,"[2023, 2026, 'V']",January 2022 – present,2022 | 2025,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2022, 2025]"
 tiggo7,Chery,Tiggo 7,"[2023, 2026, 'V']",2016–present,2016 | 2018 | 2020 | 2021 | 2023 | 2024 | 2025 | 2026,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2016, 2018, 2020, 2021, 2023, 2024, 2025, 2026]"
 tiggo8,Chery,Tiggo 8 Pro,"[2023, 2026, 'V']",2017–present,2017 | 2020 | 2024 | 2025,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2017, 2020, 2024, 2025]"
@@ -129,4 +129,4 @@ evoque,Land Rover,Range Rover Evoque,"[2019, 2026, 'W']",July 2011 – present,2
 giulia,Alfa Romeo,Giulia,"[2017, 2026, 'D']",2015–present,2015,aralikta,başlangıç 2017 Wikipedia üretim aralığında (2015-günümüz); nesil başlangıcıyla eşleşmiyor [2015] (Türkiye lansmanı sonradan olabilir)
 stelvio,Alfa Romeo,Stelvio,"[2018, 2026, 'D']",2016–present,2016,aralikta,başlangıç 2018 Wikipedia üretim aralığında (2016-günümüz); nesil başlangıcıyla eşleşmiyor [2016] (Türkiye lansmanı sonradan olabilir)
 asx,Mitsubishi,ASX,"[2010, 2026, 'W']",2010–present,2010 | 2023,uyumlu,"başlangıç 2010, bir nesil başlangıcıyla (±1) uyumlu: [2010, 2023]"
-l200,Mitsubishi,L200,"[2015, 2026, 'W']",1978–present,1978 | 1986 | 1996 | 2005 | 2014 | 2023,uyumlu,"başlangıç 2015, bir nesil başlangıcıyla (±1) uyumlu: [1978, 1986, 1996, 2005, 2014, 2023]"
+l200,Mitsubishi,L200,"[2015, 2026, 'W']",1978–present,1978 | 1986 | 1996 | 2005 | 2014 | 2019 | 2023,uyumlu,"başlangıç 2015, bir nesil başlangıcıyla (±1) uyumlu: [1978, 1986, 1996, 2005, 2014, 2019, 2023]"
