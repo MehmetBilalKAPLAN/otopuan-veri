@@ -1,4 +1,4 @@
-ÖZET: {'uyumlu': 113, 'aralikta': 17, 'celiski': 1, 'belirsiz': 0, 'hata': 0}
+ÖZET: {'uyumlu': 112, 'aralikta': 18, 'celiski': 1, 'belirsiz': 0, 'hata': 0}
 
 --- ÇELİŞKİ ve HATA satırları (bunları Claude'a yapıştırın) ---
 crossland | Opel Crossland | bizim [2017, 2026, 'D'] | wiki 2017–2024 | bizim bitiş 2026, Wikipedia üretim bitişi 2024
@@ -15,6 +15,7 @@ crv | [2019, 2026, 'D'] | 1995–present | başlangıç 2019 Wikipedia üretim a
 hrv | [2015, 2026, 'D'] | 1999–2006; 2013–present | başlangıç 2015 Wikipedia üretim aralığında (1999-günümüz); nesil başlangıcıyla eşleşmiyor [1999, 2013, 2021] (
 modely | [2023, 2026, 'V'] | January 2020 – present | başlangıç 2023 Wikipedia üretim aralığında (2020-günümüz); nesil başlangıcıyla eşleşmiyor [2020] (Türkiye lans
 model3 | [2023, 2026, 'D'] | 2017–present | başlangıç 2023 Wikipedia üretim aralığında (2017-günümüz); nesil başlangıcıyla eşleşmiyor [2017] (Türkiye lans
+seal | [2024, 2026, 'D'] | August 2022 – 2026 (China) ; 2023–present (export) | başlangıç 2024 Wikipedia üretim aralığında (2022-günümüz); nesil başlangıcıyla eşleşmiyor [2022] (Türkiye lans
 j7 | [2025, 2026, 'D'] | 2023–present | başlangıç 2025 Wikipedia üretim aralığında (2023-günümüz); nesil başlangıcıyla eşleşmiyor [2023] (Türkiye lans
 hs | [2022, 2026, 'V'] | 2018–present | başlangıç 2022 Wikipedia üretim aralığında (2018-günümüz); nesil başlangıcıyla eşleşmiyor [2018, 2024] (Türkiy
 zs | [2022, 2026, 'D'] | 2017–present | başlangıç 2022 Wikipedia üretim aralığında (2017-günümüz); nesil başlangıcıyla eşleşmiyor [2017, 2019, 2024] (

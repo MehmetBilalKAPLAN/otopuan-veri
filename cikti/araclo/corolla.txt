@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/toyota-corolla/kronik-sorunlar
 
-Toyota Corolla Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Toyota Corolla Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Toyota Corolla Kronik Sorunları
-11 nesil · 14 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Toyota Corolla Bilinen Sorunlar
+11 nesil · 14 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Toyota Corolla
 Toyota Corolla genel bakış
@@ -105,496 +106,694 @@ Corolla E100 1993–1997 1.3
 Toyota Corolla ailesi
 Toyota Corolla Cross
 Toyota Corolla Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 90 Değerlendirmeler Dokümanlar
-Toyota Corolla Kronik Sorunları
-90 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 90 Değerlendirmeler Dokümanlar
+Toyota Corolla Bilinen Sorunlar ve Geri Çağırmalar
+72 bilinen sorun · 18 geri çağırma · önem sırasıyla · nesle göre
 18 kritik 9 yüksek 37 orta 26 düşük
-Corolla E210 makyajlı 2023– 4 Corolla E210 2019–2023 10 Corolla E170 2013–2016 1 Corolla E150 makyajlı 2010–2013 9 Corolla E150 2007–2010 7 Corolla E120 makyajlı 2004–2007 10 Corolla E120 2002–2004 9 Corolla E110 makyajlı 2000–2002 10 Corolla E110 1998–2000 10 Corolla E100 1993–1997 1 Tüm nesiller 19
-Corolla E210 makyajlı 2023– 4 sorun
-Neslin tamamında · 3
-Yüksek Dijital göstergenin açılışta boş kalması (geri çağırma) 2023–2025 Onarım maliyeti düşük
+Corolla E210 makyajlı 2023– 4 Corolla E210 2019–2023 10 Corolla E170 2013–2016 1 Corolla E150 makyajlı 2010–2013 9 Corolla E150 2007–2010 7 Corolla E120 makyajlı 2004–2007 10 Corolla E120 2002–2004 9 Corolla E110 makyajlı 2000–2002 10 Corolla E110 1998–2000 10 Corolla E100 1993–1997 1 Motor ve şanzıman 19
+Corolla E210 makyajlı 2023– 4 kayıt
+Neslin tamamında 3 kayıt
+Yüksek Geri çağırma: Dijital göstergenin açılışta boş kalabileceği Yaklaşık üretim dönemi: 2023–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Araç çalıştırılınca dijital gösterge boş kalır; hız ve uyarı lambaları görünmez
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; aracı birkaç kez soğuk çalıştırıp göstergenin her seferinde açıldığını görün
-Düşük Ön yan camlardan tıkırtı ve gıcırtı 2023–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu autohaus.de vehiclerecalls.gov.au
+Düşük Ön yan camlardan tıkırtı ve gıcırtı 2023–2025 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ön camlar yarı açıkken bozuk yolda ve kasislerde camdan tıkırtı gelir, kapı döşemesine basınca gıcırdar; servis çoğu zaman gideremez
 Alırken kontrol edin
 Bozuk yolda iki ön camı yarıya indirip dinleyin
-Düşük Torpido ve iç trimden tıkırtı 2023–2025 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com toyotaownersclub.com
+Düşük Torpido ve iç trimden tıkırtı 2023–2025 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda torpido üstünden, ön direklerden ya da tavan lambası çevresinden vızıltı ve tıkırtı gelir; soğukta artar
 Alırken kontrol edin
 Parke ya da bozuk yolda sürün, ses gelen yere elle bastırıp sesin kesilip kesilmediğine bakın
-1.8 Hybrid motorunda · 1
-Kritik Hibritte virajda frenleme basıncının hatalı ayarlanması (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: toyotaownersclub.com sikayetvar.com
+1.8 Hybrid motorunda 1 kayıt
+Kritik Geri çağırma: Hibritte virajda frenleme basıncının hatalı ayarlanabileceği Yaklaşık üretim dönemi: 2023–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Virajda frenlerken pedal sertleşir, fren mesafesi uzar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın
-Corolla E210 2019–2023 10 sorun
-Neslin tamamında · 7
-Kritik Fren pedalı bağlantı cıvatasının gevşek olması (geri çağırma) 2019–2020 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu auto-motor-und-sport.de australiancar.reviews
+Corolla E210 2019–2023 10 kayıt
+Neslin tamamında 7 kayıt
+Kritik Geri çağırma: Fren pedalı bağlantı cıvatasının gevşek olabileceği Yaklaşık üretim dönemi: 2019–2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü bir şey fark etmeyebilir; sert frenlemelerde ya da kazada fren pedalı yerinden oynayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın
-Orta Acil çağrı sisteminin hatalı montajı (geri çağırma) 2019–2019 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: tipperarylive.ie whatcar.com
+Orta Geri çağırma: Acil çağrı sisteminin hatalı monte edilmiş olabileceği Yaklaşık üretim dönemi: 2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü bir şey fark etmez; kazada otomatik acil çağrı yapılmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın
-Orta Acil çağrı modülünün yeniden başlamaması (geri çağırma) 2020–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu gebrauchtwagenberater.de
+Orta Geri çağırma: Acil çağrı modülünün yeniden başlamayabileceği Yaklaşık üretim dönemi: 2020–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Genellikle belirti yoktur; acil çağrı sistemi çalışmaz durumda kalır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; acil çağrı göstergesinde uyarı olmamalı
-Orta Multimedya ekranının donması ve kendi kendine yeniden başlaması 2019–2023 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whatcar.com
+Orta Multimedya ekranının donması ve kendi kendine yeniden başlaması 2019–2023 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Ekran donar, direksiyon tuşları tepki vermez; sürüşte ekran tekrar tekrar açılıp kapanır, geri görüş kamerası gelmeyebilir; CarPlay ya da Android Auto bağlanmaz
 Alırken kontrol edin
 Ekranı sürüş sırasında 15 dakikadan uzun kullanın, telefonu kablolu ve kablosuz bağlayın, birkaç kez geri vitese takın; yazılım sürümünü ve garantide ekran değişimi yapılıp yapılmadığını sorun
-Düşük Ön yan camlardan tıkırtı ve gıcırtı 2019–2023 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: toyotaownersclub.com auto-swiat.pl sikayetvar.com
+Düşük Ön yan camlardan tıkırtı ve gıcırtı 2019–2023 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ön camlar yarı açıkken bozuk yolda ve kasislerde camdan tıkırtı gelir, kapı döşemesine basınca gıcırdar; servis çoğu zaman gideremez
 Alırken kontrol edin
 Bozuk yolda iki ön camı yarıya indirip dinleyin
-Düşük Torpido ve iç trimden tıkırtı 2021–2023 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: toyotaownersclub.com sikayetvar.com
+Düşük Torpido ve iç trimden tıkırtı 2021–2023 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda torpido üstünden, ön direklerden ya da tavan lambası çevresinden vızıltı ve tıkırtı gelir; soğukta artar
 Alırken kontrol edin
 Parke ya da bozuk yolda sürün, ses gelen yere elle bastırıp sesin kesilip kesilmediğine bakın
-Düşük Direksiyon kaplamasının erken aşınması ve soyulması 30.000 km sonrası 2019–2023 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: toyotaownersclub.com sikayetvar.com
+Düşük Direksiyon kaplamasının erken aşınması ve soyulması 30.000 km sonrası 2019–2023 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Direksiyon simidinde tutma yerleri parlar, kaplama soyulmaya başlar
 Alırken kontrol edin
 Direksiyonun saat 3 ve 9 konumlarına bakıp aşınmayı kilometreyle karşılaştırın
-1.8 Hybrid motorunda · 2
-Kritik Hibritte fren destek pompasının devre dışı kalması (geri çağırma) 2019–2019 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: toyotaownersclub.com sikayetvar.com
+1.8 Hybrid motorunda 2 kayıt
+Kritik Geri çağırma: Hibritte fren destek pompasının devre dışı kalabileceği Yaklaşık üretim dönemi: 2019 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Fren pedalı aniden sertleşir, fren için çok daha fazla güç gerekir; uyarı lambaları yanar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın
-Orta Arka fren disklerinin paslanması ve kaliperin tutması 2019–2023 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de australiancar.reviews
+Orta Arka fren disklerinin paslanması ve kaliperin tutması 2019–2023 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Arka disklerde pas halkası oluşur, balata diske yarım temas eder; yavaş frenlemede ve geri giderken sürtme sesi gelir
 Alırken kontrol edin
 Jantların arasından arka disklerin temas yüzeyine bakın; muayene raporunda arka fren dengesini kontrol edin, geri giderken sürtme sesi dinleyin
-1.6 Valvematic motorunda · 1
-Orta 12 V aküsünün sık bitmesi 2019–2020 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: toyotaownersclub.com carwiki.de gebrauchtwagenberater.de forum.donanimhaber.com
+1.6 Valvematic motorunda 1 kayıt
+Orta 12 V aküsünün sık bitmesi 2019–2020 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Birkaç gün park ya da kısa yol kullanımından sonra araç çalışmaz; bazı sahipler aküyü birkaç kez yenilemiştir
 Alırken kontrol edin
 Akü test çıktısını ve akünün üretim tarihini isteyin; servis kayıtlarında tekrarlayan akü değişimi arayın, bir gece bekledikten sonra marşın rahat bastığını görün
-Corolla E170 2013–2016 1 sorun
-Kritik Hava yastığı şişiricisinin patlama riski (geri çağırma) 2013–2014 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl sikayetvar.com forum.donanimhaber.com
+Corolla E170 2013–2016 1 kayıt
+Kritik Geri çağırma: Hava yastığı şişiricisinin patlama riski Yaklaşık üretim dönemi: 2013–2014 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü bir şey fark etmez; kazada hava yastığı şişiricisi parçalanıp yolcuları yaralayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın
-Corolla E150 makyajlı 2010–2013 9 sorun
-Kritik Hava yastığı şişiricisinin patlama riski (geri çağırma) 2010–2013 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: euronews.com autohaus.de toyota.fr
+Corolla E150 makyajlı 2010–2013 9 kayıt
+Kritik Geri çağırma: Hava yastığı şişiricisinin patlama riski Yaklaşık üretim dönemi: 2010–2013 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü bir şey fark etmez; kazada hava yastığı şişiricisi parçalanıp yolcuları yaralayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın
-Kritik Sürücü cam düğmesi panelinde kısa devre ve yangın riski (geri çağırma) 2010–2010 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: euronews.com autohaus.de
+Kritik Geri çağırma: Sürücü cam düğmesi panelinde kısa devre ve yangın riski Yaklaşık üretim dönemi: 2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Cam düğmeleri takılarak ya da sert çalışır; düğme ısınıp eriyebilir, yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; yalnız 2010 sonuna kadar üretilen araçları kapsar, sürücü kapısındaki cam düğmelerini deneyin
-Orta Direksiyon ara mili ve kutusundan vuruntu 2010–2013 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at car-recalls.eu
+Orta Direksiyon ara mili ve kutusundan vuruntu 2010–2013 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Düşük hızda direksiyon çevrilirken ya da bozuk yolda direksiyondan tık tık vuruntu gelir, zamanla artar
 Alırken kontrol edin
 Bozuk zeminde yavaş sürüp direksiyondan vuruntu dinleyin; motor kapalıyken direksiyonu sağa sola sallayın, direksiyon kutusu körüklerinde yırtık arayın
-Orta Arka fren kaliper pimlerinin tutukluk yapması 2010–2013 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru drom.ru zr.ru
+Orta Arka fren kaliper pimlerinin tutukluk yapması 2010–2013 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bir arka tekerlek aşırı ısınır, fren sürter; arka balata ve diskler düzensiz aşınır
 Alırken kontrol edin
 Test sürüşünden sonra arka jantların sıcaklığını karşılaştırın; lifte arka tekerlekleri elle çevirip sürtme olup olmadığına bakın
-Orta Fabrika boyasının kalkması 2011–2013 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: otomoto.pl drom.ru
+Orta Fabrika boyasının kalkması 2011–2013 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Tavan, bagaj kapağı, motor kaputu ve direklerde boya ile vernik pul pul kalkar ya da kabarır; çoğu zaman yıkamadan sonra fark edilir, beyaz araçlarda sık
 Alırken kontrol edin
 Tavan, bagaj kapağı üstü, kaput ve direkleri yakından inceleyin; boya ölçüm cihazıyla tavanın boyalı olup olmadığına bakın, yetkili serviste garanti kapsamında boyandıysa belgesini isteyin
-Orta İnce boya, taş izlerinin hızla paslanması 2010–2013 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com forum.donanimhaber.com youtube.com
+Orta İnce boya, taş izlerinin hızla paslanması 2010–2013 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Taş izleri kısa sürede paslanır; bagaj kapağı kromu altında, plaka yuvasında ve çamurluk marşpiyel birleşiminde pas kabarır
 Alırken kontrol edin
 Bagaj kapağı kromunun çevresine, plaka yuvasına, marşpiyel ve çamurluk birleşimlerine bakın; aracı lifte kaldırıp arka aks çevresini kontrol edin
-Düşük Ön viraj demiri bağlantı çubuklarının ve burçlarının erken aşınması 50.000 km sonrası 2010–2013 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru drom.ru otomoto.pl
+Düşük Ön viraj demiri bağlantı çubuklarının ve burçlarının erken aşınması 50.000 km sonrası 2010–2013 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön taraftan tıkırtı gelir
 Alırken kontrol edin
 Bozuk yolda ve kasislerde ön takımdan ses dinleyin; lifte viraj demiri bağlantılarındaki boşluğa baktırın
-Düşük Kapı kilitlerinin soğukta donması 2010–2013 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: drom.ru zr.ru
+Düşük Kapı kilitlerinin soğukta donması 2010–2013 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk havada kapı kilidi açılmaz ya da kapı kilitlenmez
 Alırken kontrol edin
 Soğuk iklimden gelen araçta tüm kapıları anahtarla ve kumandayla açıp kilitleyin
-Düşük İç trim plastiklerinin kolay çizilmesi 2010–2013 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru zr.ru
+Düşük İç trim plastiklerinin kolay çizilmesi 2010–2013 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gümüş renkli ve sert plastik trim parçaları düşük kilometrede bile çizilir, bazı parçalar gevşer
 Alırken kontrol edin
 Konsol, kapı ve gösterge çevresindeki trim parçalarında çizik ve boşluk olup olmadığına bakın
-Corolla E150 2007–2010 7 sorun
-Kritik Gaz pedalının takılı kalması (geri çağırma) 2007–2009 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: otomoto.pl drom.ru
+Corolla E150 2007–2010 7 kayıt
+Kritik Geri çağırma: Gaz pedalının takılı kalabileceği Yaklaşık üretim dönemi: 2007–2009 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Gaz pedalı bırakıldığında yavaş geri gelir ya da basılı kalır, araç beklenenden fazla hızlanır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; gaz pedalını birkaç kez basıp bırakın, hemen ve pürüzsüz geri gelmeli
-Kritik Hava yastığı şişiricisinin patlama riski (geri çağırma) 2007–2010 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: media.toyota.co.uk industryweek.com
+Kritik Geri çağırma: Hava yastığı şişiricisinin patlama riski Yaklaşık üretim dönemi: 2007–2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü bir şey fark etmez; kazada hava yastığı şişiricisi parçalanıp yolcuları yaralayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın
-Kritik Sürücü cam düğmesi panelinde kısa devre ve yangın riski (geri çağırma) 2007–2010 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: euronews.com autohaus.de
+Kritik Geri çağırma: Sürücü cam düğmesi panelinde kısa devre ve yangın riski Yaklaşık üretim dönemi: 2007–2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Cam düğmeleri takılarak ya da sert çalışır; düğme ısınıp eriyebilir, yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; sürücü kapısındaki tüm cam düğmelerini deneyin, takılma ve yanık kokusu olmamalı
-Yüksek Elektrikli direksiyon desteğinin kesilmesi 2007–2010 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu media.toyota.co.uk oeamtc.at
+Yüksek Elektrikli direksiyon desteğinin kesilmesi 2007–2010 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Direksiyon aniden ağırlaşır ve direksiyon uyarı lambası yanar; bazen kontak kapatıp açınca geçer, zayıf akü tetikleyebilir
 Alırken kontrol edin
 Kontak açılınca direksiyon uyarı lambası yanıp sönmeli; arıza tarayıcıyla direksiyon kayıtlarına ve akü, şarj gerilimine baktırın
-Orta Direksiyon ara mili ve kutusundan vuruntu 2007–2010 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl tat.net.au toyotaownersclub.com
+Orta Direksiyon ara mili ve kutusundan vuruntu 2007–2010 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Düşük hızda direksiyon çevrilirken ya da bozuk yolda direksiyondan tık tık vuruntu gelir, zamanla artar
 Alırken kontrol edin
 Araç dururken ve bozuk zeminde direksiyonu iki yöne tam çevirip tıkırtı dinleyin; düz konumda hafif sallayıp boşluk hissedin
-Orta Arka fren kaliper pimlerinin tutukluk yapması 2007–2010 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru drom.ru australiancar.reviews forum.donanimhaber.com
+Orta Arka fren kaliper pimlerinin tutukluk yapması 2007–2010 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bir arka tekerlek aşırı ısınır, fren sürter; araç hafif çeker, arka balatalar düzensiz aşınır
 Alırken kontrol edin
 Test sürüşünden sonra arka jantların sıcaklığını karşılaştırın; arka disklerde pas bandına ve balata aşınmasına bakın
-Orta İnce boya, taş izlerinin hızla paslanması 2007–2010 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: otomoto.pl drom.ru autocentrum.pl
+Orta İnce boya, taş izlerinin hızla paslanması 2007–2010 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Taş izleri kısa sürede paslanır; bagaj kapağı kromu altında, plaka yuvasında ve çamurluk marşpiyel birleşiminde pas kabarır
 Alırken kontrol edin
 Bagaj kapağı kromunun kenarına, plaka yuvasına, marşpiyel ve kapı altlarına bakın; aracı lifte kaldırıp arka aks çevresini kontrol edin
-Corolla E120 makyajlı 2004–2007 10 sorun
-Kritik Direksiyon ara milinin arızası (geri çağırma) 2004–2007 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru otomoto.pl drom.ru
+Corolla E120 makyajlı 2004–2007 10 kayıt
+Kritik Geri çağırma: Direksiyon ara milinin arızalanabileceği Yaklaşık üretim dönemi: 2004–2007 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon tam kırıkken tıkırtı ya da boşluk hissedilir; ağır durumda direksiyon kontrolü kaybedilebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; park halinde direksiyonu iki yöne tam kırıp tıkırtı dinleyin
-Kritik Yolcu hava yastığı şişiricisinin patlama riski (geri çağırma) 2004–2007 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: autobild.de nbcnews.com media.toyota.co.uk carwiki.de
+Kritik Geri çağırma: Yolcu hava yastığı şişiricisinin patlama riski Yaklaşık üretim dönemi: 2004–2007 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü bir şey fark etmez; kazada hava yastığı şişiricisi parçalanıp yolcuyu yaralayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın
-Kritik Hava yastığı beyninde kısa devre (geri çağırma) 2004–2006 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: toyota.co.uk uzmanpara.milliyet.com.tr car-recalls.eu
+Kritik Geri çağırma: Hava yastığı beyninde kısa devre olabileceği Yaklaşık üretim dönemi: 2004–2006 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hava yastığı uyarı lambası yanar; hava yastıkları ve kemer gerdiricileri çalışmayabilir ya da durup dururken açılabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; kontak açılınca hava yastığı lambası birkaç saniye yanıp sönmeli
-Orta Arka kampanalı frenin ve el freninin tutması ya da zayıflaması 2004–2007 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu australiancar.reviews
+Orta Arka kampanalı frenin ve el freninin tutması ya da zayıflaması 2004–2007 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni zayıf ya da dengesiz tutar; arka tekerlek fren sürter, muayenede el freni etkisinden kalır
 Alırken kontrol edin
 Fren test cihazında el freni ve arka fren dengesine baktırın; sürüşten sonra arka jantların aşırı ısınıp ısınmadığını elle kontrol edin
-Orta Ön fren disk ve balatalarının erken aşınması 40.000 km sonrası 2004–2007 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de gebrauchtwagenberater.de autozine.nl
+Orta Ön fren disk ve balatalarının erken aşınması 40.000 km sonrası 2004–2007 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreme ya da cızırtı olur; disk ve balata erken kilometrede değişir
 Alırken kontrol edin
 Disklerde kenar çıkıntısı ve pas olup olmadığına bakın; frenlemede pedalda titreme hissedin
-Orta Ön koltuk ray kilit piminin kırılması 80.000 km sonrası 2004–2007 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl autobild.de whatcar.com
+Orta Ön koltuk ray kilit piminin kırılması 80.000 km sonrası 2004–2007 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Koltuk ileri geri kaymaz ya da kilitlenmez, sürüşte boşta oynar; muayeneden kalır
 Alırken kontrol edin
 İki ön koltuğu da tam ileri geri kaydırıp kilitleyin, kilitliyken sertçe itip çekin
-Orta Alternatörün arızalanması 2004–2007 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: toyotaownersclub.com fiches-auto.fr
+Orta Alternatörün arızalanması 2004–2007 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor bölmesinden uğultu gelir, ardından şarj ya da akü uyarı lambası yanar; araç yolda kalabilir
 Alırken kontrol edin
 Rölantide ve farlar açıkken şarj gerilimini ölçtürün; alternatörden yatak sesi dinleyin
-Düşük Stop lambalarına ve stepne yuvasına su girmesi 2004–2007 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: adac.de autocentrum.pl fiches-auto.fr
+Düşük Stop lambalarına ve stepne yuvasına su girmesi 2004–2007 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Stop lambası camının içi buğulanır; bagaj tabanının altında su birikir, stepne yuvası paslanır
 Alırken kontrol edin
 Bagaj tabanını kaldırıp stepne yuvasında su ve pas arayın; stop lambalarının içinde nem izine bakın
-Düşük Kapı fitillerinin yırtılması 2004–2007 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: whatcar.com toyotaownersclub.com
+Düşük Kapı fitillerinin yırtılması 2004–2007 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Sürüşte rüzgar sesi artar; özellikle sürücü kapısı fitili binip inilen yerden yırtılır
 Alırken kontrol edin
 Kapı eşiklerindeki fitillerde yırtık ve sertleşme olup olmadığına bakın
-Düşük Kısa far ampullerinin sık yanması 2004–2007 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Düşük Kısa far ampullerinin sık yanması 2004–2007 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa far ampulü sık sık yanar; sol ampulü değiştirmek akü yüzünden zordur
 Alırken kontrol edin
 Tüm farları ve lambaları yakıp kontrol edin; far ayarına ve kesme çizgisine baktırın
-Corolla E120 2002–2004 9 sorun
-Kritik Direksiyon ara milinin arızası (geri çağırma) 2002–2004 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl motoryzacja.interia.pl autobild.de
+Corolla E120 2002–2004 9 kayıt
+Kritik Geri çağırma: Direksiyon ara milinin arızalanabileceği Yaklaşık üretim dönemi: 2002–2004 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon tam kırıkken tıkırtı ya da boşluk hissedilir; ağır durumda direksiyon kontrolü kaybedilebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; park halinde direksiyonu iki yöne tam kırıp tıkırtı dinleyin
-Kritik Yolcu hava yastığı şişiricisinin patlama riski (geri çağırma) 2003–2004 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: autobild.de nbcnews.com media.toyota.co.uk carwiki.de
+Kritik Geri çağırma: Yolcu hava yastığı şişiricisinin patlama riski Yaklaşık üretim dönemi: 2003–2004 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü bir şey fark etmez; kazada hava yastığı şişiricisi parçalanıp yolcuyu yaralayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın
-Kritik Hava yastığı beyninde kısa devre (geri çağırma) 2002–2004 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: toyota.co.uk uzmanpara.milliyet.com.tr car-recalls.eu
+Kritik Geri çağırma: Hava yastığı beyninde kısa devre olabileceği Yaklaşık üretim dönemi: 2002–2004 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hava yastığı uyarı lambası yanar; hava yastıkları ve kemer gerdiricileri çalışmayabilir ya da durup dururken açılabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; kontak açılınca hava yastığı lambası birkaç saniye yanıp sönmeli
-Orta Arka kampanalı frenin ve el freninin tutması ya da zayıflaması 2002–2004 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu australiancar.reviews
+Orta Arka kampanalı frenin ve el freninin tutması ya da zayıflaması 2002–2004 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni zayıf ya da dengesiz tutar; arka tekerlek fren sürter, muayenede el freni etkisinden kalır
 Alırken kontrol edin
 Fren test cihazında el freni ve arka fren dengesine baktırın; sürüşten sonra arka jantların aşırı ısınıp ısınmadığını elle kontrol edin
-Orta Ön fren disk ve balatalarının erken aşınması 40.000 km sonrası 2002–2004 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de gebrauchtwagenberater.de autozine.nl
+Orta Ön fren disk ve balatalarının erken aşınması 40.000 km sonrası 2002–2004 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreme ya da cızırtı olur; disk ve balata erken kilometrede değişir
 Alırken kontrol edin
 Disklerde kenar çıkıntısı ve pas olup olmadığına bakın; frenlemede pedalda titreme hissedin
-Orta Ön koltuk ray kilit piminin kırılması 80.000 km sonrası 2002–2004 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl autobild.de whatcar.com
+Orta Ön koltuk ray kilit piminin kırılması 80.000 km sonrası 2002–2004 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Koltuk ileri geri kaymaz ya da kilitlenmez, sürüşte boşta oynar; muayeneden kalır
 Alırken kontrol edin
 İki ön koltuğu da tam ileri geri kaydırıp kilitleyin, kilitliyken sertçe itip çekin
-Düşük Stop lambalarına ve stepne yuvasına su girmesi 2002–2004 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: toyotaownersclub.com fiches-auto.fr
+Düşük Stop lambalarına ve stepne yuvasına su girmesi 2002–2004 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Stop lambası camının içi buğulanır; bagaj tabanının altında su birikir, stepne yuvası paslanır
 Alırken kontrol edin
 Bagaj tabanını kaldırıp stepne yuvasında su ve pas arayın; stop lambalarının içinde nem izine bakın
-Düşük Kapı fitillerinin yırtılması 2002–2004 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: whatcar.com toyotaownersclub.com
+Düşük Kapı fitillerinin yırtılması 2002–2004 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Sürüşte rüzgar sesi artar; özellikle sürücü kapısı fitili binip inilen yerden yırtılır
 Alırken kontrol edin
 Kapı eşiklerindeki fitillerde yırtık ve sertleşme olup olmadığına bakın
-Düşük Kısa far ampullerinin sık yanması 2002–2004 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Düşük Kısa far ampullerinin sık yanması 2002–2004 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa far ampulü sık sık yanar; sol ampulü değiştirmek akü yüzünden zordur
 Alırken kontrol edin
 Tüm farları ve lambaları yakıp kontrol edin; far ayarına ve kesme çizgisine baktırın
-Corolla E110 makyajlı 2000–2002 10 sorun
-Neslin tamamında · 7
-Kritik Fren borularının paslanması 2000–2002 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl motoryzacja.interia.pl autobild.de
+Corolla E110 makyajlı 2000–2002 10 kayıt
+Neslin tamamında 7 kayıt
+Kritik Fren borularının paslanması 2000–2002 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Belirti vermeden fren borusu patlayabilir ve fren aniden zayıflar; muayenede fren borusu kusuru çıkar
 Alırken kontrol edin
 Aracı lifte kaldırtıp taban boyunca ve arka bağlantılardaki fren borularını, plastik alt kaplamaların arkası dahil kontrol ettirin
-Yüksek Kontak şalterinin arızalanması 100.000 km sonrası 2000–2002 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de toyotaownersclub.com
+Yüksek Kontak şalterinin arızalanması 100.000 km sonrası 2000–2002 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Anahtar çevrilince marş basmaz ya da anahtarı fazla çevirip tutmak gerekir; zamanla araç hiç çalışmayabilir
 Alırken kontrol edin
 Soğuk ve sıcak motorda birkaç kez çalıştırın; marş anahtar çevrilir çevrilmez basmalı
-Orta Çamurluk, marşpiyel ve alt gövdede paslanma 2000–2002 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Orta Çamurluk, marşpiyel ve alt gövdede paslanma 2000–2002 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çamurluk kenarlarında ve marşpiyel uçlarında boya kabarır; alt gövde ve egzozda pas görülür
 Alırken kontrol edin
 Çamurluk dudaklarına, marşpiyel uçlarına ve ön panele bakın; aracı lifte kaldırıp tabanı kontrol edin
-Orta Arka amortisörlerin erken yorulması 2000–2002 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl autobild.de carwiki.de otomoto.pl
+Orta Arka amortisörlerin erken yorulması 2000–2002 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka taraf yolda yüzer gibi sallanır, bozuk yolda arkadan vuruntu gelir; amortisörde yağ izi görülür
 Alırken kontrol edin
 Arka köşelere bastırıp bırakın, araç bir kez sallanıp durmalı; amortisörlerde yağ sızıntısı arayın
-Orta Silecek mekanizmasının arızalanması 2000–2002 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl carwiki.de
+Orta Silecek mekanizmasının arızalanması 2000–2002 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Silecek motoru çalışır ama kollar hareket etmez ya da düzensiz hareket eder; arka silecekli gövdelerde arka silecek durabilir
 Alırken kontrol edin
 Ön ve arka silecekleri tüm hızlarda çalıştırın; kollarda boşluk ya da sarsıntı olmamalı
-Düşük Far contalarının çatlaması 2000–2002 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl toyotaownersclub.com
+Düşük Far contalarının çatlaması 2000–2002 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Far içine nem ve kir girer, ışık zayıflar
 Alırken kontrol edin
 Far camlarının içinde buğu ya da su izi olup olmadığına, farların arka contalarına bakın
-Düşük Gösterge ve konsol aydınlatma ampullerinin yanması 2000–2002 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl
+Düşük Gösterge ve konsol aydınlatma ampullerinin yanması 2000–2002 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gece göstergelerin bir kısmı ya da kalorifer paneli ışıkları kararır, sık sık yenilemek gerekir
 Alırken kontrol edin
 Akşam farları yakıp tüm göstergelerin, kalorifer ve radyo panelinin aydınlatmasını kontrol edin
-Liftback gövdesinde · 1
-Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 2000–2002 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl
+Liftback gövdesinde 1 kayıt
+Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 2000–2002 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bagaj kapağı açık durmaz, özellikle soğukta kendi kendine kapanır; amortisör milinde pas görülür
 Alırken kontrol edin
 Bagaj kapağını tam açıp bırakın, kendi kendine açık kalmalı
-Station Wagon gövdesinde · 1
-Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 2000–2002 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Station Wagon gövdesinde 1 kayıt
+Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 2000–2002 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bagaj kapağı açık durmaz, özellikle soğukta kendi kendine kapanır; amortisör milinde pas görülür
 Alırken kontrol edin
 Bagaj kapağını tam açıp bırakın, kendi kendine açık kalmalı
-Hatchback 3 kapı gövdesinde · 1
-Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 2000–2002 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Hatchback 3 kapı gövdesinde 1 kayıt
+Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 2000–2002 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bagaj kapağı açık durmaz, özellikle soğukta kendi kendine kapanır; amortisör milinde pas görülür
 Alırken kontrol edin
 Bagaj kapağını tam açıp bırakın, kendi kendine açık kalmalı
-Corolla E110 1998–2000 10 sorun
-Neslin tamamında · 7
-Kritik Fren borularının paslanması 1998–2000 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Corolla E110 1998–2000 10 kayıt
+Neslin tamamında 7 kayıt
+Kritik Fren borularının paslanması 1998–2000 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Belirti vermeden fren borusu patlayabilir ve fren aniden zayıflar; muayenede fren borusu kusuru çıkar
 Alırken kontrol edin
 Aracı lifte kaldırtıp taban boyunca ve arka bağlantılardaki fren borularını, plastik alt kaplamaların arkası dahil kontrol ettirin
-Yüksek Kontak şalterinin arızalanması 100.000 km sonrası 1998–2000 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de toyotaownersclub.com
+Yüksek Kontak şalterinin arızalanması 100.000 km sonrası 1998–2000 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Anahtar çevrilince marş basmaz ya da anahtarı fazla çevirip tutmak gerekir; zamanla araç hiç çalışmayabilir
 Alırken kontrol edin
 Soğuk ve sıcak motorda birkaç kez çalıştırın; marş anahtar çevrilir çevrilmez basmalı
-Orta Çamurluk, marşpiyel ve alt gövdede paslanma 1998–2000 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Orta Çamurluk, marşpiyel ve alt gövdede paslanma 1998–2000 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çamurluk kenarlarında ve marşpiyel uçlarında boya kabarır; alt gövde ve egzozda pas görülür
 Alırken kontrol edin
 Çamurluk dudaklarına, marşpiyel uçlarına ve ön panele bakın; aracı lifte kaldırıp tabanı kontrol edin
-Orta Arka amortisörlerin erken yorulması 1998–2000 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl autobild.de carwiki.de otomoto.pl
+Orta Arka amortisörlerin erken yorulması 1998–2000 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka taraf yolda yüzer gibi sallanır, bozuk yolda arkadan vuruntu gelir; amortisörde yağ izi görülür
 Alırken kontrol edin
 Arka köşelere bastırıp bırakın, araç bir kez sallanıp durmalı; amortisörlerde yağ sızıntısı arayın
-Orta Silecek mekanizmasının arızalanması 1998–2000 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl carwiki.de
+Orta Silecek mekanizmasının arızalanması 1998–2000 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Silecek motoru çalışır ama kollar hareket etmez ya da düzensiz hareket eder; arka silecekli gövdelerde arka silecek durabilir
 Alırken kontrol edin
 Ön ve arka silecekleri tüm hızlarda çalıştırın; kollarda boşluk ya da sarsıntı olmamalı
-Düşük Far contalarının çatlaması 1998–2000 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl toyotaownersclub.com
+Düşük Far contalarının çatlaması 1998–2000 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Far içine nem ve kir girer, ışık zayıflar
 Alırken kontrol edin
 Far camlarının içinde buğu ya da su izi olup olmadığına, farların arka contalarına bakın
-Düşük Gösterge ve konsol aydınlatma ampullerinin yanması 1998–2000 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl
+Düşük Gösterge ve konsol aydınlatma ampullerinin yanması 1998–2000 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gece göstergelerin bir kısmı ya da kalorifer paneli ışıkları kararır, sık sık yenilemek gerekir
 Alırken kontrol edin
 Akşam farları yakıp tüm göstergelerin, kalorifer ve radyo panelinin aydınlatmasını kontrol edin
-Liftback gövdesinde · 1
-Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 1998–2000 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl
+Liftback gövdesinde 1 kayıt
+Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 1998–2000 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bagaj kapağı açık durmaz, özellikle soğukta kendi kendine kapanır; amortisör milinde pas görülür
 Alırken kontrol edin
 Bagaj kapağını tam açıp bırakın, kendi kendine açık kalmalı
-Station Wagon gövdesinde · 1
-Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 1998–2000 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Station Wagon gövdesinde 1 kayıt
+Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 1998–2000 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bagaj kapağı açık durmaz, özellikle soğukta kendi kendine kapanır; amortisör milinde pas görülür
 Alırken kontrol edin
 Bagaj kapağını tam açıp bırakın, kendi kendine açık kalmalı
-Hatchback 3 kapı gövdesinde · 1
-Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 1998–2000 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Hatchback 3 kapı gövdesinde 1 kayıt
+Düşük Bagaj kapağı amortisörlerinin paslanıp zayıflaması 1998–2000 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bagaj kapağı açık durmaz, özellikle soğukta kendi kendine kapanır; amortisör milinde pas görülür
 Alırken kontrol edin
 Bagaj kapağını tam açıp bırakın, kendi kendine açık kalmalı
-Corolla E100 1993–1997 1 sorun
-Orta Aks körüklerinin yırtılması ve aks kafasından tıkırtı 1993–1997 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocentrum.pl toyotaownersclub.com
+Corolla E100 1993–1997 1 kayıt
+Orta Aks körüklerinin yırtılması ve aks kafasından tıkırtı 1993–1997 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Jant içine gres sıçrar; direksiyon tam kırıkken dönüşlerde tık tık ses gelir
 Alırken kontrol edin
 Aracı lifte kaldırıp iç ve dış aks körüklerine bakın; boş alanda direksiyonu iki yöne tam kırıp yavaşça dönün
-Tüm nesillerde (motor ve şanzıman) 19 sorun
-Toyota-M15A-1.5 motorunda · 2
-Kritik Krank ve biyel yatağı sarması 2021–2022 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl autozine.nl
+Motor ve şanzıman sorunları 19 kayıt
+Toyota-M15A-1.5 motorunda 2 kayıt
+Kritik Krank ve biyel yatağı sarması 2021–2022 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Motordan vuruntu; motor bloğu değişimi gerekir, onarım aylar sürebilir
 Alırken kontrol edin
 Yetkili servis bakım kayıtlarını ve kullanılan yağın şartnamesini kontrol edin; sıcak motorda vuruntu dinleyin
-Yüksek EGR soğutucusunun delinmesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: andcetin.com otopark.com
+Yüksek EGR soğutucusunun delinmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Silindirlere antifriz girer; beyaz duman, güç kaybı, soğutma suyu eksilir
 Alırken kontrol edin
 Soğutma suyu seviyesini ve ilk çalıştırmadaki dumanı kontrol edin; servis bülteni işlemini şasi numarasıyla sorun
-Toyota-4ZZ-FE-1.4 motorunda · 2
-Yüksek Yağ sıyırıcı segman kaynaklı yağ yakma Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com andcetin.com
+Toyota-4ZZ-FE-1.4 motorunda 2 kayıt
+Yüksek Yağ sıyırıcı segman kaynaklı yağ yakma Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızla düşer, egzozdan mavi duman; kurum temizliği kalıcı çözüm değil
 Alırken kontrol edin
 Üretim yılını kontrol edin; yağ seviyesine ve egzoz dumanına bakın, segman değişim faturasını sorun
-Orta Zincir uzaması ve gergi arızası 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Orta Zincir uzaması ve gergi arızası 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motordan boğuk takırtı; zincir atlarsa motor ağır hasar görür
 Alırken kontrol edin
 Soğuk ve sıcak motorda takırtı dinleyin; zincir değişim kaydını sorun
-Toyota-3ZZ-FE-1.6 motorunda · 2
-Yüksek Yağ sıyırıcı segman kaynaklı yağ yakma Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Toyota-3ZZ-FE-1.6 motorunda 2 kayıt
+Yüksek Yağ sıyırıcı segman kaynaklı yağ yakma Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızla düşer, egzozdan mavi duman; kurum temizliği kalıcı çözüm değil
 Alırken kontrol edin
 Üretim yılını kontrol edin; yağ seviyesine ve egzoz dumanına bakın, segman değişim faturasını sorun
-Orta Zincir uzaması ve gergi arızası 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Orta Zincir uzaması ve gergi arızası 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motordan boğuk takırtı; zincir atlarsa motor ağır hasar görür
 Alırken kontrol edin
 Soğuk ve sıcak motorda takırtı dinleyin; zincir değişim kaydını sorun
-Toyota-1CD-FTV-2.0D4D motorunda · 2
-Yüksek Enjektör aşınması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Toyota-1CD-FTV-2.0D4D motorunda 2 kayıt
+Yüksek Enjektör aşınması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, düzensiz rölanti, duman ve güç kaybı
 Alırken kontrol edin
 Enjektör geri dönüş testi yaptırın; soğuk çalıştırmayı ve rölantiyi kontrol edin
-Orta EGR valfinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com auto-swiat.pl
+Orta EGR valfinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç düşer, ilerleyince acil moda geçer
 Alırken kontrol edin
 Arıza kaydını okutun; yokuşta çekişi deneyin
-Toyota-2ZZ-GE-1.8 motorunda · 2
-Yüksek Yüksek kilometrede yağ yakma 150.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com auto-swiat.pl
+Toyota-2ZZ-GE-1.8 motorunda 2 kayıt
+Yüksek Yüksek kilometrede yağ yakma 150.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yavaşlarken mavi duman, yağ seviyesi hızla düşer, bujiler kirlenir
 Alırken kontrol edin
 Yağ seviyesine ve egzoz dumanına bakın; segman revizyonu geçmişini sorun
-Orta Yüksek devir kam geçiş cıvatası arızası 50.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com au7o.io
+Orta Yüksek devir kam geçiş cıvatası arızası 50.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 6.000 devrin üstünde ikinci çekiş gelmez, yüksek devirde tıkırtı, arıza lambası
 Alırken kontrol edin
 Isınmış motorla yüksek devire çıkıp ikinci çekişin geldiğini kontrol edin
-Toyota-4E-FE-1.3 motorunda · 2
-Orta Yüksek kilometrede yağ yakma 120.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com au7o.io
+Toyota-4E-FE-1.3 motorunda 2 kayıt
+Orta Yüksek kilometrede yağ yakma 120.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, egzozdan mavimsi duman
 Alırken kontrol edin
 Yağ seviyesine ve egzoz dumanına bakın
-Düşük Krank keçesi ve conta kaçakları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Düşük Krank keçesi ve conta kaçakları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor çevresinde yağ izi; ısınma sonrası artar
 Alırken kontrol edin
 Motorun ön ve arka tarafında yağ izine bakın
-Toyota-1.4-D4D motorunda · 1
-Orta Yağ tüketimi (çoğu zaman turbo kaynaklı) Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Toyota-1.4-D4D motorunda 1 kayıt
+Orta Yağ tüketimi (çoğu zaman turbo kaynaklı) Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, egzozdan duman; ilerlerse turbo değişir
 Alırken kontrol edin
 Yağ seviyesine ve turbo çevresinde yağ izine bakın; tam gazda dumanı izleyin
-Toyota-2ZR-FXE-1.8-HSD motorunda · 1
-Orta 12 V aküsünün erken bitmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com carverif.fr
+Toyota-2ZR-FXE-1.8-HSD motorunda 1 kayıt
+Orta 12 V aküsünün erken bitmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç hazır moda geçmez, birden çok uyarı lambası yanar; kısa mesafe kullanımda sıklaşır
 Alırken kontrol edin
 12 V akünün yaşını ve tipini kontrol ettirin; uzun bekleme sonrası çalıştırmayı deneyin
-Toyota-1ZR-FAE-1.6-Valvematic motorunda · 4
-Orta Yağ tüketimi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: minbilkoll.se clubalfa.it
+Toyota-1ZR-FAE-1.6-Valvematic motorunda 4 kayıt
+Orta Yağ tüketimi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 1000 km'de 200-300 ml yağ eksilmesi
 Alırken kontrol edin
 Yağ çubuğuna bakın; bakım arasında yağ eklenip eklenmediğini sorun
-Orta Su pompası kaçağı ve sesi 50.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Orta Su pompası kaçağı ve sesi 50.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, motor önünden uğultu
 Alırken kontrol edin
 Pompa çevresinde antifriz izi arayın, rölantide uğultu dinleyin
-Orta Valvematic kontrolcüsü arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Orta Valvematic kontrolcüsü arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, düzensiz çalışma, motor stop edebilir
 Alırken kontrol edin
 Arıza kaydını okutun; rölantide ve hızlanmada düzensizliğe dikkat edin
-Orta Zincir uzaması 120.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Orta Zincir uzaması 120.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada şakırtı; zincir, gergi ve kılavuz birlikte değişir
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin
-Toyota-1.33-1.4VVT motorunda · 1
-Düşük Hafif yağ tüketimi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com toyota-club.net
+Toyota-1.33-1.4VVT motorunda 1 kayıt
+Düşük Hafif yağ tüketimi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi kilometreyle artan hızda düşer
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arası yağ eklenip eklenmediğini sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com carwiki.de
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

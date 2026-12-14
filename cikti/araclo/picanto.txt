@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/kia-picanto/kronik-sorunlar
 
-Kia Picanto Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Kia Picanto Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Kia Picanto Kronik Sorunları
-6 nesil · 7 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Kia Picanto Bilinen Sorunlar
+6 nesil · 7 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Kia Picanto
 Kia Picanto genel bakış
@@ -79,223 +80,303 @@ Picanto TA 2011–2015 1.25
 Picanto SA (makyajlı) 2008–2011 1.1
 1.1 CRDi
 Kia Picanto Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 40 Değerlendirmeler Dokümanlar
-Kia Picanto Kronik Sorunları
+Detaylar Bilinen Sorunlar 40 Değerlendirmeler Dokümanlar
+Kia Picanto Bilinen Sorunlar ve Geri Çağırmalar
 40 bilinen sorun · önem sırasıyla · nesle göre
 8 kritik 2 yüksek 16 orta 14 düşük
-Picanto JA (2. makyaj) 2024– 1 Picanto JA (makyajlı) 2020–2024 3 Picanto JA 2017–2020 1 Picanto TA (makyajlı) 2015–2016 7 Picanto TA 2011–2015 8 Picanto SA (makyajlı) 2008–2011 9 Tüm nesiller 11
-Picanto JA (2. makyaj) 2024– 1 sorun
-Orta Akıllı hız sınırı uyarısının çalışmaması 2024–2024 Onarım maliyeti düşük
+Picanto JA (2. makyaj) 2024– 1 Picanto JA (makyajlı) 2020–2024 3 Picanto JA 2017–2020 1 Picanto TA (makyajlı) 2015–2016 7 Picanto TA 2011–2015 8 Picanto SA (makyajlı) 2008–2011 9 Motor ve şanzıman 11
+Picanto JA (2. makyaj) 2024– 1 kayıt
+Orta Akıllı hız sınırı uyarısının çalışmaması 2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gösterge yazılımındaki hata yüzünden hız sınırı aşıldığında gösterge sesli ya da görsel uyarı vermez
 Alırken kontrol edin
 Tabelada hız sınırı görünen bir yolda sınırı kısa süre aşın, göstergede uyarı ve ses gelmeli; yetkili serviste şasi numarasıyla geri çağırma kaydını ve gösterge yazılımı güncellemesini sorun
-Picanto JA (makyajlı) 2020–2024 3 sorun
-Kritik Yakıt besleme borusunun akü kablosuna sürtünüp sızdırması 2020–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: car-recalls.eu oeamtc.at honestjohn.co.uk
+Picanto JA (makyajlı) 2020–2024 3 kayıt
+Kritik Yakıt besleme borusunun akü kablosuna sürtünüp sızdırması 2020–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor bölmesinde yakıt borusu akü sensörü kablosuna çok yakın geçer, sürtünerek hasar görür; motor bölmesinden benzin kokusu gelir, sızıntı yangın riski taşır
 Alırken kontrol edin
 Motor çalışırken ve durduktan sonra kaput altında benzin kokusu ve ıslaklık arayın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Düşük Kablosuz Apple CarPlay bağlantısının kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: vehiclerecalls.gov.au regit.cars carexpert.com.au
+Düşük Kablosuz Apple CarPlay bağlantısının kopması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 8 inç multimedya ekranında kablosuz CarPlay sürüş sırasında kendiliğinden kopar ya da hiç bağlanmaz; telefon yeniden bağlanana kadar navigasyon ve müzik kesilir
 Alırken kontrol edin
 Kendi telefonunuzla kablosuz CarPlay'i 15 dakikalık bir sürüşte deneyin; multimedya yazılımının güncel olup olmadığını serviste sorun
-Düşük Arka sis lambası açık unutulunca uyarı sesinin çalmaması 2020–2022 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carexpert.com.au discussions.apple.com
+Düşük Arka sis lambası açık unutulunca uyarı sesinin çalmaması 2020–2022 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kontak kapatılıp kapı açıldığında arka sis lambası açık kalsa da sesli uyarı gelmez; lamba açık unutulur
 Alırken kontrol edin
 Arka sis lambasını açıp kontağı kapatın ve sürücü kapısını açın, uyarı sesi gelmeli; gelmiyorsa gösterge yazılımı güncellemesini serviste sorun
-Picanto JA 2017–2020 1 sorun
-Düşük Kısa farların ayarının bozulması ve ön aydınlatma kusurları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: regit.cars caradvice.com.au oeamtc.at
+Picanto JA 2017–2020 1 kayıt
+Düşük Kısa farların ayarının bozulması ve ön aydınlatma kusurları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa farlar yolu yanlış yükseklikte aydınlatır, karşı yönden gelenler selektör yapar; muayenede ön aydınlatma ve far ayarı kusuru çıkar
 Alırken kontrol edin
 Aracı karanlıkta bir duvara karşı park edip iki farın kesme çizgisinin aynı yükseklikte olduğuna bakın; tüm ön lambaları tek tek yakın; far ayarını muayene öncesi ölçtürün
-Picanto TA (makyajlı) 2015–2016 7 sorun
-Kritik Arka fren kaliperinin paslanması ve el freninin tutmaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de gebrauchtwagenberater.de
+Picanto TA (makyajlı) 2015–2016 7 kayıt
+Kritik Arka fren kaliperinin paslanması ve el freninin tutmaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalipere su girip paslanınca el freni yokuşta aracı tutmaz ya da tam çözülmez; arka tekerlek sürter, muayenede el freni verimi düşük ya da kaliper arızalı çıkar
 Alırken kontrol edin
 Aracı hafif yokuşta yalnız el freniyle bekletin, el frenini indirince arka tekerleklerin serbest döndüğüne bakın; el freni teli ve fren borularında pas olup olmadığını kontrol ettirin
-Orta Rot başı ve ön süspansiyon bağlantılarının boşalması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk autobild.de carwiki.de
+Orta Rot başı ve ön süspansiyon bağlantılarının boşalması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön takımdan çukurda tıkırtı gelir, direksiyonda boşluk hissedilir, ön lastikler düzensiz aşınır; yaşlı araçlarda muayenede direksiyon mafsalı ve aks bağlantısı kusuru çıkar
 Alırken kontrol edin
 Aracı kaldırıp ön tekerlekleri elle sallatın, rot başı ve rotillerde boşluk, salıncak burçlarında çatlak arayın; bozuk yolda test sürüşü yapın
-Orta Akünün zayıflayıp aracı çalıştıramaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de autopartspro.co.uk carchecker.pro
+Orta Akünün zayıflayıp aracı çalıştıramaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Özellikle soğuk sabahlarda marş ağır döner ya da araç hiç çalışmaz; yol yardımı çağrılarının en sık nedeni
 Alırken kontrol edin
 Aküyü test ettirin ve üretim tarihine bakın; aracı soğukken çalıştırıp marşın gücünü dinleyin
-Orta Klimanın yetersiz soğutması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: adac.de autobild.de gebrauchtwagenberater.de
+Orta Klimanın yetersiz soğutması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sıcak havada klima kabini yeterince soğutamaz; uzun bekleyişlerde ve şehir içinde serinlik düşer
 Alırken kontrol edin
 Klimayı sıcak bir günde 10 dakika çalıştırın, orta havalandırma ızgarasından gelen havanın belirgin soğuk olduğunu kontrol edin; gaz basıncını ölçtürün
-Düşük Farların nem alması ve kısa farların arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de carchecker.pro
+Düşük Farların nem alması ve kısa farların arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Far camının içinde buğu ve su damlaları birikir; kısa far ve arka lambalar yanmaz ya da muayenede ayar ve aydınlatma kusuru çıkar
 Alırken kontrol edin
 Aracı yıkama ya da yağmur sonrası görüp far içinde buğu arayın; tüm lambaları tek tek yakıp kontrol edin
-Düşük Elektrikli cam mekanizmasının takılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de autobild.de
+Düşük Elektrikli cam mekanizmasının takılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yavaş iner çıkar, yarıda takılır ya da hiç hareket etmez; kapı içinden tıkırtı gelir, en çok sürücü camında görülür
 Alırken kontrol edin
 Bütün camları birkaç kez tamamen açıp kapatın, hızın eşit olduğuna ve sesin normal olduğuna bakın
-Düşük Bagaj kapağı açma düğmesinin bozulması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: wapcar.my autopartspro.co.uk
+Düşük Bagaj kapağı açma düğmesinin bozulması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj kapağındaki dış açma düğmesine basınca kapak açılmaz; düğmenin lastiği yırtılır, içine su girip kontak paslanır
 Alırken kontrol edin
 Bagaj kapağını hem dıştaki düğmeyle hem kumandayla birkaç kez açın; düğme lastiğinde yırtık arayın
-Picanto TA 2011–2015 8 sorun
-Kritik Arka fren kaliperinin paslanması ve el freninin tutmaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: wapcar.my scegliauto.com desertcart.de
+Picanto TA 2011–2015 8 kayıt
+Kritik Arka fren kaliperinin paslanması ve el freninin tutmaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalipere su girip paslanınca el freni yokuşta aracı tutmaz ya da tam çözülmez; arka tekerlek sürter, muayenede el freni verimi düşük ya da kaliper arızalı çıkar
 Alırken kontrol edin
 Aracı hafif yokuşta yalnız el freniyle bekletin, el frenini indirince arka tekerleklerin serbest döndüğüne bakın; 2011 ile Mart 2012 arası üretilmiş manuel araçlarda yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; fren borularında pas da kontrol ettirin
-Kritik Yakıt dolum ve havalandırma hortumlarının aşınıp sızdırması 2011–2012 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk autobild.de carwiki.de car-recalls.eu
+Kritik Yakıt dolum ve havalandırma hortumlarının aşınıp sızdırması 2011–2012 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Hortumların dış yüzeyi zamanla aşınır, çatlar; depo çevresinden benzin kokusu gelir, ileri durumda yakıt sızar ve yangın riski oluşur
 Alırken kontrol edin
 Depoyu doldurup arka tekerlek iç kısmında ve depo çevresinde koku ve ıslaklık arayın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta Rot başı ve ön süspansiyon bağlantılarının boşalması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: car-recalls.eu ccpc.ie gebrauchtwagenberater.de
+Orta Rot başı ve ön süspansiyon bağlantılarının boşalması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön takımdan çukurda tıkırtı gelir, direksiyonda boşluk hissedilir, ön lastikler düzensiz aşınır; yaşlı araçlarda muayenede direksiyon mafsalı ve aks bağlantısı kusuru çıkar
 Alırken kontrol edin
 Aracı kaldırıp ön tekerlekleri elle sallatın, rot başı ve rotillerde boşluk, salıncak burçlarında çatlak arayın; bozuk yolda test sürüşü yapın
-Orta Akünün zayıflayıp aracı çalıştıramaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de autopartspro.co.uk carchecker.pro
+Orta Akünün zayıflayıp aracı çalıştıramaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Özellikle soğuk sabahlarda marş ağır döner ya da araç hiç çalışmaz; yol yardımı çağrılarının en sık nedeni
 Alırken kontrol edin
 Aküyü test ettirin ve üretim tarihine bakın; aracı soğukken çalıştırıp marşın gücünü dinleyin
-Orta Klimanın yetersiz soğutması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: adac.de autobild.de gebrauchtwagenberater.de
+Orta Klimanın yetersiz soğutması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sıcak havada klima kabini yeterince soğutamaz; uzun bekleyişlerde ve şehir içinde serinlik düşer
 Alırken kontrol edin
 Klimayı sıcak bir günde 10 dakika çalıştırın, orta havalandırma ızgarasından gelen havanın belirgin soğuk olduğunu kontrol edin; gaz basıncını ölçtürün
-Düşük Farların nem alması ve kısa farların arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de carchecker.pro
+Düşük Farların nem alması ve kısa farların arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Far camının içinde buğu ve su damlaları birikir; kısa far ve arka lambalar yanmaz ya da muayenede ayar ve aydınlatma kusuru çıkar
 Alırken kontrol edin
 Aracı yıkama ya da yağmur sonrası görüp far içinde buğu arayın; tüm lambaları tek tek yakıp kontrol edin
-Düşük Elektrikli cam mekanizmasının takılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de autobild.de
+Düşük Elektrikli cam mekanizmasının takılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yavaş iner çıkar, yarıda takılır ya da hiç hareket etmez; kapı içinden tıkırtı gelir, en çok sürücü camında görülür
 Alırken kontrol edin
 Bütün camları birkaç kez tamamen açıp kapatın, hızın eşit olduğuna ve sesin normal olduğuna bakın
-Düşük Bagaj kapağı açma düğmesinin bozulması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: wapcar.my autopartspro.co.uk
+Düşük Bagaj kapağı açma düğmesinin bozulması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj kapağındaki dış açma düğmesine basınca kapak açılmaz; düğmenin lastiği yırtılır, içine su girip kontak paslanır
 Alırken kontrol edin
 Bagaj kapağını hem dıştaki düğmeyle hem kumandayla birkaç kez açın; düğme lastiğinde yırtık arayın
-Picanto SA (makyajlı) 2008–2011 9 sorun
-Kritik Arka fren kaliperinin sıkışması ve el freninin tutmaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: wapcar.my scegliauto.com desertcart.de
+Picanto SA (makyajlı) 2008–2011 9 kayıt
+Kritik Arka fren kaliperinin sıkışması ve el freninin tutmaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 El freni araç yokuşta iken tutmaz ya da çekildikten sonra tam çözülmez; araç bir süre bekledikten sonra arka tekerlek sürter, fren kokusu gelir, muayenede el freni verimi düşük çıkar
 Alırken kontrol edin
 Aracı hafif yokuşta yalnız el freniyle bekletin; el frenini indirip aracı itince arka tekerleklerin serbest döndüğünü kontrol edin; arka disklerde tek taraflı aşınma ve pas var mı bakın; 2011 üretimi manuel araçlarda arka kaliper geri çağırması vardır, yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik ABS ve ESP ünitesinde fren hidroliği sızıntısı ve kısa devre 2009–2011 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: classics.honestjohn.co.uk cargarages.co.uk carwiki.de newcarnet.co.uk
+Kritik ABS ve ESP ünitesinde fren hidroliği sızıntısı ve kısa devre 2009–2011 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 ABS ünitesinin içinde sızan fren hidroliği elektrik devresinde kısa devre yapabilir; ABS ve ESP lambaları yanar, ileri durumda motor bölmesinden yanık kokusu gelir ve yangın riski oluşur
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun (ABS ünitesi sigortası değişimi); ABS lambasının yandığı araçta ünite çevresinde hidrolik izi arayın
-Kritik Yakıt dolum borusunun çatlayıp yakıt sızdırması 2009–2010 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: car-recalls.eu carwiki.de carchecker.pro
+Kritik Yakıt dolum borusunun çatlayıp yakıt sızdırması 2009–2010 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yakıt doldururken ya da depo doluyken arka sağ tekerlek çevresinden benzin kokusu gelir, damlama görülür
 Alırken kontrol edin
 Depoyu doldurup yakıt kapağı ve arka tekerlek iç kısmında koku ve ıslaklık arayın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Yüksek ABS sensör halkasının paslanıp çatlaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com regit.cars carwiki.de
+Yüksek ABS sensör halkasının paslanıp çatlaması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 ABS uyarı lambası önce yüksek hızda ara sıra, sonra sürekli yanar; ABS devre dışı kalır, frenler ABS'siz çalışır
 Alırken kontrol edin
 Kontak açılıp motor çalışınca ABS lambasının söndüğünü ve yol testinde tekrar yanmadığını kontrol edin; arıza kaydını okutun; ön aks milindeki halkada çatlak ve pas var mı baktırın
-Orta Rotil, rot başı ve salıncak burçlarının erken boşalması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: cargarages.co.uk carwiki.de autoplenum.de autoplenum.de
+Orta Rotil, rot başı ve salıncak burçlarının erken boşalması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön takımdan çukurda tıkırtı gelir, direksiyonda boşluk hissedilir, ön lastikler düzensiz aşınır; rotil toz körükleri yırtılır
 Alırken kontrol edin
 Aracı kaldırıp ön tekerlekleri elle sallatın, rotil ve rot başında boşluk ile yırtık körük arayın; bozuk yolda kısa bir test sürüşü yapın
-Orta Klima kompresörü kavrama bobininin arızası 80.000–150.000 km 2008–2008 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk gebrauchtwagenberater.de carchecker.pro
+Orta Klima kompresörü kavrama bobininin arızası 80.000–150.000 km 2008 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima açıkken soğuk hava gelmez, kompresör kavraması devreye girmez ya da ses yapar; klima sigortası atar
 Alırken kontrol edin
 Klimayı çalıştırıp birkaç dakika içinde havanın soğuduğunu ve kompresörün devreye girip çıktığını dinleyin; klima sigortasını kontrol ettirin
-Orta Marşpiyel, arka çamurluk ve alt gövdenin paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com carchecker.pro
+Orta Marşpiyel, arka çamurluk ve alt gövdenin paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Marşpiyel altında, arka çamurluk kenarında ve taban sacında kabarma ve delinme görülür; ileri durumda muayeneden kalır
 Alırken kontrol edin
 Aracı kaldırıp iç ve dış marşpiyelleri, arka çamurluk dudaklarını ve taban sacını kontrol edin; yeni sürülmüş kalın kara pasta pas gizliyor olabilir
-Düşük Egzoz borusu ve susturucunun paslanıp delinmesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro gebrauchtwagenberater.de
+Düşük Egzoz borusu ve susturucunun paslanıp delinmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Egzoz sesi yükselir, alttan tıkırtı ya da üfleme sesi gelir; susturucu ve bağlantı boruları delinir
 Alırken kontrol edin
 Motor çalışırken arkadan egzoz sesini dinleyin; aracı kaldırıp susturucu ve boru bağlantılarında pas ve delik arayın
-Düşük Elektrikli cam mekanizmasının takılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de carchecker.pro gebrauchtwagenberater.de
+Düşük Elektrikli cam mekanizmasının takılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yavaş iner çıkar, yarıda takılır ya da hiç hareket etmez; kapı içinden tıkırtı gelir, en çok sürücü camında görülür
 Alırken kontrol edin
 Bütün camları birkaç kez tamamen açıp kapatın, hızın eşit olduğuna ve sesin normal olduğuna bakın
-Tüm nesillerde (motor ve şanzıman) 11 sorun
-EPSILON-1.1MPI motorunda · 4
-Kritik Krank dişlisi cıvatası ve kamasının gevşemesi 30.000–160.000 km 2004–2009 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de autopartspro.co.uk
+Motor ve şanzıman sorunları 11 kayıt
+EPSILON-1.1MPI motorunda 4 kayıt
+Kritik Krank dişlisi cıvatası ve kamasının gevşemesi 30.000–160.000 km 2004–2009 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tekleme, güç kaybı, arıza lambası, stop etme; ileri aşamada triger kayışı atlar ve supaplar eğilir ya da krank mili kırılır
 Alırken kontrol edin
 Krank dişlisi, cıvatası ve kayışın yenilendiğini gösteren servis kaydını isteyin; rölantide düzensiz çalışmaya dikkat edin
-Orta Ateşleme bobini ve vuruntu sensörü arızası 80.000–120.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro hella.com ( Hyundai, aynı motor ailesi ) carwiki.de gebrauchtwagenberater.de
+Orta Ateşleme bobini ve vuruntu sensörü arızası 80.000–120.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, sarsıntılı çalışma, ani çalışmama
 Alırken kontrol edin
 Motoru rölantide ve yük altında dinleyin; arıza lambasının yanıp yanmadığına bakın
-Düşük Rölanti valfi ve gaz kelebeğinin kirlenmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) carwiki.de gebrauchtwagenberater.de
+Düşük Rölanti valfi ve gaz kelebeğinin kirlenmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölanti inip çıkar ya da yüksek kalır, araç stop edebilir
 Alırken kontrol edin
 Sıcak motorda rölantinin sabit kalıp kalmadığına, klima açılınca düşüp düşmediğine bakın
-Düşük Motor yağ sızıntısı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: techtips.ie ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) breakeryard.com
+Düşük Motor yağ sızıntısı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor gövdesi yağlı görünür, yağ seviyesi yavaşça eksilir
 Alırken kontrol edin
 Motorun altına ve külbütör kapağı çevresine yağ izi için bakın
-U-1.1CRDi motorunda · 3
-Yüksek Enjektör arızası 60.000–90.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de autozine.nl
+U-1.1CRDi motorunda 3 kayıt
+Yüksek Enjektör arızası 60.000–90.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma ya da hiç çalışmama, silkeleme, düzensiz rölanti, siyah duman
 Alırken kontrol edin
 Soğuk motoru çalıştırın, rölantide titreşimi ve egzoz dumanını izleyin; enjektör değişim kaydını sorun
-Orta EGR valfi ve emme manifoldunun kurumla tıkanması 50.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carchecker.pro elektroda.pl
+Orta EGR valfi ve emme manifoldunun kurumla tıkanması 50.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, hızlanmada silkeleme, düzensiz rölanti
 Alırken kontrol edin
 Yokuşta ve ara gazda çekişi deneyin; EGR temizlik ya da değişim kaydını sorun
-Orta Yakıt rampası basınç sensörü ya da regülatörü arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) fiches-auto.fr ( Hyundai, aynı motor ailesi ) carchecker.pro
+Orta Yakıt rampası basınç sensörü ya da regülatörü arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, motor güç kısıtlamasına geçer
 Alırken kontrol edin
 Arıza tespit cihazıyla kayıtlı hata olup olmadığına baktırın
-KAPPA-1.25MPI motorunda · 2
-Orta Triger zinciri uzaması 100.000–200.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) fiches-auto.fr
+KAPPA-1.25MPI motorunda 2 kayıt
+Orta Triger zinciri uzaması 100.000–200.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada metalik zincir sesi; yoğun kullanılan araçta 100 bin km civarında başlar
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin
-Orta Yüksek kilometrede yağ eksiltme 100.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) autopartswd.com
+Orta Yüksek kilometrede yağ eksiltme 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bakım arasında yağ seviyesi düşer; segman, supap lastiği ya da karter havalandırma valfi kaynaklı
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, egzozda mavimsi duman olup olmadığına bakın
-KAPPA-1.0MPI motorunda · 2
-Orta Triger zinciri ve gergisinin aşınması 100.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi ) autopartswd.com
+KAPPA-1.0MPI motorunda 2 kayıt
+Orta Triger zinciri ve gergisinin aşınması 100.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniyeden uzun süren metalik zincir sesi
 Alırken kontrol edin
 Motoru soğukken çalıştırın; ilk saniyelerden sonra süren tıkırtı varsa zincir kontrol ettirin
-Düşük Motor yağ sızıntısı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com ( Hyundai, aynı motor ailesi ) myrepaircost.co.uk
+Düşük Motor yağ sızıntısı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor altında yağ izi, muayenede yağ kaçağı tespiti
 Alırken kontrol edin
 Motor ve şanzıman birleşim yeri ile karter çevresine yağ izi için bakın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de t-online.de adac.de ( Hyundai, aynı motor ailesi )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

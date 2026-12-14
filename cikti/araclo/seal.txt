@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/byd-seal/kronik-sorunlar
 
-BYD Seal Kronik Sorunlar ve Bilinen Arızalar | Araclo
+BYD Seal Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-BYD Seal Kronik Sorunları
-1 nesil · 2 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+BYD Seal Bilinen Sorunlar
+1 nesil · 2 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 BYD Seal
 BYD Seal genel bakış
@@ -74,23 +75,27 @@ BYD Seal ailesi
 BYD Seal U DM-i
 BYD Seal U EV
 BYD Seal Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 2 Değerlendirmeler Dokümanlar
-BYD Seal Kronik Sorunları
+Detaylar Bilinen Sorunlar 2 Değerlendirmeler Dokümanlar
+BYD Seal Bilinen Sorunlar ve Geri Çağırmalar
 2 bilinen sorun · önem sırasıyla · nesle göre
 2 yüksek
-BYD-EP3-160kW-RWD-61 motorunda · 1
-Yüksek 12 V aküsünün boşalması 2025–2026 Onarım maliyeti düşük
+BYD-EP3-160kW-RWD-61 motorunda 1 kayıt
+Yüksek 12 V aküsünün boşalması 2025–2026 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Birkaç gün park sonrası ya da yazılım güncellemesinden sonra araç açılmaz veya hareket etmez, takviye gerekir
 Alırken kontrol edin
 Akünün değişip değişmediğini ve son yazılım güncellemesini sorun; birkaç gün beklemiş aracı açıp çalıştırın
-BYD-EP3-390kW-AWD-82 motorunda · 1
-Yüksek 12 V aküsünün boşalması 2024–2026 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews autohled.cz insideevs.de
+BYD-EP3-390kW-AWD-82 motorunda 1 kayıt
+Yüksek 12 V aküsünün boşalması 2024–2026 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Birkaç gün park sonrası ya da yazılım güncellemesinden sonra araç açılmaz veya hareket etmez, takviye gerekir
 Alırken kontrol edin
 Akünün değişip değişmediğini ve son yazılım güncellemesini sorun; birkaç gün beklemiş aracı açıp çalıştırın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews autohled.cz insideevs.de
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/ford-fiesta/kronik-sorunlar
 
-Ford Fiesta Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Ford Fiesta Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Ford Fiesta Kronik Sorunları
-3 nesil · 9 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Ford Fiesta Bilinen Sorunlar
+3 nesil · 9 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Ford Fiesta
 Ford Fiesta genel bakış
@@ -81,208 +82,292 @@ Fiesta Mk6 makyajlı 2013–2017 1.25
 1.5 TDCi
 1.6 EcoBoost
 Ford Fiesta Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 37 Değerlendirmeler Dokümanlar
-Ford Fiesta Kronik Sorunları
-37 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 37 Değerlendirmeler Dokümanlar
+Ford Fiesta Bilinen Sorunlar ve Geri Çağırmalar
+27 bilinen sorun · 10 geri çağırma · önem sırasıyla · nesle göre
 11 kritik 4 yüksek 17 orta 5 düşük
-Fiesta Mk7 makyajlı 2022–2024 6 Fiesta Mk7 2017–2021 11 Fiesta Mk6 makyajlı 2013–2017 10 Tüm nesiller 10
-Fiesta Mk7 makyajlı 2022–2024 6 sorun
-Kritik Yakıt borusunun bağlantı braketine sürtünüp sızdırması ve yangın riski (geri çağırma) 2022–2023 Onarım maliyeti düşük
+Fiesta Mk7 makyajlı 2022–2024 6 Fiesta Mk7 2017–2021 11 Fiesta Mk6 makyajlı 2013–2017 10 Motor ve şanzıman 10
+Fiesta Mk7 makyajlı 2022–2024 6 kayıt
+Kritik Geri çağırma: Yakıt borusunun bağlantı braketine sürtünüp sızdırabileceği (yangın riski) Yaklaşık üretim dönemi: 2022–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bölmesinde yakıt kokusu ya da sızıntı görülür; yangın riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; motor bölmesinde yakıt kokusu ve ıslaklık arayın
-Kritik Ön alt rotil cıvatasının yeterince sıkılmaması (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu heidelberg24.de whatcar.com
+Kritik Geri çağırma: Ön alt rotil cıvatasının yeterince sıkılmamış olabileceği Yaklaşık üretim dönemi: 2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Rotil bağlantısı gevşeyebilir ve önceden uyarı vermeden direksiyon hâkimiyeti kaybolabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta SYNC 3 multimedya ekranının donması ve bağlantı kopması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whatcar.com autoexpress.co.uk haynes.com
+Orta SYNC 3 multimedya ekranının donması ve bağlantı kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran donar, kararır ya da kendi kendine yeniden başlar; Bluetooth, Apple CarPlay ve Android Auto bağlantısı kopar, geri görüş kamerası gecikir
 Alırken kontrol edin
 Telefonu eşleştirip CarPlay ya da Android Auto'yu, navigasyonu ve geri görüş kamerasını deneyin; yazılım sürümünün güncel olup olmadığını serviste sorun
-Orta Hafif hibritte 12 V akü şarjının düşmesi ve start-stop arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk whatcar.com theaa.com
+Orta Hafif hibritte 12 V akü şarjının düşmesi ve start-stop arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Start-stop çalışmaz, akü şarjı düşükken klima kesilebilir; akü kısa ömürlü olabilir
 Alırken kontrol edin
 Akünün şarj durumunu ve sağlığını ölçtürün; start-stop sisteminin devreye girdiğini kontrol edin
-Orta Arka aks burçları ve ön takımda vuruntu Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fordownersclub.com autoexpress.co.uk completecar.ie
+Orta Arka aks burçları ve ön takımda vuruntu Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasislerde arkadan ve önden vuruntu; muayenede yay ve amortisör kusuru çıkar
 Alırken kontrol edin
 Kasislerde ön ve arka takımı dinleyin; arka aks burçlarına ve bağlantı çubuklarına baktırın
-Orta Kapı fitillerinden kabine su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com clickmechanic.com autobild.de
+Orta Kapı fitillerinden kabine su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Halılar ıslanır, içeride rutubet ve camlarda buğu olur
 Alırken kontrol edin
 Paspasları ve bagaj tabanını kaldırıp ıslaklık arayın; arka kapı fitillerinin yerine oturduğuna bakın
-Fiesta Mk7 2017–2021 11 sorun
-Kritik Fren servosu diyaframı kusuru (geri çağırma) 2017–2017 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk parkers.co.uk
+Fiesta Mk7 2017–2021 11 kayıt
+Kritik Geri çağırma: Fren servosu diyaframının kusurlu olabileceği Yaklaşık üretim dönemi: 2017 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Fren servosu vakum kaybeder, pedal sertleşir ve fren mesafesi uzar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; motor çalışırken pedalın normal yumuşaklıkta olduğunu deneyin
-Kritik Toleransı dışında üretilmiş direksiyon kolonu (geri çağırma) 2019–2019 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whatcar.com
+Kritik Geri çağırma: Direksiyon kolonunun tolerans dışında üretilmiş olabileceği Yaklaşık üretim dönemi: 2019 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Direksiyondan takırtı gelir, direksiyon yardımı kaybolabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; kolonun değiştirildiğini teyit edin
-Kritik Emniyet kemeri sarıcısı kilit mekanizması kusuru (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whatcar.com carwiki.de
+Kritik Geri çağırma: Emniyet kemeri sarıcısının kilit mekanizmasında kusur olabileceği Yaklaşık üretim dönemi: 2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Emniyet kemeri ani frende ya da çarpışmada kilitlenmeyebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Yüksek Gevşek konnektör nedeniyle göstergenin kararması ve marşın basmaması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu gebrauchtwagenberater.de
+Yüksek Gevşek konnektör nedeniyle göstergenin kararması ve marşın basmaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gösterge paneli tamamen kararır ve marş basmaz ya da anahtar algılanmaz, araç elektriksiz görünür
 Alırken kontrol edin
 Aracı birkaç kez soğukken çalıştırın; elektrik arızası için yapılmış servis kaydı sorun
-Orta Direksiyon kolonundan tıkırtı 50.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: anwb.nl autoreview.nl
+Orta Direksiyon kolonundan tıkırtı 50.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yavaş dönüşlerde ya da dururken direksiyon çevrilince tıkırtı ve vuruntu hissedilir
 Alırken kontrol edin
 Araç dururken ve yavaş giderken direksiyonu iki yana sonuna kadar çevirip ses olup olmadığını dinleyin; kolon için servis kaydı sorun
-Orta Arka helezon yay kırılması, arka aks burçları ve amortisör aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carchecker.pro redriven.com carwiki.de
+Orta Arka helezon yay kırılması, arka aks burçları ve amortisör aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasislerde arkadan vuruntu, araç arkadan çöker ya da bir yana yatar; muayenede yay ve burç kusuru çıkar
 Alırken kontrol edin
 Kasislerde arka takımı dinleyin; arka yayların alt sarımlarına, aks burçlarında çatlağa ve amortisörlerde yağ izine bakın
-Orta SYNC 3 multimedya ekranının donması ve bağlantı kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carhunch.com autobild.de whatcar.com parkers.co.uk clickmechanic.com
+Orta SYNC 3 multimedya ekranının donması ve bağlantı kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran donar, kararır ya da kendi kendine yeniden başlar; Bluetooth, Apple CarPlay ve Android Auto bağlantısı kopar, geri görüş kamerası gecikir
 Alırken kontrol edin
 Telefonu eşleştirip CarPlay ya da Android Auto'yu, navigasyonu ve geri görüş kamerasını deneyin; yazılım sürümünün güncel olup olmadığını serviste sorun
-Orta Park halinde akünün boşalması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carcostcheck.co.uk carchecker.pro bumper.co whatcar.com
+Orta Park halinde akünün boşalması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bir iki hafta bekleyen araç çalışmaz; akü bitince direksiyon kilidi açılmayabilir, start-stop devre dışı kalır
 Alırken kontrol edin
 Akünün yaşını ve tipinin uygun olduğunu kontrol ettirin; akü değiştiyse akü izleme sisteminin sıfırlanıp sıfırlanmadığını sorun
-Orta Kapı fitillerinden kabine su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk fordownersclub.com anwb.nl
+Orta Kapı fitillerinden kabine su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Halılar ıslanır, içeride rutubet ve camlarda buğu olur
 Alırken kontrol edin
 Paspasları ve bagaj tabanını kaldırıp ıslaklık arayın; arka kapı fitillerinin yerine oturduğuna bakın
-Düşük Kısa far ayarının bozulması ve aydınlatma kusurları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk autoexpress.co.uk
+Düşük Kısa far ayarının bozulması ve aydınlatma kusurları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa farlar kayık ayarlı kalır, ön lambalarda ve sinyallerde arıza; muayenede aydınlatma kusuru çıkar
 Alırken kontrol edin
 Tüm lambaları yakıp kontrol edin, far ayarına baktırın
-Düşük İlk üretimlerde koltuk bağlantısı ve trim kalitesi sorunları 2017–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de autoplenum.de autozine.nl
+Düşük İlk üretimlerde koltuk bağlantısı ve trim kalitesi sorunları 2017–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sürücü koltuğu bağlantısı gevşer, kapı kenarı koruyucuları kopar, iç kaplamalar ve cam tavan contası yerinden çıkar, menteşe çevresinde boya kalkar
 Alırken kontrol edin
 Koltukları sallayarak bağlantıyı kontrol edin; kapı kenarlarına, menteşe çevresine ve cam tavan contasına bakın
-Fiesta Mk6 makyajlı 2013–2017 10 sorun
-Kritik Arka emniyet kemeri tokasının kusuru (geri çağırma) 2014–2014 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de autoreview.nl carwiki.de gebrauchtwagenberater.de
+Fiesta Mk6 makyajlı 2013–2017 10 kayıt
+Kritik Geri çağırma: Arka emniyet kemeri tokasının kusurlu olabileceği Yaklaşık üretim dönemi: 2014 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Arka kemer tokası çarpışmada açılabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Ön emniyet kemeri üst bağlantı cıvatasının gevşek sıkılması (geri çağırma) 2016–2016 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: autobild.de oeamtc.at whatcar.com carwow.co.uk
+Kritik Geri çağırma: Ön emniyet kemeri üst bağlantı cıvatasının gevşek sıkılmış olabileceği Yaklaşık üretim dönemi: 2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kemer bağlantı cıvatası yeterince sıkılmamış olabilir; çarpışmada kemer görevini yapamayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Arka fren borularının paslanması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com carwiki.de carwow.co.uk
+Kritik Arka fren borularının paslanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Belirti vermeden çürür; muayenede kusur çıkar, ilerlerse fren hidroliği sızar ve pedal yumuşar
 Alırken kontrol edin
 Aracı lifte kaldırıp tabandan arka aksa giden fren borularına bakın; muayene geçmişinde fren borusu notu var mı sorun
-Orta Ön helezon yayların kırılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mobile.de autoscout24.at gebrauchtwagenberater.de
+Orta Ön helezon yayların kırılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç bir köşeden çöker, kasislerde ön takımdan tıkırtı ya da sürtünme sesi gelir; yay çoğunlukla en alt sarımdan kırılır
 Alırken kontrol edin
 Düz zeminde sağ ve sol yüksekliği karşılaştırın; teker arkasından yayların alt sarımlarına bakın
-Orta Ön takımda rot başı, viraj demiri bağlantısı ve salıncak rotili aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carhunch.com carwiki.de motorcheck.ie autobild.de
+Orta Ön takımda rot başı, viraj demiri bağlantısı ve salıncak rotili aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan vuruntu, direksiyonda tıkırtı ve boşluk; muayenede rot başı kusuru çıkar
 Alırken kontrol edin
 Bozuk yolda ön takımı dinleyin; lifte rot başlarında, rotillerde ve bağlantı çubuklarında boşluk olup olmadığına baktırın
-Orta Cam krikosu (cam mekanizması) arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: motorcheck.ie clickmechanic.com zr.ru carwiki.de autobild.de
+Orta Cam krikosu (cam mekanizması) arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor çalışır ama cam hareket etmez, cam kapı içine düşer ya da takılarak çıkar; kapı içinden tıkırtı gelir
 Alırken kontrol edin
 Tüm camları birkaç kez sonuna kadar indirip kaldırın, takılma ve ses olup olmadığını dinleyin
-Orta Ön ayak boşluğuna ve bagaj stepne yuvasına su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de mobile.de autoscout24.at carwiki.de forum.donanimhaber.com
+Orta Ön ayak boşluğuna ve bagaj stepne yuvasına su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön halılar ıslak ve küf kokar; bagaj kapağı dolgusu, stop lambası contası ya da tavan birleşim yerinden giren su stepne yuvasında birikir
 Alırken kontrol edin
 Ön paspasları ve bagaj tabanını kaldırıp ıslaklık ve pas izi arayın; stop lambası contalarına ve bagaj kapağı kenarına bakın
-Orta Park halinde akünün boşalması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com whatcar.com gebrauchtwagenberater.de productreview.com.au diynot.com fiestastforum.com
+Orta Park halinde akünün boşalması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Birkaç gün bekleyen araç çalışmaz, akü kısa sürede zayıflar
 Alırken kontrol edin
 Akünün yaşını ve sağlığını ölçtürün; kısa mesafede kullanılıp kullanılmadığını sorun
-Düşük Multimedya ve SYNC sisteminin donması, Bluetooth bağlantısının kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de autoscout24.at carwiki.de
+Düşük Multimedya ve SYNC sisteminin donması, Bluetooth bağlantısının kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Radyo ve SYNC ekranı donar ya da yeniden başlar, özellikle USB kullanılırken; telefon bağlantısı kopar
 Alırken kontrol edin
 Telefonu eşleştirip arama yapın, USB'den müzik çalın ve sesli komutları deneyin
-Düşük Kısa far ampullerinin sık yanması ve far ayarının bozulması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de productreview.com.au
+Düşük Kısa far ampullerinin sık yanması ve far ayarının bozulması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa far ampulleri sık yanar, farlar kayık ayarlı kalır; muayenede aydınlatma kusuru çıkar
 Alırken kontrol edin
 Tüm lambaları tek tek yakıp kontrol edin, far ayarına baktırın; ampul değişiminin dar alanda zor olduğunu hesaba katın
-Tüm nesillerde (motor ve şanzıman) 10 sorun
-Sigma-1.6EcoBoost motorunda · 1
-Kritik Yetersiz soğutma, silindir kapağı çatlağı ve yağ kaçağı (geri çağırma) Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de mobile.de gebrauchtwagenberater.de
+Motor ve şanzıman sorunları 10 kayıt
+Sigma-1.6EcoBoost motorunda 1 kayıt
+Kritik Geri çağırma: Yetersiz soğutma nedeniyle silindir kapağının çatlayabileceği ve yağ kaçağı olabileceği Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Hararet, soğutma suyu eksilmesi; kapak çatlarsa yağ kaçar, motor bölmesinde duman ve yangın riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırmanın yapılıp yapılmadığını sorun; hararet geçmişini ve soğutma suyu seviyesini kontrol edin
-Fox-1.0EcoBoost motorunda · 2
-Kritik Soğutma hortumu çatlağı ve aşırı ısınma (geri çağırma) 2011–2013 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: goauto.com.au expressandstar.com
+Fox-1.0EcoBoost motorunda 2 kayıt
+Kritik Geri çağırma: Soğutma hortumunun çatlayabileceği ve motorun aşırı ısınabileceği Yaklaşık üretim dönemi: 2011–2013 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Ani soğutma suyu kaybı, hararet; silindir kapağı ve motor hasarı
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla soğutma hortumu geri çağırmasının yapılıp yapılmadığını sorun; hararet geçmişini sorun
-Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: expressandstar.com autoscore.pro
+Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış parçaları yağ süzgecini tıkar; yağ basıncı uyarısı, takırtı, kayış koparsa motor ağır hasar görür
 Alırken kontrol edin
 Kayış değişim ve şartnameye uygun yağ kullanım faturalarını isteyin; motor kodu ve kayış / zincir bilgisini şasi numarasıyla teyit edin
-Sigma-1.6 motorunda · 2
-Yüksek Faz ayarlayıcı ve kontrol valfi yağ kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: prestigecarskent.co.uk autoscore.pro parkers.co.uk
+Sigma-1.6 motorunda 2 kayıt
+Yüksek Faz ayarlayıcı ve kontrol valfi yağ kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor arkasında yağ izi, yağ seviyesi hızla düşer; geç fark edilirse motor yağsız kalır
 Alırken kontrol edin
 Eksantrik tarafında yağ izine ve yağ seviyesine bakın; sahibine yağ ekleme sıklığını sorun
-Düşük Supap kapağı ve krank keçesi yağ kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com zr.ru
+Düşük Supap kapağı ve krank keçesi yağ kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor üstünde ve altında yağ izi
 Alırken kontrol edin
 Supap kapağı kenarını ve karter ile şanzıman birleşimini kontrol edin
-Fox-1.0EcoBoost-MHEV motorunda · 1
-Yüksek Yağ içinde çalışan yağ pompası kayışının aşınması 100.000–160.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com zr.ru
+Fox-1.0EcoBoost-MHEV motorunda 1 kayıt
+Yüksek Yağ içinde çalışan yağ pompası kayışının aşınması 100.000–160.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış parçaları yağ emişini tıkar, yağ basıncı düşer; motor yağsız kalabilir
 Alırken kontrol edin
 Yağ değişim kayıtlarını ve kullanılan yağ şartnamesini kontrol edin
-DV6-1.5TDCi motorunda · 2
-Orta Partikül filtresinin çatlaması (geri çağırma) 2014–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: completecar.ie carchecker.pro
+DV6-1.5TDCi motorunda 2 kayıt
+Orta Geri çağırma: Partikül filtresinin çatlayabileceği Yaklaşık üretim dönemi: 2014–2018 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Arıza lambası yanar, egzoz emisyon muayenesinden kalabilir; kısa yolda filtre tıkanır, güç düşer
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla partikül filtresi geri çağırma işleminin yapılıp yapılmadığını sorun
-Orta EGR valfinin kurumla tıkanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de fordauthority.com carchecker.pro
+Orta EGR valfinin kurumla tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, gaza basınca tutukluk ve çekiş kaybı olur, duman ve arıza lambası görülür
 Alırken kontrol edin
 Soğuk motorda rölantiyi dinleyin, sert hızlanmada tutukluk ve kara duman olup olmadığına bakın
-Sigma-1.25 motorunda · 1
-Orta Ateşleme bobini arızası ve buna bağlı motor beyni hasarı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: totalrenting.es carchecker.pro
+Sigma-1.25 motorunda 1 kayıt
+Orta Ateşleme bobini arızası ve buna bağlı motor beyni hasarı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 İki silindirde tekleme, motor stop eder ya da çalışmaz; bobin değişse de arıza sürebilir
 Alırken kontrol edin
 Rölantide ve hızlanmada tekleme olup olmadığına bakın; arıza kaydını cihazla okutun
-6 ileri EDC şanzımanında · 1
-Yüksek Kuru kavrama titremesi ve şanzıman beyni arızası 2011–2018 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ecutesting.com catmag.co.uk
+6 ileri EDC şanzımanında 1 kayıt
+Yüksek Kuru kavrama titremesi ve şanzıman beyni arızası 2011–2018 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme ve sarsıntı, vites geçişlerinde vuruntu, kayma; araç aniden boşa düşebilir, uyarı lambası yanar
 Alırken kontrol edin
 Soğuk ve sıcak şanzımanla dur-kalk trafikte deneyin; kavrama, keçe ve şanzıman beyni değişim kayıtlarını ve uzatılmış garanti işlemlerini yetkili serviste şasi numarasıyla sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org goauto.com.au zr.ru
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

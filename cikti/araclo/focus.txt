@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/ford-focus/kronik-sorunlar
 
-Ford Focus Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Ford Focus Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Ford Focus Kronik Sorunları
-8 nesil · 15 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Ford Focus Bilinen Sorunlar
+8 nesil · 15 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Ford Focus
 Ford Focus genel bakış
@@ -100,402 +101,558 @@ Focus I 1998–2001 1.6
 2.0
 1.8 TDDi
 Ford Focus Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 74 Değerlendirmeler Dokümanlar
-Ford Focus Kronik Sorunları
-74 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 74 Değerlendirmeler Dokümanlar
+Ford Focus Bilinen Sorunlar ve Geri Çağırmalar
+66 bilinen sorun · 8 geri çağırma · önem sırasıyla · nesle göre
 12 kritik 15 yüksek 40 orta 7 düşük
-Focus IV 2022–2025 3 Focus IV 2018–2022 4 Focus III 2014–2018 4 Focus III 2011–2014 5 Focus II 2008–2011 7 Focus II 2005–2008 7 Focus I 2002–2005 7 Focus I 1998–2001 8 Tüm nesiller 29
-Focus IV 2022–2025 3 sorun
-Kritik Arka emniyet kemeri tokasının perçininin gevşek olması (geri çağırma) Onarım maliyeti düşük
+Focus IV 2022–2025 3 Focus IV 2018–2022 4 Focus III 2014–2018 4 Focus III 2011–2014 5 Focus II 2008–2011 7 Focus II 2005–2008 7 Focus I 2002–2005 7 Focus I 1998–2001 8 Motor ve şanzıman 29
+Focus IV 2022–2025 3 kayıt
+Kritik Geri çağırma: Arka emniyet kemeri tokasının perçininin gevşek olabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kemer tokası kaza anında yeterli tutmayabilir; sürüşte belirti vermez
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun
-Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: uk.haynes.com whocanfixmycar.com
+Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Büyük dokunmatik ekran geç tepki verir ya da donar, kendiliğinden yeniden başlar; Apple CarPlay ve Android Auto bağlantısı kopar
 Alırken kontrol edin
 Ekranı ve telefon bağlantısını deneme sürüşü boyunca kullanın; yazılım güncellemelerinin yapılıp yapılmadığını serviste sorun
-Orta Park sensörlerinin ve sürüş destek sistemlerinin yanlış uyarı vermesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com whatcar.com autoricambitritella.it
+Orta Park sensörlerinin ve sürüş destek sistemlerinin yanlış uyarı vermesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Park sensörleri düzensiz öter, şerit takip ve yorgunluk uyarıları yersiz devreye girer; gösterge panelinde uyarı lambaları yanıp söner
 Alırken kontrol edin
 Park sensörlerini ve şerit uyarısını deneme sürüşünde deneyin; ön cam ya da süspansiyon işinden sonra kamera kalibrasyonu yapılıp yapılmadığını sorun
-Focus IV 2018–2022 4 sorun
-Kritik Motor kablo demetinin şanzıman saplamasına sürtüp hasar görmesi (geri çağırma) 2018–2020 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoricambitritella.it whocanfixmycar.com
+Focus IV 2018–2022 4 kayıt
+Kritik Geri çağırma: Motor kablo demetinin şanzıman saplamasına sürtüp hasar görebileceği Yaklaşık üretim dönemi: 2018–2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor arıza lambası yanar, çekiş düşer ya da motor seyir halinde stop eder
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla kablo demeti geri çağırmalarının (birden fazla kampanya) yapılıp yapılmadığını sorun
-Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: check-vehicle-recalls.service.gov.uk vehiclerecalls.gov.au caradvice.com.au
+Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran geç tepki verir ya da donar, kendiliğinden yeniden başlar; Apple CarPlay ve Android Auto bağlantısı kopar
 Alırken kontrol edin
 Ekranı ve telefon bağlantısını deneme sürüşü boyunca kullanın; yazılım güncellemelerinin yapılıp yapılmadığını serviste sorun
-Orta Park sensörlerinin ve sürüş destek sistemlerinin yanlış uyarı vermesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com whatcar.com autoricambitritella.it
+Orta Park sensörlerinin ve sürüş destek sistemlerinin yanlış uyarı vermesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Park sensörleri düzensiz öter, şerit takip ve yorgunluk uyarıları yersiz devreye girer; gösterge panelinde uyarı lambaları yanıp söner
 Alırken kontrol edin
 Park sensörlerini ve şerit uyarısını deneme sürüşünde deneyin; ön cam ya da süspansiyon işinden sonra kamera kalibrasyonu yapılıp yapılmadığını sorun
-Orta Sigorta kutusu pinlerinde temassızlık (geri çağırma) 2019–2019 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoricambitritella.it whocanfixmycar.com whatcar.com
+Orta Geri çağırma: Sigorta kutusu pinlerinde temassızlık olabileceği Yaklaşık üretim dönemi: 2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Gündüz farları ve bazı donanımlar kesik kesik çalışır, uyarı lambaları rastgele yanar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sigorta kutusu geri çağırmasının yapılıp yapılmadığını sorun
-Focus III 2014–2018 4 sorun
-Kritik Elektrikli direksiyon yardımının kesilmesi 2014–2015 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: check-vehicle-recalls.service.gov.uk car-recalls.eu
+Focus III 2014–2018 4 kayıt
+Kritik Elektrikli direksiyon yardımının kesilmesi 2014–2015 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Direksiyon aniden ağırlaşır, gösterge panelinde direksiyon arızası uyarısı çıkar; soğukta kesik kesik olabilir
 Alırken kontrol edin
 Deneme sürüşünde direksiyonu tam sağa sola çevirin, ağırlaşma ya da ses olup olmadığına bakın; arıza hafızasında direksiyon kaydı var mı okutun
-Orta Ön ve arka süspansiyon burçlarının aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ecutesting.com m.carcomplaints.com ( ABD pazarı verisi )
+Orta Ön ve arka süspansiyon burçlarının aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasis ve bozuk yolda gıcırtı ve vuruntu; arka amortisörlerde yağ terlemesi
 Alırken kontrol edin
 Kasislerden yavaşça geçerek ses dinleyin; aracı kaldırtıp arka salıncak burçlarına ve amortisörlerde yağ izine baktırın
-Orta Bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: micksgarage.com parkers.co.uk autoscore.pro
+Orta Bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Stepne havuzunda su birikir, bagajda rutubet kokusu olur
 Alırken kontrol edin
 Stepne havuzunu açıp kuru olduğunu görün; stop lambası contalarına ve bagaj kapağı fitiline bakın
-Orta Gösterge panelinde lehim çatlağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: micksgarage.com autoscore.pro
+Orta Gösterge panelinde lehim çatlağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gösterge ışıkları titrer, ibreler seyir halinde sıfıra düşer; bazen motor arızası uyarısıyla araç çalışmaz
 Alırken kontrol edin
 Deneme sürüşünde göstergeyi izleyin; ibrelerin düşüp düşmediğine ve uyarı mesajlarına bakın
-Focus III 2011–2014 5 sorun
-Kritik Elektrikli direksiyon yardımının kesilmesi 2011–2014 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: micksgarage.com autoscore.pro
+Focus III 2011–2014 5 kayıt
+Kritik Elektrikli direksiyon yardımının kesilmesi 2011–2014 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Direksiyon aniden ağırlaşır, gösterge panelinde direksiyon arızası uyarısı çıkar; soğukta kesik kesik olabilir
 Alırken kontrol edin
 Deneme sürüşünde direksiyonu tam sağa sola çevirin, ağırlaşma ya da ses olup olmadığına bakın; arıza hafızasında direksiyon kaydı var mı okutun
-Yüksek Cam suyu pompasından sızan suyun kabindeki elektrik ünitesine ulaşması 2011–2014 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ecutesting.com m.carcomplaints.com ( ABD pazarı verisi )
+Yüksek Cam suyu pompasından sızan suyun kabindeki elektrik ünitesine ulaşması 2011–2014 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Akü park halinde boşalır, çeşitli elektronik sistemler hata verir ya da tamamen çalışmaz
 Alırken kontrol edin
 Akünün yeni değişip değişmediğini sorun; kabindeki sigorta kutusu soketlerinde su ya da oksit izi var mı baktırın, cam suyu pompasını kontrol ettirin
-Orta Ön ve arka süspansiyon burçlarının aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com whocanfixmycar.com haynes.com
+Orta Ön ve arka süspansiyon burçlarının aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasis ve bozuk yolda gıcırtı ve vuruntu; arka amortisörlerde yağ terlemesi
 Alırken kontrol edin
 Kasislerden yavaşça geçerek ses dinleyin; aracı kaldırtıp arka salıncak burçlarına ve amortisörlerde yağ izine baktırın
-Orta Bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: micksgarage.com parkers.co.uk autoscore.pro
+Orta Bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Stepne havuzunda su birikir, bagajda rutubet kokusu olur
 Alırken kontrol edin
 Stepne havuzunu açıp kuru olduğunu görün; stop lambası contalarına ve bagaj kapağı fitiline bakın
-Orta Gösterge panelinde lehim çatlağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: micksgarage.com autoscore.pro
+Orta Gösterge panelinde lehim çatlağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gösterge ışıkları titrer, ibreler seyir halinde sıfıra düşer; bazen motor arızası uyarısıyla araç çalışmaz
 Alırken kontrol edin
 Deneme sürüşünde göstergeyi izleyin; ibrelerin düşüp düşmediğine ve uyarı mesajlarına bakın
-Focus II 2008–2011 7 sorun
-Neslin tamamında · 6
-Yüksek Ön teker göbeğindeki ABS halkasının bozulması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: micksgarage.com autoscore.pro
+Focus II 2008–2011 7 kayıt
+Neslin tamamında 6 kayıt
+Yüksek Ön teker göbeğindeki ABS halkasının bozulması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 ABS ve fren uyarı lambası yanar; ABS ve denge sistemi devre dışı kalır
 Alırken kontrol edin
 Motor çalışınca ABS lambasının söndüğünü görün; arıza hafızasını okutun, ön göbeklerin değişim geçmişini sorun
-Yüksek Gösterge panelinin sönmesi (kablo bağlantısı ya da lehim arızası) 2008–2010 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: uk.haynes.com techtips.ie autobiz.ie
+Yüksek Gösterge panelinin sönmesi (kablo bağlantısı ya da lehim arızası) 2008–2010 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gösterge ve uyarı lambaları birden söner ya da rastgele yanar; çekiş düşer, marş zorlaşır; kontak kapatıp açınca kısa süre düzelir
 Alırken kontrol edin
 Kontağı birkaç kez açıp kapatın, deneme sürüşünde göstergeyi izleyin; arıza hafızasını okutun
-Orta Kabine ve bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com absstuurapparaten.nl uk.haynes.com
+Orta Kabine ve bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön yolcu ayak boşluğunda halı ıslanır, bagaj havuzunda su birikir, içeride rutubet kokusu olur
 Alırken kontrol edin
 Ön yolcu halısının altını ve stepne havuzunu kontrol edin; ön camın altındaki tahliye deliklerinin açık olduğunu, stop lambası ve bagaj fitillerinin sağlam olduğunu görün
-Orta Ön salıncak ve arka süspansiyon burçlarının aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk whocanfixmycar.com autoshite.com
+Orta Ön salıncak ve arka süspansiyon burçlarının aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden ve arkadan vuruntu, tıkırtı; arka lastiklerde düzensiz aşınma
 Alırken kontrol edin
 Bozuk yolda deneme sürüşü yapın, lastik aşınmasına bakın; aracı kaldırtıp ön salıncak ve arka bağlantı burçlarını kontrol ettirin
-Düşük Marşpiyel ve arka çamurluk kenarında paslanma Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk pmmonline.co.uk
+Düşük Marşpiyel ve arka çamurluk kenarında paslanma Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Marşpiyelin ön ve arka uçlarında, arka çamurluk kenarında taş darbesinden başlayan kabarma
 Alırken kontrol edin
 Aracı kaldırıp marşpiyel uçlarına ve arka çamurluk kenarına bakın; kötü yapılmış boya ve kaporta onarımına dikkat edin
-Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk lanoguard.co.uk
+Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Kalorifer fanı yalnız en yüksek kademede çalışır, alt kademeler çalışmaz; fan motoru zorlanıyorsa rezistans tekrar yanar
 Alırken kontrol edin
 Fanı tüm kademelerde tek tek çalıştırın; fan motorundan gıcırtı gelip gelmediğini dinleyin
-CC gövdesinde · 1
-Orta Katlanır tavan fitillerinden su sızması 2008–2010 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: youtube.com passionford.com
+CC gövdesinde 1 kayıt
+Orta Katlanır tavan fitillerinden su sızması 2008–2010 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağmurda tavan birleşimlerinden kabine ve bagaja su damlar; onarımdan sonra tekrarlayabilir
 Alırken kontrol edin
 Tavanı birkaç kez açıp kapatın, fitillerde yırtık ve kurumaya bakın; halıların ve bagaj tabanının kuru olduğunu kontrol edin, yıkama sonrası sızıntı olup olmadığını sorun
-Focus II 2005–2008 7 sorun
-Kritik Radyatör fanı kontrol ünitesinin tuzla paslanması ve yanma riski (geri çağırma) 2005–2007 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dev.honestjohn.co.uk carbuyer.co.uk
+Focus II 2005–2008 7 kayıt
+Kritik Geri çağırma: Radyatör fanı kontrol ünitesinin tuzla paslanabileceği (yanma riski) Yaklaşık üretim dönemi: 2005–2007 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fan kontrol ünitesi aşırı ısınır, fan çalışmaz; nadir durumlarda ünite ve çevresindeki kablolar tutuşur
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla fan ünitesi geri çağırmasının (ek kablo ve su koruması) yapılıp yapılmadığını sorun
-Yüksek Gösterge panelinde lehim çatlağı ve iletişim kopması 2006–2008 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) whatcar.com techtips.ie
+Yüksek Gösterge panelinde lehim çatlağı ve iletişim kopması 2006–2008 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gösterge tamamen ya da kısmen söner, uyarı lambaları rastgele yanar; bazı araçlarda motor çalışmaz ya da seyir halinde stop eder
 Alırken kontrol edin
 Soğuk ve sıcak motorda göstergeyi izleyin; kontak açıkken panelin titreyip sönmediğine bakın, arıza hafızasını okutun
-Yüksek Ön teker göbeğindeki ABS halkasının bozulması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com absstuurapparaten.nl uk.haynes.com
+Yüksek Ön teker göbeğindeki ABS halkasının bozulması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 ABS ve fren uyarı lambası yanar; ABS ve denge sistemi devre dışı kalır
 Alırken kontrol edin
 Motor çalışınca ABS lambasının söndüğünü görün; arıza hafızasını okutun, ön göbeklerin değişim geçmişini sorun
-Orta Kabine ve bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: uk.haynes.com techtips.ie autobiz.ie
+Orta Kabine ve bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön yolcu ayak boşluğunda halı ıslanır, bagaj havuzunda su birikir, içeride rutubet kokusu olur
 Alırken kontrol edin
 Ön yolcu halısının altını ve stepne havuzunu kontrol edin; ön camın altındaki tahliye deliklerinin açık olduğunu, stop lambası ve bagaj fitillerinin sağlam olduğunu görün
-Orta Ön salıncak ve arka süspansiyon burçlarının aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk whocanfixmycar.com autoshite.com
+Orta Ön salıncak ve arka süspansiyon burçlarının aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden ve arkadan vuruntu, tıkırtı; arka lastiklerde düzensiz aşınma
 Alırken kontrol edin
 Bozuk yolda deneme sürüşü yapın, lastik aşınmasına bakın; aracı kaldırtıp ön salıncak ve arka bağlantı burçlarını kontrol ettirin
-Düşük Marşpiyel ve arka çamurluk kenarında paslanma Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk pmmonline.co.uk
+Düşük Marşpiyel ve arka çamurluk kenarında paslanma Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Marşpiyelin ön ve arka uçlarında, arka çamurluk kenarında taş darbesinden başlayan kabarma
 Alırken kontrol edin
 Aracı kaldırıp marşpiyel uçlarına ve arka çamurluk kenarına bakın; kötü yapılmış boya ve kaporta onarımına dikkat edin
-Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk lanoguard.co.uk
+Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Kalorifer fanı yalnız en yüksek kademede çalışır, alt kademeler çalışmaz; fan motoru zorlanıyorsa rezistans tekrar yanar
 Alırken kontrol edin
 Fanı tüm kademelerde tek tek çalıştırın; fan motorundan gıcırtı gelip gelmediğini dinleyin
-Focus I 2002–2005 7 sorun
-Orta Gösterge paneli devre kartının oksitlenmesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: youtube.com passionford.com
+Focus I 2002–2005 7 kayıt
+Orta Gösterge paneli devre kartının oksitlenmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hız, devir, yakıt ve hararet ibreleri takılır ya da hiç çalışmaz; uyarı lambaları rastgele yanar
 Alırken kontrol edin
 Deneme sürüşünde tüm ibrelerin hareket ettiğini ve km sayacının arttığını izleyin; panelin tamir ya da değişim görüp görmediğini sorun
-Orta Kaporta paslanması (arka çamurluk, kapı altları, marşpiyel) Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com cargurus.co.uk ukworkshop.co.uk
+Orta Kaporta paslanması (arka çamurluk, kapı altları, marşpiyel) Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka çamurluk kenarında, kapı altlarında, bagaj kapağında ve ayna diplerinde kabarma ve delinme; ileri durumda iç marşpiyel ve arka iç çamurluk çürür
 Alırken kontrol edin
 Aracı kaldırıp marşpiyel altına, arka iç çamurluklara ve kapı alt kenarlarına bakın; bagaj halısını kaldırıp tabanı kontrol edin
-Orta Ön silecek motorunun arızalanması ve park konumuna dönmemesi 2003–2005 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargurus.co.uk carchecker.pro autoshite.com
+Orta Ön silecek motorunun arızalanması ve park konumuna dönmemesi 2003–2005 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Silecekler kapatılınca camın ortasında kalır, kesik kesik çalışır ya da tamamen durur
 Alırken kontrol edin
 Silecekleri tüm kademelerde çalıştırıp kapatın; park konumuna döndüklerini görün
-Orta Kabine su girmesi ve ıslanan elektrik bağlantıları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: raw2k.co.uk justanswer.com carproblemzoo.com
+Orta Kabine su girmesi ve ıslanan elektrik bağlantıları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ayak boşluğunda halı ıslanır, camlar buğulanır, rutubet kokusu olur; su bağlantılara ulaşınca çeşitli elektrik arızaları çıkar
 Alırken kontrol edin
 Halıların altını elle yoklayın, kabinde küf kokusuna dikkat edin; klimayı bir süre çalıştırıp ön yolcu ayak boşluğunu kontrol edin
-Orta Cam krikosu mekanizmasının kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargurus.co.uk truedelta.com ( ABD pazarı verisi )
+Orta Cam krikosu mekanizmasının kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yavaş iner çıkar, yamuk gider ya da kapının içine düşer
 Alırken kontrol edin
 Tüm camları birkaç kez tam açıp kapatın; ses, takılma ve yamukluğa dikkat edin
-Orta Arka teker rulmanlarının aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carproblemzoo.com forums.anandtech.com aa.co.nz
+Orta Arka teker rulmanlarının aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Hızlandıkça artan uğultu ya da hırıltı sesi; virajlarda sesin tonu değişir
 Alırken kontrol edin
 Deneme sürüşünde 60–100 km/s arasında uğultu dinleyin; arka tekerlekleri kaldırtıp boşluk kontrolü yaptırın
-Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargurus.co.uk autoshite.com
+Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kalorifer fanı yalnız en yüksek kademede çalışır, alt kademeler çalışmaz; rezistans soketi eriyebilir
 Alırken kontrol edin
 Fanı tüm kademelerde tek tek çalıştırın; yanık kokusuna dikkat edin
-Focus I 1998–2001 8 sorun
-Kritik Ön helezon yayların kırılması 1998–2001 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoshite.com go-parts.com
+Focus I 1998–2001 8 kayıt
+Kritik Ön helezon yayların kırılması 1998–2001 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön tarafta tak sesiyle yay kırılır; kırık yay ön lastiği kesebilir ve fren hortumuna zarar verebilir
 Alırken kontrol edin
 Aracı kaldırtıp ön yayları kırık ve pas için kontrol ettirin; yayların değiştirilip değiştirilmediğini sorun
-Kritik Alternatöre su girmesi ve kısa devre (geri çağırma) 1998–1999 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: classics.honestjohn.co.uk carproblemzoo.com carcomplaints.com ( ABD pazarı verisi )
+Kritik Geri çağırma: Alternatöre su girip kısa devre oluşabileceği Yaklaşık üretim dönemi: 1998–1999 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Şarj lambası yanar, akü dolmaz ve elektrik arızaları başlar; alternatör aşırı ısınabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla alternatör geri çağırma kaydını sorun; motor çalışırken şarj voltajını ölçtürün
-Orta Gösterge paneli devre kartının oksitlenmesi Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: fleetnews.co.uk raw2k.co.uk
+Orta Gösterge paneli devre kartının oksitlenmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hız, devir, yakıt ve hararet ibreleri takılır ya da hiç çalışmaz; uyarı lambaları rastgele yanar
 Alırken kontrol edin
 Deneme sürüşünde tüm ibrelerin hareket ettiğini ve km sayacının arttığını izleyin; panelin tamir ya da değişim görüp görmediğini sorun
-Orta Kaporta paslanması (arka çamurluk, kapı altları, marşpiyel) Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com cargurus.co.uk ukworkshop.co.uk
+Orta Kaporta paslanması (arka çamurluk, kapı altları, marşpiyel) Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka çamurluk kenarında, kapı altlarında, bagaj kapağında ve ayna diplerinde kabarma ve delinme; ileri durumda iç marşpiyel ve arka iç çamurluk çürür
 Alırken kontrol edin
 Aracı kaldırıp marşpiyel altına, arka iç çamurluklara ve kapı alt kenarlarına bakın; bagaj halısını kaldırıp tabanı kontrol edin
-Orta Kabine su girmesi ve ıslanan elektrik bağlantıları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargurus.co.uk carchecker.pro autoshite.com
+Orta Kabine su girmesi ve ıslanan elektrik bağlantıları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön ya da arka ayak boşluğunda halı ıslanır, camlar buğulanır, rutubet kokusu olur; su bağlantılara ulaşınca çeşitli elektrik arızaları çıkar
 Alırken kontrol edin
 Halıların altını elle yoklayın, kabinde küf kokusuna dikkat edin; yağmurdan sonra ayak boşluklarını kontrol edin
-Orta Cam krikosu mekanizmasının kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargurus.co.uk classics.honestjohn.co.uk carcomplaints.com ( ABD pazarı verisi )
+Orta Cam krikosu mekanizmasının kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yavaş iner çıkar, yamuk gider ya da kapının içine düşer
 Alırken kontrol edin
 Tüm camları birkaç kez tam açıp kapatın; ses, takılma ve yamukluğa dikkat edin
-Orta Arka teker rulmanlarının aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forums.anandtech.com carproblemzoo.com aa.co.nz
+Orta Arka teker rulmanlarının aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Hızlandıkça artan uğultu ya da hırıltı sesi; virajlarda sesin tonu değişir
 Alırken kontrol edin
 Deneme sürüşünde 60–100 km/s arasında uğultu dinleyin; arka tekerlekleri kaldırtıp boşluk kontrolü yaptırın
-Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargurus.co.uk autoshite.com
+Düşük Kalorifer fan rezistansının yanması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Kalorifer fanı yalnız en yüksek kademede çalışır, alt kademeler çalışmaz; rezistans soketi eriyebilir
 Alırken kontrol edin
 Fanı tüm kademelerde tek tek çalıştırın; yanık kokusuna dikkat edin
-Tüm nesillerde (motor ve şanzıman) 29 sorun
-Sigma-1.6EcoBoost motorunda · 1
-Kritik Yetersiz soğutma, silindir kapağı çatlağı ve yağ kaçağı (geri çağırma) Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: focaljet.com passionford.com
+Motor ve şanzıman sorunları 29 kayıt
+Sigma-1.6EcoBoost motorunda 1 kayıt
+Kritik Geri çağırma: Yetersiz soğutma nedeniyle silindir kapağının çatlayabileceği ve yağ kaçağı olabileceği Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Hararet, soğutma suyu eksilmesi; kapak çatlarsa yağ kaçar, motor bölmesinde duman ve yangın riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırmanın yapılıp yapılmadığını sorun; hararet geçmişini ve soğutma suyu seviyesini kontrol edin
-Lynx-1.8TDDi motorunda · 1
-Kritik Mazot pompası elektronik ünitesi arızası Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: goauto.com.au expressandstar.com
+Lynx-1.8TDDi motorunda 1 kayıt
+Kritik Mazot pompası elektronik ünitesi arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor seyir halinde aniden durur ve yeniden çalışmaz ya da hiç çalışmaz
 Alırken kontrol edin
 Pompa onarım geçmişini sorun; sıcak motorla uzun deneme sürüşü yapın
-Fox-1.0EcoBoost motorunda · 2
-Kritik Soğutma hortumu çatlağı ve aşırı ısınma (geri çağırma) 2011–2013 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ecutesting.com mymotorlist.com
+Fox-1.0EcoBoost motorunda 2 kayıt
+Kritik Geri çağırma: Soğutma hortumunun çatlayabileceği ve motorun aşırı ısınabileceği Yaklaşık üretim dönemi: 2011–2013 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Ani soğutma suyu kaybı, hararet; silindir kapağı ve motor hasarı
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla soğutma hortumu geri çağırmasının yapılıp yapılmadığını sorun; hararet geçmişini sorun
-Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: expressandstar.com autoscore.pro
+Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış parçaları yağ süzgecini tıkar; yağ basıncı uyarısı, takırtı, kayış koparsa motor ağır hasar görür
 Alırken kontrol edin
 Kayış değişim ve şartnameye uygun yağ kullanım faturalarını isteyin; motor kodu ve kayış / zincir bilgisini şasi numarasıyla teyit edin
-DV5-1.5BlueHDi motorunda · 2
-Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: prestigecarskent.co.uk autoscore.pro parkers.co.uk
+DV5-1.5BlueHDi motorunda 2 kayıt
+Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motordan anormal metalik ses gelir; zincir koparsa supaplar pistona çarpar ve motor ağır hasar görür
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla zincir kontrol kampanyası ve garanti uzatması kaydını sorun; soğuk çalıştırmada motoru dinleyin
-Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: moparinsiders.com am-online.com fiches-auto.fr clubalfa.it
+Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 AdBlue uyarısı yanar, depo dolu olsa da boş görünür; geri sayım bitince motor çalışmaz ya da güç kısılır
 Alırken kontrol edin
 AdBlue uyarı geçmişini ve depo değişim kaydını sorun; yetkili serviste özel kapsam kaydına baktırın
-Sigma-1.6 motorunda · 2
-Yüksek Faz ayarlayıcı ve kontrol valfi yağ kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: peugeot.co.uk aol.com fiches-auto.fr
+Sigma-1.6 motorunda 2 kayıt
+Yüksek Faz ayarlayıcı ve kontrol valfi yağ kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor arkasında yağ izi, yağ seviyesi hızla düşer; geç fark edilirse motor yağsız kalır
 Alırken kontrol edin
 Eksantrik tarafında yağ izine ve yağ seviyesine bakın; sahibine yağ ekleme sıklığını sorun
-Düşük Supap kapağı ve krank keçesi yağ kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com zr.ru
+Düşük Supap kapağı ve krank keçesi yağ kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor üstünde ve altında yağ izi
 Alırken kontrol edin
 Supap kapağı kenarını ve karter ile şanzıman birleşimini kontrol edin
-Lynx-1.8TDCi motorunda · 1
-Yüksek Enjektör ve yakıt sistemi arızası 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com zr.ru
+Lynx-1.8TDCi motorunda 1 kayıt
+Yüksek Enjektör ve yakıt sistemi arızası 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, düzensiz çalışma, ön ısıtma lambası yanıp söner; enjektör kaçağı pistona zarar verebilir
 Alırken kontrol edin
 Yakıt filtresi değişim kayıtlarını isteyin; soğuk çalıştırmayı ve rölantiyi kontrol edin
-Fox-1.0EcoBoost-MHEV motorunda · 1
-Yüksek Yağ içinde çalışan yağ pompası kayışının aşınması 100.000–160.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com fiches-auto.fr techtips.ie
+Fox-1.0EcoBoost-MHEV motorunda 1 kayıt
+Yüksek Yağ içinde çalışan yağ pompası kayışının aşınması 100.000–160.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış parçaları yağ emişini tıkar, yağ basıncı düşer; motor yağsız kalabilir
 Alırken kontrol edin
 Yağ değişim kayıtlarını ve kullanılan yağ şartnamesini kontrol edin
-DV6-1.6TDCi motorunda · 4
-Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: completecar.ie carchecker.pro
+DV6-1.6TDCi motorunda 4 kayıt
+Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, turbodan ıslık sesi, mavi duman; kök neden giderilmezse yeni takılan turbo da kısa sürede bozulur
 Alırken kontrol edin
 Yağ değişim kayıtlarına bakın; turbo değiştiyse yağ besleme hatları ve karter süzgecinin de yenilendiğini sorun
-Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pmmonline.co.uk nissens.com fiches-auto.fr
+Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor üstünde siyah kurum birikir, tıslama sesi ve egzoz kokusu gelir; kaçan gaz motor yağını kirletir
 Alırken kontrol edin
 Motor kapağını kaldırıp enjektör diplerinde kurum ve yağlı kir olup olmadığına bakın
-Orta EGR valfi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: nissens.com fiches-auto.fr
+Orta EGR valfi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç acil moda geçer, güç düşer, rölanti bozulur ve arıza lambası yanar
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com fiches-auto.fr
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarı lambası yanar, güç kısılır; yakıt yağa karışır, yağ seviyesi yükselir ve rölanti devri artar
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına, filtre katkı sıvısının zamanında yenilendiğine bakın
-DuratecST-2.5T motorunda · 3
-Yüksek Silindir gömleğinin çatlaması 2005–2008 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com fiches-auto.fr
+DuratecST-2.5T motorunda 3 kayıt
+Yüksek Silindir gömleğinin çatlaması 2005–2008 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tekleme, egzozdan beyaz duman, su eksilmesi; yağ kapağı altında mayonez görünümlü tortu
 Alırken kontrol edin
 Yağ kapağının altına ve su seviyesine bakın; motorun ayarlı olup olmadığını sorun
-Orta Yağ filtre yuvası diyaframının yırtılması 2005–2008 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pistonheads.com fastcar.co.uk carchecker.pro
+Orta Yağ filtre yuvası diyaframının yırtılması 2005–2008 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide ıslık sesi duyulur; karter vakumu artar, keçelerden yağ kaçar, yağ trigere ulaşırsa motor hasar görebilir
 Alırken kontrol edin
 Rölantide yağ çubuğunu çekin; ıslık kesiliyorsa diyafram yırtıktır
-Orta Turbo basınç kontrol valfinin bozulması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pistonheads.com fastcar.co.uk carchecker.pro
+Orta Turbo basınç kontrol valfinin bozulması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Güç kesilir, turbo basıncı düzensiz dalgalanır ya da yükselmez
 Alırken kontrol edin
 Basınç göstergesinin hızlanmada yarıyı rahatça geçtiğini kontrol edin
-MZR-2.0 motorunda · 1
-Orta Değişken emme klapesi ve aktüatörü arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pistonheads.com fastcar.co.uk carchecker.pro
+MZR-2.0 motorunda 1 kayıt
+Orta Değişken emme klapesi ve aktüatörü arızası Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Arıza lambası, 3.000 devrin üstünde güç kaybı, zayıf hızlanma
 Alırken kontrol edin
 Tam gazda yüksek devirde çekişi deneyin; arıza kaydını okutun
-DW10-2.0TDCi motorunda · 4
-Orta Çift kütleli volan ve debriyaj aşınması 120.000–180.000 km Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: dailydriven.ro ericthecarguy.com
+DW10-2.0TDCi motorunda 4 kayıt
+Orta Çift kütleli volan ve debriyaj aşınması 120.000–180.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Rölantide metalik takırtı, debriyaja basınca kesilir; ilerleyince titreşim ve debriyaj kayması
 Alırken kontrol edin
 Rölantide debriyaja basıp bırakarak takırtının değişip değişmediğini dinleyin
-Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carchecker.pro
+Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti düzensizleşir, tutukluk ve ani güç kaybı olur; yalnız valf değişirse arıza kısa sürede geri gelir
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carchecker.pro
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarı lambası yanar, güç kısılır; filtre katkı sıvısı biterse rejenerasyon yapılamaz
 Alırken kontrol edin
 Katkı sıvısı dolumunun ve filtre bakımının kayıtlarını sorun
-Orta Turbo ve vakum hortumu arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro fiches-auto.fr
+Orta Turbo ve vakum hortumu arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı ve acil mod; vakum hortumu kaçağı ya da sıkışan turbo kanatçığı aracı yavaşlatır
-DV6-1.5TDCi motorunda · 2
-Orta Partikül filtresinin çatlaması (geri çağırma) 2014–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr haynes.com carchecker.pro
+DV6-1.5TDCi motorunda 2 kayıt
+Orta Geri çağırma: Partikül filtresinin çatlayabileceği Yaklaşık üretim dönemi: 2014–2018 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Arıza lambası yanar, egzoz emisyon muayenesinden kalabilir; kısa yolda filtre tıkanır, güç düşer
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla partikül filtresi geri çağırma işleminin yapılıp yapılmadığını sorun
-Orta EGR valfinin kurumla tıkanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de fordauthority.com carchecker.pro
+Orta EGR valfinin kurumla tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, gaza basınca tutukluk ve çekiş kaybı olur, duman ve arıza lambası görülür
 Alırken kontrol edin
 Soğuk motorda rölantiyi dinleyin, sert hızlanmada tutukluk ve kara duman olup olmadığına bakın
-6 ileri PowerShift şanzımanında · 3
-Yüksek Kavrama damper parçalarının kırılması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: totalrenting.es carchecker.pro
+6 ileri PowerShift (GETRAG-6DCT450) şanzımanında 3 kayıt
+Yüksek Kavrama damper parçalarının kırılması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kırılan plastik parçalar yağa karışır; vites takılı kalır ya da girmez, geri vites çalışmayabilir
 Alırken kontrol edin
 Şanzıman yağ ve filtre değişim kayıtlarını sorun; kayıt yoksa uzak durun
-Yüksek Şanzıman beyni valflerinin tıkanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de fordwreckers.com.au
+Yüksek Şanzıman beyni valflerinin tıkanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sert ya da sarsıntılı geçişler, bazı viteslerin kaybolması, şanzıman acil moda geçer
 Alırken kontrol edin
 Sıcak motorda dur-kalk trafikte bütün vitesleri deneyin; 60 bin km'de yağ değişimi yapılmış olsun
-Orta Ön kapak ve giriş mili keçesinden yağ kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carchecker.pro carwiki.de
+Orta Ön kapak ve giriş mili keçesinden yağ kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Şanzıman altında yağ izi; yağ kavramaya ulaşınca kavrama kayar
 Alırken kontrol edin
 Şanzıman ile motor birleşim yerinde yağ izi arayın
-6 ileri EDC şanzımanında · 1
-Yüksek Kuru kavrama titremesi ve şanzıman beyni arızası 2011–2018 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de
+6 ileri EDC şanzımanında 1 kayıt
+Yüksek Kuru kavrama titremesi ve şanzıman beyni arızası 2011–2018 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme ve sarsıntı, vites geçişlerinde vuruntu, kayma; araç aniden boşa düşebilir, uyarı lambası yanar
 Alırken kontrol edin
 Soğuk ve sıcak şanzımanla dur-kalk trafikte deneyin; kavrama, keçe ve şanzıman beyni değişim kayıtlarını ve uzatılmış garanti işlemlerini yetkili serviste şasi numarasıyla sorun
-8 ileri otomatik şanzımanında · 1
-Yüksek Planet dişli taşıyıcısı rulmanlarının aşınması 2019–2021 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org goauto.com.au zr.ru
+8 ileri otomatik (FORD-8F35) şanzımanında 1 kayıt
+Yüksek Planet dişli taşıyıcısı rulmanlarının aşınması 2019–2021 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Şanzıman kayar, vites geçişleri ve vitese girişler sert olur, arıza lambası yanar
 Alırken kontrol edin
 Sıcak motorda park, geri ve ileri vitese geçişleri deneyin; şanzıman onarım kaydını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) transmissiondigest.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

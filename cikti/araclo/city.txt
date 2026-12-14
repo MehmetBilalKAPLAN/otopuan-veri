@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/honda-city/kronik-sorunlar
 
-Honda City Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Honda City Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Honda City Kronik Sorunları
-3 nesil · 3 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Honda City Bilinen Sorunlar
+3 nesil · 3 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Honda City
 Honda City genel bakış
@@ -72,89 +73,117 @@ City GN 2021–2024 1.5 i-VTEC
 City GM2 2009–2011 1.4 i-VTEC
 City GD (2005 makyaj) 2005–2008 1.4 i-DSI
 Honda City Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 14 Değerlendirmeler Dokümanlar
-Honda City Kronik Sorunları
+Detaylar Bilinen Sorunlar 14 Değerlendirmeler Dokümanlar
+Honda City Bilinen Sorunlar ve Geri Çağırmalar
 14 bilinen sorun · önem sırasıyla · nesle göre
 4 kritik 6 orta 4 düşük
-City GN 2021–2024 3 City GM2 2009–2011 5 City GD (2005 makyaj) 2005–2008 4 Tüm nesiller 2
-City GN 2021–2024 3 sorun
-Orta Ön takımdan ve direksiyon kutusundan tıkırtı Onarım maliyeti orta
+City GN 2021–2024 3 City GM2 2009–2011 5 City GD (2005 makyaj) 2005–2008 4 Motor ve şanzıman 2
+City GN 2021–2024 3 kayıt
+Orta Ön takımdan ve direksiyon kutusundan tıkırtı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Direksiyon çevrilirken önden kuru tıkırtı, bozuk yolda metalik vuruntu ve direksiyonda boşluk; görece düşük kilometrede başlar
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp direksiyonu iki yöne çevirin; araç garantideyse sesi servis kaydına geçirtin, önce viraj demiri bağlantı çubukları ve rot başları, sonra direksiyon kutusu kontrol edilsin
-Orta Multimedya ekranının donması ve geç tepki vermesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: automaistv.com.br vrum.com.br reclameaqui.com.br
+Orta Multimedya ekranının donması ve geç tepki vermesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Dokunmatik ekran geç tepki verir, kilitlenir ya da kendiliğinden yeniden başlar
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, telefonu bağlayıp müzik ve navigasyonu açın, geri vitese takıp kamerayı birkaç kez açın; yazılım güncellemesi yapılıp yapılmadığını serviste sorun
-Düşük Gösterge paneli ve kapı sütunu kaplamalarından tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocarindia.com cars24.com sifiraracal.com
+Düşük Gösterge paneli ve kapı sütunu kaplamalarından tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gösterge paneli, ön ve orta kapı sütunu çevresinden ve direksiyon kolonundan tıkırtı gelir; servis kaynağını bulmakta zorlanabilir
 Alırken kontrol edin
 Radyo kapalıyken bozuk yolda sürün; sürücü tarafındaki sütun kaplamasını ve gösterge panelini dinleyin
-City GM2 2009–2011 5 sorun
-Kritik Takata hava yastığı şişiricisinin patlama riski 2009–2011 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoo.com.br reclameaqui.com.br
+City GM2 2009–2011 5 kayıt
+Kritik Takata hava yastığı şişiricisinin patlama riski 2009–2011 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Önceden belirti vermez; kazada hava yastığı açılırken şişirici gövdesi parçalanıp kabine metal parça savurabilir
 Alırken kontrol edin
 Honda yetkili servisinde şasi numarasıyla sürücü ve ön yolcu hava yastığı geri çağırma kaydını sorun; değişim yapılmamışsa aracı almadan önce yaptırın
-Orta Ön takımdan ve direksiyon kutusundan tıkırtı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carsguide.com.au carsales.com.au zigwheels.my car-recalls.eu
+Orta Ön takımdan ve direksiyon kutusundan tıkırtı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Direksiyon çevrilirken ya da bozuk yolda önden kuru tıkırtı ve gıcırtı gelir; direksiyonda boşluk hissedilebilir
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp direksiyonu iki yöne çevirin; serviste önce viraj demiri bağlantı çubuklarına ve amortisör üst takozu rulmanına, sonra direksiyon kutusu burcuna baktırın
-Orta Kalorifer ve klima fanının yalnız en yüksek kademede çalışması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io oficinabrasil.com.br team-bhp.com
+Orta Kalorifer ve klima fanının yalnız en yüksek kademede çalışması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Fan düşük kademelerde dönmez, yalnız en yüksek kademede üfler; ilerleyen aşamada fan tamamen durur
 Alırken kontrol edin
 Fan hızını tüm kademelerde tek tek deneyin; her kademede hava akışının belirgin biçimde değiştiğini kontrol edin
-Düşük Arka aks burcundan gıcırtı ve tok vuruntu Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carsguide.com.au vehicleservicepros.com
+Düşük Arka aks burcundan gıcırtı ve tok vuruntu Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Tümsek ve bozuk zeminde arkadan, bagaj tarafından gıcırtı ya da tok vuruntu sesi gelir
 Alırken kontrol edin
 Bozuk yolda arka tarafı dinleyin; araç kaldırıldığında arka aks burçlarında çatlak ve yuvasında kayma arayın
-Düşük Gösterge paneli ve iç kaplamalardan tıkırtı, kabine fazla yol sesi gelmesi Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: oficinabrasil.com.br carroclub.com.br
+Düşük Gösterge paneli ve iç kaplamalardan tıkırtı, kabine fazla yol sesi gelmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda torpido ve arka raf kaplamalarından tıkırtı gelir; ince halı yüzünden kabine yol ve lastik sesi dolar
 Alırken kontrol edin
 Radyo kapalıyken bozuk yolda sürün; torpido, orta konsol ve arka raf kaplamalarını dinleyin
-City GD (2005 makyaj) 2005–2008 4 sorun
-Neslin tamamında · 3
-Kritik Takata hava yastığı şişiricisinin patlama riski 2005–2008 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carsguide.com.au pakwheels.com carcomplaints.com ( ABD pazarı verisi )
+City GD (2005 makyaj) 2005–2008 4 kayıt
+Neslin tamamında 3 kayıt
+Kritik Takata hava yastığı şişiricisinin patlama riski 2005–2008 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Önceden belirti vermez; kazada hava yastığı açılırken şişirici gövdesi parçalanıp kabine metal parça savurabilir
 Alırken kontrol edin
 Honda yetkili servisinde şasi numarasıyla sürücü ve ön yolcu hava yastığı geri çağırma kaydını sorun; değişim yapılmamışsa aracı almadan önce yaptırın
-Kritik Sürücü kapısındaki ana cam düğmesinin bozulması ve yanma riski 2005–2008 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carlist.my zigwheels.my car-recalls.eu
+Kritik Sürücü kapısındaki ana cam düğmesinin bozulması ve yanma riski 2005–2008 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam düğmeleri takılır ya da çalışmaz; düğme paneline yağmur suyu girdiyse panel ısınıp duman çıkarabilir, en kötü durumda kapağı kısmen yanar
 Alırken kontrol edin
 Sürücü kapısından dört camı da açıp kapatın, panelde erime ya da yanık izi arayın; cam düğmesi geri çağırmasının yapılıp yapılmadığını şasi numarasıyla yetkili servise sorun
-Kritik Elektrikli direksiyon yardımının devre dışı kalması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: business.inquirer.net autocarindia.com paultan.org
+Kritik Elektrikli direksiyon yardımının devre dışı kalması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Göstergede elektrikli direksiyon (EPS) uyarı lambası yanar ve direksiyon birden ağırlaşır; park ederken ve düşük hızda çevirmek zorlaşır
 Alırken kontrol edin
 Motoru çalıştırınca EPS lambasının söndüğünü görün; araç dururken direksiyonu iki yöne sonuna kadar çevirin, ağırlaşma ya da takılma varsa arıza kaydını serviste okutun. Onarımda çoğu zaman direksiyon kutusu komple değişir
-Sedan gövdesinde · 1
-Orta Bagaja yağmur suyu girmesi ve bagaj tabanının paslanması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: pakwheels.com 2carpros.com m.carcomplaints.com ( ABD pazarı verisi ) team-bhp.com
+Sedan gövdesinde 1 kayıt
+Orta Bagaja yağmur suyu girmesi ve bagaj tabanının paslanması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Yağmurdan sonra bagaj halısı ıslanır, stepne yuvasında su birikir; zamanla bagaj tabanında pas başlar
 Alırken kontrol edin
 Bagaj halısını ve stepneyi kaldırıp tabanda su izi, pas ve boya kabarması arayın; bagaj içindeki kaynak hatlarındaki mastiğin çatlak olup olmadığına bakın
-Tüm nesillerde (motor ve şanzıman) 2 sorun
-L13-1.4iDSI motorunda · 2
-Orta Otomatik (sürekli değişken) şanzımanlı sürümde kalkışta titreme Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: team-bhp.com carcomplaints.com ( ABD pazarı verisi )
+Motor ve şanzıman sorunları 2 kayıt
+L13-1.4iDSI motorunda 2 kayıt
+Orta Otomatik (sürekli değişken) şanzımanlı sürümde kalkışta titreme Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Durur haldan kalkarken araç titrer, vites oranı değişiminde isteksizlik; yağ ihmalinde kayma ve çekiş kaybı
 Alırken kontrol edin
 Sıcak motorda birkaç kez durup kalkın; şanzıman yağının düzenli değiştiğini belgeyle isteyin
-Düşük EGR valfinin takılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carsguide.com.au honestjohn.co.uk haynes.com
+Düşük EGR valfinin takılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, rölanti dalgalanır, gaz tepkisi sarsıntılı olur
 Alırken kontrol edin
 Sabit gazda sarsıntı ve rölanti dalgalanması olan araçtan kaçının
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: honestjohn.co.uk haynes.com whatcar.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

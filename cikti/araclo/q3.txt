@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/audi-q3/kronik-sorunlar
 
-Audi Q3 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Audi Q3 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,17 +64,17 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Audi Q3 Kronik Sorunları
+Audi Q3 Bilinen Sorunlar
 Detaylar, kullanıcı değerlendirmeleri ve dokümanlar
 Model
 Audi Q3
 Audi Q3 genel bakış
 Audi Q3 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar Değerlendirmeler Dokümanlar
-Audi Q3 Kronik Sorunları
+Detaylar Bilinen Sorunlar Değerlendirmeler Dokümanlar
+Audi Q3 Bilinen Sorunlar ve Geri Çağırmalar
 Kayıtlı sorun yok
-Bu araç için onaylanmış kronik sorun kaydı henüz yok.
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Bu araç için onaylanmış sorun ya da geri çağırma kaydı henüz yok.
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

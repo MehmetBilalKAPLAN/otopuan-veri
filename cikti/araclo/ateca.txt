@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/seat-ateca/kronik-sorunlar
 
-Seat Ateca Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Seat Ateca Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Seat Ateca Kronik Sorunları
-2 nesil · 5 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Seat Ateca Bilinen Sorunlar
+2 nesil · 5 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Seat Ateca
 Seat Ateca genel bakış
@@ -75,174 +76,228 @@ Ateca KH7 2016–2020 1.0 TSI
 1.6 TDI
 2.0 TDI
 Seat Ateca Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 30 Değerlendirmeler Dokümanlar
-Seat Ateca Kronik Sorunları
-30 bilinen sorun · önem sırasıyla · nesle göre
-7 kritik 3 yüksek 15 orta 5 düşük
-Ateca KH7 makyajlı 2020– 6 Ateca KH7 2016–2020 10 Tüm nesiller 14
-Ateca KH7 makyajlı 2020– 6 sorun
-Kritik Direksiyon kutusu bağlantı cıvatasının paslanması (geri çağırma) 2020–2024 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 28 Değerlendirmeler Dokümanlar
+Seat Ateca Bilinen Sorunlar ve Geri Çağırmalar
+19 bilinen sorun · 9 geri çağırma · önem sırasıyla · nesle göre
+6 kritik 2 yüksek 15 orta 5 düşük
+Ateca KH7 makyajlı 2020– 6 Ateca KH7 2016–2020 10 Motor ve şanzıman 12
+Ateca KH7 makyajlı 2020– 6 kayıt
+Kritik Geri çağırma: Direksiyon kutusu bağlantı cıvatasının paslanabileceği Yaklaşık üretim dönemi: 2020–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Çoğu zaman belirti vermez; tuzlu yollarda yıllar içinde paslanan cıvata kopabilir ve direksiyon kontrolü kaybedilebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 48T7 kodlu geri çağırma işleminin yapılıp yapılmadığını sorun; yapılmadıysa satın almadan önce yaptırın
-Kritik Fren pedalı basma plakasının kaynağının zayıf olması (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Seat yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu gebrauchtwagenberater.de vision-mobility.de
+Kritik Geri çağırma: Fren pedalı basma plakasının kaynağının zayıf olabileceği Yaklaşık üretim dönemi: 2020–2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermeyebilir; otomatik şanzımanlı araçlarda fren pedalının basma plakası ani frenlemede eğilip yerinden çıkabilir
 Alırken kontrol edin
 Fren pedalında oynama ya da esneme var mı elle kontrol edin; yetkili serviste şasi numarasıyla 46I9 kodlu geri çağırmayı sorun
-Orta Multimedya ekranının kendini sürekli yeniden başlatması 2020–2023 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Seat yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu auto-motor-und-sport.de vibilagare.se
+Orta Multimedya ekranının kendini sürekli yeniden başlatması 2020–2023 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Sürüş sırasında radyo kesilir, ekran kararıp marka logosuyla tekrar tekrar açılır, dijital gösterge ayarları sıfırlanır; bazı araçlarda ünite tamamen çalışmaz hale gelir
 Alırken kontrol edin
 Ekranı ve telefon bağlantısını 15-20 dakika kullanın, kullanıcı profilini değiştirin; serviste yazılım sürümünü ve güncellemelerin yapılıp yapılmadığını sorun
-Orta Sürücü destek sistemlerinin ara ara devre dışı kalması 2020– Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: seatcupra.net seatcupra.net carwiki.de seatcupra.net
+Orta Sürücü destek sistemlerinin ara ara devre dışı kalması 2020– Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarlamalı hız sabitleyici, şerit takip ya da trafik işareti tanıma hata vererek kapanır; karda ön radar buzlanınca sistem çalışmaz
 Alırken kontrol edin
 Otoyolda hız sabitleyiciyi ve şerit asistanını açıp deneyin; ön radar ve ön cam kamerasının önünde hasar ya da kir olmadığına bakın; arıza kayıtlarını okutun
-Orta Acil çağrı (SOS) sisteminin hata vermesi 2020– Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de seatcupra.net
+Orta Acil çağrı (SOS) sisteminin hata vermesi 2020– Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Göstergede acil çağrı arızası uyarısı yanar, tavandaki SOS düğmesinin ışığı kırmızı kalır; kazada otomatik acil çağrı yapılamayabilir
 Alırken kontrol edin
 Kontak açıkken SOS düğmesi ışığının yeşile döndüğünü ve göstergede uyarı olmadığını kontrol edin; serviste iletişim ünitesinin yazılım güncellemesini sorun
-Orta Far açısı ayar beyninin yanlış ayarlanması (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: seatcupra.net seatcupra.net wheelsjoint.com
+Orta Geri çağırma: Far açısı ayar beyninin yanlış ayarlanmış olabileceği Yaklaşık üretim dönemi: 2024–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Farlar yanlış açıyla ayarlanır; karşıdan gelenleri kamaştırır ya da yolu yeterince aydınlatmaz
 Alırken kontrol edin
 Farları duvara tutup iki tarafın aynı yükseklikte olduğuna bakın; yetkili serviste far beyni yeniden programlama geri çağırmasını sorun
-Ateca KH7 2016–2020 10 sorun
-Neslin tamamında · 9
-Kritik Direksiyon kutusu bağlantı cıvatasının paslanması (geri çağırma) 2016–2020 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Seat yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de automobilsalon-bellemann.de
+Ateca KH7 2016–2020 10 kayıt
+Neslin tamamında 9 kayıt
+Kritik Geri çağırma: Direksiyon kutusu bağlantı cıvatasının paslanabileceği Yaklaşık üretim dönemi: 2016–2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Çoğu zaman belirti vermez; tuzlu yollarda yıllar içinde paslanan cıvata kopabilir ve direksiyon kontrolü kaybedilebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 48T7 kodlu geri çağırma işleminin yapılıp yapılmadığını sorun; yapılmadıysa satın almadan önce yaptırın
-Kritik Ön hava yastığı şişiricisi arızası (geri çağırma) 2016–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Seat yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu gebrauchtwagenberater.de vision-mobility.de
+Kritik Geri çağırma: Ön hava yastığı şişiricisinin arızalanabileceği Yaklaşık üretim dönemi: 2016–2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kaza anında sürücü ya da yolcu hava yastığı kontrolsüz açılıp metal parça saçabilir veya yeterince hızlı şişmeyebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla hava yastığı geri çağırmalarının (Takata şişirici ve sürücü hava yastığı) yapılıp yapılmadığını sorun; 2016-2018 üretimlerde mutlaka kontrol ettirin
-Kritik Arka orta baş desteği ve koltuk bağlantılarında üretim hatası (geri çağırma) 2018–2019 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Seat yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu car-recalls.eu oeamtc.at automobilsalon-bellemann.de
+Kritik Geri çağırma: Arka orta baş desteği ve koltuk bağlantılarında üretim hatası olabileceği Yaklaşık üretim dönemi: 2018–2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; arka orta baş desteğinin kilit parçası eksik ya da arka koltuk sırtı kaynağı zayıf olabilir, kazada baş desteği koruma sağlamayabilir
 Alırken kontrol edin
 Arka orta baş desteğinin yerine oturup kilitlendiğini elle kontrol edin; yetkili serviste şasi numarasıyla baş desteği ve koltuk geri çağırmalarını sorun
-Orta Arka fren disklerinde paslanma ve düzensiz aşınma 2016–2020 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Seat yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at schwaebische.de carwiki.de gebrauchtwagenberater.de
+Orta Arka fren disklerinde paslanma ve düzensiz aşınma 2016–2020 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreme ya da sürtünme sesi, disk yüzeyinde pas halkası; muayenede fren diski kusuru çıkar
 Alırken kontrol edin
 Jantların arasından arka disk yüzeyine bakın, kenarda pas ve basamak var mı kontrol edin; son muayene raporunda fren notu olup olmadığına bakın
-Orta Ön LED sinyal arızasının algılanmaması (gövde beyni yazılımı, geri çağırma) 2016–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de leinetal24.de autobild.de carwiki.de
+Orta Geri çağırma: Gövde beyni yazılımı nedeniyle ön LED sinyal arızasının algılanmayabileceği Yaklaşık üretim dönemi: 2016–2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön LED sinyal lambası yanmadığında gösterge uyarı vermez; sürücü sinyalin çalışmadığını fark etmez
 Alırken kontrol edin
 Dört sinyali ve dörtlüleri araç dışından kontrol edin; yetkili serviste gövde beyni (araç elektriğini yöneten beyin) yazılım güncellemesi geri çağırmasını sorun
-Orta Far yükseklik ayar beyninin yazılım hatası (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Seat yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at gebrauchtwagenberater.de
+Orta Geri çağırma: Far yükseklik ayar beyninde yazılım hatası olabileceği Yaklaşık üretim dönemi: 2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sol far yanlış açıya ayarlanır; karşıdan gelen sürücüleri kamaştırır ya da yolu yeterince aydınlatmaz
 Alırken kontrol edin
 Farları duvara tutup iki tarafın aynı yükseklikte olduğuna bakın; yetkili serviste far beyni yazılım geri çağırmasının yapılıp yapılmadığını sorun
-Orta Multimedya sisteminde Bluetooth ve CarPlay bağlantısının kopması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Seat yetkili servisinden öğrenin.
+Kaynaklar: assets.adac.de carwiki.de gebrauchtwagenberater.de
+Orta Multimedya sisteminde Bluetooth ve CarPlay bağlantısının kopması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Telefon bağlantısı kendiliğinden kopar ya da geç bağlanır, Apple CarPlay düşer, ekran donar; uzun basarak yeniden başlatınca düzelir
 Alırken kontrol edin
 Kendi telefonunuzu Bluetooth ve kabloyla bağlayıp 15 dakika müzik ve arama deneyin; geri görüş kamerasını birkaç kez açıp kapatın; serviste yazılım sürümünü sorun
-Düşük Park sensörü, ayna katlama ve anahtarsız giriş arızaları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de autobild.de seatcupra.net
+Düşük Park sensörü, ayna katlama ve anahtarsız giriş arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Park sensörü engel yokken uyarır, elektrikli aynalar katlanmaz, bagaj kapağı düğmesi ya da anahtarsız giriş ara ara çalışmaz
 Alırken kontrol edin
 Park sensörlerini açık alanda deneyin, aynaları birkaç kez katlayıp açın, kapıları anahtarsız girişle defalarca kilitleyip açın
-Düşük Ön kapılardan tıkırtı sesi 2016–2017 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de autobild.de
+Düşük Ön kapılardan tıkırtı sesi 2016–2017 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda ön kapı içinden tıkırtı gelir; kapı açma koluna hafifçe bastırınca ses kesilir
 Alırken kontrol edin
 Test sürüşünü bozuk yolda yapın ve kapı açma koluna bastırarak sesin değişip değişmediğine bakın; giderilmesi ucuzdur
-1.0 TSI motorunda · 1
-Kritik Elektronik el freni yazılım hatası (geri çağırma) 2016–2018 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: hella.com seatcupra.net
+1.0 TSI motorunda 1 kayıt
+Kritik Geri çağırma: Elektronik el freninde yazılım hatası olabileceği Yaklaşık üretim dönemi: 2016–2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; vitesin boşta olduğunu bildiren sinyal yanlış okunabilir, soğukta park freni kendiliğinden çözülüp araç hareket edebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla el freni ve denge kontrol beyni yazılım geri çağırmasının yapılıp yapılmadığını sorun
-Tüm nesillerde (motor ve şanzıman) 14 sorun
-EA288-1.6TDI motorunda · 4
-Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Seat yetkili servisinden öğrenin.
+Kaynaklar: carwiki.de oeamtc.at schwaebische.de
+Motor ve şanzıman sorunları 12 kayıt
+EA288-1.6TDI motorunda 4 kayıt
+Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hararet hızla yükselir, kırmızı uyarı lambası yanar; geç fark edilirse silindir kapağı contası yanar
 Alırken kontrol edin
 Hararet göstergesini uzun sürüşte izleyin; su pompası değişim kaydını ve soğutma suyu eksilmesini sorun
-Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro gebrauchtwagenberater.de ( Volkswagen, aynı motor ailesi )
+Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, güç kaybı, arıza lambası; araç acil moda geçebilir
 Alırken kontrol edin
 Arıza kaydını okutun; tam gazda çekiş kaybı olup olmadığını deneyin
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Audi, aynı motor ailesi ) gebrauchtwagenberater.de ( Volkswagen, aynı motor ailesi )
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Filtre uyarısı, güç kaybı ve yakıt tüketiminde artış; kısa mesafe kullanımda sıklaşır
 Alırken kontrol edin
 Kullanım şeklini sorun; filtre doluluk değerini okutun
-Orta AdBlue sistemi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro ( Audi, aynı motor ailesi )
+Orta AdBlue sistemi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 AdBlue uyarısı ve geri sayım; sonunda araç çalışmaz
 Alırken kontrol edin
 AdBlue uyarısı geçmişini sorun; serviste sistem arıza kaydını okutun
-EA288-2.0TDI motorunda · 3
-Yüksek Ayarlı su pompasının sıkışması 90.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro ( Audi, aynı motor ailesi )
+EA288-2.0TDI motorunda 3 kayıt
+Yüksek Ayarlı su pompasının sıkışması 90.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hararet hızla yükselir, kırmızı uyarı lambası yanar; geç fark edilirse silindir kapağı contası yanar
 Alırken kontrol edin
 Hararet göstergesini uzun sürüşte izleyin; su pompası değişim kaydını ve soğutma suyu eksilmesini sorun
-Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro gebrauchtwagenberater.de ( Volkswagen, aynı motor ailesi ) autocentrum.pl
+Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, arıza lambası yanar
 Alırken kontrol edin
 Arıza kaydını okutun; yokuşta ve tam gazda çekişi deneyin
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl wheelstreet.lt ( Volkswagen, aynı motor ailesi )
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kısıtlaması ve filtre uyarısı; şehir içi kısa mesafede sıklaşır
 Alırken kontrol edin
 Kullanım şeklini sorun; filtre doluluk değerini okutun
-EA211-1.4TSI motorunda · 2
-Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl wheelstreet.lt ( Volkswagen, aynı motor ailesi )
+EA211-1.4TSI motorunda 2 kayıt
+Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu yavaşça eksilir, yerel ısınma ve hararet uyarısı
 Alırken kontrol edin
 Motor arkasında kurumuş antifriz izi arayın, soğutma suyu seviyesine bakın
-Düşük Yağ tüketimi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro mymotorlist.com ( Volkswagen, aynı motor ailesi ) fiches-auto.fr
+Düşük Yağ tüketimi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA211-1.5TSI-evo motorunda · 1
-Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Volkswagen, aynı motor ailesi ) fiches-auto.fr
+EA211-1.5TSI-evo motorunda 1 kayıt
+Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk motorla kalkışta ve yavaş seyirde kesik kesik çekiş, sarsıntı
 Alırken kontrol edin
 Soğuk motorla yavaş kalkış yapın; motor yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-EA211-1.0TSI motorunda · 1
-Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dev.honestjohn.co.uk ( Volkswagen, aynı motor ailesi ) autoscore.pro mymotorlist.com ( Volkswagen, aynı motor ailesi ) kfz-dietrich.com ( Volkswagen, aynı motor ailesi )
+EA211-1.0TSI motorunda 1 kayıt
+Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-7 ileri DSG şanzımanında · 2
-Kritik Mekatronik ünitesi (şanzıman beyni) arızası 2008–2013 Onarım maliyeti yüksek
-Belirtiler
-Vites boşa düşer, araç yürümez ya da çekiş kesilir, şanzıman uyarı lambası yanar
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla mekatronik değişimi ve şanzıman yağı kampanyası kaydını sorun; dur-kalk trafikte deneyin
-Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carverif.fr ( Volkswagen, aynı motor ailesi )
+7 ileri DSG (DQ200) şanzımanında 1 kayıt
+Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme ve vuruntu, birinci ile ikinci vites arasında sarsıntı; şehir içinde kavrama erken biter
 Alırken kontrol edin
 Yokuşta ve dur-kalk trafikte birkaç kez kalkış yapın, titreme ve tıkırtı olup olmadığına bakın
-6 ileri DSG şanzımanında · 1
-Yüksek Mekatronik ünitesinde valf burcu aşınması 2007–2009 Onarım maliyeti yüksek
-Belirtiler
-Vites geçişleri sarsıntılı ve vuruntulu olur; bazı araçlarda şanzıman koruma moduna geçer
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla mekatronik kampanyası ve değişim kaydını sorun; dur-kalk trafikte vites geçişlerini deneyin
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com ( Volkswagen, aynı şanzıman ) au7o.io ( Volkswagen, aynı şanzıman ) gebrauchtwagenberater.de ( Volkswagen, aynı şanzıman )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

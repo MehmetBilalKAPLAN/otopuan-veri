@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/peugeot-308/kronik-sorunlar
 
-Peugeot 308 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Peugeot 308 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Peugeot 308 Kronik Sorunları
-6 nesil · 8 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Peugeot 308 Bilinen Sorunlar
+6 nesil · 8 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Peugeot 308
 Peugeot 308 genel bakış
@@ -85,329 +86,454 @@ Peugeot 308 T7 2007–2011 1.6 VTi
 1.6 HDi
 1.6 THP
 Peugeot 308 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 60 Değerlendirmeler Dokümanlar
-Peugeot 308 Kronik Sorunları
-60 bilinen sorun · önem sırasıyla · nesle göre
-16 kritik 18 yüksek 22 orta 4 düşük
-Peugeot 308 P5 2022–2026 3 Peugeot 308 T9 makyajlı 2017–2021 5 Peugeot 308 T9 2014–2017 9 Peugeot 308 T7 makyajlı 2011–2014 5 Peugeot 308 T7 2007–2011 10 Tüm nesiller 28
-Peugeot 308 P5 2022–2026 3 sorun
-Kritik İç kapı kollarının motor çalışırken devre dışı kalması (geri çağırma) 2023–2026 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 59 Değerlendirmeler Dokümanlar
+Peugeot 308 Bilinen Sorunlar ve Geri Çağırmalar
+47 bilinen sorun · 12 geri çağırma · önem sırasıyla · nesle göre
+15 kritik 18 yüksek 22 orta 4 düşük
+Peugeot 308 P5 2022–2026 3 Peugeot 308 T9 makyajlı 2017–2021 5 Peugeot 308 T9 2014–2017 9 Peugeot 308 T7 makyajlı 2011–2014 5 Peugeot 308 T7 2007–2011 10 Motor ve şanzıman 27
+Peugeot 308 P5 2022–2026 3 kayıt
+Kritik Geri çağırma: İç kapı kollarının motor çalışırken devre dışı kalabileceği Yaklaşık üretim dönemi: 2023–2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor çalışırken ön ve arka kapılar içeriden açılamayabilir; kaza ya da acil durumda araçtan çıkmak zorlaşır
 Alırken kontrol edin
 Motor çalışırken tüm kapıları içeriden açmayı deneyin; serviste şasi numarasıyla kapı kolu geri çağırmasının yapıldığını sorun
-Kritik Kapı kontrol ünitesi yazılım hatası (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: connexionfrance.com caradisiac.com car-recalls.eu
+Kritik Geri çağırma: Kapı kontrol ünitesinde yazılım hatası olabileceği Yaklaşık üretim dönemi: 2023–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön kapılar kilitlenmez ya da açılmaz, aynalar katlanmaz, camların sıkışma koruması çalışmaz; uzun park sonrası vites P konumundan çıkmayabilir
 Alırken kontrol edin
 Kapıları kumandayla kilitleyip açın, aynaları katlayın, camı kapatırken elinizle değil bir nesneyle sıkışma korumasını deneyin; serviste yazılım geri çağırmasını sorun
-Orta Multimedya ekranının donması ve yersiz uyarı mesajları Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu australiancar.reviews
+Orta Multimedya ekranının donması ve yersiz uyarı mesajları Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Orta ekran donar, kararır ya da kısayol tuşları kaybolur; arıza olmadığı hâlde göstergede uyarı mesajları çıkar
 Alırken kontrol edin
 Ekranı, kamerayı ve telefon bağlantısını 15 dakika kullanın; yazılım sürümünü ve garanti kapsamındaki ekran işlemlerini serviste sorun
-Peugeot 308 T9 makyajlı 2017–2021 5 sorun
-Kritik Arka koltuk emniyet kemeri üst bağlantısının dayanıksız olması (geri çağırma) 2017–2019 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: whatcar.com forum-peugeot.com forum-auto.matmut.fr
+Peugeot 308 T9 makyajlı 2017–2021 5 kayıt
+Kritik Geri çağırma: Arka koltuk emniyet kemeri üst bağlantısının dayanıksız olabileceği Yaklaşık üretim dönemi: 2017–2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kaza anında arka kemerin üst bağlantısı kopabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla arka kemer bağlantısı güçlendirme geri çağırmasının yapıldığını sorun
-Yüksek Elektrikli park freninin arızalanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de connexionfrance.com cardealermagazine.co.uk
+Yüksek Elektrikli park freninin arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Göstergede park freni arıza mesajı ve servis uyarısı çıkar; fren çekilmez ya da bırakılmaz, araç yerinde kilitli kalabilir
 Alırken kontrol edin
 Park frenini birkaç kez çekip bırakın, rampada tuttuğunu deneyin; arıza mesajı ve uyarı lambası olmamalı
-Orta Multimedya dokunmatik ekranının donması ya da sürekli yeniden başlaması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forum-peugeot.com blog.piecesetpneus.com goodmecano.com
+Orta Multimedya dokunmatik ekranının donması ya da sürekli yeniden başlaması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Ekran açılışta logoda takılıp sürekli yeniden başlar ya da dokunmaya tepki vermez; ekrandan yönetilen klima ve radyo ayarlarına erişilemez
 Alırken kontrol edin
 Ekranı ve klima menüsünü 15 dakika kullanın, birkaç kez kontak kapatıp açın; yazılım sürümünü serviste sorun
-Orta Fren pedalı stop müşürünün arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forum-peugeot.com breakerlink.com whatcar.com
+Orta Fren pedalı stop müşürünün arızalanması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Stop lambaları sürekli yanık kalır, hız sabitleyici devreye girmez, dur-kalk sistemi uyarı verir
 Alırken kontrol edin
 Pedala basmadan stop lambalarının söndüğünü ve hız sabitleyicinin devreye girdiğini kontrol edin
-Düşük Ön viraj demiri bağlantı çubuklarının (Z rot) erken aşınması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: uk.haynes.com forum-peugeot.com
+Düşük Ön viraj demiri bağlantı çubuklarının (Z rot) erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan belirgin tıkırtı gelir; muayenede süspansiyon kusuru çıkar
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön taraftan gelen tıkırtıyı dinleyin; Z rotlarda boşluk olup olmadığına baktırın
-Peugeot 308 T9 2014–2017 9 sorun
-Kritik Marş motoru elektrik bağlantısında kısa devre ve yangın riski (geri çağırma) 2014–2017 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: uk.haynes.com autobild.de
+Peugeot 308 T9 2014–2017 9 kayıt
+Kritik Geri çağırma: Marş motoru elektrik bağlantısında kısa devre ve yangın riski Yaklaşık üretim dönemi: 2014–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Marş motorunun 12 V bağlantı ucu metal parçaya değerek kısa devre yapabilir; motor bölmesinde yanık kokusu, yangın riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla marş motoru bağlantısı geri çağırmasının yapıldığını doğrulayın
-Kritik Ön salıncak bağlantı cıvatalarının kırılma riski (geri çağırma) 2014–2015 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews autobild.de uk.haynes.com
+Kritik Geri çağırma: Ön salıncak bağlantı cıvatalarının kırılma riski Yaklaşık üretim dönemi: 2014–2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Cıvata kırılırsa tekerlek yatar, direksiyon hâkimiyeti kaybolur
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla salıncak cıvatası geri çağırmasının yapıldığını sorun
-Kritik Arka koltuk emniyet kemeri üst bağlantısının dayanıksız olması (geri çağırma) 2015–2017 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews uk.haynes.com autobild.de
+Kritik Geri çağırma: Arka koltuk emniyet kemeri üst bağlantısının dayanıksız olabileceği Yaklaşık üretim dönemi: 2015–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kaza anında arka kemerin üst bağlantısı kopabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla arka kemer bağlantısı güçlendirme geri çağırmasının yapıldığını sorun
-Kritik Kapı kilit mekanizmasının sıkışması (geri çağırma) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de connexionfrance.com cardealermagazine.co.uk
+Kritik Geri çağırma: Kapı kilit mekanizmasının sıkışabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kapı kapanmaz ya da kilitlenmez; sürüş sırasında kendiliğinden açılma riski vardır
 Alırken kontrol edin
 Tüm kapıları anahtarla ve kumandayla kilitleyip açın; serviste şasi numarasıyla kapı kilidi geri çağırmasını sorun
-Yüksek Elektrikli park freninin arızalanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews uk.haynes.com
+Yüksek Elektrikli park freninin arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Göstergede park freni arıza mesajı ve servis uyarısı çıkar; fren çekilmez ya da bırakılmaz, araç yerinde kilitli kalabilir
 Alırken kontrol edin
 Park frenini birkaç kez çekip bırakın, rampada tuttuğunu deneyin; arıza mesajı ve uyarı lambası olmamalı
-Orta Multimedya dokunmatik ekranının donması ya da sürekli yeniden başlaması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: blog.piecesetpneus.com forum-peugeot.com goodmecano.com
+Orta Multimedya dokunmatik ekranının donması ya da sürekli yeniden başlaması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Ekran kararır, dokunmaya tepki vermez ya da açılışta sürekli yeniden başlar; ekrandan yönetilen klima ve radyo ayarlarına erişilemez
 Alırken kontrol edin
 Ekranı ve klima menüsünü 15 dakika kullanın, Bluetooth bağlantısını deneyin; yazılım sürümünü serviste sorun
-Orta Fren pedalı stop müşürünün arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forum-peugeot.com breakerlink.com whatcar.com
+Orta Fren pedalı stop müşürünün arızalanması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Stop lambaları sürekli yanık kalır, hız sabitleyici devreye girmez, dur-kalk sistemi uyarı verir
 Alırken kontrol edin
 Pedala basmadan stop lambalarının söndüğünü ve hız sabitleyicinin devreye girdiğini kontrol edin
-Düşük Arka aks içinden tıkırtı sesi 2014–2015 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: uk.haynes.com forum-peugeot.com forum-peugeot.com
+Düşük Arka aks içinden tıkırtı sesi 2014–2015 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Yavaş giderken ve bozuk yolda arka akstan tıkırtı ya da şıkırtı gelir
 Alırken kontrol edin
 Bozuk yolda düşük hızda arkayı dinleyin; serviste arka aksa köpük dolgu uygulamasının yapılıp yapılmadığını sorun
-Düşük Ön viraj demiri bağlantı çubuklarının (Z rot) erken aşınması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forum-auto.matmut.fr forum-peugeot.com webtekno.com
+Düşük Ön viraj demiri bağlantı çubuklarının (Z rot) erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan belirgin tıkırtı gelir; muayenede süspansiyon kusuru çıkar
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön taraftan gelen tıkırtıyı dinleyin; Z rotlarda boşluk olup olmadığına baktırın
-Peugeot 308 T7 makyajlı 2011–2014 5 sorun
-Neslin tamamında · 4
-Yüksek Hidrolik direksiyon elektro pompasının arızalanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: uk.haynes.com autobild.de
+Peugeot 308 T7 makyajlı 2011–2014 5 kayıt
+Neslin tamamında 4 kayıt
+Yüksek Hidrolik direksiyon elektro pompasının arızalanması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Göstergede direksiyon arıza uyarısı çıkar, direksiyon birden ağırlaşır; bazen pompa sızdırır ya da uğuldar
 Alırken kontrol edin
 Motor çalışırken direksiyonu iki yöne sonuna kadar çevirip uğultu ve sertlik dinleyin; hidrolik deposunun seviyesine ve pompa çevresinde sızıntıya bakın
-Orta Bagaja ve arka döşemeye su alması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forum-peugeot.com forum-peugeot.com
+Orta Bagaja ve arka döşemeye su alması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Yağmurdan sonra bagaj tabanı, stepne yuvası ya da arka koltuk ıslak olur, içeride nem ve koku oluşur
 Alırken kontrol edin
 Bagaj halısını ve stepne yuvasını kaldırıp nem ve pas izi arayın; arka cam fitili, stop lambası contaları ve bagaj kapağı menteşelerine bakın
-Orta Arka lambaların ve stop lambalarının yanmaması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autobild.de forum-peugeot.com forum-peugeot.com
+Orta Arka lambaların ve stop lambalarının yanmaması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ampul sağlam olduğu hâlde stop lambaları yanmaz ya da düzensiz çalışır; muayenede lamba kusuru çıkar
 Alırken kontrol edin
 Bir yardımcıyla tüm arka lambaları, stopları ve sinyalleri tek tek kontrol edin
-Orta Kalorifer fanı rezistansının yanması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autobild.de forum-peugeot.com
+Orta Kalorifer fanı rezistansının yanması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Kalorifer ve klima fanı hiç çalışmaz ya da yalnız en yüksek kademede çalışır; camlar buğulanır
 Alırken kontrol edin
 Fanı tüm kademelerde birkaç dakika çalıştırın; kademeler arasında hız değişmeli
-CC gövdesinde · 1
-Yüksek Katlanır sert tavan mekanizmasının arızalanması Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forum-peugeot.com forum-peugeot.com
+CC gövdesinde 1 kayıt
+Yüksek Katlanır sert tavan mekanizmasının arızalanması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Tavan yarıda kalır, açılmaz ya da kapanmaz, bagaj kapağı inmez; göstergede tavan arıza mesajı çıkar
 Alırken kontrol edin
 Tavanı birkaç kez tam açıp kapatın; işlem kesintisiz bitmeli ve uyarı çıkmamalı. Hidrolik sızıntı ve kablo hasarı için bagajı inceleyin
-Peugeot 308 T7 2007–2011 10 sorun
-Neslin tamamında · 9
-Kritik Fren ana merkezinin arızalanması (geri çağırma) 2008–2009 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr forum-peugeot.com forum-peugeot.com
+Peugeot 308 T7 2007–2011 10 kayıt
+Neslin tamamında 9 kayıt
+Kritik Geri çağırma: Fren ana merkezinin arızalanabileceği Yaklaşık üretim dönemi: 2008–2009 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Fren pedalı süngerleşir ya da derine iner, frenleme gücü belirgin biçimde azalır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla fren ana merkezi geri çağırma kaydını sorun; sürüşte pedalın sert ve tutarlı kaldığını kontrol edin
-Kritik Dış aydınlatmanın kendiliğinden sönmesi (far anahtarı yazılımı, geri çağırma) 2007–2008 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: vehiclerecalls.gov.au autobild.de blog.piecesetpneus.com
+Kritik Geri çağırma: Far anahtarı yazılımı nedeniyle dış aydınlatmanın kendiliğinden sönebileceği Yaklaşık üretim dönemi: 2007–2008 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürüş sırasında farlar ve dış lambalar sürücü bir şey yapmadan kapanabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla aydınlatma yazılımı geri çağırmasının yapılıp yapılmadığını sorun; far anahtarını tüm konumlarda deneyin
-Kritik Kaput kilit karşılığının gevşek olması (geri çağırma) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews autobild.de uk.haynes.com
+Kritik Geri çağırma: Kaput kilit karşılığının gevşek olabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kaput tam kilitlenmeyebilir; yüksek hızda açılma riski vardır
 Alırken kontrol edin
 Kaputu kapatıp yukarı doğru çekerek kilidin tuttuğunu kontrol edin; serviste şasi numarasıyla geri çağırma kaydını sorun
-Yüksek Motor bölmesi sigorta ve röle kutusunun bozulması (geri çağırma) 2007–2008 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews carchecker.pro
+Yüksek Geri çağırma: Motor bölmesi sigorta ve röle kutusunun bozulabileceği Yaklaşık üretim dönemi: 2007–2008 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Rastgele elektrik arızaları, bazı donanımların çalışmaması, uyarı mesajları; ileri aşamada araç çalışmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sigorta kutusu değişimi geri çağırmasının yapıldığını doğrulayın
-Yüksek Hidrolik direksiyon elektro pompasının arızalanması 40.000 km sonrası Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews autobild.de uk.haynes.com
+Yüksek Hidrolik direksiyon elektro pompasının arızalanması 40.000 km sonrası Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Göstergede direksiyon arıza uyarısı çıkar, direksiyon birden ağırlaşır; bazen pompa sızdırır ya da uğuldar
 Alırken kontrol edin
 Motor çalışırken direksiyonu iki yöne sonuna kadar çevirip uğultu ve sertlik dinleyin; hidrolik deposunun seviyesine ve pompa çevresinde sızıntıya bakın
-Orta Bagaja ve arka döşemeye su alması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forum-peugeot.com forum-peugeot.com australiancar.reviews
+Orta Bagaja ve arka döşemeye su alması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Yağmurdan sonra bagaj tabanı, stepne yuvası ya da arka koltuk ıslak olur, içeride nem ve koku oluşur
 Alırken kontrol edin
 Bagaj halısını ve stepne yuvasını kaldırıp nem ve pas izi arayın; arka cam fitili ile stop lambası contalarına bakın
-Orta Arka lambaların ve stop lambalarının yanmaması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autobild.de forum-peugeot.com forum-peugeot.com
+Orta Arka lambaların ve stop lambalarının yanmaması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ampul sağlam olduğu hâlde bir ya da iki stop lambası yanmaz; muayenede lamba kusuru çıkar
 Alırken kontrol edin
 Bir yardımcıyla tüm arka lambaları, stopları ve sinyalleri tek tek kontrol edin
-Orta Kalorifer fanı rezistansının yanması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autobild.de forum-peugeot.com
+Orta Kalorifer fanı rezistansının yanması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Kalorifer ve klima fanı hiç çalışmaz ya da yalnız en yüksek kademede çalışır; camlar buğulanır
 Alırken kontrol edin
 Fanı tüm kademelerde birkaç dakika çalıştırın; kademeler arasında hız değişmeli
-Düşük Ön viraj demiri bağlantı çubuklarının (Z rot) erken aşınması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forum-peugeot.com forum-peugeot.com
+Düşük Ön viraj demiri bağlantı çubuklarının (Z rot) erken aşınması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda ön takımdan tıkırtı ve gıcırtı gelir; muayenede süspansiyon kusuru çıkar
 Alırken kontrol edin
 Bozuk ya da arnavut kaldırımı yolda yavaş sürüp ön taraftan gelen tıkırtıyı dinleyin
-CC gövdesinde · 1
-Yüksek Katlanır sert tavan mekanizmasının arızalanması Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autobild.de forum-peugeot.com
+CC gövdesinde 1 kayıt
+Yüksek Katlanır sert tavan mekanizmasının arızalanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tavan yarıda kalır, açılmaz ya da kapanmaz, bagaj kapağı inmez; göstergede tavan arıza mesajı çıkar
 Alırken kontrol edin
 Tavanı birkaç kez tam açıp kapatın; işlem kesintisiz bitmeli ve uyarı çıkmamalı. Hidrolik sızıntı ve kablo hasarı için bagajı inceleyin
-Tüm nesillerde (motor ve şanzıman) 28 sorun
-EB-1.2PureTech-T motorunda · 2
-Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr largus.fr forum-peugeot.com
+Motor ve şanzıman sorunları 27 kayıt
+EB-1.2PureTech-T motorunda 2 kayıt
+Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış şişer ve parçalanır, parçalar yağ süzgecini tıkar; yağ basıncı uyarısı, kayış koparsa motor ağır hasar görür
 Alırken kontrol edin
 Kayış değişim ve bakım faturalarını isteyin; uzatılmış garanti kapsamını şasi numarasıyla yetkili serviste sorun
-Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de ( Opel, aynı motor ailesi ) largus.fr
+Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, kısa mesafe kullanımda yağ yakıtla incelir ve kayışı bozar
 Alırken kontrol edin
 Yağ çubuğuna bakın; bakım arasında yağ eklenip eklenmediğini sorun
-STLA-ZK02-115kW-FWD motorunda · 3
-Kritik Kalkışta aracın seçilen yönün tersine hareket etmesi (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr autobild.de ( Opel, aynı motor ailesi )
+STLA-ZK02-115kW-FWD motorunda 3 kayıt
+Kritik Geri çağırma: Kalkışta aracın seçilen yönün tersine hareket edebileceği Yaklaşık üretim dönemi: 2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor ve gövde beyni arasındaki iletişim hatasıyla araç ileri yerine geri ya da tersi yönde hareket edebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma yazılım güncellemesinin yapıldığını sorun
-Yüksek Dahili şarj cihazı arızası 2023–2023 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: leinetal24.de ( Opel, aynı motor ailesi ) giga.de ( Opel, aynı motor ailesi )
+Yüksek Dahili şarj cihazı arızası 2023 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Evde ya da AC istasyonda şarj olmaz; hızlı DC şarj çalışmaya devam eder
 Alırken kontrol edin
 Aracı bir AC şarj ünitesinde şarj edin; serviste şasi numarasıyla şarj cihazı ek garanti kapsamını sorun
-Orta 12 V akünün boşalması ve elektrikli sürüş sistemi hatası 2023–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: newmobility.news radar.avrotros.nl media.stellantis.com
+Orta 12 V akünün boşalması ve elektrikli sürüş sistemi hatası 2023–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç açılmaz ya da hazır moduna geçmez, ekranda sistem hatası uyarısı çıkar
 Alırken kontrol edin
 12 V akünün tarihine ve voltajına baktırın; servis kayıtlarında akü değişimi ve yazılım güncellemesi var mı sorun
-DV5-1.5BlueHDi motorunda · 2
-Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ev.care ( Opel, aynı motor ailesi ) carchecker.pro ( Opel, aynı motor ailesi ) whatcar.com
+DV5-1.5BlueHDi motorunda 2 kayıt
+Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motordan anormal metalik ses gelir; zincir koparsa supaplar pistona çarpar ve motor ağır hasar görür
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla zincir kontrol kampanyası ve garanti uzatması kaydını sorun; soğuk çalıştırmada motoru dinleyin
-Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: moparinsiders.com am-online.com fiches-auto.fr clubalfa.it
+Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 AdBlue uyarısı yanar, depo dolu olsa da boş görünür; geri sayım bitince motor çalışmaz ya da güç kısılır
 Alırken kontrol edin
 AdBlue uyarı geçmişini ve depo değişim kaydını sorun; yetkili serviste özel kapsam kaydına baktırın
-EB-1.2PureTech-NA motorunda · 2
-Kritik Piston soğutma yağ memesi kusuru (geri çağırma) 2022–2024 Onarım maliyeti düşük
-Belirtiler
-Hasarlı meme krank milini ve yatakları bozabilir; motor arızası ve egzoza yağ kaçağıyla yangın riski
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Yüksek Yağ içindeki triger kayışının dağılması Onarım maliyeti yüksek
-Belirtiler
-Kayış parçaları yağ pompası süzgecini tıkar; yağ basıncı uyarısı yanar, ileri aşamada eksantrik ve supaplar zarar görür
-Alırken kontrol edin
-Kayış kontrol ve değişim kayıtlarını isteyin; serviste kayış genişliğini yağ dolum ağzından ölçtürün
-EP6-1.6VTi motorunda · 5
-Yüksek Triger zinciri uzaması ve gergi arızası 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: peugeot.co.uk aol.com fiches-auto.fr
+EP6-1.6VTi motorunda 5 kayıt
+Yüksek Triger zinciri uzaması ve gergi arızası 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada metalik takırtı, arıza lambası; ihmal edilirse zincir atlayıp motor hasar görebilir
 Alırken kontrol edin
 Motoru tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir setinin değiştiğini gösteren kayıt isteyin
-Orta Termostat, su pompası ve genleşme kabı kaçağı 70.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com
+Orta Termostat, su pompası ve genleşme kabı kaçağı 70.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Antifriz eksilir, hararet göstergesi oynar; ihmal edilirse silindir kapak contası yanabilir
 Alırken kontrol edin
 Antifriz seviyesini ve motorun arkasındaki termostat ve su borusu çevresini sızıntı izi için kontrol edin
-Orta Değişken supap kontrol (Valvetronic) sistemi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com fiches-auto.fr
+Orta Değişken supap kontrol (Valvetronic) sistemi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, motor devir almaz ya da çekişi düşer, rölantide düzensizlik
 Alırken kontrol edin
 Arıza tespit cihazıyla supap kontrol sistemine ait kayıtlı hata olup olmadığına baktırın
-Orta Yağ tüketimi ve yağ kaçakları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com fiches-auto.fr
+Orta Yağ tüketimi ve yağ kaçakları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakımlar arasında düşer; motor üzerinde ve altında yağ izi
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, sahibine ne sıklıkla yağ eklediğini sorun; motor altında yağ izi arayın
-Orta Eksantrik faz ayar selenoidi ve dişlisi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com fiches-auto.fr
+Orta Eksantrik faz ayar selenoidi ve dişlisi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, egzoz emisyon arıza lambası; temizlik geçici çözüm olur, sorun geri döner
 Alırken kontrol edin
 Arıza tespit cihazıyla eksantrik zamanlamasına ait hata kaydı olup olmadığına baktırın
-EP6-1.6THP motorunda · 5
-Yüksek Triger zinciri uzaması ve gergi arızası 60.000–120.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com
+EP6-1.6THP motorunda 5 kayıt
+Yüksek Triger zinciri uzaması ve gergi arızası 60.000–120.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniye dizel gibi metalik takırtı, arıza lambası, rölantide titreme; zincir atlarsa motor hasar görür
 Alırken kontrol edin
 Motoru tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir setinin değiştiğini gösteren fatura isteyin
-Yüksek Yağ tüketimi ve turbo yağlama hattı sorunu Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro autoscore.pro au7o.io ( Citroen, aynı motor ailesi ) australiancar.reviews fiches-auto.fr en.wikipedia.org ( BMW, aynı motor ailesi )
+Yüksek Yağ tüketimi ve turbo yağlama hattı sorunu Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakımlar arasında hızla düşer, egzozdan mavi duman, turbo çevresinde yağ ve yanık kokusu
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, sahibine ne sıklıkla yağ eklediğini sorun; turbo çevresinde yağ izi arayın
-Yüksek Yüksek basınç yakıt pompası arızası 60.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autocopilot.fr carchecker.pro
+Yüksek Yüksek basınç yakıt pompası arızası 60.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yük altında tekleme ve çekiş kaybı, sıcak motorda zor çalışma, ara ara stop etme
 Alırken kontrol edin
 Sürüşten sonra motoru kapatıp sıcakken yeniden çalıştırın; düşük devirde gaza yüklenip tekleme olup olmadığına bakın
-Orta Emme supaplarında karbon birikmesi 70.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro australiancar.reviews en.wikipedia.org ( BMW, aynı motor ailesi ) autocopilot.fr
+Orta Emme supaplarında karbon birikmesi 70.000 km sonrası Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide titreme, gaz verirken tıkanma, soğukta tekleme, güç ve yakıt ekonomisi kaybı
 Alırken kontrol edin
 Test sürüşünde rölantiyi ve kalkışı izleyin; supap karbon temizliği yapılıp yapılmadığını sorun
-Orta Termostat gövdesi çatlaması ve su pompası kaçağı 80.000 km sonrası Onarım maliyeti orta
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: carchecker.pro australiancar.reviews autocopilot.fr
+Orta Termostat gövdesi çatlaması ve su pompası kaçağı 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Antifriz eksilir, motor geç ısınır ya da hararet yapar, kalorifer zayıf ısıtır
 Alırken kontrol edin
 Antifriz seviyesine ve termostat çevresinde kurumuş antifriz izine bakın
-DV6-1.6TDCi motorunda · 4
-Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro australiancar.reviews fiches-auto.fr
+DV6-1.6TDCi motorunda 4 kayıt
+Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, turbodan ıslık sesi, mavi duman; kök neden giderilmezse yeni takılan turbo da kısa sürede bozulur
 Alırken kontrol edin
 Yağ değişim kayıtlarına bakın; turbo değiştiyse yağ besleme hatları ve karter süzgecinin de yenilendiğini sorun
-Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pmmonline.co.uk nissens.com fiches-auto.fr
+Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor üstünde siyah kurum birikir, tıslama sesi ve egzoz kokusu gelir; kaçan gaz motor yağını kirletir
 Alırken kontrol edin
 Motor kapağını kaldırıp enjektör diplerinde kurum ve yağlı kir olup olmadığına bakın
-Orta EGR valfi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: nissens.com fiches-auto.fr
+Orta EGR valfi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç acil moda geçer, güç düşer, rölanti bozulur ve arıza lambası yanar
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com ( Ford, aynı motor ailesi ) fiches-auto.fr
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarı lambası yanar, güç kısılır; yakıt yağa karışır, yağ seviyesi yükselir ve rölanti devri artar
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına, filtre katkı sıvısının zamanında yenilendiğine bakın
-4 ileri otomatik (DP0) şanzımanında · 3
-Kritik Aşırı ısınma ve şanzıman yağının bozulması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com ( Ford, aynı motor ailesi ) fiches-auto.fr
+EB-1.2PureTech-NA motorunda 1 kayıt
+Yüksek Yağ içindeki triger kayışının dağılması Onarım maliyeti yüksek Servis ve basın kaynakları
+Belirtiler
+Kayış parçaları yağ pompası süzgecini tıkar; yağ basıncı uyarısı yanar, ileri aşamada eksantrik ve supaplar zarar görür
+Alırken kontrol edin
+Kayış kontrol ve değişim kayıtlarını isteyin; serviste kayış genişliğini yağ dolum ağzından ölçtürün
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ntn-snr.com gebrauchtwagenberater.de ( Opel, aynı motor ailesi ) vauxhall.co.uk
+4 ileri otomatik (DP0) şanzımanında 3 kayıt
+Kritik Aşırı ısınma ve şanzıman yağının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sıcakken kayma, vites geçmeme; yağ yanık kokar
 Alırken kontrol edin
 Uzun deneme sürüşü yapın, yağın rengine ve kokusuna bakın; LPG'li ve radyatörü tıkalı araçta dikkatli olun
-Kritik Valf gövdesi ve filtre kirlenmesiyle kavrama aşınması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru ( Renault, aynı şanzıman ) en.clickpetroleoegas.com.br forum.donanimhaber.com
+Kritik Valf gövdesi ve filtre kirlenmesiyle kavrama aşınması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Yükte devir kaçırma ve kayma, sert ya da gecikmeli geçişler
 Alırken kontrol edin
 Sıcak motorda yükte kayma olup olmadığını deneyin; şanzıman yağı değişim kaydını sorun
-Yüksek Basınç ayar selenoidi arızası: şanzımanın 3. viteste kalması 100.000 km sonrası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: kolesa.ru ( Renault, aynı şanzıman ) planeterenault.com forum.donanimhaber.com
+Yüksek Basınç ayar selenoidi arızası: şanzımanın 3. viteste kalması 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırdıktan birkaç dakika sonra sert geçiş, 'vites kutusunu kontrol ettirin' uyarısı, 3. viteste kalır
 Alırken kontrol edin
 Soğuk motorla 5–10 dakika sürün, uyarı ve 3. viteste kalma olup olmadığına bakın
-8 ileri otomatik şanzımanında · 2
-Yüksek Tork konvertörü titremesi ve kirlenmiş solenoidler 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: youcanic.com ( Renault, aynı şanzıman ) tat.net.au service4service.co.uk ( Renault, aynı şanzıman ) forum.donanimhaber.com planeterenault.com
+8 ileri otomatik (AISIN-AWF8F35) şanzımanında 2 kayıt
+Yüksek Tork konvertörü titremesi ve kirlenmiş solenoidler 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hafif gazda titreme, kayma, vites geçişlerinde düzensizlik; ağır durumda şanzıman değişimi
 Alırken kontrol edin
 Şanzıman yağının 60-80 bin km'de değiştiğini sorun; 60-80 km/s sabit hızda hafif gazda titreme olmamalı
-Orta Düşük hızda sarsıntılı ve gecikmeli vites geçişi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forum-peugeot.com service4service.co.uk kfz-dietrich.com
+Orta Düşük hızda sarsıntılı ve gecikmeli vites geçişi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Şehir içinde 1-2 ve 2-3 geçişlerinde vuruntu, yavaşlarken sert vites küçültme; çoğu yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Soğuk motorla dur-kalk trafikte geçişleri deneyin; serviste şanzıman yazılım güncellemesinin yapıldığını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr forum-peugeot.com sicurauto.it service4service.co.uk
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

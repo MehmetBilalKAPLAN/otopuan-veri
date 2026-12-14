@@ -67,7 +67,7 @@ c4,Citroen,C4,"[2021, 2026, 'W']",2004–present,2004 | 2008 | 2010 | 2012 | 201
 celysee,Citroen,C-Elysee,"[2012, 2022, 'W']",2012–2022,2012 | 2016,uyumlu,"başlangıç 2012, bir nesil başlangıcıyla (±1) uyumlu: [2012, 2016]"
 berlingo,Citroen,Berlingo,"[2019, 2026, 'W']",1996–present,1996 | 2002 | 2008 | 2018,uyumlu,"başlangıç 2019, bir nesil başlangıcıyla (±1) uyumlu: [1996, 2002, 2008, 2018]"
 c5aircross,Citroen,C5 Aircross,"[2019, 2026, 'D']",2017–present,2017 | 2025,aralikta,"başlangıç 2019 Wikipedia üretim aralığında (2017-günümüz); nesil başlangıcıyla eşleşmiyor [2017, 2025] (Türkiye lansmanı sonradan olabilir)"
-corsa,Opel,Corsa,"[2020, 2026, 'W']",*1982–present (Europe) *1993–present (Vauxhall brand),1982 | 1993 | 2000 | 2006 | 2010 | 2011 | 2014 | 2019 | 2028,uyumlu,"başlangıç 2020, bir nesil başlangıcıyla (±1) uyumlu: [1982, 1993, 2000, 2006, 2010, 2011, 2014, 2019, 2028]"
+corsa,Opel,Corsa,"[2020, 2026, 'W']",*1982–present (Europe) *1993–present (Vauxhall brand),1982 | 1993 | 2000 | 2006 | 2011 | 2014 | 2019 | 2028,uyumlu,"başlangıç 2020, bir nesil başlangıcıyla (±1) uyumlu: [1982, 1993, 2000, 2006, 2011, 2014, 2019, 2028]"
 astra,Opel,Astra,"[2016, 2026, 'W']",1991–present,1991 | 1994 | 1998 | 2004 | 2009 | 2015 | 2021 | 2026,uyumlu,"başlangıç 2016, bir nesil başlangıcıyla (±1) uyumlu: [1991, 1994, 1998, 2004, 2009, 2015, 2021, 2026]"
 mokka,Opel,Mokka,"[2021, 2026, 'W']",2012–present,2012 | 2020,uyumlu,"başlangıç 2021, bir nesil başlangıcıyla (±1) uyumlu: [2012, 2020]"
 crossland,Opel,Crossland,"[2017, 2026, 'D']",2017–2024,2017,celiski,"bizim bitiş 2026, Wikipedia üretim bitişi 2024"
@@ -104,10 +104,10 @@ t10f,TOGG,T10F,"[2025, 2026, 'V']",2025–present,2025,uyumlu,"başlangıç 2025
 modely,Tesla,Model Y,"[2023, 2026, 'V']",January 2020 – present,2020,aralikta,başlangıç 2023 Wikipedia üretim aralığında (2020-günümüz); nesil başlangıcıyla eşleşmiyor [2020] (Türkiye lansmanı sonradan olabilir)
 model3,Tesla,Model 3,"[2023, 2026, 'D']",2017–present,2017,aralikta,başlangıç 2023 Wikipedia üretim aralığında (2017-günümüz); nesil başlangıcıyla eşleşmiyor [2017] (Türkiye lansmanı sonradan olabilir)
 sealu,BYD,Seal U,"[2024, 2026, 'V']",September 2020 – 2026 (China) ; 2023–present (export),2020 | 2023,uyumlu,"başlangıç 2024, bir nesil başlangıcıyla (±1) uyumlu: [2020, 2023]"
-seal,BYD,Seal,"[2024, 2026, 'D']",April 2024 – present,2024,uyumlu,"başlangıç 2024, bir nesil başlangıcıyla (±1) uyumlu: [2024]"
+seal,BYD,Seal,"[2024, 2026, 'D']",August 2022 – 2026 (China) ; 2023–present (export),2022,aralikta,başlangıç 2024 Wikipedia üretim aralığında (2022-günümüz); nesil başlangıcıyla eşleşmiyor [2022] (Türkiye lansmanı sonradan olabilir)
 atto3,BYD,Atto 3,"[2023, 2026, 'V']",January 2022 – present,2022 | 2025,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2022, 2025]"
 tiggo7,Chery,Tiggo 7,"[2023, 2026, 'V']",2016–present,2016 | 2018 | 2020 | 2021 | 2023 | 2024 | 2025 | 2026,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2016, 2018, 2020, 2021, 2023, 2024, 2025, 2026]"
-tiggo8,Chery,Tiggo 8 Pro,"[2023, 2026, 'V']",2017–present,2017 | 2020 | 2024 | 2025,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2017, 2020, 2024, 2025]"
+tiggo8,Chery,Tiggo 8 Pro,"[2023, 2026, 'V']",2018–present,2018 | 2020 | 2024 | 2025,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2018, 2020, 2024, 2025]"
 omoda5,Omoda,Omoda 5,"[2023, 2026, 'V']",February 2022 – present,2022 | 2025 | 2026,uyumlu,"başlangıç 2023, bir nesil başlangıcıyla (±1) uyumlu: [2022, 2025, 2026]"
 j7,Jaecoo,Jaecoo 7,"[2025, 2026, 'D']",2023–present,2023,aralikta,başlangıç 2025 Wikipedia üretim aralığında (2023-günümüz); nesil başlangıcıyla eşleşmiyor [2023] (Türkiye lansmanı sonradan olabilir)
 hs,MG,HS,"[2022, 2026, 'V']",2018–present,2018 | 2024,aralikta,"başlangıç 2022 Wikipedia üretim aralığında (2018-günümüz); nesil başlangıcıyla eşleşmiyor [2018, 2024] (Türkiye lansmanı sonradan olabilir)"

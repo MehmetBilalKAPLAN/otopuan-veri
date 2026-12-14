@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/renault-captur/kronik-sorunlar
 
-Renault Captur Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Renault Captur Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Renault Captur Kronik Sorunları
-4 nesil · 8 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Renault Captur Bilinen Sorunlar
+4 nesil · 8 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Renault Captur
 Renault Captur genel bakış
@@ -80,307 +81,402 @@ Captur I 2013–2017 0.9 TCe
 1.2 TCe
 1.5 dCi
 Renault Captur Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 55 Değerlendirmeler Dokümanlar
-Renault Captur Kronik Sorunları
-55 bilinen sorun · önem sırasıyla · nesle göre
-9 kritik 12 yüksek 27 orta 7 düşük
-Captur II (makyajlı) 2024– 2 Captur II 2020–2024 5 Captur I (makyajlı) 2017–2020 6 Captur I 2013–2017 10 Tüm nesiller 32
-Captur II (makyajlı) 2024– 2 sorun
-Kritik Elektrikli park freni konum sensörünün yanlış takılması (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 52 Değerlendirmeler Dokümanlar
+Renault Captur Bilinen Sorunlar ve Geri Çağırmalar
+46 bilinen sorun · 6 geri çağırma · önem sırasıyla · nesle göre
+8 kritik 11 yüksek 26 orta 7 düşük
+Captur II (makyajlı) 2024– 2 Captur II 2020–2024 5 Captur I (makyajlı) 2017–2020 6 Captur I 2013–2017 10 Motor ve şanzıman 29
+Captur II (makyajlı) 2024– 2 kayıt
+Kritik Geri çağırma: Elektrikli park freni konum sensörünün yanlış takılmış olabileceği Yaklaşık üretim dönemi: 2024–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 P düğmesine basıldığında, motor kapatıldığında, kemer çözüldüğünde ya da sürücü kapısı açıldığında park freni doğru devreye girmeyebilir ya da beklenmedik anda kilitlenebilir; araç yokuşta kayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; eğimli yerde P konumunda aracın kımıldamadığını deneyin
-Orta openR link multimedya ekranının kararması, beyaz kalması ya da donması 2024–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr presse-citron.net planeterenault.com
+Orta openR link multimedya ekranının kararması, beyaz kalması ya da donması 2024–2025 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ekran siyah ya da beyaz kalır veya donar; navigasyon, radyo ve geri görüş kamerası görüntüsü gelmez, bazen ses kesilir; uzun süre kapatıp açınca geçici olarak düzelir
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, geri vitese takıp kamerayı birkaç kez açın; openR link yazılım sürümünü kontrol edin, serviste uzaktan güncellemenin (3.2.0 ve sonrası) yüklenip yüklenmediğini sorun
-Captur II 2020–2024 5 sorun
-Yüksek 12 V akünün boşalması, ardı ardına uyarı mesajları 2020–2024 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: largus.fr communaute-etech.renault.fr communaute-etech.renault.fr communaute-etech.renault.fr
+Captur II 2020–2024 5 kayıt
+Yüksek 12 V akünün boşalması, ardı ardına uyarı mesajları 2020–2024 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Araç kartla açılmaz ya da çalışmaz; fren, şanzıman ve sürüş destek sistemi uyarıları birlikte yanar
 Alırken kontrol edin
 Aküyü test ettirin ve aracın birkaç gün bekledikten sonra sorunsuz çalıştığını görün; satıcıya akü değişimi ve yol yardımı geçmişini sorun
-Orta Easy Link multimedya ekranının kararması ya da donması 2020–2024 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr planeterenault.com sikayetvar.com
+Orta Easy Link multimedya ekranının kararması ya da donması 2020–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran siyah kalır, donar ya da görüntü ikiye bölünür; navigasyon, geri görüş kamerası ve bazı araç ayarları kullanılamaz, bazen klima kontrolü de kesilir
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, geri vitese takıp kamerayı birkaç kez açın; serviste yazılım güncellemesi ve teknik kampanya kaydını sorun
-Orta Klima kompresörünün iç arızası 2020–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr planeterenault.com fiches-auto.fr communaute-etech.renault.fr
+Orta Klima kompresörünün iç arızası 2020 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Klima zaman zaman soğutmaz, sıcak hava üfler; kompresör devreye girip çıkar
 Alırken kontrol edin
 Klimayı 10 dakika en soğukta çalıştırıp havalandırma çıkışındaki sıcaklığı kontrol edin; serviste kompresör değişimi ya da klima yazılım güncellemesi yapılıp yapılmadığını sorun
-Orta Anahtarsız kartın tanınmaması, aracın çalışmaması 2020–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr
+Orta Anahtarsız kartın tanınmaması, aracın çalışmaması 2020–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kart algılanmadı uyarısı çıkar, araç kilitlenmez ya da çalışmaz; hırsızlık önleyici kilit sistemi (immobilizer) yeniden programlanınca düzelir
 Alırken kontrol edin
 İki kartla da aracı birkaç kez açıp kilitleyin ve çalıştırın; serviste immobilizer yazılım güncellemesinin yapılıp yapılmadığını sorun
-Düşük Dijital gösterge panelinde görüntü ve sayaç hataları 2020–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: planeterenault.com fiches-auto.fr
+Düşük Dijital gösterge panelinde görüntü ve sayaç hataları 2020–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gösterge ekranında görüntü bozulur ya da kararır, günlük kilometre sayacı kendi kendine sıfırlanır
 Alırken kontrol edin
 Sürüş boyunca göstergeyi izleyin; serviste gösterge yazılımının güncel olup olmadığını sorun
-Captur I (makyajlı) 2017–2020 6 sorun
-Neslin tamamında · 5
-Kritik Sol ön emniyet kemeri sarıcısının bağlantı cıvatasının eksik ya da gevşek olması (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: planeterenault.com fiches-auto.fr
+Captur I (makyajlı) 2017–2020 6 kayıt
+Neslin tamamında 5 kayıt
+Kritik Geri çağırma: Sol ön emniyet kemeri sarıcısının bağlantı cıvatasının eksik ya da gevşek olabileceği Yaklaşık üretim dönemi: 2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermeyebilir; kemer sarıcısı yuvasından oynayabilir ve kaza anında kemer görevini yapamayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta Multimedya ekranının (MediaNav / R-Link 2) donması, navigasyon hataları 2017–2019 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com fiches-auto.fr largus.fr car-recalls.eu
+Orta Multimedya ekranının (MediaNav / R-Link 2) donması, navigasyon hataları 2017–2019 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran donar ya da kendi kendine kapanıp açılır; navigasyon takılır, Bluetooth bağlantısı kopar
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, telefonu bağlayıp navigasyonu açın; serviste yazılım güncellemesinin yapılıp yapılmadığını sorun
-Orta Kısa farların otomatik yükseklik ayarının bozulup aşağı bakması (geri çağırma) 2017–2017 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr opinautos.com
+Orta Geri çağırma: Kısa farların otomatik yükseklik ayarının bozulup aşağı bakabileceği Yaklaşık üretim dönemi: 2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kısa farlar yolu yeterince aydınlatmaz, ışık hüzmesi fazla aşağıda kalır; gece görüş mesafesi düşer
 Alırken kontrol edin
 Karanlıkta düz bir duvara karşı far yüksekliğine bakın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta 12 V akünün erken bitmesi, start-stop sisteminin çalışmaması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whatcar.com mlit.go.jp fiches-auto.fr
+Orta 12 V akünün erken bitmesi, start-stop sisteminin çalışmaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Start-stop devreye girmez ya da düzensiz çalışır; akü zayıfladığında göstergede uyarılar çıkar, aksesuarlar düzensiz çalışır
 Alırken kontrol edin
 Akünün yaşını ve test sonucunu kontrol ettirin; trafikte start-stop sisteminin motoru durdurup yeniden çalıştırdığına bakın
-Düşük Anahtarsız girişli araçlarda bagaj kapağının açılmaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk fiches-auto.fr autopartspro.co.uk
+Düşük Anahtarsız girişli araçlarda bagaj kapağının açılmaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj kapağı kart ya da kapak düğmesiyle açılmaz, kilit takılı kalır; bazen bagaj açık uyarısı yanlış verilir
 Alırken kontrol edin
 Bagaj kapağını kartla ve kapak düğmesiyle birkaç kez açıp kapatın
-1.5 dCi motorunda · 1
-Yüksek Soğuk ve nemli havada ara soğutucuda biriken buzun eriyip motora su olarak girmesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk fiches-auto.fr
+1.5 dCi motorunda 1 kayıt
+Yüksek Soğuk ve nemli havada ara soğutucuda biriken buzun eriyip motora su olarak girmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk ve nemli havada yol yapıp park edilen araç sonraki çalıştırmada çalışmaz, marş sigortası atabilir; zorlanırsa motor zarar görebilir
 Alırken kontrol edin
 Serviste şasi numarasıyla ara soğutucu koruma maskesinin takılıp takılmadığını sorun; satıcıya kışın çalışmama yaşanıp yaşanmadığını sorun
-Captur I 2013–2017 10 sorun
-Neslin tamamında · 8
-Kritik Ön fren hortumunun çamurluk davlumbazına sürtüp sızdırması (geri çağırma) 2013–2015 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr largus.fr
+Captur I 2013–2017 10 kayıt
+Neslin tamamında 8 kayıt
+Kritik Geri çağırma: Ön fren hortumunun çamurluk davlumbazına sürtüp sızdırabileceği Yaklaşık üretim dönemi: 2013–2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren hidroliği azalır, fren pedalı yumuşar ve uzar; ileri durumda hortum patlayıp fren gücü düşebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; ön fren hortumlarında sürtme izi olup olmadığına ve hidrolik seviyesine baktırın
-Orta Multimedya ekranının (MediaNav / R-Link) donması ya da kendi kendine yeniden başlaması 2013–2017 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: largus.fr ccpc.ie completecar.ie carbuyer.co.uk
+Orta Multimedya ekranının (MediaNav / R-Link) donması ya da kendi kendine yeniden başlaması 2013–2017 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran Renault logosunda takılır ya da sık sık kapanıp açılır; navigasyon, Bluetooth ve radyo kullanılamaz, bazen radyo açık görünür ama ses gelmez
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, telefonu bağlayıp navigasyonu ve radyoyu açın; serviste yazılım güncellemesinin yapılıp yapılmadığını sorun
-Orta Kısa farların otomatik yükseklik ayarının bozulup aşağı bakması (geri çağırma) 2013–2017 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr erepar.fr carbuyer.co.uk
+Orta Geri çağırma: Kısa farların otomatik yükseklik ayarının bozulup aşağı bakabileceği Yaklaşık üretim dönemi: 2013–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kısa farlar yolu yeterince aydınlatmaz, ışık hüzmesi fazla aşağıda kalır; gece görüş mesafesi düşer
 Alırken kontrol edin
 Karanlıkta düz bir duvara karşı far yüksekliğine bakın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta 12 V akünün erken bitmesi, start-stop sisteminin çalışmaması 2013–2017 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whatcar.com mlit.go.jp fiches-auto.fr
+Orta 12 V akünün erken bitmesi, start-stop sisteminin çalışmaması 2013–2017 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Start-stop devreye girmez ya da düzensiz çalışır; akü zayıfladığında göstergede uyarılar çıkar, aksesuarlar düzensiz çalışır
 Alırken kontrol edin
 Akünün yaşını ve test sonucunu kontrol ettirin; trafikte start-stop sisteminin motoru durdurup yeniden çalıştırdığına bakın
-Orta Ön kapı kablo demetinin kopması: ayna, cam ve kilit arızaları 2013–2015 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk fiches-auto.fr autopartspro.co.uk
+Orta Ön kapı kablo demetinin kopması: ayna, cam ve kilit arızaları 2013–2015 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Elektrikli ayna, cam ya da merkezi kilit zaman zaman çalışmaz; kapı açılıp kapandıkça arıza gelip gider
 Alırken kontrol edin
 Her iki ön kapıda camları, aynaları ve kilidi kapı açıkken ve kapalıyken birkaç kez deneyin
-Orta Ön viraj demiri burçlarından ve amortisörlerden ses 2013–2016 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr
+Orta Ön viraj demiri burçlarından ve amortisörlerden ses 2013–2016 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kasis ve bozuk yolda önden gıcırtı ve tıkırtı, arkadan vuruntu sesi gelir
 Alırken kontrol edin
 Bozuk yolda ve kasislerde camlar kapalı sürün; ön takım burçlarını, viraj demiri bağlantı çubuklarını ve amortisörleri lifte kontrol ettirin
-Orta Kapı fitilleri ve tahliye deliklerinden kabine su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr whatcar.com
+Orta Kapı fitilleri ve tahliye deliklerinden kabine su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağmurdan sonra özellikle arka ayak boşluğunda halı ıslanır, camlar buğulanır, rutubet kokusu olur
 Alırken kontrol edin
 Halıların altına elinizle bakın; kapı fitillerini ve kapı altı tahliye deliklerini kontrol edin, gerekirse hortumla su testi yaptırın
-Düşük Anahtarsız girişli araçlarda bagaj kapağının açılmaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io boards.ie fiches-auto.fr
+Düşük Anahtarsız girişli araçlarda bagaj kapağının açılmaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj kapağı kart ya da kapak düğmesiyle açılmaz, kilit takılı kalır; bazen bagaj açık uyarısı yanlış verilir
 Alırken kontrol edin
 Bagaj kapağını kartla ve kapak düğmesiyle birkaç kez açıp kapatın
-0.9 TCe motorunda · 1
-Kritik Akü artı kutup başının alternatöre değip kısa devre yapması (geri çağırma) 2013–2017 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk largus.fr fiches-auto.fr
+0.9 TCe motorunda 1 kayıt
+Kritik Geri çağırma: Akü artı kutup başının alternatöre değip kısa devre yapabileceği Yaklaşık üretim dönemi: 2013–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bölmesinde kısa devre, yanık kokusu ve elektrik arızaları; en kötü durumda motor bölmesinde yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; kaput altında akü artı kablosunun alternatöre değmediğine baktırın
-1.5 dCi motorunda · 1
-Yüksek Soğuk ve nemli havada ara soğutucuda biriken buzun eriyip motora su olarak girmesi 2013–2017 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr vehicle-recall.co.uk
+1.5 dCi motorunda 1 kayıt
+Yüksek Soğuk ve nemli havada ara soğutucuda biriken buzun eriyip motora su olarak girmesi 2013–2017 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk ve nemli havada yol yapıp park edilen araç sonraki çalıştırmada çalışmaz, marş sigortası atabilir; zorlanırsa motor zarar görebilir
 Alırken kontrol edin
 Serviste şasi numarasıyla ara soğutucu koruma maskesinin takılıp takılmadığını sorun; satıcıya kışın çalışmama yaşanıp yaşanmadığını sorun
-Tüm nesillerde (motor ve şanzıman) 32 sorun
-H5Ht-1.3TCe motorunda · 5
-Kritik Termostat gövdesinden soğutma suyu kaçağı 60.000–100.000 km 2018–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr planeterenault.com largus.fr
+Motor ve şanzıman sorunları 29 kayıt
+H5Ht-1.3TCe motorunda 4 kayıt
+Kritik Termostat gövdesinden soğutma suyu kaçağı 60.000–100.000 km 2018–2020 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Soğutma suyu yavaşça eksilir, kalorifer ısıtmaz, motor hasarı riski uyarısı; fark edilmezse motor sarar
 Alırken kontrol edin
 Soğutma suyu seviyesine ve gövde çevresindeki ıslaklığa bakın; gövde değişim faturasını sorun
-Orta Enjeksiyon arızası ve yağa yakıt karışması 2018–2019 Onarım maliyeti orta
-Belirtiler
-Enjeksiyon uyarısı yanar, yağ seviyesi yükselir, yanlış motor uyarısı çıkar
-Alırken kontrol edin
-Motor beyni yazılım güncellemesinin yapıldığını belgeleyin; yağ seviyesinin yükselip yükselmediğine bakın
-Orta Eksantrik faz ayarlayıcısı ve yağ kontrol valfi arızası 25.000–90.000 km 2019–2020 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: planeterenault.com nissanownersclub.com minbilkoll.se ( Nissan, aynı motor ailesi ) autoscore.pro
+Orta Eksantrik faz ayarlayıcısı ve yağ kontrol valfi arızası 25.000–90.000 km 2019–2020 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, enjeksiyon uyarı lambası
 Alırken kontrol edin
 Arıza kodlarını okutun, faz ayarlayıcı değişim kaydını sorun
-Düşük Yağ tüketimi ve zincir kapağından yağ sızıntısı 30.000–95.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr carverif.fr planeterenault.com
+Düşük Yağ tüketimi ve zincir kapağından yağ sızıntısı 30.000–95.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bakım arası yağ eksilir, motor önünde yağ izi
 Alırken kontrol edin
 Yağ çubuğuna ve zincir kapağı çevresindeki yağlanmaya bakın
-Düşük Emme supaplarında kurum birikmesi 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr mymotorlist.com kfz-dietrich.com
+Düşük Emme supaplarında kurum birikmesi 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti düzensizleşir, gaz tepkisi tembelleşir, tüketim artar
 Alırken kontrol edin
 Sıcak motorda rölantiyi ve gaz tepkisini izleyin
-H5Ft-1.2TCe motorunda · 3
-Kritik Aşırı yağ tüketimi ve motor hasarı 40.000 km sonrası 2012–2016 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: minbilkoll.se ( Nissan, aynı motor ailesi ) mymotorlist.com gebrauchtwagenberater.de ( Mercedes-Benz, aynı motor ailesi )
+H5Ft-1.2TCe motorunda 3 kayıt
+Kritik Aşırı yağ tüketimi ve motor hasarı 40.000 km sonrası 2012–2016 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızla düşer, egzozdan mavi duman, çekiş kaybı; yağ uyarısı geç yanar, motor sarabilir
 Alırken kontrol edin
 Üretim tarihine bakın; yazılım güncellemesi, segman ya da motor değişimi faturasını isteyin, yağ çubuğunu kontrol edin
-Yüksek Triger zinciri uzaması ve gergi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: quechoisir.org fiches-auto.fr australiancar.reviews planeterenault.com
+Yüksek Triger zinciri uzaması ve gergi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ya da hızlanırken zincir şakırtısı; ilerlerse zincir atlar
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir değişimi ve yağ bakım kayıtlarını sorun
-Orta Emme supaplarında kurum birikmesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl gebrauchtwagenberater.de fiches-auto.fr
+Orta Emme supaplarında kurum birikmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, tekleme ve stop etme görülür
 Alırken kontrol edin
 Sıcak motorda rölantinin düzgünlüğünü izleyin
-K9K-1.5dCi motorunda · 5
-Kritik Biyel yatağı aşınması ve sarması (2006 öncesi motorlar) 2001–2006 Onarım maliyeti yüksek
-Belirtiler
-Soğukta motordan vuruntu, yağ basıncı uyarısı; ihmal edilirse motor kilitlenir
-Alırken kontrol edin
-Soğuk çalıştırmada motoru dinleyin, yağ değişim kayıtlarını (10–15 bin km aralık) isteyin
-Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com autocentrum.pl
+K9K-1.5dCi motorunda 4 kayıt
+Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor aniden stop eder; supaplar eğilir, ağır motor hasarı olur
 Alırken kontrol edin
 Triger seti, devirdaim ve V kayışı değişim faturasını isteyin; 120 bin km'yi geçmişse değiştirin
-Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl arabam.com au7o.io largus.fr
+Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, siyah duman, tekleme, güç kaybı ve arıza lambası
 Alırken kontrol edin
 Enjektör geri dönüş testi ve enjektör / pompa değişim faturasını sorun
-Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autocentrum.pl autocopilot.fr arabam.com
+Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Gaz verince ıslık sesi, mavi duman, çekiş kaybı, motor kısıtlı moda geçer
 Alırken kontrol edin
 Yükte ıslık sesi dinleyin; turbo değiştiyse yağ besleme ve dönüş borularının da yenilenip yenilenmediğini sorun
-Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocopilot.fr minbilkoll.se ( Nissan, aynı motor ailesi ) fiches-auto.fr
+Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, çekiş düşer, partikül filtresi uyarısı yanar
 Alırken kontrol edin
 Arıza kayıtlarını cihazla okutun; yalnız kısa şehir içi kullanılmış araçta dikkatli olun
-H4M-1.6-ETECH-HEV motorunda · 2
-Yüksek Elektrik motoruna yağ kaçması, motor aşırı ısınması 2019–2024 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autocopilot.fr autodoc.co.uk
+H4M-1.6-ETECH-HEV motorunda 2 kayıt
+Yüksek Elektrik motoruna yağ kaçması, motor aşırı ısınması 2019–2024 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 "Elektrik motoru aşırı ısındı" uyarısı, çekiş kaybı, araç çalışmayabilir
 Alırken kontrol edin
 2019 – Şubat 2024 üretimlerde keçe değişimi ve yazılım güncellemesi yapılmış mı şasiden sorgulatın
-Orta 12V akünün boşalması, hibrit sistemin uyanmaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: planeterenault.com fiches-auto.fr lesvoitures.fr
+Orta 12V akünün boşalması, hibrit sistemin uyanmaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Birkaç gün park sonrası araç çalışmaz, akü koruma modu ve çeşitli uyarı lambaları
 Alırken kontrol edin
 Akünün yaşını ve sağlık testini kontrol ettirin
-H5Ht-1.3TCe-MHEV motorunda · 3
-Yüksek Plastik termostat gövdesinden soğutma suyu kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carverif.fr fiches-auto.fr communaute-etech.renault.fr
+H5Ht-1.3TCe-MHEV motorunda 3 kayıt
+Yüksek Plastik termostat gövdesinden soğutma suyu kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, motor altında ıslaklık ve tatlı koku olur; fark edilmezse hararet ve motor hasarı uyarısı çıkar
 Alırken kontrol edin
 Genleşme kabındaki su seviyesine ve termostat gövdesi çevresinde kuruyup kalmış su izine bakın
-Orta Enjeksiyon beyni yazılım hatası 2023–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: planeterenault.com minbilkoll.se ( Nissan, aynı motor ailesi ) carchecker.pro ( Nissan, aynı motor ailesi )
+Orta Enjeksiyon beyni yazılım hatası 2023–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Enjeksiyon arıza lambası ya da motor hasarı riski uyarısı yanar, güç düşebilir; yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla motor beyni güncellemesinin yapılıp yapılmadığını sorun
-Orta Emme supaplarında karbon birikmesi 60.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr
+Orta Emme supaplarında karbon birikmesi 60.000–120.000 km Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide titreme, ara gazda tekleme, soğukta uzun marş ve tüketimde artış
 Alırken kontrol edin
 Soğuk motoru çalıştırıp rölantiyi ve düşük devirde yavaş hızlanmayı deneyin
-Renault-0.9TCe motorunda · 4
-Yüksek Triger zinciri uzaması 120.000–150.000 km Onarım maliyeti orta
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: gebrauchtwagenberater.de ( Nissan, aynı motor ailesi ) minbilkoll.se ( Nissan, aynı motor ailesi ) carchecker.pro ( Nissan, aynı motor ailesi )
+Renault-0.9TCe motorunda 4 kayıt
+Yüksek Triger zinciri uzaması 120.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi, motor arıza lambası
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; yağ değişim aralıklarını sorun
-Orta Termostat gövdesinden soğutma suyu kaçağı 80.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autokarma.pl mymotorlist.com
+Orta Termostat gövdesinden soğutma suyu kaçağı 80.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, motor önünde ıslaklık, hararet uyarısı; ihmal edilirse conta yanar
 Alırken kontrol edin
 Termostat ve devirdaim çevresinde kuruyan su izine bakın, hararet geçmişini sorun
-Orta Turbo arızası 100.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autoscore.pro autoblog.spidersweb.pl
+Orta Turbo arızası 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, turbo ıslığı artar
 Alırken kontrol edin
 Hızlanırken çekişi ve turbo sesini dinleyin
-Düşük Ateşleme bobini arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autokarma.pl carverif.fr
+Düşük Ateşleme bobini arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, düzensiz çalışma, arıza lambası
 Alırken kontrol edin
 Rölantide teklemeye dikkat edin, arıza kodlarını okutun
-H4D-1.0TCe motorunda · 3
-Orta Enjeksiyon uyarısı ve güç kaybı 2019–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carverif.fr autokarma.pl
+H4D-1.0TCe motorunda 3 kayıt
+Orta Enjeksiyon uyarısı ve güç kaybı 2019–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, enjeksiyonu kontrol ettirin uyarısı, ara ara çekiş düşer
 Alırken kontrol edin
 Arıza kodlarını okutun; yazılım güncellemesi ve turbo hava hortumu değişimi kaydını sorun
-Orta Çift kütleli volan arızası 30.000–90.000 km 2019–2021 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr carverif.fr carchecker.pro ( Dacia, aynı motor ailesi )
+Orta Çift kütleli volan arızası 30.000–90.000 km 2019–2021 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalkışta ve rölantide titreme, gaz bırakınca vuruntu, stop etme
 Alırken kontrol edin
 Soğuk motorda rölanti titreşimini ve gaz bırakırken vuruntuyu dinleyin
-Düşük Turbo atık gaz klapesi bağlantısından metalik tıkırtı 20.000–90.000 km 2019–2022 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr carverif.fr
+Düşük Turbo atık gaz klapesi bağlantısından metalik tıkırtı 20.000–90.000 km 2019–2022 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yavaşlarken düşük devirde metalik tıkırtı sesi; çoğunlukla performansı etkilemez
 Alırken kontrol edin
 Gaz bırakıp devir düşerken motor bölmesinden gelen sesi dinleyin
-7 ileri EDC şanzımanında · 3
-Kritik Şanzıman beyni ve kavramanın tamamen arızalanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carverif.fr largus.fr
+7 ileri EDC şanzımanında 3 kayıt
+Kritik Şanzıman beyni ve kavramanın tamamen arızalanması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Devir oynar, geçişlerde vuruntu, uyarı lambası; araç kısıtlı moda geçer ya da yürümez
 Alırken kontrol edin
 Şanzıman beynindeki arıza kayıtlarını okutun, kavrama ya da şanzıman değişim geçmişini sorun
-Orta Kavrama paketi aşınması: 3'ten 4'e geçişte ses ve vuruntu 33.000–70.000 km Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr planeterenault.com planeterenault.com
+Orta Kavrama paketi aşınması: 3'ten 4'e geçişte ses ve vuruntu 33.000–70.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hafif gazda 3'ten 4'e geçerken uğultu sesi ve hafif silkeleme
 Alırken kontrol edin
 Sıcak motorda hafif gazla 3–4 geçişlerini dinleyin; garantide kavrama değişimi yapılmış mı ve şanzıman yağı değişti mi sorun
-Orta Kalkışta silkeleme ve yazılım güncellemesi gerektiren sert geçişler Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: sikayetvar.com andcetin.com fiches-auto.fr
+Orta Kalkışta silkeleme ve yazılım güncellemesi gerektiren sert geçişler Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Soğukta birinci viteste kalkış sarsıntılı, dur-kalkta titreme
 Alırken kontrol edin
 Soğuk motorla dur-kalk trafikte ve hafif yokuşta deneyin; yazılım güncelleme geçmişini serviste sorun
-6 ileri EDC şanzımanında · 1
-Yüksek Kuru kavrama titremesi ve şanzıman beyni arızası 2011–2018 Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr planeterenault.com
+6 ileri EDC şanzımanında 1 kayıt
+Yüksek Kuru kavrama titremesi ve şanzıman beyni arızası 2011–2018 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme ve sarsıntı, vites geçişlerinde vuruntu, kayma; araç aniden boşa düşebilir, uyarı lambası yanar
 Alırken kontrol edin
 Soğuk ve sıcak şanzımanla dur-kalk trafikte deneyin; kavrama, keçe ve şanzıman beyni değişim kayıtlarını ve uzatılmış garanti işlemlerini yetkili serviste şasi numarasıyla sorun
-E-Tech multi-mode otomatik şanzımanında · 3
-Yüksek Elektrik motoru mili contasından şanzıman yağı kaçağı 2019–2024 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org ( Ford, aynı şanzıman ) goauto.com.au ( Ford, aynı şanzıman ) zr.ru ( Ford, aynı şanzıman )
+E-Tech multi-mode otomatik şanzımanında 2 kayıt
+Yüksek Elektrik motoru mili contasından şanzıman yağı kaçağı 2019–2024 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 "Elektrik motoru aşırı ısındı" uyarısı, çekiş kaybı, araç çalışmayabilir ve çekici gerekebilir
 Alırken kontrol edin
 Servis kaydından conta kampanyasının yapıldığını teyit edin; Renault bu arızayı 7 yıl / 150 bin km'ye kadar karşılıyor
-Yüksek Yazılım kaynaklı ani güç kesilmesi 2020–2023 Onarım maliyeti düşük
-Belirtiler
-"Elektrik arızası, tehlike" uyarısı ve kırmızı dur lambası, araç gücünü kaybeder
-Alırken kontrol edin
-Servis kaydından yazılım güncelleme kampanyasının yapıldığını teyit edin
-Orta Sarsıntılı vites geçişleri, yokuşta yüksek devir Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: planeterenault.com lautomobiliste.fr fiches-auto.fr
+Orta Sarsıntılı vites geçişleri, yokuşta yüksek devir Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Geçişlerde sarsıntı, yokuşta motor bağırır, römork çekerken güç kaybı
 Alırken kontrol edin
 Yarım saatten uzun ve dik yokuş içeren bir test sürüşü yapın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carverif.fr carchecker.pro fiches-auto.fr
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

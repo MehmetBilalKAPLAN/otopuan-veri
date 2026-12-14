@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/volkswagen-golf/kronik-sorunlar
 
-Volkswagen Golf Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Volkswagen Golf Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Volkswagen Golf Kronik Sorunları
-8 nesil · 27 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Volkswagen Golf Bilinen Sorunlar
+8 nesil · 27 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Volkswagen Golf
 Volkswagen Golf genel bakış
@@ -112,685 +113,948 @@ Golf III 1992–1998 1.6 75
 1.9 TD
 1.9 TDI
 Volkswagen Golf Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 128 Değerlendirmeler Dokümanlar
-Volkswagen Golf Kronik Sorunları
-128 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 128 Değerlendirmeler Dokümanlar
+Volkswagen Golf Bilinen Sorunlar ve Geri Çağırmalar
+122 bilinen sorun · 6 geri çağırma · önem sırasıyla · nesle göre
 21 kritik 25 yüksek 58 orta 24 düşük
-Golf VIII makyajlı 2024– 1 Golf VIII 2021–2024 7 Golf VII makyajlı 2017–2020 6 Golf VII 2012–2017 10 Golf VI 2008–2012 8 Golf V 2004–2008 9 Golf IV 1997–2005 9 Golf III 1992–1998 10 Tüm nesiller 68
-Golf VIII makyajlı 2024– 1 sorun
-Kritik Ön yolcu emniyet kemerinin hatalı bağlanması (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Golf VIII makyajlı 2024– 1 Golf VIII 2021–2024 7 Golf VII makyajlı 2017–2020 6 Golf VII 2012–2017 10 Golf VI 2008–2012 8 Golf V 2004–2008 9 Golf IV 1997–2005 9 Golf III 1992–1998 10 Motor ve şanzıman 68
+Golf VIII makyajlı 2024– 1 kayıt
+Kritik Geri çağırma: Ön yolcu emniyet kemerinin hatalı bağlanmış olabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön yolcu emniyet kemeri orta direkteki bağlantı noktasına doğru takılmadı; kazada kemer yolcuyu yeterince tutmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun
-Golf VIII 2021–2024 7 sorun
-Kritik Sürüş destek sistemlerinin devre dışı kalması ve yersiz acil frenleme Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de autoservicepraxis.de
+Golf VIII 2021–2024 7 kayıt
+Kritik Sürüş destek sistemlerinin devre dışı kalması ve yersiz acil frenleme Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çarpışma önleme, şerit ve park asistanı için sık sık kullanılamaz uyarısı çıkar; engel yokken ani fren, şeritte yanlış yöne direksiyon müdahalesi ve eski hız sınırı verisiyle yavaşlama görülür
 Alırken kontrol edin
 Otoyolda adaptif hız sabitleyiciyi ve şerit asistanını uzun süre deneyin, göstergede kullanılamaz uyarısı çıkıp çıkmadığını izleyin; ön kamera ve radar onarım ya da kalibrasyon kaydını sorun
-Kritik Fren testinde ABS ve ESP hidrolik ünitesi kaynaklı kusur Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de autodoc.co.uk autoexpress.co.uk
+Kritik Fren testinde ABS ve ESP hidrolik ünitesi kaynaklı kusur Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Genç araçlarda muayenede fren testi kusuru çıkar, nedeni çoğunlukla ABS ve ESP hidrolik ünitesindeki arızadır
 Alırken kontrol edin
 Son muayene raporunda fren kusuru olup olmadığına bakın; ABS ve ESP arıza kayıtlarını okutun
-Yüksek Acil çağrı sisteminin çalışmaması (geri çağırma) Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de autoservicepraxis.de fahrzeugschein.de
+Yüksek Geri çağırma: Acil çağrı sisteminin çalışmayabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 İlk üretim araçlarda kazada otomatik acil çağrı yapan sistem çalışmayabilir; yazılım güncellemesiyle giderildi
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla acil çağrı yazılım güncellemesinin yapılıp yapılmadığını sorun
-Orta Multimedya ekranının donması, kararması ve yeniden başlaması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: autohaus.de autobild.de whatcar.com
+Orta Multimedya ekranının donması, kararması ve yeniden başlaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran donar, kararır ya da kendiliğinden yeniden başlar, dokunmatik tepki vermez; telefon ve CarPlay bağlantısı kopar, sesli komut anlamaz, sürüşte sebepsiz uyarı mesajları çıkar
 Alırken kontrol edin
 Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın; ayarlar menüsünden yazılım sürümüne bakın, son güncellemenin yapılıp yapılmadığını sorun
-Orta Anahtarsız giriş ve kapı kilidi arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autoexpress.co.uk carwiki.de donanimhaber.com
+Orta Anahtarsız giriş ve kapı kilidi arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Göstergede anahtar tanınmadı uyarısı çıkar, araç anahtarsız açılmaz ya da çalışmaz; arka kapılar elektrikli kilitten açılmayabilir
 Alırken kontrol edin
 Tüm anahtarlarla aracı anahtarsız açıp çalıştırın; her kapıyı içten ve dıştan açmayı deneyin
-Orta Geri görüş kamerasının görüntü vermemesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk autodoc.co.uk carwiki.de
+Orta Geri görüş kamerasının görüntü vermemesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Geri vitese takınca kamera görüntüsü gelmez, titrer ya da bozuk görünür; kötü havada ve karanlıkta artar
 Alırken kontrol edin
 Geri vitese birkaç kez takıp kamera görüntüsünü kontrol edin; multimedya ve kamera yazılım güncellemesinin yapılıp yapılmadığını sorun
-Düşük Dokunmatik sürgü ve direksiyon tuşlarının yanlış algılaması 2021–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autodoc.co.uk carwiki.de tr.motor1.com
+Düşük Dokunmatik sürgü ve direksiyon tuşlarının yanlış algılaması 2021–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ses ve sıcaklık için kullanılan dokunmatik sürgüler gece aydınlatılmaz ve zaman zaman tepki vermez; direksiyondaki dokunmatik tuşlar istemeden hız sabitleyici ya da ses ayarını değiştirir
 Alırken kontrol edin
 Gece ve sürüş sırasında sürgüleri ve direksiyon tuşlarını deneyin
-Golf VII makyajlı 2017–2020 6 sorun
-Kritik Ön radar sensörünün devre dışı kalması ya da yersiz frenleme Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fahrzeugschein.de carwiki.de
+Golf VII makyajlı 2017–2020 6 kayıt
+Kritik Ön radar sensörünün devre dışı kalması ya da yersiz frenleme Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Göstergede ön sensörün göremediği uyarısı çıkar, çarpışma önleme ve adaptif hız sabitleyici kapanır; bazı araçlarda radar trafiği yanlış okuyup sert frenler
 Alırken kontrol edin
 Adaptif hız sabitleyiciyi ve çarpışma uyarısını yolda deneyin; ön tampon onarım geçmişini ve radar kalibrasyonu yapılıp yapılmadığını sorun
-Yüksek Elektronik park freni ve otomatik tutma arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com static.nhtsa.gov ( ABD pazarı verisi ) parkers.co.uk
+Yüksek Elektronik park freni ve otomatik tutma arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Park freni geç bırakır, yokuş kalkış desteği çalışmaz
 Alırken kontrol edin
 Yokuşta park frenini ve otomatik tutmayı deneyin; park freni yazılım güncellemesinin yapılıp yapılmadığını sorun
-Yüksek Far camlarının buğulanması ve far arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk carbuyer.co.uk
+Yüksek Far camlarının buğulanması ve far arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Far camları güneşten ve sert yıkama kimyasallarından matlaşır ya da içten buğulanır; bazı araçlarda yanan ampul göstergede uyarı vermez, sahte arıza mesajı çıkar
 Alırken kontrol edin
 Farları yakıp ışık kalitesine ve camın içine bakın; aydınlatma yazılım güncellemesinin yapılıp yapılmadığını sorun
-Orta Ön takımdan vuruntu ve amortisör sızıntısı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk whatcar.com carbuyer.co.uk
+Orta Ön takımdan vuruntu ve amortisör sızıntısı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Salıncak burcu, amortisör üst takozu ya da viraj demiri bağlantısı aşınınca ön takımdan vuruntu gelir; amortisörde yağ sızıntısı ve yüzen sürüş
 Alırken kontrol edin
 Kasislerde ön takımı dinleyin; amortisörlerde yağ izi arayın
-Orta Multimedya ve telefon bağlantı sorunları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk carbuyer.co.uk
+Orta Multimedya ve telefon bağlantı sorunları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Telefon eşleşmez ya da bağlantı kopar, navigasyon ve eğlence sistemi hata verir
 Alırken kontrol edin
 Kendi telefonunuzu kablolu ve Bluetooth ile bağlayıp 15 dakika kullanın; multimedya yazılım sürümünü serviste sorun
-Düşük Sürücü tarafı sileceğin iz bırakması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autoexpress.co.uk
+Düşük Sürücü tarafı sileceğin iz bırakması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Yağmurda sürücü sileceği camda iz ve bulanıklık bırakır, görüş azalır
 Alırken kontrol edin
 Cam yıkamayı çalıştırıp sürücü tarafında iz kalıp kalmadığına bakın; silecek lastiklerinin değişip değişmediğini sorun
-Golf VII 2012–2017 10 sorun
-Kritik Ön radar sensörünün devre dışı kalması ya da yersiz frenleme Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carbuyer.co.uk forum.donanimhaber.com
+Golf VII 2012–2017 10 kayıt
+Kritik Ön radar sensörünün devre dışı kalması ya da yersiz frenleme Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Göstergede ön sensörün göremediği uyarısı çıkar, çarpışma önleme ve adaptif hız sabitleyici kapanır; bazı araçlarda radar trafiği yanlış okuyup sert frenler
 Alırken kontrol edin
 Adaptif hız sabitleyiciyi ve çarpışma uyarısını yolda deneyin; ön tampon onarım geçmişini ve radar kalibrasyonu yapılıp yapılmadığını sorun
-Kritik Ön teker rulman yuvası ve arka teker taşıyıcısı kusuru (geri çağırma) 2015–2017 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com static.nhtsa.gov ( ABD pazarı verisi ) parkers.co.uk
+Kritik Geri çağırma: Ön teker rulman yuvası ve arka teker taşıyıcısında kusur olabileceği Yaklaşık üretim dönemi: 2015–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kusurlu dökümde ön rulman yuvası çatlayıp süspansiyonu çökertebilir; kalitesiz arka teker taşıyıcısı aşırı durumda tekerin kopmasına yol açabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla rulman yuvası ve arka teker taşıyıcısı geri çağırmalarının yapılıp yapılmadığını sorun
-Kritik Hava yastığı ve emniyet kemeri gergisi kusuru (geri çağırma) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: autoexpress.co.uk whatcar.com carbuyer.co.uk
+Kritik Geri çağırma: Hava yastığı ve emniyet kemeri gergisinde kusur olabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Üretim hatası nedeniyle hava yastığı ya da kemer gergisi kazada doğru çalışmayabilir; yolcu hava yastığının gaz üretecinde kaynak hatası parçaların kopmasına yol açabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla hava yastığı ve kemer gergisi geri çağırmalarının yapılıp yapılmadığını sorun
-Kritik Ön fren disklerinin hatalı kalınlıkta üretilmesi (geri çağırma) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com carbuyer.co.uk autoexpress.co.uk
+Kritik Geri çağırma: Ön fren disklerinin hatalı kalınlıkta üretilmiş olabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Bazı araçlarda ön fren diskleri yanlış kalınlıkta üretildi; disk çatlayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla fren diski geri çağırmasının yapılıp yapılmadığını sorun
-Yüksek Elektronik park freni ve otomatik tutma arızası Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com carbuyer.co.uk
+Yüksek Elektronik park freni ve otomatik tutma arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Park freni geç bırakır, yokuş kalkış desteği çalışmaz; otomatik tutma devredeyken araç kayabilir
 Alırken kontrol edin
 Yokuşta park frenini ve otomatik tutmayı deneyin; park freni yazılım güncellemesinin yapılıp yapılmadığını sorun
-Yüksek Far camlarının buğulanması ve far arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk carbuyer.co.uk forum.donanimhaber.com
+Yüksek Far camlarının buğulanması ve far arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Far ve sis farı camları içten buğulanır ya da güneşten matlaşır; bazı araçlarda yanan ampul göstergede uyarı vermez, sahte arıza mesajı çıkar; 2015 bi-xenon farlarda mercek kararır
 Alırken kontrol edin
 Farları ve sis farlarını yakıp ışık kalitesine ve camın içine bakın; aydınlatma yazılım güncellemesinin yapılıp yapılmadığını sorun
-Orta Ön kapılardan su alma ve hoparlör yuvasının çatlaması 2012–2015 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk whatcar.com carbuyer.co.uk forum.donanimhaber.com
+Orta Ön kapılardan su alma ve hoparlör yuvasının çatlaması 2012–2015 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Ön kapılardan sızan su eşik yanındaki halıyı ıslatır, ön hoparlörlerde cızırtı olur; çatlak hoparlör yuvası nedeniyle kabinde küf kokusu oluşur
 Alırken kontrol edin
 Eşik yanındaki halıyı elle yoklayın, kabinde küf kokusu olup olmadığına bakın; ön hoparlörleri yüksek seste dinleyin
-Orta Ön takımdan vuruntu ve amortisör sızıntısı Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: parkers.co.uk forum.donanimhaber.com
+Orta Ön takımdan vuruntu ve amortisör sızıntısı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Salıncak burcu, amortisör üst takozu ya da viraj demiri bağlantısı aşınınca ön takımdan vuruntu gelir; soğukta artan süspansiyon sesleri, amortisörde yağ sızıntısı ve yüzen sürüş
 Alırken kontrol edin
 Kasislerde ön takımı dinleyin; amortisörlerde yağ izi arayın, alt takımın sızıntıyı gizlemek için yıkanıp yıkanmadığına bakın
-Orta Multimedya ekranının kararması ve telefon eşleşme sorunları 2015–2017 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk carbuyer.co.uk forum.donanimhaber.com
+Orta Multimedya ekranının kararması ve telefon eşleşme sorunları 2015–2017 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran kararır ya da yeniden başlar, yol bilgisayarı kendiliğinden sıfırlanır; telefon eşleşmez, navigasyon ve eğlence sistemi hata verir
 Alırken kontrol edin
 Ekranı ve navigasyonu 15 dakika kullanın, kendi telefonunuzu eşleştirin; multimedya yazılım sürümünü serviste sorun
-Düşük Sürücü tarafı sileceğin iz bırakması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forum.donanimhaber.com autoexpress.co.uk whatcar.com
+Düşük Sürücü tarafı sileceğin iz bırakması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Yağmurda sürücü sileceği camda iz ve bulanıklık bırakır, görüş azalır
 Alırken kontrol edin
 Cam yıkamayı çalıştırıp sürücü tarafında iz kalıp kalmadığına bakın; silecek lastiklerinin değişip değişmediğini sorun
-Golf VI 2008–2012 8 sorun
-Kritik ABS ve ESP beyni arızası (geri çağırma) 2008–2010 Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carbuyer.co.uk forum.donanimhaber.com
+Golf VI 2008–2012 8 kayıt
+Kritik Geri çağırma: ABS ve ESP beyninin arızalanabileceği Yaklaşık üretim dönemi: 2008–2010 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Beynin içindeki şase lehimi ısınıp soğudukça çatlar; ABS, fren ve ESP lambaları birlikte yanar, savrulma önleme ve kilitlenme önleme devreden çıkar
 Alırken kontrol edin
 Kontak açılınca ABS ve ESP lambalarının söndüğünü görün; yetkili serviste şasi numarasıyla ABS ve ESP beyni güncellemesinin yapılıp yapılmadığını sorun
-Yüksek Klima kompresörü arızası 70.000–150.000 km Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) motor-talk.de carwiki.de
+Yüksek Klima kompresörü arızası 70.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Klima soğutmaz ya da tamamen devreden çıkar, kompresörden tıkırtı gelir; kompresör kasnağının orta cıvatası gevşeyince klima birden çalışmaz
 Alırken kontrol edin
 Klimayı en düşük sıcaklıkta birkaç dakika çalıştırın, hava belirgin şekilde soğumalı; kompresör devreye girerken gelen sesi dinleyin
-Yüksek Kontak kilidi arızası 100.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de autodoc.co.uk
+Yüksek Kontak kilidi arızası 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Anahtar dönmez ya da kilitte sıkışır, araç çalıştırılamaz; konfor sistemlerinde ara ara elektrik kesintisi görülebilir
 Alırken kontrol edin
 Anahtarı birkaç kez sonuna kadar çevirip aracı çalıştırın; dönüşte takılma ya da zorlanma olmamalı
-Orta Kapılardan kabine su alma Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de autodoc.co.uk
+Orta Kapılardan kabine su alma Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağmurdan sonra halılar ıslanır, camlar buğulanır, kabinde rutubet kokusu oluşur; neden çoğunlukla kapı ve cam fitilleridir
 Alırken kontrol edin
 Paspasların altındaki halıyı elle yoklayın; kapı fitillerinde yırtık ve sertleşme arayın
-Orta Süspansiyon burçlarının kuruması, yay ve amortisör yorulması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carwiki.de
+Orta Süspansiyon burçlarının kuruması, yay ve amortisör yorulması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön takımdan gıcırtı ve vuruntu, sıcak havada artan gıcırtılar; yaşlı araçlarda yay ve amortisör muayenede kusur alır
 Alırken kontrol edin
 Kasislerde ve direksiyonu çevirirken ön takımı dinleyin; kaldırıcıda burçları, yayları ve amortisör sızıntısını kontrol ettirin
-Orta Bagaj kapağının içine su dolması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk whatcar.com carwiki.de
+Orta Bagaj kapağının içine su dolması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Menteşede ezilen arka cam yıkama hortumundan ya da tıkanan tahliye deliğinden kapağın içine su dolar; üçüncü stop ve sis lambası çalışmaz, kapakta logo çevresinde pas oluşur
 Alırken kontrol edin
 Arka cam yıkamayı çalıştırıp menteşe çevresinde sızıntı arayın; üçüncü stop lambasını ve sis lambasını deneyin
-Düşük Bluetooth ve radyo bağlantı sorunları Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de autoplenum.de
+Düşük Bluetooth ve radyo bağlantı sorunları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Telefon eşleşmez ya da bağlantı kopar, radyo açılmaz veya ekranda hata görülür; ilk üretim araçlarda daha sık
 Alırken kontrol edin
 Kendi telefonunuzu eşleştirip arama yapın; radyoyu birkaç kez açıp kapatın
-Düşük İç mekân gıcırtı ve tıkırtıları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk autodoc.co.uk
+Düşük İç mekân gıcırtı ve tıkırtıları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arka koltuk sırtı tam kilitlenmediğinde arkadan gıcırtı gelir; gevşek döşenmiş yakıt hattı yolda tıkırdar, cam fitilleri yerinden çıkar
 Alırken kontrol edin
 Arka koltuk sırtlarının kilitlendiğini kontrol edin; bozuk yolda arkadan ve alttan gelen sesleri dinleyin
-Golf V 2004–2008 9 sorun
-Yüksek Klima kompresörü ve kondenser arızası 70.000–100.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk carwiki.de
+Golf V 2004–2008 9 kayıt
+Yüksek Klima kompresörü ve kondenser arızası 70.000–100.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Klima açıkken ılık hava gelir, kompresörden ses gelir ya da sistem tamamen devreden çıkar
 Alırken kontrol edin
 Klimayı en düşük sıcaklıkta birkaç dakika çalıştırın, hava belirgin şekilde soğumalı; kompresör devreye girerken gelen sesi dinleyin
-Orta Kapı kilidi arızası 60.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk carwiki.de autodoc.co.uk gebrauchtwagenberater.de
+Orta Kapı kilidi arızası 60.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kapılardan biri, çoğunlukla ön yolcu kapısı, kumandayla kilitlenmez ya da açılmaz; kol çekilse de kapı açılmayabilir, bagaj kapağı kilidi de bozulabilir
 Alırken kontrol edin
 Kumanda ve sürücü kapısındaki düğmeyle tüm kapıları ve bagajı kilitleyip açın; her kapıyı içten ve dıştan açmayı deneyin
-Orta Helezon yayların kırılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autodoc.co.uk elektroda.com
+Orta Helezon yayların kırılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç bir köşesinden ya da arkadan basık durur, sürüşte gıcırtı ve vuruntu gelir; kırık yay lastiğe zarar verebilir
 Alırken kontrol edin
 Aracı düz zeminde dört köşeden bakarak eğiklik olup olmadığını kontrol edin; kaldırıcıda yayların uçlarına bakın
-Orta Salıncak burçları ve teker rulmanlarının aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk whatcar.com
+Orta Salıncak burçları ve teker rulmanlarının aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön takımdan tıkırtı, frenlemede direksiyonda titreme, hızla artan uğultu
 Alırken kontrol edin
 Hızlanırken ve virajda uğultu olup olmadığını dinleyin; kaldırıcıda salıncak burçlarını kontrol ettirin
-Orta Bagaj kapağı kablo demetinin kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de
+Orta Bagaj kapağı kablo demetinin kopması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bagaj kapağı açılmaz ya da göstergede bagaj açık uyarısı kalır; arka silecek, plaka lambası veya arka cam ısıtması çalışmaz
 Alırken kontrol edin
 Bagaj kapağını kumandayla açın; arka sileceği ve plaka lambasını deneyin; kapağın sol üstündeki lastik körüğü geri çekip kablolara bakın
-Orta Elektrikli cam halatının kopması ve cam motoru arızası Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de autoplenum.de autoplenum.de
+Orta Elektrikli cam halatının kopması ve cam motoru arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yarıda kalır, kapının içine düşer ya da hiç çalışmaz
 Alırken kontrol edin
 Tüm camları birkaç kez tam açıp kapatın
-Orta Arka ayak boşluğuna su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de autodoc.co.uk
+Orta Arka ayak boşluğuna su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağmurdan sonra arka halılar ıslanır, camlar buğulanır, kabinde rutubet kokusu oluşur; neden çoğunlukla yıpranmış kapı fitilleridir
 Alırken kontrol edin
 Arka paspasların altındaki halıyı elle yoklayın; kapı fitillerinde yırtık ve sertleşme arayın
-Orta Kaput kilidinin takılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk carwiki.de
+Orta Kaput kilidinin takılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kaput kilit mekanizması kirden tutukluk yapar; kaput açılmaz ya da tek seferde kapanmaz
 Alırken kontrol edin
 Kaputu açıp kapatın, tek seferde kilide oturmalı
-Düşük Düğme ve kumanda kaplamasının soyulması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autodoc.co.uk
+Düşük Düğme ve kumanda kaplamasının soyulması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam, radyo ve klima düğmelerindeki yumuşak kaplama ve boya soyulur, kabin bakımsız görünür
 Alırken kontrol edin
 Sık kullanılan düğmelere bakın; parçaları ucuzdur, pazarlıkta kullanılabilir
-Golf IV 1997–2005 9 sorun
-Kritik Fren lambası müşirinin arızalanması 1998–2005 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de whatcar.com
+Golf IV 1997–2005 9 kayıt
+Kritik Fren lambası müşirinin arızalanması 1998–2005 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Frene basınca stop lambaları yanmaz ya da araç park halindeyken sürekli yanık kalır; hız sabitleyici çalışmaz, otomatik şanzımanlı araçta vites park konumundan çıkmayabilir
 Alırken kontrol edin
 Pedala basarken stop lambalarını birine kontrol ettirin; müşirin yenilenmiş parçayla değiştirilip değiştirilmediğini sorun, yetkili serviste şasi numarasıyla açık bir kampanya olup olmadığını öğrenin
-Kritik ABS ve hava yastığı uyarı lambalarının yanması 180.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) blog.ecstuning.com carcomplaints.com ( ABD pazarı verisi )
+Kritik ABS ve hava yastığı uyarı lambalarının yanması 180.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 ABS ya da hava yastığı lambası yanar kalır; ABS beyni arızasında frenlerde kilitlenme önleme devreden çıkar, hava yastığı devresinde soket ya da kablo hatası olabilir
 Alırken kontrol edin
 Kontak açılınca ABS ve hava yastığı lambalarının birkaç saniye içinde söndüğünü görün; arıza kayıtlarını okutun
-Orta Kapı kilidi mikro şalteri ve kapı içi kontrol ünitesi arızası 80.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de autodoc.co.uk
+Orta Kapı kilidi mikro şalteri ve kapı içi kontrol ünitesi arızası 80.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kapılar kumandayla kilitlenip hemen açılır ya da bazı kapılar kilitlenmez; kapı açılınca iç tavan lambası yanmaz, alarm kendiliğinden öter; su alan sürücü kapısı ünitesinde cam, ayna ve kilit birlikte bozulur
 Alırken kontrol edin
 Kumandayla kilitleyip tüm kapıların kilitli kaldığını kontrol edin; her kapıyı açınca iç lambanın yandığına bakın
-Orta Elektrikli cam mekanizmasının kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de autodoc.co.uk good-garage-guide.honestjohn.co.uk whatcar.com
+Orta Elektrikli cam mekanizmasının kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Camı tutan plastik klipsler kırılır ya da çelik halat dolanır; cam kapının içine düşer, yarıda kalır ya da gıcırdayarak çalışır
 Alırken kontrol edin
 Tüm camları birkaç kez tam açıp kapatın; camın eğilmeden ve takılmadan hareket ettiğine bakın
-Orta Gösterge paneli ibre ve ekran arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk blog.ecstuning.com carwiki.de whatcar.com
+Orta Gösterge paneli ibre ve ekran arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yakıt ve hararet ibreleri yanlış gösterir ya da düşer, ekranda pikseller kaybolur veya ekran söner; uyarı lambaları sebepsiz yanabilir
 Alırken kontrol edin
 Kontağı açınca ibrelerin hareketini ve ekranın tam okunduğunu kontrol edin; test sürüşünde yakıt ve hararet ibrelerini izleyin
-Orta Klimanın soğutmaması 120.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: minitools.com autopartspro.co.uk uk-mkivs.net
+Orta Klimanın soğutmaması 120.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Klima açıkken ılık hava gelir ya da kompresör hiç devreye girmez; neden kompresör, kaçak yapan kondenser ya da silecek mekanizmasının ezdiği dış sıcaklık sensörü kablosu olabilir
 Alırken kontrol edin
 Rölantide klimayı açın, birkaç dakikada soğuk hava gelmeli ve kompresörün devreye girdiği duyulmalı
-Orta Süspansiyon burçları, rotil ve amortisör aşınması 120.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autodoc.co.uk hella.com
+Orta Süspansiyon burçları, rotil ve amortisör aşınması 120.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön takımdan tıkırtı ve gıcırtı, direksiyonda boşluk, bozuk yolda gevşek bir sürüş hissi
 Alırken kontrol edin
 Bozuk yolda ve kasislerde ön takımdan gelen sesleri dinleyin; kaldırıcıda salıncak burçlarını ve rotilleri kontrol ettirin
-Orta Çamurluk kemeri ve marşpiyel paslanması 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: blog.ecstuning.com whatcar.com carwiki.de autodoc.co.uk
+Orta Çamurluk kemeri ve marşpiyel paslanması 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Teker kemerlerinde ve marşpiyel altlarında kabarma ve pas; kaporta genelde sağlamdır, pas yaşlı ve bakımsız araçlarda görülür
 Alırken kontrol edin
 Teker kemerlerinin iç kenarlarını ve marşpiyel altlarını kontrol edin
-Düşük Kalorifer fanının yalnız en yüksek kademede çalışması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autodoc.co.uk carwiki.de
+Düşük Kalorifer fanının yalnız en yüksek kademede çalışması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Fan düşük kademelerde çalışmaz, yalnız en yüksek kademede üfler; neden fan rezistansının yanmasıdır
 Alırken kontrol edin
 Fanı tüm kademelerde tek tek deneyin
-Golf III 1992–1998 10 sorun
-Neslin tamamında · 9
-Kritik Hava yastığı uyarı lambasının yanması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: blog.ecstuning.com autoplenum.de
+Golf III 1992–1998 10 kayıt
+Neslin tamamında 9 kayıt
+Kritik Hava yastığı uyarı lambasının yanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Hava yastığı lambası kontak açıldıktan sonra sönmez ya da yolda yanar kalır; çoğu zaman kablo veya soket temassızlığından kaynaklanır, bu durumda hava yastığı açılmayabilir
 Alırken kontrol edin
 Kontağı açınca hava yastığı lambasının birkaç saniye içinde söndüğünü görün; direksiyon değiştirilmişse lambanın yanmadığından emin olun
-Yüksek Kaporta paslanması (bagaj kapağı, çamurluklar, ön cam çerçevesi) Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: heritagepartscentre.com classicsworld.co.uk
+Yüksek Kaporta paslanması (bagaj kapağı, çamurluklar, ön cam çerçevesi) Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Bagaj kapağında ve kolunda, ön cam çerçevesinde, çamurluk alt kenarlarında ve plastik çamurluk kaplamalarının altında kabarma ve delinme; motor bölmesinde akü tablası ile amortisör kulelerinde çürüme
 Alırken kontrol edin
 Plastik çamurluk kaplamalarının kenarlarına, bagaj kapağının alt kenarına ve akü tablasının altına bakın; mıknatısla macun kontrolü yapın, halıyı kaldırıp arka tabanı inceleyin
-Orta Sunroof contasından su alma ve taban paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: heritagepartscentre.com classicsworld.co.uk carwiki.de
+Orta Sunroof contasından su alma ve taban paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağmurdan sonra tavan döşemesi ıslanır, halının altında su birikir; zamanla arka taban ve bagaj tabanı paslanır
 Alırken kontrol edin
 Sunroofu açıp kapatın, çevresinde pas arayın; halıları kaldırıp tabanın kuru ve sağlam olduğuna bakın
-Orta Elektrikli cam motoru ve mekanizmasının arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: classicsworld.co.uk heritagepartscentre.com
+Orta Elektrikli cam motoru ve mekanizmasının arızalanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yavaş ya da takılarak iner çıkar, yarıda kalır ya da hiç çalışmaz
 Alırken kontrol edin
 Tüm camları birkaç kez sonuna kadar indirip kaldırın; hızın ve sesin her camda aynı olduğuna bakın
-Orta Ön amortisörlerin yorulması ve arka aks burçlarının aşınması 130.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: heritagepartscentre.com classicsworld.co.uk carwiki.de
+Orta Ön amortisörlerin yorulması ve arka aks burçlarının aşınması 130.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön takımda fazla yaylanma ve vuruntu, kasislerde arka tarafın sağa sola kaçması, virajda gevşek his
 Alırken kontrol edin
 Ön çamurluklara bastırıp bırakın, araç bir salınımda durmalı; bozuk yolda arkadan gelen tıkırtıyı ve kaçmayı dinleyin
-Orta İmmobilizer ve alarm arızası nedeniyle aracın çalışmaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: heritagepartscentre.com classicsworld.co.uk carwiki.de
+Orta İmmobilizer ve alarm arızası nedeniyle aracın çalışmaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç marşa basınca çalışmaz ya da çalışıp hemen stop eder, alarm kendiliğinden öter; sonradan takılmış alarm sistemlerinde daha sık görülür
 Alırken kontrol edin
 Tüm anahtar ve kumandaları isteyin, her biriyle aracı çalıştırın; sonradan takılmış alarm varsa çalıştığını gösterilmesini isteyin
-Düşük Merkezi kilit vakum pompası ve hortumlarının arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: heritagepartscentre.com classicsworld.co.uk carcomplaints.com ( ABD pazarı verisi )
+Düşük Merkezi kilit vakum pompası ve hortumlarının arızası Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Kilitler hava basıncıyla çalışır; kapılardan biri ya da birkaçı kilitlenmez veya açılmaz, bagajdaki pompa uzun süre çalışıp durur, soğukta sistem tamamen devre dışı kalabilir
 Alırken kontrol edin
 Kumanda ve anahtarla tüm kapıları, bagajı ve yakıt kapağını kilitleyip açın; bagajdaki pompanın birkaç saniye içinde sustuğunu dinleyin
-Düşük Kapı menteşelerinin sarkması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autoplenum.de autoplenum.de foc-u.co.uk
+Düşük Kapı menteşelerinin sarkması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ağır kapılar açıldığında aşağı düşer, kapanırken kilide zor oturur; ilerlerse ön direkte hasar oluşur
 Alırken kontrol edin
 Kapıyı açıp ucundan hafifçe yukarı kaldırın, boşluk olmamalı; kapanışta kilide düzgün oturduğuna bakın
-Düşük İç döşemede yıpranma, kırılma ve tıkırtılar Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: heritagepartscentre.com classicsworld.co.uk
+Düşük İç döşemede yıpranma, kırılma ve tıkırtılar Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Koltuk yanakları aşınır, torpido kapağı mandalı kırılır, tavan döşemesi ön cam üstünde ve güneşliklerin altında sarkar, gösterge panelinden ve kaplamalardan tıkırtı gelir
 Alırken kontrol edin
 Torpido kapağını açıp kapatın, tavan döşemesinin kenarlarına bakın; bozuk yolda iç kaplamalardan gelen sesleri dinleyin
-2.0 16V motorunda · 1
-Kritik Arka fren kaliperlerinin ve el freninin sıkışması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: heritagepartscentre.com classicsworld.co.uk carwiki.de
+2.0 16V motorunda 1 kayıt
+Kritik Arka fren kaliperlerinin ve el freninin sıkışması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Uzun süre bekleyen ya da soğukta kalan araçta arka tekerlek frende kalır, el freni tam bırakmaz, jant aşırı ısınır, araç bir yana çekebilir
 Alırken kontrol edin
 Test sürüşünden sonra arka jantların sıcaklığını elle karşılaştırın; el frenini çekip bırakınca aracın düz yolda serbestçe yuvarlandığını deneyin
-Tüm nesillerde (motor ve şanzıman) 68 sorun
-EA211-1.0eTSI motorunda · 1
-Kritik 48 V marş-şarj ünitesi (alternatör) ya da 48 V akü arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: heritagepartscentre.com classicsworld.co.uk
+Motor ve şanzıman sorunları 68 kayıt
+EA211-1.0eTSI motorunda 1 kayıt
+Kritik 48 V marş-şarj ünitesi (alternatör) ya da 48 V akü arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 48 V sistem hata uyarısı; elektrik sistemi kapanır, araç çalışmaz ya da yolda aniden durabilir
 Alırken kontrol edin
 Serviste 48 V sistem arıza kaydını ve akü sağlık değerini okutun; marş-şarj ünitesi değişim kaydını ve geri çağırma işlemlerini şasi numarasıyla sorun
-EA211-1.5eTSI motorunda · 1
-Kritik 48 V marş-şarj ünitesi (alternatör) ya da 48 V akü arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: andcetin.com carwiki.de kfz-dietrich.com
+EA211-1.5eTSI motorunda 1 kayıt
+Kritik 48 V marş-şarj ünitesi (alternatör) ya da 48 V akü arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 48 V sistem hata uyarısı; elektrik sistemi kapanır, araç çalışmaz ya da yolda aniden durabilir
 Alırken kontrol edin
 Serviste 48 V sistem arıza kaydını ve akü sağlık değerini okutun; marş-şarj ünitesi değişim kaydını ve geri çağırma işlemlerini şasi numarasıyla sorun
-EA111-1.4TSI motorunda · 4
-Kritik Triger zincirinin uzaması ve atlaması 2005–2014 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: andcetin.com carwiki.de kfz-dietrich.com
+EA111-1.4TSI motorunda 4 kayıt
+Kritik Triger zincirinin uzaması ve atlaması 2005–2014 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ve rölantide metalik zincir sesi; zincir atlarsa supaplar eğilir, motor ağır hasar görür
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin; zincir setinin tam olarak değiştirildiği faturayı isteyin
-Yüksek Piston segman yuvasının çatlaması ve yağ yakma Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pmmonline.co.uk mymotorlist.com carwiki.de gebrauchtwagenberater.de
+Yüksek Piston segman yuvasının çatlaması ve yağ yakma Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızla düşer, hızlanmada mavi duman, tekleme ve kompresyon kaybı; ileri aşamada motor revizyonu gerekir
 Alırken kontrol edin
 Yağ çubuğunu ve egzoz ucunu kontrol edin, sahibine ne sıklıkla yağ eklediğini sorun; kompresyon testi yaptırın
-Orta Turbo basınç tahliye valfi aktüatörünün takılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autodoc.co.uk onlyrevo.com slashgear.com auto-swiat.pl
+Orta Turbo basınç tahliye valfi aktüatörünün takılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor uyarı lambası yanar, araç acil moda geçer, çekiş düşer
 Alırken kontrol edin
 Test sürüşünde tam gazda güç kesilmesi ve uyarı lambası olup olmadığına bakın
-Düşük Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com carchecker.pro ( Audi, aynı motor ailesi )
+Düşük Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti düzensizleşir, gaza basınca tutukluk ve güç kaybı olur
-EA113-1.8T motorunda · 2
-Kritik Motor yağının çamurlaşması 1997–2004 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Audi, aynı motor ailesi ) gebrauchtwagenberater.de auto-swiat.pl
+EA113-1.8T motorunda 2 kayıt
+Kritik Motor yağının çamurlaşması 1997–2004 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ emme süzgeci tıkanır, yağ basıncı düşer; turbo ve yataklar hasar görür, motor tamamen bozulabilir
 Alırken kontrol edin
 Tam sentetik yağla düzenli değişim kayıtlarını isteyin; yağ kapağı altında koyu tortu olup olmadığına bakın
-Orta Ateşleme bobinlerinin bozulması 2001–2003 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: audiworld.com auto123.com slashgear.com
+Orta Ateşleme bobinlerinin bozulması 2001–2003 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Orta ve sert hızlanmada tekleme ve tutukluk, motor uyarı lambası yanar
 Alırken kontrol edin
 Test sürüşünde yokuşta ve tam gazda tekleme olup olmadığına bakın
-EA113-2.0-8V motorunda · 2
-Kritik Krank devir sensörü arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto123.com gebrauchtwagenberater.de
+EA113-2.0-8V motorunda 2 kayıt
+Kritik Krank devir sensörü arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Marş basar ama motor çalışmaz, devir saati sıfırda kalır; tam ısınınca motor stop eder, soğuyunca yeniden çalışır
 Alırken kontrol edin
 Uzun sürüşten sonra motoru kapatıp hemen yeniden çalıştırın
-Orta Yüksek yağ tüketimi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io autodoc.co.uk
+Orta Yüksek yağ tüketimi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakımlar arasında düşer; supap lastikleri ve segmanlar aşınınca egzozdan mavi duman çıkar
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, sahibine ne sıklıkla yağ eklediğini sorun
-EA188-2.0TDI-PD motorunda · 5
-Kritik Yağ pompası tahrik mili arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de mymotorlist.com
+EA188-2.0TDI-PD motorunda 5 kayıt
+Kritik Yağ pompası tahrik mili arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ basıncı aniden düşer, uyarı lambası yanar; motor kısa sürede ağır hasar görür
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yağ pompası tahriki kampanyası kaydını sorun; değişim faturasını isteyin
-Yüksek Gözenekli ya da çatlak silindir kapağı 2004–2005 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr torquecars.com europremiumparts.com ( Audi, aynı motor ailesi )
+Yüksek Gözenekli ya da çatlak silindir kapağı 2004–2005 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Su eksilir, silindir kapak contası yanar, hararet ve egzozdan beyaz duman
 Alırken kontrol edin
 Yakıt hatlarının arkasındaki kapak döküm numarasının son harfine bakın; su seviyesini ve antifriz eksilmesini kontrol edin
-Yüksek Piezo pompa-enjektör arızası (170 PS) Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr torquecars.com europremiumparts.com ( Audi, aynı motor ailesi )
+Yüksek Piezo pompa-enjektör arızası (170 PS) Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tekleme, motor kendiliğinden stop eder, güç kaybı
 Alırken kontrol edin
 Enjektörlerin değişip değişmediğini sorun
-Orta Turbo arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: torquecars.com europremiumparts.com ( Audi, aynı motor ailesi ) fiches-auto.fr
+Orta Turbo arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, ıslık sesi, mavi ya da siyah duman, acil mod
-Orta Çift kütleli volan ve debriyaj aşınması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr torquecars.com
+Orta Çift kütleli volan ve debriyaj aşınması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Rölantide takırtı ve titreşim, debriyaj kayar
 Alırken kontrol edin
 Rölantide debriyaja basıp bırakarak sesi dinleyin
-EA888-Gen2-2.0TSI motorunda · 2
-Kritik Zincir gergisi arızası ve zincir atlaması 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr torquecars.com europremiumparts.com ( Audi, aynı motor ailesi )
+EA888-Gen2-2.0TSI motorunda 2 kayıt
+Kritik Zincir gergisi arızası ve zincir atlaması 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ilk saniyelerde zincir şakırtısı, arıza lambası; zincir atlarsa motor ağır hasar görür
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir ve gergi değişim faturasını sorun
-Yüksek Segman kaynaklı aşırı yağ yakma Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocopilot.fr au7o.io
+Yüksek Segman kaynaklı aşırı yağ yakma Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 1000 km'de 1 litreye varan yağ eksilmesi, mavi duman, kirlenen bujiler; ilerleyince motor yenilemesi gerekir
 Alırken kontrol edin
 Piston ve segman yenileme faturasını isteyin; yağ çubuğuna ve egzoz dumanına bakın
-EA189-1.6TDI motorunda · 3
-Yüksek Enjektör arızası 80.000–150.000 km 2009–2013 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocopilot.fr au7o.io cars.co.za
+EA189-1.6TDI motorunda 3 kayıt
+Yüksek Enjektör arızası 80.000–150.000 km 2009–2013 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tekleme, duman, güç kaybı; biri bozulunca diğerleri de takip edebilir
 Alırken kontrol edin
 Enjektör sapma değerlerini serviste okutun; enjektör değişim faturası var mı sorun
-Orta EGR valfi ve soğutucusunun tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: torquecars.com dev.honestjohn.co.uk fiches-auto.fr
+Orta EGR valfi ve soğutucusunun tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, arıza lambası yanar, araç acil moda geçer
 Alırken kontrol edin
 Arıza kaydını okutun; yokuşta ve tam gazda acil moda geçip geçmediğini deneyin
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com autohled.cz anwb.nl fiches-auto.fr
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kısıtlaması ve uyarı lambası; kısa mesafe kullanımda sıklaşır
 Alırken kontrol edin
 Kullanım şeklini sorun; filtre doluluk değerini okutun
-EA211-1.5eTSI-evo2 motorunda · 1
-Yüksek Geçici çalışmama ve 48 V sistem hata uyarısı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autohled.cz torquecars.com
+EA211-1.5eTSI-evo2 motorunda 1 kayıt
+Yüksek Geçici çalışmama ve 48 V sistem hata uyarısı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor kısa süre çalışmaz, bekleyince düzelir; dur-kalk ve 48 V hafif hibrit uyarıları çıkar
 Alırken kontrol edin
 Birkaç kez soğuk ve sıcak çalıştırın; serviste 48 V ve 12 V akü kayıtlarını okutun
-VR6-3.2 motorunda · 3
-Yüksek Eksantrik zinciri uzaması, kızak ve gergi aşınması 140.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carchecker.pro
+VR6-3.2 motorunda 3 kayıt
+Yüksek Eksantrik zinciri uzaması, kızak ve gergi aşınması 140.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Özellikle soğuk çalıştırmada motorun şanzıman tarafından tıkırtı; gergi kırılırsa motor hasar görür
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyelerde şanzıman tarafını dinleyin; zincir değişim faturası isteyin
-Orta Ateşleme bobini arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro mobile.de fastcar.co.uk
+Orta Ateşleme bobini arızası Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ani tekleme, düzensiz çalışma, arıza lambası; nemli havada artar
 Alırken kontrol edin
 Rölantinin düzgün olduğunu dinleyin; arıza kayıtlarını okutun
-Orta Soğutma sisteminde su pompası, termostat ve plastik su borusu kaçağı Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: mymotorlist.com uk-mkivs.net
+Orta Soğutma sisteminde su pompası, termostat ve plastik su borusu kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet göstergesi yükselir
 Alırken kontrol edin
 Yedek su deposunun seviyesine ve motor altında su izine bakın
-EA111-1.6FSI motorunda · 2
-Yüksek Triger zincirinin uzaması 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com bmptuning.com
+EA111-1.6FSI motorunda 2 kayıt
+Yüksek Triger zincirinin uzaması 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada metalik zincir sesi, rölanti bozulur, güç düşer; zincir atlarsa motor hasar görür
 Alırken kontrol edin
 Motoru soğukken çalıştırıp sesi dinleyin; 100-120 bin km'de zincir, gergi ve kızakların değişip değişmediğini sorun
-Orta Emme supapları ve enjektörlerde kurum birikmesi 50.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com autocentrum.pl autodoc.co.uk
+Orta Emme supapları ve enjektörlerde kurum birikmesi 50.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti titrer, yakıt tüketimi artar, güç azalır; soğukta zor çalışabilir
 Alırken kontrol edin
 Soğuk motorda rölantinin sarsıntısız olup olmadığına bakın
-EA288-1.6TDI motorunda · 4
-Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com autocentrum.pl gebrauchtwagenberater.de gebrauchtwagenberater.de
+EA288-1.6TDI motorunda 4 kayıt
+Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hararet hızla yükselir, kırmızı uyarı lambası yanar; geç fark edilirse silindir kapağı contası yanar
 Alırken kontrol edin
 Hararet göstergesini uzun sürüşte izleyin; su pompası değişim kaydını ve soğutma suyu eksilmesini sorun
-Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro gebrauchtwagenberater.de
+Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, güç kaybı, arıza lambası; araç acil moda geçebilir
 Alırken kontrol edin
 Arıza kaydını okutun; tam gazda çekiş kaybı olup olmadığını deneyin
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Audi, aynı motor ailesi ) gebrauchtwagenberater.de
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Filtre uyarısı, güç kaybı ve yakıt tüketiminde artış; kısa mesafe kullanımda sıklaşır
 Alırken kontrol edin
 Kullanım şeklini sorun; filtre doluluk değerini okutun
-Orta AdBlue sistemi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro ( Audi, aynı motor ailesi )
+Orta AdBlue sistemi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 AdBlue uyarısı ve geri sayım; sonunda araç çalışmaz
 Alırken kontrol edin
 AdBlue uyarısı geçmişini sorun; serviste sistem arıza kaydını okutun
-EA827-1.9TD motorunda · 1
-Yüksek Silindir kapağı çatlağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro ( Audi, aynı motor ailesi )
+EA827-1.9TD motorunda 1 kayıt
+Yüksek Silindir kapağı çatlağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kompresyon kaybı, yağ yakma, zor çalışma; ısınma sonrası sıklaşır
 Alırken kontrol edin
 Soğuk çalıştırmayı ve egzoz dumanını izleyin; kompresyon ölçümü yaptırın, hararet geçmişini sorun
-EA113-2.0TFSI motorunda · 3
-Yüksek Yüksek basınç yakıt pompası iticisinin aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com autocentrum.pl
+EA113-2.0TFSI motorunda 3 kayıt
+Yüksek Yüksek basınç yakıt pompası iticisinin aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Başta belirti vermez; ihmal edilirse eksantrik kamı ve pompa hasar görür, güç düşer ve motor tekler
 Alırken kontrol edin
 İticinin en son ne zaman kontrol edildiğini ya da değiştiğini sorun
-Orta Karter havalandırma valfinin yırtılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: shopdap.com australiancar.reviews onlyrevo.com
+Orta Karter havalandırma valfinin yırtılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölanti bozulur, motor kapatılınca ıslık ve hava kaçağı sesi, turbo basıncı düşer, bobinlerin çevresinde yağ görülür
 Alırken kontrol edin
 Rölantide ıslık sesi dinleyin, yağ kapağı ve bobin çevresinde yağ izi arayın
-Düşük Turbo by-pass valfi diyaframının yırtılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: shopdap.com australiancar.reviews
+Düşük Turbo by-pass valfi diyaframının yırtılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Turbo basıncı düşer, gecikmeli çekiş; düşük devirde ıslık sesi
-EA188-1.9TDI-PD motorunda · 4
-Yüksek Biyel yatağı sarması (yüksek kilometrede) Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: shopdap.com australiancar.reviews
+EA188-1.9TDI-PD motorunda 4 kayıt
+Yüksek Biyel yatağı sarması (yüksek kilometrede) Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motordan vuruntu sesi gelir, yağ basıncı düşer; ilerlerse motor kullanılamaz hale gelir
 Alırken kontrol edin
 Sıcak motorda rölantide alttan vuruntu sesi dinleyin, yağ değişim kayıtlarını isteyin
-Orta Eksantrik kamları ve iticilerin aşınması 200.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de fiches-auto.fr
+Orta Eksantrik kamları ve iticilerin aşınması 200.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Silindir kapağından artan tıkırtı sesi, güç ve yakıt ekonomisinde düşüş, duman artışı
 Alırken kontrol edin
 VW dizel onaylı yağ kullanıldığını faturalardan doğrulayın; kapaktan gelen sesi dinleyin
-Orta Çift kütleli volan aşınması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: idpartsblog.com autoscore.pro
+Orta Çift kütleli volan aşınması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Rölantide ve motor kapatılırken takırtı, titreşim; ileride debriyaj kayar
 Alırken kontrol edin
 Rölantide debriyaja basıp bırakarak takırtının değişip değişmediğini dinleyin
-Orta EGR valfinin tıkanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr euroautopro.com.au ( Audi, aynı motor ailesi ) autoscore.pro
+Orta EGR valfinin tıkanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, çekiş düşer, duman artar; şehir içi kullanımda sık görülür
-EA111-1.6-8V motorunda · 1
-Orta Ateşleme distribütörü ve kablo tesisatı arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr euroautopro.com.au ( Audi, aynı motor ailesi )
+EA111-1.6-8V motorunda 1 kayıt
+Orta Ateşleme distribütörü ve kablo tesisatı arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, zor çalışma, rölantide dalgalanma; motor yolda stop edebilir
 Alırken kontrol edin
 Soğuk ve sıcak motorda birkaç kez çalıştırıp rölantiyi ve çekişi dinleyin; distribütör kapağı ve kabloların durumuna bakın
-EA827-2.0-16V motorunda · 4
-Orta Yüksek kilometrede segman ve supap lastiği kaynaklı yağ yakma Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com autobild.de
+EA827-2.0-16V motorunda 4 kayıt
+Orta Yüksek kilometrede segman ve supap lastiği kaynaklı yağ yakma Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, egzozdan mavi duman
 Alırken kontrol edin
 Soğuk çalıştırmada ve gaz kesip verdikten sonra egzozda mavi duman olup olmadığına bakın
-Düşük Hidrolik itecek tıkırtısı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com drives.today
+Düşük Hidrolik itecek tıkırtısı Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğukta üst taraftan tıkırtı; bozuk itecek motora zarar verebilir
 Alırken kontrol edin
 Soğuk çalıştırmadaki tıkırtı motor ısınınca kaybolmalı; yağ seviyesine ve cinsine bakın
-Düşük Rölanti ayar valfi arızası Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autocar.co.uk seatcupra.net
+Düşük Rölanti ayar valfi arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, düşer ya da araç rölantide stop eder
 Alırken kontrol edin
 Sıcak motorda rölantinin sabit kaldığını izleyin
-Düşük Gaz kelebeği konum sensörü arızası ve vakum kaçakları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocar.co.uk drives.today blog.heritagepartscentre.com
+Düşük Gaz kelebeği konum sensörü arızası ve vakum kaçakları Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Düzensiz çalışma, tekleme, güç kaybı
-EA211-1.2TSI motorunda · 2
-Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: mymotorlist.com seatcupra.net
+EA211-1.2TSI motorunda 2 kayıt
+Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu yavaşça eksilir, hararet uyarısı çıkabilir
 Alırken kontrol edin
 Motor arkasında kurumuş antifriz izi arayın, soğutma suyu seviyesine bakın
-Düşük Yağ tüketimi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro mymotorlist.com
+Düşük Yağ tüketimi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA211-1.4TSI motorunda · 2
-Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com fiches-auto.fr
+EA211-1.4TSI motorunda 2 kayıt
+Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu yavaşça eksilir, yerel ısınma ve hararet uyarısı
 Alırken kontrol edin
 Motor arkasında kurumuş antifriz izi arayın, soğutma suyu seviyesine bakın
-Düşük Yağ tüketimi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro mymotorlist.com fiches-auto.fr
+Düşük Yağ tüketimi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA827-1.8-8V motorunda · 2
-Orta Tek nokta enjeksiyon ünitesi ve lambda sensörü arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com fiches-auto.fr
+EA827-1.8-8V motorunda 2 kayıt
+Orta Tek nokta enjeksiyon ünitesi ve lambda sensörü arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölantide dalgalanma, tekleme, ağır hızlanma; yakıt tüketimi artar
 Alırken kontrol edin
 Soğuk ve sıcak motorda rölantiyi izleyin; arıza kaydını okutun
-Düşük Supap kapağı contası ve keçelerden yağ kaçağı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com autobild.de fiches-auto.fr
+Düşük Supap kapağı contası ve keçelerden yağ kaçağı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor üstünde ve altında yağ izi, yanık yağ kokusu
 Alırken kontrol edin
 Motor çevresini ve altını yağ izi için kontrol edin
-EA113-2.0FSI motorunda · 1
-Orta Emme supapları ve enjektörlerde kurum birikmesi 60.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de mymotorlist.com
+EA113-2.0FSI motorunda 1 kayıt
+Orta Emme supapları ve enjektörlerde kurum birikmesi 60.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğukta rölanti titrer, yakıt tüketimi artar, güç azalır
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk dakikada rölantinin düzgün olup olmadığına bakın
-EA180-1.9TDI motorunda · 1
-Orta EGR valfi ve emme manifoldunda kurum, hava akış sensörü arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro gebrauchtwagenberater.de
+EA180-1.9TDI motorunda 1 kayıt
+Orta EGR valfi ve emme manifoldunda kurum, hava akış sensörü arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gaza tepki azalır, güç düşer, duman artar; arıza lambası yanabilir
 Alırken kontrol edin
 Test sürüşünde yokuşta çekişe bakın; hava akış sensörünün ve EGR temizliğinin kaydını sorun
-EA827-2.0-8V motorunda · 2
-Orta Ateşleme ve sensör arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: underhoodservice.com gebrauchtwagenberater.de fiches-auto.fr
+EA827-2.0-8V motorunda 2 kayıt
+Orta Ateşleme ve sensör arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, zor çalışma, rölantide dalgalanma; motor stop edebilir
 Alırken kontrol edin
 Soğuk ve sıcak motorda rölantiyi izleyin; arıza kaydını okutun
-Düşük Yüksek kilometrede yağ yakma 250.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com mymotorlist.com fiches-auto.fr
+Düşük Yüksek kilometrede yağ yakma 250.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, egzozdan mavimsi duman
 Alırken kontrol edin
 Yağ çubuğuna ve egzoz dumanına bakın
-EA888-Gen4 motorunda · 1
-Orta Su pompası ve termostat gövdesi kaçağı 60.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com mymotorlist.com
+EA888-Gen4 motorunda 1 kayıt
+Orta Su pompası ve termostat gövdesi kaçağı 60.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu uyarısı, tatlı koku, araç altında antifriz damlası; geç fark edilirse motor ısınır
 Alırken kontrol edin
 Motor çevresinde ve araç altında antifriz izine bakın; termostat gövdesi değişim kaydını sorun
-EA888-Gen3 motorunda · 2
-Orta Plastik su pompası ve termostat gövdesi kaçağı 25.000–80.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro autoscore.pro
+EA888-Gen3 motorunda 2 kayıt
+Orta Plastik su pompası ve termostat gövdesi kaçağı 25.000–80.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Görünür kaçak olmadan soğutma suyu eksilir, tatlı koku, düzensiz hararet ve yanlış ısınma uyarıları
 Alırken kontrol edin
 Termostat gövdesi çevresinde beyaz kristal ve antifriz izi arayın; pompa / gövde değişim kaydını sorun
-Düşük Emme supaplarında kurumlanma Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autodoc.co.uk carworklog.com torquecars.com
+Düşük Emme supaplarında kurumlanma Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Tekleme, rölantide düzensizlik, performans kaybı
 Alırken kontrol edin
 Yüksek kilometreli araçta rölanti ve hızlanmada teklemeye dikkat edin; emme temizliği geçmişini sorun
-EA211-1.0TSI motorunda · 1
-Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carworklog.com torquecars.com
+EA211-1.0TSI motorunda 1 kayıt
+Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA211-1.5TSI-evo motorunda · 1
-Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carverif.fr
+EA211-1.5TSI-evo motorunda 1 kayıt
+Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk motorla kalkışta ve yavaş seyirde kesik kesik çekiş, sarsıntı
 Alırken kontrol edin
 Soğuk motorla yavaş kalkış yapın; motor yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-EA111-1.6-16V motorunda · 1
-Düşük Lambda sondası ve sıcaklık sensörü arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dev.honestjohn.co.uk autoscore.pro mymotorlist.com kfz-dietrich.com
+EA111-1.6-16V motorunda 1 kayıt
+Düşük Lambda sondası ve sıcaklık sensörü arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, yakıt tüketimi artar, rölanti ve soğuk çalışma bozulur
-EA113-1.6MPI motorunda · 1
-Düşük Yüksek kilometrede yağ yakma 200.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com poradte.cz autodoc.co.uk
+EA113-1.6MPI motorunda 1 kayıt
+Düşük Yüksek kilometrede yağ yakma 200.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, egzozdan mavimsi duman
 Alırken kontrol edin
 Yağ çubuğuna ve egzoz dumanına bakın; bakım arası yağ eklenip eklenmediğini sorun
-7 ileri DSG şanzımanında · 3
-Kritik Mekatronik ünitesi (şanzıman beyni) arızası 2008–2013 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com carverif.fr
+7 ileri DSG (DQ200) şanzımanında 2 kayıt
+Kritik Mekatronik ünitesi (şanzıman beyni) arızası 2008–2013 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Vites boşa düşer, araç yürümez ya da çekiş kesilir, şanzıman uyarı lambası yanar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla mekatronik değişimi ve şanzıman yağı kampanyası kaydını sorun; dur-kalk trafikte deneyin
-Yüksek Mekatronik ünitesi (şanzıman beyni) arızası Onarım maliyeti yüksek
-Belirtiler
-Gecikmeli kalkış, düşük viteslerde vuruntu; tek ya da çift vitesler kaybolur, araç acil moda geçer, geri vites çalışmayabilir
-Alırken kontrol edin
-Sıcak şanzımanla tüm vitesleri ve geri vitesi deneyin; şanzıman yağ değişim kaydını isteyin
-Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: justcars.com.au autocar.co.uk au7o.io gebrauchtwagenberater.de
+Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme ve vuruntu, birinci ile ikinci vites arasında sarsıntı; şehir içinde kavrama erken biter
 Alırken kontrol edin
 Yokuşta ve dur-kalk trafikte birkaç kez kalkış yapın, titreme ve tıkırtı olup olmadığına bakın
-6 ileri DSG şanzımanında · 1
-Yüksek Mekatronik ünitesinde valf burcu aşınması 2007–2009 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com au7o.io gebrauchtwagenberater.de
+6 ileri DSG şanzımanında 1 kayıt
+Yüksek Mekatronik ünitesinde valf burcu aşınması 2007–2009 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Vites geçişleri sarsıntılı ve vuruntulu olur; bazı araçlarda şanzıman koruma moduna geçer
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla mekatronik kampanyası ve değişim kaydını sorun; dur-kalk trafikte vites geçişlerini deneyin
-4 ileri otomatik şanzımanında · 1
-Yüksek Valf gövdesi, selenoid ve hız sensörü arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews automotive-fleet.com
+4 ileri otomatik (01M) şanzımanında 1 kayıt
+Yüksek Valf gövdesi, selenoid ve hız sensörü arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Şanzıman acil moda geçer, üst viteslere çıkmaz ya da tek viteste kalır; vitese girişler sertleşir
 Alırken kontrol edin
 Test sürüşünde dördüncü vitese kadar geçişleri izleyin; şanzıman uyarı ve onarım kayıtlarını sorun
-5 ileri Tiptronic şanzımanında · 2
-Yüksek Kavrama pistonu ve kavrama tamburu arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io automotivetechinfo.com youcanic.com
+7 ileri DSG (DQ381) şanzımanında 1 kayıt
+Yüksek Mekatronik ünitesi (şanzıman beyni) arızası Onarım maliyeti yüksek Servis ve basın kaynakları
+Belirtiler
+Gecikmeli kalkış, düşük viteslerde vuruntu; tek ya da çift vitesler kaybolur, araç acil moda geçer, geri vites çalışmayabilir
+Alırken kontrol edin
+Sıcak şanzımanla tüm vitesleri ve geri vitesi deneyin; şanzıman yağ değişim kaydını isteyin
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ecutesting.com kfz-dietrich.com
+5 ileri Tiptronic şanzımanında 2 kayıt
+Yüksek Kavrama pistonu ve kavrama tamburu arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 3., 4. ve 5. viteste kayma, devir yükselip araç hızlanmaz, geri vites kaybı
 Alırken kontrol edin
 Yük altında üst viteslerde devrin hızla birlikte yükseldiğini kontrol edin
-Orta Solenoid ve valf gövdesi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: transmissiondigest.com cdn.transend.us
+Orta Solenoid ve valf gövdesi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğukta 1'den 2'ye geçmez, sert ya da kaçıran geçişler, geri vites girmez, şanzıman acil durum moduna geçer
 Alırken kontrol edin
 Soğuk çalıştırmadan sonra 1-2 geçişini ve geri vitese girişi deneyin; şanzıman arıza kayıtlarını okutun
-6 ileri Tiptronic şanzımanında · 1
-Orta Valf gövdesi aşınması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: transmissiondigest.com transend.us service4service.co.uk
+6 ileri Tiptronic şanzımanında 1 kayıt
+Orta Valf gövdesi aşınması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğukken normal, ısınınca vites geçişleri çok sertleşir; boştan sürüşe geçişte çift vuruntu olur
 Alırken kontrol edin
 Şanzıman ısındıktan sonra uzun bir test sürüşünde geçişleri ve D konumuna alışı deneyin
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: transmissiondigest.com sonnax.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

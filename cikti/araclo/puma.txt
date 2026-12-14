@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/ford-puma/kronik-sorunlar
 
-Ford Puma Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Ford Puma Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Ford Puma Kronik Sorunları
-2 nesil · 4 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Ford Puma Bilinen Sorunlar
+2 nesil · 4 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Ford Puma
 Ford Puma genel bakış
@@ -74,113 +75,149 @@ Puma II 2020–2024 1.0 EcoBoost
 1.0 EcoBoost Hybrid
 1.5 EcoBoost
 Ford Puma Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 18 Değerlendirmeler Dokümanlar
-Ford Puma Kronik Sorunları
-18 bilinen sorun · önem sırasıyla · nesle göre
-10 kritik 2 yüksek 5 orta 1 düşük
-Puma II (makyajlı) 2024– 4 Puma II 2020–2024 8 Tüm nesiller 6
-Puma II (makyajlı) 2024– 4 sorun
-Neslin tamamında · 2
-Kritik Sağ ön aks milinin iç mafsalının kırılması (geri çağırma) 2025–2026 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 17 Değerlendirmeler Dokümanlar
+Ford Puma Bilinen Sorunlar ve Geri Çağırmalar
+10 bilinen sorun · 7 geri çağırma · önem sırasıyla · nesle göre
+9 kritik 2 yüksek 5 orta 1 düşük
+Puma II (makyajlı) 2024– 4 Puma II 2020–2024 8 Motor ve şanzıman 5
+Puma II (makyajlı) 2024– 4 kayıt
+Neslin tamamında 2 kayıt
+Kritik Geri çağırma: Sağ ön aks milinin iç mafsalının kırılabileceği Yaklaşık üretim dönemi: 2025–2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önden alışılmadık ses ve titreşim, ardından çekiş kaybı: motor çalışır ama araç hareket etmez. Direksiyon etkilenmez
 Alırken kontrol edin
 Eylül 2025 – Şubat 2026 üretimi araçlarda (hibrit ve Gen-E) yetkili serviste şasi numarasıyla aks mili kontrolü geri çağırmasının yapıldığını sorun
-Orta Dijital gösterge panelinin kararması 2024–2024 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: motor.es regit.cars 32cars.ru
+Orta Dijital gösterge panelinin kararması 2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gösterge paneli kontak açılırken ya da sürüş sırasında aniden kararır; hız ve uyarı lambaları görünmez. Yazılım güncellemesiyle giderilir
 Alırken kontrol edin
 2024 ilk yarı üretimi araçlarda yetkili serviste gösterge yazılım güncellemesinin (24C18, ardından 25C81) yapıldığını sorun; test sürüşünde aracı birkaç kez kapatıp açın
-1.0 EcoBoost Hybrid motorunda · 2
-Kritik Yakıt hattının sürtünüp delinmesi ve yangın riski (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: car-recalls.eu motcost-7su.pages.dev
+1.0 EcoBoost Hybrid motorunda 2 kayıt
+Kritik Geri çağırma: Yakıt hattının sürtünüp delinebileceği (yangın riski) Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bölmesinde benzin kokusu, motorun altında yakıt izi; sızan yakıt sıcak parçalara değerse yangın çıkabilir
 Alırken kontrol edin
 Eylül 2024 öncesi üretilen araçlarda yetkili serviste şasi numarasıyla 25S10 geri çağırmasının yapılıp yapılmadığını sorun
-Orta Hibrit sistemin devre dışı kalması (batarya yönetim yazılımı) 2024–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu connexionfrance.com motcost-7su.pages.dev
+Orta Hibrit sistemin devre dışı kalması (batarya yönetim yazılımı) 2024–2025 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Hibrit sistem uyarısı; elektrik motoru desteği, frenle şarj ve start-stop çalışmaz, yakıt tüketimi artar
 Alırken kontrol edin
 2024 – 2025 başı üretimi araçlarda yetkili serviste şasi numarasıyla 25E03 batarya yönetim yazılımı güncellemesinin yapıldığını sorun; test sürüşünde start-stopun devreye girdiğine bakın
-Puma II 2020–2024 8 sorun
-Neslin tamamında · 5
-Kritik Hava yastığı beyninin yanlış ayarla üretilmesi (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: car-recalls.eu regit.cars motcost-7su.pages.dev
+Puma II 2020–2024 8 kayıt
+Neslin tamamında 5 kayıt
+Kritik Geri çağırma: Hava yastığı beyninin yanlış ayarla üretilmiş olabileceği Yaklaşık üretim dönemi: 2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kazada hava yastıkları ve kemer gerdiricileri gerektiği gibi çalışmayabilir
 Alırken kontrol edin
 2023 üretimi araçlarda yetkili serviste şasi numarasıyla hava yastığı beyni yazılım güncellemesinin (23S52, ardından 25SF3) yapıldığını teyit ettirin
-Kritik Sürücü hava yastığı tutma yayının şartname dışı olması (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carexpert.com.au vehiclerecalls.gov.au
+Kritik Geri çağırma: Sürücü hava yastığı tutma yayının şartname dışı olabileceği Yaklaşık üretim dönemi: 2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; hava yastığı direksiyona tam kilitlenmeyebilir ve kazada sürücüyü yeterince koruyamayabilir
 Alırken kontrol edin
 İlk üretim (2019 sonu – 2020 başı) araçlarda yetkili serviste şasi numarasıyla yay değişiminin yapıldığını sorun
-Yüksek 12 V akünün park halinde boşalması ve derin uyku modu 2020–2024 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: autocar.co.uk autoexpress.co.uk motcost-7su.pages.dev
+Yüksek 12 V akünün park halinde boşalması ve derin uyku modu 2020–2024 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 FordPass uygulaması aracın derin uykuya geçtiğini bildirir, uzaktan özellikler kapanır, klima çalışmaz, start-stop devre dışı kalır; bazı araçlar sabah hiç çalışmaz. Akü 2–3 yılda ölebilir; bazı servisler internet bağlantı modülünün akü çektiğini tespit etmiştir
 Alırken kontrol edin
 Akünün yaşını ve ölçülen voltajını sorun; birkaç gün bekletilmiş aracı çalıştırıp klimanın ve start-stopun çalıştığına bakın; serviste akü yönetimi ve bağlantı modülü yazılımının güncel olup olmadığını sorun
-Orta SYNC 3 multimedya ekranının donması ve bağlantı kopmaları 2020–2024 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fordownersclub.com honestjohn.co.uk fordownersclub.com carchecker.pro
+Orta SYNC 3 multimedya ekranının donması ve bağlantı kopmaları 2020–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran donar ya da geç tepki verir, Bluetooth ve Apple CarPlay / Android Auto bağlantısı kopar, ses kendiliğinden kesilir; geri görüş kamerası geri vitesten çıkınca ekranda kalabilir. Çoğu yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Telefonu kablolu ve kablosuz bağlayıp 15 dakika müzik ve navigasyon kullanın, geri vitese birkaç kez takıp çıkın; serviste SYNC yazılım sürümünü sorun
-Düşük İç trimden tıkırtı ve gıcırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: motcost-7su.pages.dev community.cyanlabs.net kevinsautos.com whatcar.com
+Düşük İç trimden tıkırtı ve gıcırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kapı panelleri, multimedya ekranı çerçevesi ve arka koltuk çevresinden bozuk yolda tıkırtı; servis ziyaretlerinde çoğu zaman tamamen giderilemez
 Alırken kontrol edin
 Test sürüşünü bozuk yolda, radyo kapalıyken yapın; kapı panellerine ve torpidoya bastırıp ses gelip gelmediğine bakın
-1.0 EcoBoost motorunda · 1
-Kritik Yakıt hattının sürtünüp delinmesi ve yangın riski (geri çağırma) 2021–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kevinsautos.com carchecker.pro fordownersclub.com
+1.0 EcoBoost motorunda 1 kayıt
+Kritik Geri çağırma: Yakıt hattının sürtünüp delinebileceği (yangın riski) Yaklaşık üretim dönemi: 2021–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bölmesinde benzin kokusu, motorun altında yakıt izi; sızan yakıt sıcak parçalara değerse yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 25S10 geri çağırmasının (yakıt hattı koruma parçasının değişimi) yapılıp yapılmadığını sorun; kaput açıkken benzin kokusu olup olmadığına bakın
-1.0 EcoBoost Hybrid motorunda · 2
-Kritik Yakıt hattının sürtünüp delinmesi ve yangın riski (geri çağırma) 2021–2024 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu connexionfrance.com motcost-7su.pages.dev
+1.0 EcoBoost Hybrid motorunda 2 kayıt
+Kritik Geri çağırma: Yakıt hattının sürtünüp delinebileceği (yangın riski) Yaklaşık üretim dönemi: 2021–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bölmesinde benzin kokusu, motorun altında yakıt izi; sızan yakıt sıcak parçalara değerse yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 25S10 geri çağırmasının (yakıt hattı koruma parçasının değişimi) yapılıp yapılmadığını sorun; kaput açıkken benzin kokusu olup olmadığına bakın
-Kritik 48 V hibrit bataryası bağlantılarının gevşemesi (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu connexionfrance.com motcost-7su.pages.dev
+Kritik Geri çağırma: 48 V hibrit bataryası bağlantılarının gevşeyebileceği Yaklaşık üretim dönemi: 2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hibrit sistem uyarısı, start-stop ve elektrik desteğinin kesilmesi; gevşek bağlantı ısınıp çevredeki parçaları eritebilir, yangın riski vardır
 Alırken kontrol edin
 2020 üretimi hibritlerde yetkili serviste şasi numarasıyla 20S46 geri çağırmasının (bağlantıların sıkılması) yapıldığını sorun
-Tüm nesillerde (motor ve şanzıman) 6 sorun
-Fox-1.0EcoBoost motorunda · 2
-Kritik Soğutma hortumu çatlağı ve aşırı ısınma (geri çağırma) 2011–2013 Onarım maliyeti yüksek
-Belirtiler
-Ani soğutma suyu kaybı, hararet; silindir kapağı ve motor hasarı
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla soğutma hortumu geri çağırmasının yapılıp yapılmadığını sorun; hararet geçmişini sorun
-Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu motcost-7su.pages.dev
+Motor ve şanzıman sorunları 5 kayıt
+Fox-1.0EcoBoost motorunda 1 kayıt
+Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış parçaları yağ süzgecini tıkar; yağ basıncı uyarısı, takırtı, kayış koparsa motor ağır hasar görür
 Alırken kontrol edin
 Kayış değişim ve şartnameye uygun yağ kullanım faturalarını isteyin; motor kodu ve kayış / zincir bilgisini şasi numarasıyla teyit edin
-Fox-1.0EcoBoost-MHEV motorunda · 1
-Yüksek Yağ içinde çalışan yağ pompası kayışının aşınması 100.000–160.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: prestigecarskent.co.uk autoscore.pro parkers.co.uk
+Fox-1.0EcoBoost-MHEV motorunda 1 kayıt
+Yüksek Yağ içinde çalışan yağ pompası kayışının aşınması 100.000–160.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış parçaları yağ emişini tıkar, yağ basıncı düşer; motor yağsız kalabilir
 Alırken kontrol edin
 Yağ değişim kayıtlarını ve kullanılan yağ şartnamesini kontrol edin
-7 ileri EDC şanzımanında · 3
-Kritik Şanzıman beyni ve kavramanın tamamen arızalanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: completecar.ie carchecker.pro
+7 ileri EDC şanzımanında 3 kayıt
+Kritik Şanzıman beyni ve kavramanın tamamen arızalanması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Devir oynar, geçişlerde vuruntu, uyarı lambası; araç kısıtlı moda geçer ya da yürümez
 Alırken kontrol edin
 Şanzıman beynindeki arıza kayıtlarını okutun, kavrama ya da şanzıman değişim geçmişini sorun
-Orta Kavrama paketi aşınması: 3'ten 4'e geçişte ses ve vuruntu 33.000–70.000 km Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr ( Renault, aynı şanzıman ) planeterenault.com planeterenault.com
+Orta Kavrama paketi aşınması: 3'ten 4'e geçişte ses ve vuruntu 33.000–70.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hafif gazda 3'ten 4'e geçerken uğultu sesi ve hafif silkeleme
 Alırken kontrol edin
 Sıcak motorda hafif gazla 3–4 geçişlerini dinleyin; garantide kavrama değişimi yapılmış mı ve şanzıman yağı değişti mi sorun
-Orta Kalkışta silkeleme ve yazılım güncellemesi gerektiren sert geçişler Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: sikayetvar.com ( Renault, aynı şanzıman ) andcetin.com fiches-auto.fr ( Renault, aynı şanzıman )
+Orta Kalkışta silkeleme ve yazılım güncellemesi gerektiren sert geçişler Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Soğukta birinci viteste kalkış sarsıntılı, dur-kalkta titreme
 Alırken kontrol edin
 Soğuk motorla dur-kalk trafikte ve hafif yokuşta deneyin; yazılım güncelleme geçmişini serviste sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr ( Renault, aynı şanzıman ) planeterenault.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

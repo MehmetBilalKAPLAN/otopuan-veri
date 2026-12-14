@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/renault-austral/kronik-sorunlar
 
-Renault Austral Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Renault Austral Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Renault Austral Kronik Sorunları
-2 nesil · 2 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Renault Austral Bilinen Sorunlar
+2 nesil · 2 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Renault Austral
 Renault Austral genel bakış
@@ -73,125 +74,172 @@ E-Tech Full Hybrid Hibrit
 Austral 2023–2025 1.3 TCe Mild Hybrid
 E-Tech Full Hybrid Hibrit
 Renault Austral Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 21 Değerlendirmeler Dokümanlar
-Renault Austral Kronik Sorunları
-21 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 21 Değerlendirmeler Dokümanlar
+Renault Austral Bilinen Sorunlar ve Geri Çağırmalar
+16 bilinen sorun · 5 geri çağırma · önem sırasıyla · nesle göre
 4 kritik 10 yüksek 4 orta 3 düşük
-Austral (makyajlı) 2025– 3 Austral 2023–2025 8 Tüm nesiller 10
-Austral (makyajlı) 2025– 3 sorun
-Kritik Elektronik el freni motorundaki sensörün hatalı yerleşimi (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Austral (makyajlı) 2025– 3 Austral 2023–2025 8 Motor ve şanzıman 10
+Austral (makyajlı) 2025– 3 kayıt
+Kritik Geri çağırma: Elektronik el freni motorundaki sensörün hatalı yerleştirilmiş olabileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 El freni kilitlenmiş görünse de tam kavramayabilir; eğimde park edilen araç hareket edebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını (kampanya 0EY9) sorun; Mayıs 2025'e kadar üretilen ilk makyajlı araçlar da kapsamda olabilir. Eğimli bir yerde el frenini çekip aracın kımıldamadığını deneyin
-Orta OpenR Link multimedya sisteminin güncelleme sonrası hataları 2025– Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de
+Orta OpenR Link multimedya sisteminin güncelleme sonrası hataları 2025– Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Güncellemeden sonra klima sıcaklığı ve fan göstergesi ekrandan kaybolur; sistem kendiliğinden sıfırlanıp başka dile geçer ya da ekran dokunmadan başka menüye atlar
 Alırken kontrol edin
 Ekranı 15–20 dakika kullanın, klima menüsünü ve telefon bağlantısını deneyin; ayarlardan OpenR Link sürümüne bakın ve son güncellemenin yapılıp yapılmadığını serviste sorun
-Düşük Torpidodan gıcırtı ve tıkırtı 2025– Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: communaute-etech.renault.fr communaute-etech.renault.fr carwiki.de
+Düşük Torpidodan gıcırtı ve tıkırtı 2025– Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda torpidonun yolcu tarafından ve torpido gözünden tıkırtı ya da çıtırtı gelir
 Alırken kontrol edin
 Test sürüşünü bozuk yolda ve kasislerde müziği kapalı yapın; ses varsa garanti kapsamında giderilip giderilmediğini sorun
-Austral 2023–2025 8 sorun
-Neslin tamamında · 7
-Kritik ABS / ESP beyninin arıza uyarısını göstermemesi (geri çağırma) 2023–2025 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de communaute-etech.renault.fr
+Austral 2023–2025 8 kayıt
+Neslin tamamında 7 kayıt
+Kritik Geri çağırma: ABS / ESP beyninin arıza uyarısını göstermeyebileceği Yaklaşık üretim dönemi: 2023–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren pompası ya da ABS / ESP, acil fren desteği, otomatik acil fren (AEB) devre dışı kalsa bile gösterge panelinde uyarı çıkmaz; sürücü bu sistemlerin çalışmadığını fark etmez
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını (kampanya 0EN9) sorun; ABS / ESP beyninin yazılımının güncellenip güncellenmediğini servis kaydında görün. Mart 2023 ile Ocak 2025 arasında üretilen araçları kapsar
-Kritik Elektronik el freni motorundaki sensörün hatalı yerleşimi (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu planeterenault.com auto-infos.fr
+Kritik Geri çağırma: Elektronik el freni motorundaki sensörün hatalı yerleştirilmiş olabileceği Yaklaşık üretim dönemi: 2024–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 El freni kilitlenmiş görünse de tam kavramayabilir; eğimde park edilen araç hareket edebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını (kampanya 0EWQ / 0EY9) sorun; el freni motorunun değiştirilip değiştirilmediğini öğrenin. Eğimli bir yerde el frenini çekip aracın kımıldamadığını deneyin
-Yüksek OpenR Link multimedya ekranının kararması ya da donması 2023–2025 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: autoexpress.co.uk whatcar.com connexionfrance.com carwiki.de
+Yüksek OpenR Link multimedya ekranının kararması ya da donması 2023–2025 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Orta ekran siyah, beyaz kalır ya da donar; harita, radyo, Android Auto / CarPlay bağlantısı kopar. Klima ve buğu çözme ayarları ekrandan yapıldığı için bunlara da erişilemez. Bazı güncellemelerden sonra klima göstergesi ekrandan kaybolur ya da güncelleme yarıda kalır
 Alırken kontrol edin
 Ekranı 15–20 dakika kullanın: haritayı, telefon bağlantısını, geri görüş kamerasını ve klima menüsünü birkaç kez açıp kapatın. Ayarlardan OpenR Link sürümüne bakın ve son güncellemelerin yapılıp yapılmadığını, ekran ünitesinin değişip değişmediğini serviste sorun
-Yüksek Sürüş destek sistemlerinin sebepsiz fren yapması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de communaute-etech.renault.fr largus.fr communaute-etech.renault.fr
+Yüksek Sürüş destek sistemlerinin sebepsiz fren yapması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Adaptif hız sabitleyici (öndeki araca göre hız ayarlayan sistem) açıkken önde araç yokken ya da kamyon sollarken araç birden fren yapar; olmayan virajı ya da göbeği algılayıp yavaşlar, gereksiz çarpışma uyarısı verir
 Alırken kontrol edin
 Test sürüşünde otoyolda adaptif hız sabitleyiciyi açıp birkaç kez araç sollayın; sebepsiz fren olursa not edin. Sürüş destek yazılımının ve ön radar / kamera ayarının güncel olup olmadığını serviste sorun
-Yüksek Kolay geçiş özellikli ön koltuğun arka yolcuya çarpması (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de communaute-etech.renault.fr communaute-etech.renault.fr communaute-etech.renault.fr
+Yüksek Geri çağırma: Kolay geçiş özellikli ön koltuğun arka yolcuya çarpabileceği Yaklaşık üretim dönemi: 2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kolay geçiş özelliği açıkken ön koltuk kendiliğinden geri kayar ve koltuk sırtı arkada oturan yolcuya, özellikle çocuğa çarpabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını (kampanya 0E9W) sorun; koltuk kontrol yazılımının güncellenip güncellenmediğini öğrenin. Kasım 2023'e kadar üretilen araçları kapsar
-Düşük Kapılardan, torpidodan ve orta konsoldan gıcırtı ve tıkırtı 2023–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de
+Düşük Kapılardan, torpidodan ve orta konsoldan gıcırtı ve tıkırtı 2023–2025 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda torpido, torpido gözü ve konsoldan tıkırtı gelir; kapılar açılıp kapanırken gıcırdar
 Alırken kontrol edin
 Test sürüşünü bozuk yolda ve kasislerde müziği kapalı yapın; kapıları birkaç kez açıp kapatın. Servis kaydında menteşe yağlama ya da kapı gergisi değişimi olup olmadığına bakın
-Düşük Kablosuz telefon şarj yuvasının telefonu ısıtıp şarj etmemesi Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de sikayetvar.com sikayetvar.com
+Düşük Kablosuz telefon şarj yuvasının telefonu ısıtıp şarj etmemesi Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Telefon şarj yuvasında aşırı ısınır, şarj birkaç saniyede kesilip yeniden başlar ya da şarj seviyesi artmaz
 Alırken kontrol edin
 Test sürüşünde kendi telefonunuzu şarj yuvasına koyup 15 dakika bekleyin; ısınmaya ve şarj göstergesine bakın
-E-Tech Full Hybrid motorunda · 1
-Yüksek Park halinde 12 V akünün boşalması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de communaute-etech.renault.fr communaute-etech.renault.fr
+E-Tech Full Hybrid motorunda 1 kayıt
+Yüksek Park halinde 12 V akünün boşalması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Birkaç gün ya da birkaç hafta bekleyen araç açılmaz ya da çalışmaz, ekranda akü uyarısı çıkar; takviye ya da akü değişimi gerekir. Akünün yerinden dolayı takviye ayrı bağlantı noktasından yapılır
 Alırken kontrol edin
 Satıcıya aküye takviye yapılıp yapılmadığını ve akünün değişip değişmediğini sorun; servis kaydında beyin yazılımı güncellemesi ve akü değişimi olup olmadığına bakın. Uzun süre bekletilecekse akü şarj cihazı kullanın
-Tüm nesillerde (motor ve şanzıman) 10 sorun
-HR12DDT-1.2-ETECH-HEV motorunda · 4
-Kritik Karter havalandırma hortumu arızası, yağa yakıt karışması 2022–2024 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de communaute-etech.renault.fr communaute-etech.renault.fr
+Motor ve şanzıman sorunları 10 kayıt
+HR12DDT-1.2-ETECH-HEV motorunda 4 kayıt
+Kritik Karter havalandırma hortumu arızası, yağa yakıt karışması 2022–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kabinde benzin kokusu, yağ seviyesinin yükselmesi, yağ seviyesi uyarısı ve yağ kapağında köpük; ihmal edilirse motor kilitlenebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla hortum değişimi ve yazılım kampanyasının yapıldığını sorun; yağ çubuğunda seviyenin üst sınırı aşmadığına bakın
-Yüksek Elektrikli su pompası arızası 2022–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: planeterenault.com lautomobiliste.fr communaute-etech.renault.fr
+Yüksek Elektrikli su pompası arızası 2022–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor hasarı riski uyarısıyla durma ikazı yanar, araç güç kısıtlamasına geçer
 Alırken kontrol edin
 Su pompasının yenilendiğini yetkili serviste şasi numarasıyla sorun
-Yüksek Buji arızası (geri çağırma) 9.000–17.000 km 2022–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr carverif.fr
+Yüksek Geri çağırma: Bujilerin arızalanabileceği 9.000–17.000 km Yaklaşık üretim dönemi: 2022–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Benzinli motor devreye girince ani güç kaybı, 70 km/s civarında direksiyonda sert titreme, enjeksiyon lambası
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla buji ve yazılım geri çağırmasının yapıldığını sorun
-Yüksek Enjeksiyon arızası uyarıları 2022–2023 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Renault yetkili servisinden öğrenin.
+Kaynaklar: largus.fr communaute-etech.renault.fr communaute-etech.renault.fr
+Yüksek Enjeksiyon arızası uyarıları 2022–2023 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Sık enjeksiyon lambası, motor hasarı riski uyarısı, nadiren çalışmama; çoğu motor beyni güncellemesiyle düzelir
 Alırken kontrol edin
 Motoru soğukken çalıştırın, uyarı lambası kalıp kalmadığına bakın; servis kayıtlarında yazılım güncellemesini arayın
-H5Ht-1.3TCe-MHEV motorunda · 3
-Yüksek Plastik termostat gövdesinden soğutma suyu kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr largus.fr
+H5Ht-1.3TCe-MHEV motorunda 3 kayıt
+Yüksek Plastik termostat gövdesinden soğutma suyu kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, motor altında ıslaklık ve tatlı koku olur; fark edilmezse hararet ve motor hasarı uyarısı çıkar
 Alırken kontrol edin
 Genleşme kabındaki su seviyesine ve termostat gövdesi çevresinde kuruyup kalmış su izine bakın
-Orta Enjeksiyon beyni yazılım hatası 2023–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: planeterenault.com minbilkoll.se ( Nissan, aynı motor ailesi ) carchecker.pro ( Nissan, aynı motor ailesi )
+Orta Enjeksiyon beyni yazılım hatası 2023–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Enjeksiyon arıza lambası ya da motor hasarı riski uyarısı yanar, güç düşebilir; yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla motor beyni güncellemesinin yapılıp yapılmadığını sorun
-Orta Emme supaplarında karbon birikmesi 60.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr
+Orta Emme supaplarında karbon birikmesi 60.000–120.000 km Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide titreme, ara gazda tekleme, soğukta uzun marş ve tüketimde artış
 Alırken kontrol edin
 Soğuk motoru çalıştırıp rölantiyi ve düşük devirde yavaş hızlanmayı deneyin
-E-Tech multi-mode otomatik şanzımanında · 3
-Yüksek Elektrik motoru mili contasından şanzıman yağı kaçağı 2019–2024 Onarım maliyeti yüksek
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: gebrauchtwagenberater.de ( Nissan, aynı motor ailesi ) minbilkoll.se ( Nissan, aynı motor ailesi ) carchecker.pro ( Nissan, aynı motor ailesi )
+E-Tech multi-mode otomatik şanzımanında 3 kayıt
+Yüksek Elektrik motoru mili contasından şanzıman yağı kaçağı 2019–2024 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 "Elektrik motoru aşırı ısındı" uyarısı, çekiş kaybı, araç çalışmayabilir ve çekici gerekebilir
 Alırken kontrol edin
 Servis kaydından conta kampanyasının yapıldığını teyit edin; Renault bu arızayı 7 yıl / 150 bin km'ye kadar karşılıyor
-Yüksek Yazılım kaynaklı ani güç kesilmesi 2020–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: planeterenault.com lautomobiliste.fr fiches-auto.fr
+Yüksek Yazılım kaynaklı ani güç kesilmesi 2020–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 "Elektrik arızası, tehlike" uyarısı ve kırmızı dur lambası, araç gücünü kaybeder
 Alırken kontrol edin
 Servis kaydından yazılım güncelleme kampanyasının yapıldığını teyit edin
-Orta Sarsıntılı vites geçişleri, yokuşta yüksek devir Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carchecker.pro
+Orta Sarsıntılı vites geçişleri, yokuşta yüksek devir Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Geçişlerde sarsıntı, yokuşta motor bağırır, römork çekerken güç kaybı
 Alırken kontrol edin
 Yarım saatten uzun ve dik yokuş içeren bir test sürüşü yapın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carverif.fr carchecker.pro fiches-auto.fr
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/land-rover-range-rover-evoque/kronik-sorunlar
 
-Land Rover Range Rover Evoque Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Land Rover Range Rover Evoque Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Land Rover Range Rover Evoque Kronik Sorunları
-4 nesil · 5 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Land Rover Range Rover Evoque Bilinen Sorunlar
+4 nesil · 5 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Land Rover Range Rover Evoque
 Land Rover Range Rover Evoque genel bakış
@@ -120,163 +121,232 @@ Range Rover L322 2002–2009 3.0 Dizel
 4.2 V8 Kompresörlü
 3.6 V8 Dizel
 Land Rover Range Rover Evoque Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 31 Değerlendirmeler Dokümanlar
-Land Rover Range Rover Evoque Kronik Sorunları
-31 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 31 Değerlendirmeler Dokümanlar
+Land Rover Range Rover Evoque Bilinen Sorunlar ve Geri Çağırmalar
+24 bilinen sorun · 7 geri çağırma · önem sırasıyla · nesle göre
 11 kritik 6 yüksek 12 orta 2 düşük
-Range Rover Evoque L551 (makyajlı) 2024– 1 Range Rover Evoque L551 2020–2024 1 Range Rover Evoque L538 (makyajlı) 2015–2018 6 Range Rover Evoque L538 2011–2015 5 Tüm nesiller 18
-Range Rover Evoque L551 (makyajlı) 2024– 1 sorun
-Kritik Ön yolcu hava yastığının açılırken yırtılması (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Range Rover Evoque L551 (makyajlı) 2024– 1 Range Rover Evoque L551 2020–2024 1 Range Rover Evoque L538 (makyajlı) 2015–2018 6 Range Rover Evoque L538 2011–2015 5 Motor ve şanzıman 18
+Range Rover Evoque L551 (makyajlı) 2024– 1 kayıt
+Kritik Geri çağırma: Ön yolcu hava yastığının açılırken yırtılabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Normal kullanımda belirti vermez; kaza anında yolcu hava yastığı yırtılıp sıcak gaz çıkarabilir, koruma azalır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yolcu hava yastığı geri çağırmasının yapılıp yapılmadığını sorun
-Range Rover Evoque L551 2020–2024 1 sorun
-Kritik Ön yolcu hava yastığının açılırken yırtılması (geri çağırma) 2020–2024 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Land Rover yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) australiancar.reviews
+Range Rover Evoque L551 2020–2024 1 kayıt
+Kritik Geri çağırma: Ön yolcu hava yastığının açılırken yırtılabileceği Yaklaşık üretim dönemi: 2020–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Normal kullanımda belirti vermez; kaza anında yolcu hava yastığı yırtılıp sıcak gaz çıkarabilir, koruma azalır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yolcu hava yastığı geri çağırmasının yapılıp yapılmadığını sorun
-Range Rover Evoque L538 (makyajlı) 2015–2018 6 sorun
-Neslin tamamında · 5
-Kritik Ön alt salıncağın aks taşıyıcısına hatalı montajı (geri çağırma) 2016–2016 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Land Rover yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews au7o.io
+Range Rover Evoque L538 (makyajlı) 2015–2018 6 kayıt
+Neslin tamamında 5 kayıt
+Kritik Geri çağırma: Ön alt salıncağın aks taşıyıcısına hatalı monte edilmiş olabileceği Yaklaşık üretim dönemi: 2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Derin çukur ya da kaldırım darbesinden sonra ön süspansiyon ayrılabilir, teker alt mafsaldan çıkar ve yön kontrolü kaybolur
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ön salıncak geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Ön yolcu hava yastığının açılmama riski (geri çağırma) 2016–2017 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Land Rover yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews carbuyer.co.uk
+Kritik Geri çağırma: Ön yolcu hava yastığının açılmama riski Yaklaşık üretim dönemi: 2016–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Normal kullanımda belirti vermez; kaza anında yolcu hava yastığı şişmeyebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yolcu hava yastığı geri çağırmasının yapılıp yapılmadığını sorun
-Orta Multimedya ekranının donması ve elektrik arızaları Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Land Rover yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews carbuyer.co.uk
+Orta Multimedya ekranının donması ve elektrik arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Dokunmatik ekran donar ya da kararır, radyo kesilir, elektrikli cam ve aynalar çalışmaz, rastgele uyarı lambaları yanar
 Alırken kontrol edin
 Ekranı, radyoyu ve navigasyonu 15 dakika kullanın; tüm camları ve aynaları çalıştırın, gösterge panelinde uyarı kalmadığını kontrol edin
-Orta Dört çeker kavrama ünitesi (Haldex) pompasının arızası 2015–2016 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk whocanfixmycar.com
+Orta Dört çeker kavrama ünitesi (Haldex) pompasının arızası 2015–2016 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Dört çeker kullanılamıyor uyarısı çıkar, araç kaygan zeminde yalnız önden çeker, dar dönüşlerde sarsıntı ya da tekleme olur
 Alırken kontrol edin
 Gösterge panelinde dört çeker uyarısı olup olmadığına bakın; kavrama ünitesi yağının değişim kaydını sorun
-Orta Arka süspansiyon burçlarının aşınmasıyla vuruntu ve gıcırtı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com au7o.io
+Orta Arka süspansiyon burçlarının aşınmasıyla vuruntu ve gıcırtı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Tümseklerden geçerken arkadan vuruntu, gıcırtı ya da tok ses gelir
 Alırken kontrol edin
 Kasisli yolda yavaş sürüşte arkadan gelen sesleri dinleyin; lifte arka viraj demiri ve salıncak burçlarını kontrol ettirin
-2.0 Dizel motorunda · 1
-Kritik Motor kablo demetinin sürtünüp kısa devre yapması ve motorun durması (geri çağırma) 2015–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk whocanfixmycar.com
+2.0 Dizel motorunda 1 kayıt
+Kritik Geri çağırma: Motor kablo demetinin sürtünüp kısa devre yapabileceği ve motorun durabileceği Yaklaşık üretim dönemi: 2015–2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Uyarı lambaları yanar, direksiyon ve fren desteği kaybolur, motor seyir halinde uyarısız durabilir; ileri aşamada motor bölmesinde duman ve yangın riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla motor kablo demeti geri çağırmalarının yapılıp yapılmadığını sorun
-Range Rover Evoque L538 2011–2015 5 sorun
-Kritik Direksiyon kutusu bağlantı cıvatalarının kırılması (geri çağırma) 2011–2012 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Land Rover yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews carbuyer.co.uk
+Range Rover Evoque L538 2011–2015 5 kayıt
+Kritik Geri çağırma: Direksiyon kutusu bağlantı cıvatalarının kırılabileceği Yaklaşık üretim dönemi: 2011–2012 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Düşük hızda manevra yaparken önden olağandışı ses gelir; iki cıvata da kırılırsa dönüş kabiliyeti değişir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon kutusu bağlantısı geri çağırma kaydını sorun
-Kritik Arka fren kaliperi bağlantı cıvatalarının gevşeyip çıkması (geri çağırma) 2011–2012 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Land Rover yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews carbuyer.co.uk
+Kritik Geri çağırma: Arka fren kaliperi bağlantı cıvatalarının gevşeyip çıkabileceği Yaklaşık üretim dönemi: 2011–2012 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürüşte ve frenlemede arkadan anormal sesler gelir; ileri aşamada fren devresi kaybedilebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla fren kaliperi geri çağırma kaydını sorun
-Orta Multimedya ekranının donması ve elektrik arızaları Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Land Rover yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews carbuyer.co.uk
+Orta Multimedya ekranının donması ve elektrik arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Dokunmatik ekran donar ya da kararır, radyo kesilir, elektrikli cam ve aynalar çalışmaz, rastgele uyarı lambaları yanar
 Alırken kontrol edin
 Ekranı, radyoyu ve navigasyonu 15 dakika kullanın; tüm camları ve aynaları çalıştırın, gösterge panelinde uyarı kalmadığını kontrol edin
-Orta Dört çeker kavrama ünitesi (Haldex) pompasının arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk whocanfixmycar.com
+Orta Dört çeker kavrama ünitesi (Haldex) pompasının arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Dört çeker kullanılamıyor uyarısı çıkar, araç kaygan zeminde yalnız önden çeker, dar dönüşlerde sarsıntı ya da tekleme olur
 Alırken kontrol edin
 Gösterge panelinde dört çeker uyarısı olup olmadığına bakın; kavrama ünitesi yağının değişim kaydını sorun
-Orta Arka süspansiyon burçlarının aşınmasıyla vuruntu ve gıcırtı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com au7o.io carcomplaints.com ( ABD pazarı verisi )
+Orta Arka süspansiyon burçlarının aşınmasıyla vuruntu ve gıcırtı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Tümseklerden geçerken arkadan vuruntu, gıcırtı ya da tok ses gelir
 Alırken kontrol edin
 Kasisli yolda yavaş sürüşte arkadan gelen sesleri dinleyin; lifte arka viraj demiri ve salıncak burçlarını kontrol ettirin
-Tüm nesillerde (motor ve şanzıman) 18 sorun
-AJ200D-2.0 motorunda · 5
-Kritik Triger zinciri uzaması ve kopması (2015-2019) 95.000–160.000 km 2015–2019 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk whocanfixmycar.com
+Motor ve şanzıman sorunları 18 kayıt
+AJ200D-2.0 motorunda 5 kayıt
+Kritik Triger zinciri uzaması ve kopması (2015-2019) 95.000–160.000 km 2015–2019 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada motor arkasından tıkırtı, tekleme, güç kaybı; zincir koparsa supap ve piston hasarı
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; revize zincir setinin takıldığını faturadan görün
-Kritik Yarım kalan partikül filtresi rejenerasyonuyla yağa yakıt karışması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: lrdirect.com idolz.com jlrengines.co.uk autoscore.pro
+Kritik Yarım kalan partikül filtresi rejenerasyonuyla yağa yakıt karışması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi yükselir, yağda mazot kokusu; yağ basıncı düşer, yatak sarar ya da krank kırılır
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, yağın 12-15 bin km'de değiştirildiğini servis kayıtlarından görün
-Kritik Silindir gömleği kayması (2015-2018) 2015–2018 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: lrdirect.com autoscore.pro jlrengines.co.uk autoguide.com
+Kritik Silindir gömleği kayması (2015-2018) 2015–2018 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Açıklanamayan su kaybı, hararet; ileri durumda motor bloğu çatlar
-Yüksek Denge mili rulmanı hasarı 2015–2019 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: jlrengines.co.uk idolz.com
+Yüksek Denge mili rulmanı hasarı 2015–2019 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Rulmandan kopan metal parçacıklar yağ devresini tıkar; uyarı vermeden motor hasarı
-Orta Turbo arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoguide.com idolz.com
+Orta Turbo arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, ıslık ya da vızıltı sesi, mavi veya siyah duman, acil mod
-AJ200D-2.0-MHEV motorunda · 5
-Kritik Triger zinciri uzaması ve kızak aşınması (motor arkasında) 100.000–160.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: jlrengines.co.uk kmotors.co.uk whocanfixmycar.com
+AJ200D-2.0-MHEV motorunda 5 kayıt
+Kritik Triger zinciri uzaması ve kızak aşınması (motor arkasında) 100.000–160.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada motor arkasından metalik tıkırtı, "performans kısıtlandı" uyarısı; zincir atlarsa piston supaplara vurur
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyelerde arka taraftan gelen tıkırtıyı dinleyin; zincir değişim faturası isteyin
-Yüksek Yarım kalan partikül filtresi rejenerasyonuyla yağa yakıt karışması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: lrdirect.com kmotors.co.uk jlrengines.co.uk idolz.com
+Yüksek Yarım kalan partikül filtresi rejenerasyonuyla yağa yakıt karışması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşmek yerine yükselir, yağda mazot kokusu; zamanla yağ basıncı uyarısı ve yatak hasarı
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, yağın 15 bin km'den sık değiştirilip değiştirilmediğini servis kayıtlarından görün
-Yüksek 48 V hibrit sistemin gerilim dönüştürücüsü arızası 2020–2024 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: lrdirect.com autoscore.pro jlrengines.co.uk autoguide.com
+Yüksek 48 V hibrit sistemin gerilim dönüştürücüsü arızası 2020–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 "Güvenli şekilde durun, elektrik arızası" uyarısı çıkar; sürmeye devam edilirse araç boşa düşer, motor stop eder
 Alırken kontrol edin
 Şasi numarasıyla yetkili serviste dönüştürücü geri çağırmasının yapıldığını sorgulayın
-Orta Turbo arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) bizzycar.com
+Orta Turbo arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, arıza lambası, gaza basınca artan mavi duman ve ıslık sesi
-Orta AdBlue sistemi ve NOx sensörü arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kmotors.co.uk whocanfixmycar.com jlrengines.co.uk
+Orta AdBlue sistemi ve NOx sensörü arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 AdBlue tüketimi artar, uyarı çıkar; AdBlue sistemi devre dışı kalırsa araç çalışmaz
-AJ150-1.5-PHEV motorunda · 3
-Yüksek Hibrit sistem (invertör, batarya yönetimi) arızası 2020–2024 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kmotors.co.uk whocanfixmycar.com
+AJ150-1.5-PHEV motorunda 3 kayıt
+Yüksek Hibrit sistem (invertör, batarya yönetimi) arızası 2020–2024 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hibrit sistem uyarısı, ani güç kaybı; araç çalışmaz ya da hiç yürümez
 Alırken kontrol edin
 Arıza kayıtlarını yetkili serviste okutun, elektrikli modda test sürüşü yapın
-Yüksek Elektrikli modda batarya bitince motorun devreye girmemesi (yazılım hatası) 2021–2025 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: enginefinders.co.uk whocanfixmycar.com carchecker.pro
+Yüksek Elektrikli modda batarya bitince motorun devreye girmemesi (yazılım hatası) 2021–2025 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Elektrikli sürüşte batarya boşalınca uyarı vermeden güç kesilir, benzinli motor yeniden çalışmaz
 Alırken kontrol edin
 Şasi numarasıyla hibrit yazılım geri çağırmasının yapıldığını sorgulayın
-Orta Yüksek gerilim bataryasında kapasite kaybı Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carexpert.com.au whocanfixmycar.com carchecker.pro
+Orta Yüksek gerilim bataryasında kapasite kaybı Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Elektrikli menzil yeni araca göre belirgin kısalır
 Alırken kontrol edin
 Tam şarjda gösterilen elektrikli menzili ve yetkili servisteki batarya sağlık raporunu isteyin
-MZR-2.0EcoBoost motorunda · 4
-Yüksek Triger zinciri ve gergi aşınması 80.000–120.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: enginefinders.co.uk carchecker.pro
+MZR-2.0EcoBoost motorunda 4 kayıt
+Yüksek Triger zinciri ve gergi aşınması 80.000–120.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniyeden yarım dakikaya kadar tıkırtı; zincir atlarsa motor hasar görür
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin
-Orta Turbo arızası 120.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro go-parts.com lrenginespecialists.co.uk
+Orta Turbo arızası 120.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, yükte ıslık sesi, mavi duman, motor arıza lambası
-Düşük Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro lrenginespecialists.co.uk
+Düşük Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Düzensiz rölanti, yükte tutukluk, güç kaybı, ara sıra tekleme
-Düşük Karter havalandırma valfi arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro lrenginespecialists.co.uk
+Düşük Karter havalandırma valfi arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ kaçağı, yağ tüketiminde artış, buji kirlenmesi ve tekleme
-9 ileri otomatik şanzımanında · 1
-Orta Sert, sarsıntılı ya da gecikmeli vites geçişleri 2014–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro lrenginespecialists.co.uk
+9 ileri otomatik (ZF-9HP) şanzımanında 1 kayıt
+Orta Sert, sarsıntılı ya da gecikmeli vites geçişleri 2014–2018 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalkışta ve düşük hızda vuruntulu geçiş, gaza basınca gecikme, vites arama
 Alırken kontrol edin
 Dur-kalk trafikte ve hafif gazla kalkışta geçişleri deneyin; şanzıman yazılım güncellemesinin yapıldığını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) jalopnik.com whocanfixmycar.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

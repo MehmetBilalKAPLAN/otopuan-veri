@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/volvo-s60/kronik-sorunlar
 
-Volvo S60 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Volvo S60 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Volvo S60 Kronik Sorunları
-4 nesil · 13 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Volvo S60 Bilinen Sorunlar
+4 nesil · 13 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Volvo S60
 Volvo S60 genel bakış
@@ -89,325 +90,449 @@ S60 I (makyajlı) 2005–2009 2.0 T
 2.5 T
 2.4 D5
 Volvo S60 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 60 Değerlendirmeler Dokümanlar
-Volvo S60 Kronik Sorunları
-60 bilinen sorun · önem sırasıyla · nesle göre
-11 kritik 16 yüksek 23 orta 10 düşük
-S60 III 2021–2024 2 S60 II (makyajlı) 2014–2018 8 S60 II 2010–2013 7 S60 I (makyajlı) 2005–2009 6 Tüm nesiller 37
-S60 III 2021–2024 2 sorun
-Yüksek Geri görüş kamerasının görüntü vermemesi (geri çağırma) 2022–2024 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 59 Değerlendirmeler Dokümanlar
+Volvo S60 Bilinen Sorunlar ve Geri Çağırmalar
+48 bilinen sorun · 11 geri çağırma · önem sırasıyla · nesle göre
+11 kritik 15 yüksek 23 orta 10 düşük
+S60 III 2021–2024 2 S60 II (makyajlı) 2014–2018 8 S60 II 2010–2013 7 S60 I (makyajlı) 2005–2009 6 Motor ve şanzıman 36
+S60 III 2021–2024 2 kayıt
+Yüksek Geri çağırma: Geri görüş kamerasının görüntü vermeyebileceği Yaklaşık üretim dönemi: 2022–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Geri vitese takınca ekranda kamera görüntüsü gelmez, 'Kamera geçici olarak kullanılamıyor' uyarısı çıkar ve sürüş boyunca böyle kalabilir; Google tabanlı multimedya sistemli araçlarda görülür
 Alırken kontrol edin
 Geri vitese birkaç kez takıp kameranın her seferinde açıldığını kontrol edin; ayarlardan yazılım sürümüne bakın ve serviste şasi numarasıyla kamera yazılımı geri çağırmasının yapılıp yapılmadığını sorun
-Orta Orta ekranın donması ya da kendiliğinden yeniden başlaması 2021–2024 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) news.dealershipguy.com autoinformed.com
+Orta Orta ekranın donması ya da kendiliğinden yeniden başlaması 2021–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Orta ekran donar ya da kararıp yeniden başlar; bu sırada radyo sesi, navigasyon, klima ayarları, park sensörü ve sinyal sesleri kesilebilir, telefon bağlantısı kopar
 Alırken kontrol edin
 Test sürüşünde ekranı, navigasyonu, telefon bağlantısını ve klima ayarlarını 15-20 dakika kullanın; yazılımın güncel olup olmadığını serviste sorun
-S60 II (makyajlı) 2014–2018 8 sorun
-Kritik Kapı kilit mandalının kırılması (geri çağırma) 2014–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: volvocars.com volvocars.com lemberglaw.com tedlaw.com
+S60 II (makyajlı) 2014–2018 8 kayıt
+Kritik Geri çağırma: Kapı kilit mandalının kırılabileceği Yaklaşık üretim dönemi: 2014–2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kapı zor kapanır, kapandı sanılır ama tam kilitlenmez, kapı açık uyarısı yanar; sıcak iklimde mandal içindeki parça zayıflayıp kırılır ve kapı yolda açılabilir
 Alırken kontrol edin
 Dört kapıyı da birkaç kez kapatıp tam oturduğunu kontrol edin; serviste şasi numarasıyla kapı kilidi geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Ön emniyet kemeri bağlantı kablosunun yorulması (geri çağırma) 2014–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) consumerreports.org ( ABD pazarı verisi ) powernationtv.com
+Kritik Geri çağırma: Ön emniyet kemeri bağlantı kablosunun yorulabileceği Yaklaşık üretim dönemi: 2014–2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Koltuğun dış yanındaki lastik kılıf içinde duran çelik kablo zamanla yıpranır, kaza anında kemerin tutma gücü azalabilir; sürücü genelde fark etmez
 Alırken kontrol edin
 Ön koltukların dış yanındaki kemer bağlantı kablosunda yıpranma arayın; serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Elektronik park freninin kendiliğinden çözülmesi (geri çağırma) 2014–2015 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: honestjohn.co.uk carcomplaints.com ( ABD pazarı verisi ) autodaily.com.au
+Kritik Geri çağırma: Elektronik park freninin kendiliğinden çözülebileceği Yaklaşık üretim dönemi: 2014–2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Manuel vitesli ve start-stoplu araçlarda motor çalışırken vitese takınca el freni sürücü dokunmadan çözülebilir; park freni modülünün yazılım hatasıdır
 Alırken kontrol edin
 Manuel vitesli araçta serviste şasi numarasıyla park freni yazılım güncellemesinin yapılıp yapılmadığını sorun; eğimde el frenini çekip vitese takarak deneyin
-Kritik Yakıt göstergesinin yanlış seviye göstermesi (geri çağırma) 2014–2015 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: ccpc.ie hella.com whatcar.com
+Kritik Geri çağırma: Yakıt göstergesinin yanlış seviye gösterebileceği Yaklaşık üretim dönemi: 2014–2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Gösterge depoda yakıt var gösterirken yakıt biter, motor yolda teklemeye başlayıp durabilir
 Alırken kontrol edin
 Serviste şasi numarasıyla yakıt göstergesi geri çağırmasının yapılıp yapılmadığını sorun; depoyu doldurup göstergenin tam gösterdiğini ve yol bilgisayarının menzil hesabının tutarlı olduğunu kontrol edin
-Orta Kalorifer fanı güç modülünün arızalanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: volvohowto.com whatcar.com autoexpress.co.uk
+Orta Kalorifer fanı güç modülünün arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalorifer fanı kendiliğinden tam devre çıkar, ayara tepki vermez ve araç kapatılıp kilitlendikten sonra da çalışarak aküyü boşaltır
 Alırken kontrol edin
 Fanı tüm kademelerde çalıştırın, aracı kapatıp kilitledikten sonra fanın durduğunu kontrol edin
-Orta Açılır tavandan araç içine su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: justanswer.com go-parts.com au7o.io
+Orta Açılır tavandan araç içine su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağmurdan ya da yıkamadan sonra ön ayak boşluğunda ve tavan döşemesinde ıslaklık görülür; rüzgar deflektörü çevresinde ve tahliye kanallarında biriken kir suyun yolunu tıkar
 Alırken kontrol edin
 Açılır tavan varsa ayak boşluğu halısının altını ve A direği döşemesini ıslaklık için kontrol edin; tavan çevresine su döküp tahliye borularından aktığını görün
-Düşük Otomatik klimanın düzensiz çalışması ve orta konsol tuşlarının tepkisiz kalması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com volvoforums.com au7o.io
+Düşük Otomatik klimanın düzensiz çalışması ve orta konsol tuşlarının tepkisiz kalması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima ayarlanan sıcaklığı tutmaz, istenenden sıcak ya da soğuk üfler; klima ve ses sistemi tuşları ayara geç ya da hiç tepki vermez
 Alırken kontrol edin
 Klimayı farklı sıcaklıklarda ve otomatik modda 15 dakika çalıştırın, orta konsoldaki tüm tuşları tek tek deneyin
-Düşük Arka cam rezistansının çalışmaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk autopartspro.co.uk truedelta.com ( ABD pazarı verisi )
+Düşük Arka cam rezistansının çalışmaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arka cam ısıtma düğmesine basılınca buğu ve buz çözülmez ya da yalnız bir bölüm ısınır
 Alırken kontrol edin
 Soğuk camda arka cam ısıtmayı açıp birkaç dakika sonra camın tamamının ısındığını elle kontrol edin
-S60 II 2010–2013 7 sorun
-Kritik Kapı kilit mandalının kırılması (geri çağırma) 2010–2013 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com redriven.com
+S60 II 2010–2013 7 kayıt
+Kritik Geri çağırma: Kapı kilit mandalının kırılabileceği Yaklaşık üretim dönemi: 2010–2013 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kapı zor kapanır, kapandı sanılır ama tam kilitlenmez, kapı açık uyarısı yanar; sıcak iklimde mandal içindeki parça zayıflayıp kırılır ve kapı yolda açılabilir
 Alırken kontrol edin
 Dört kapıyı da birkaç kez kapatıp tam oturduğunu kontrol edin; serviste şasi numarasıyla kapı kilidi geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Ön emniyet kemeri bağlantı kablosunun yorulması (geri çağırma) 2010–2013 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) consumerreports.org ( ABD pazarı verisi ) autoblog.com
+Kritik Geri çağırma: Ön emniyet kemeri bağlantı kablosunun yorulabileceği Yaklaşık üretim dönemi: 2010–2013 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Koltuğun dış yanındaki lastik kılıf içinde duran çelik kablo zamanla yıpranır, kaza anında kemerin tutma gücü azalabilir; sürücü genelde fark etmez
 Alırken kontrol edin
 Ön koltukların dış yanındaki kemer bağlantı kablosunda yıpranma arayın; serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Elektronik park freninin kendiliğinden çözülmesi (geri çağırma) 2011–2013 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: honestjohn.co.uk carcomplaints.com ( ABD pazarı verisi ) autodaily.com.au
+Kritik Geri çağırma: Elektronik park freninin kendiliğinden çözülebileceği Yaklaşık üretim dönemi: 2011–2013 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Manuel vitesli ve start-stoplu araçlarda motor çalışırken vitese takınca el freni sürücü dokunmadan çözülebilir; park freni modülünün yazılım hatasıdır
 Alırken kontrol edin
 Manuel vitesli araçta serviste şasi numarasıyla park freni yazılım güncellemesinin yapılıp yapılmadığını sorun; eğimde el frenini çekip vitese takarak deneyin
-Orta Kalorifer fanı güç modülünün arızalanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: ccpc.ie hella.com whatcar.com
+Orta Kalorifer fanı güç modülünün arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalorifer fanı kendiliğinden tam devre çıkar, ayara tepki vermez ve araç kapatılıp kilitlendikten sonra da çalışarak aküyü boşaltır
 Alırken kontrol edin
 Fanı tüm kademelerde çalıştırın, aracı kapatıp kilitledikten sonra fanın durduğunu kontrol edin
-Orta Açılır tavandan araç içine su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: go-parts.com volvoforums.com au7o.io
+Orta Açılır tavandan araç içine su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağmurdan ya da yıkamadan sonra ön ayak boşluğunda ve tavan döşemesinde ıslaklık görülür; rüzgar deflektörü çevresinde ve tahliye kanallarında biriken kir suyun yolunu tıkar
 Alırken kontrol edin
 Açılır tavan varsa ayak boşluğu halısının altını ve A direği döşemesini ıslaklık için kontrol edin; tavan çevresine su döküp tahliye borularından aktığını görün
-Düşük Otomatik klimanın düzensiz çalışması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com au7o.io
+Düşük Otomatik klimanın düzensiz çalışması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima ayarlanan sıcaklığı tutmaz, istenenden sıcak ya da soğuk üfler, ayar değişikliklerine geç ya da hiç tepki vermez
 Alırken kontrol edin
 Klimayı farklı sıcaklıklarda ve otomatik modda 15 dakika çalıştırıp hava çıkışlarının ayara uyduğunu kontrol edin
-Düşük Arka cam rezistansının çalışmaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk autopartspro.co.uk
+Düşük Arka cam rezistansının çalışmaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arka cam ısıtma düğmesine basılınca buğu ve buz çözülmez ya da yalnız bir bölüm ısınır
 Alırken kontrol edin
 Soğuk camda arka cam ısıtmayı açıp birkaç dakika sonra camın tamamının ısındığını elle kontrol edin
-S60 I (makyajlı) 2005–2009 6 sorun
-Kritik Sürücü hava yastığı şişiricisinin parçalanma riski (geri çağırma) 2005–2009 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com redriven.com
+S60 I (makyajlı) 2005–2009 6 kayıt
+Kritik Geri çağırma: Sürücü hava yastığı şişiricisinin parçalanma riski Yaklaşık üretim dönemi: 2005–2009 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü fark etmez; uzun süre sıcak ve nemli ortamda kalan şişiricinin yakıtı bozulur, kaza anında şişirici parçalanıp metal parçalar kabine savrulabilir
 Alırken kontrol edin
 Yetkili Volvo servisinde şasi numarasıyla sürücü hava yastığı geri çağırmasının yapılıp yapılmadığını sorun; yapılmadıysa değişim ücretsizdir
-Yüksek Merkezi elektronik modüle (CEM) ön cam altından su girmesi 2005–2006 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) nbcnews.com australiancar.reviews
+Yüksek Merkezi elektronik modüle (CEM) ön cam altından su girmesi 2005–2006 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Farlar kapanmaz, araç çalışmaz ya da gösterge, ses sistemi, kilit ve fren uyarılarında aynı anda rastgele arızalar başlar; modül ve kabloları paslanır
 Alırken kontrol edin
 Ön cam altındaki plastik kapak altında su izi ve pas olup olmadığına baktırın; Volvo arıza tespit cihazıyla iletişim arızalarını okutun, su yalıtım düzeltmesinin yapılıp yapılmadığını sorun
-Yüksek ABS beyninin lehim çatlağıyla arızalanması 2005–2007 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: d5t5.com volvo-p2-stuff.blogspot.com vehicleservicepros.com
+Yüksek ABS beyninin lehim çatlağıyla arızalanması 2005–2007 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 ABS, STC ve fren uyarı lambaları rastgele yanar, hız göstergesi durur; normal fren çalışır ama ABS devreden çıkar
 Alırken kontrol edin
 Test sürüşünde hız göstergesinin sürekli çalıştığını ve ABS lambasının yanmadığını kontrol edin; Volvo arıza tespit cihazıyla ABS beyni kayıtlarını okutun
-Orta Kalorifer fanı güç modülünün arızalanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: go-parts.com d5t5.com
+Orta Kalorifer fanı güç modülünün arızalanması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Fan kendiliğinden tam devre çıkar ve ayara tepki vermez, araç kapatıldıktan sonra da çalışmaya devam eder ya da hiç çalışmaz
 Alırken kontrol edin
 Fanı tüm kademelerde çalıştırın, kontak kapatıldıktan sonra fanın durduğunu kontrol edin
-Orta Ön salıncak burçları, amortisör takozları ve viraj demiri lastiklerinin erken aşınması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: volvoforums.com volvoforums.com fcpeuro.com
+Orta Ön salıncak burçları, amortisör takozları ve viraj demiri lastiklerinin erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan tıkırtı ve vuruntu gelir, direksiyon boşlaşır, ön lastikler düzensiz aşınır
 Alırken kontrol edin
 Bozuk yolda ve hız kesicilerde yavaş geçerek ön takımı dinleyin; lifte alıp salıncak burçlarını ve amortisör üst takozlarını kontrol ettirin
-Düşük Radyo ve CD çaların (HU-650 / HU-850) arızalanması 2005–2008 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autos.ca breakerlink.com fcpeuro.com
+Düşük Radyo ve CD çaların (HU-650 / HU-850) arızalanması 2005–2008 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Ekran açılır ama ses gelmez, hoparlörlerden cızırtı ve patlama sesi gelir, ekran aydınlatması söner ya da akü değişiminden sonra cihaz açılmaz
 Alırken kontrol edin
 Radyoyu ve CD'yi tüm hoparlörlerden ses gelene kadar 10-15 dakika çalıştırın, ekran aydınlatmasını gece kontrol edin
-Tüm nesillerde (motor ve şanzıman) 37 sorun
-VEA-2.0D motorunda · 4
-Kritik Plastik emme manifoldunun erimesi (geri çağırma) 2014–2019 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: d5t5.com volvoforums.com brickboard.com volvoforums.com
+Motor ve şanzıman sorunları 36 kayıt
+VEA-2.0D motorunda 4 kayıt
+Kritik Geri çağırma: Plastik emme manifoldunun eriyebileceği Yaklaşık üretim dönemi: 2014–2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 EGR'den gelen is manifoldda birikir; arıza lambası, güç kaybı, nadiren motor bölmesinde yangın
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun, soğutma suyu eksiliyor mu bakın
-Yüksek EGR valfi ve soğutucusunun tıkanması 80.000–145.000 km Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: jalopnik.com am-online.com fleetnews.co.uk car-recalls.eu
+Yüksek EGR valfi ve soğutucusunun tıkanması 80.000–145.000 km Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Arıza lambası, düşük devirde tekleme, zaman zaman acil mod; geri çağırma yapılmış araçlarda da tekrarlar
 Alırken kontrol edin
 EGR arıza kayıtlarını okutun, EGR ya da manifold değişim faturalarını isteyin
-Orta AdBlue sistemi ve NOx sensörü arızası 2018–2020 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: volvoforums.org.uk volvoforums.org.uk volvoforums.org.uk
+Orta AdBlue sistemi ve NOx sensörü arızası 2018–2020 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Arıza lambası, depo doluyken AdBlue boş uyarısı; ileri durumda motor çalışmayabilir
 Alırken kontrol edin
 Arıza kayıtlarını okutun, motor beyni yazılımının güncel olup olmadığını sorun
-Orta Ani kalkış destek sisteminde hava tankı hortumunun patlaması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sicurauto.it volvoforums.org.uk volvoforums.org.uk
+Orta Ani kalkış destek sisteminde hava tankı hortumunun patlaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor bölmesinden yüksek patlama sesi, düşük devirde çekiş kaybı
 Alırken kontrol edin
 2000 devrin altında hızlanmayı deneyin, arıza kayıtlarını okutun
-D5244T-2.4D5 motorunda · 5
-Kritik Yardımcı kayış gergisinin erken aşınması 2007–2009 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: volvoforums.org.uk minbilkoll.se autobiz.ie
+D5244T-2.4D5 motorunda 5 kayıt
+Kritik Yardımcı kayış gergisinin erken aşınması 2007–2009 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor önünden ses, direksiyon ağırlaşır; kopan kayış triger kayışına dolanıp motoru ağır hasara uğratabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; yardımcı ve triger kayışı değişim faturalarını isteyin
-Yüksek Enjektör aşınması ve enjektör contası kaçağı 150.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: goauto.com.au volvoforums.org.uk carchecker.pro
+Yüksek Enjektör aşınması ve enjektör contası kaçağı 150.000 km sonrası Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Soğukta zor çalışma ve titrek rölanti, duman; enjektör çevresinde siyah kurum birikir
 Alırken kontrol edin
 Arıza tespit cihazıyla enjektör sapma değerlerine baktırın, enjektör yuvalarında siyah kurum arayın
-Yüksek Volan arkasındaki krank tapasının düşmesi (ilk üretim) 2001–2005 Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carchecker.pro volvoforums.org.uk volvoforums.org.uk
+Yüksek Volan arkasındaki krank tapasının düşmesi (ilk üretim) 2001–2005 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Motor ile şanzıman birleşiminden yağ damlar; tapa düşerse yağ kısa sürede tamamen boşalabilir
 Alırken kontrol edin
 Şanzıman çanı altındaki tahliye deliğinde yağ izi arayın, tapanın yenilenip yenilenmediğini sorun
-Orta Emme kelebeği kolunun kopması ve emme kurumlanması 2005–2009 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: volvoforums.org.uk volvoforums.org.uk
+Orta Emme kelebeği kolunun kopması ve emme kurumlanması 2005–2009 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Motor arıza uyarısı çıkar, çekiş düşer, rölanti dalgalanır; kurumlanan kelebekler sıkışabilir
 Alırken kontrol edin
 Emme manifoldu üstündeki kelebek kolunu gözle kontrol ettirin, arıza kayıtlarını okutun; EGR temizliği geçmişini sorun
-Orta Intercooler ve turbo hortumlarının yarılması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: skandix.de volvoforums.org.uk volvoforums.org.uk
+Orta Intercooler ve turbo hortumlarının yarılması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Hızlanırken üfleme sesi, ani güç kaybı ve arıza lambası; intercooler altında yağlı iz
 Alırken kontrol edin
 Intercooler altında ve hortum bağlantılarında yağ izi arayın, turbo basınç testi yaptırın
-Sigma-1.6EcoBoost motorunda · 1
-Kritik Yetersiz soğutma, silindir kapağı çatlağı ve yağ kaçağı (geri çağırma) Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: volvoforums.org.uk volvoforums.org.uk
+Sigma-1.6EcoBoost motorunda 1 kayıt
+Kritik Geri çağırma: Yetersiz soğutma nedeniyle silindir kapağının çatlayabileceği ve yağ kaçağı olabileceği Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Hararet, soğutma suyu eksilmesi; kapak çatlarsa yağ kaçar, motor bölmesinde duman ve yangın riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırmanın yapılıp yapılmadığını sorun; hararet geçmişini ve soğutma suyu seviyesini kontrol edin
-VEA-2.0T motorunda · 1
-Yüksek Piston segmanı kusuruyla yüksek yağ tüketimi 70.000–100.000 km 2015–2016 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volvo yetkili servisinden öğrenin.
+Kaynaklar: goauto.com.au ( Ford, aynı motor ailesi ) expressandstar.com ( Ford, aynı motor ailesi )
+VEA-2.0T motorunda 1 kayıt
+Yüksek Piston segmanı kusuruyla yüksek yağ tüketimi 70.000–100.000 km 2015–2016 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor yağı hızla azalır, düşük yağ uyarısı yanar; ihmal edilirse piston ve silindir hasar görür
 Alırken kontrol edin
 Servis kayıtlarında sık yağ ilavesi ya da piston ve segman değişimi olup olmadığını sorun; test sürüşü öncesi ve sonrası yağ seviyesine bakın
-B5204T-2.0T motorunda · 2
-Yüksek Elektronik gaz kelebeği arızası 2001–2004 Onarım maliyeti orta
-Belirtiler
-Motor aniden güç keser ve acil moda geçer, rölanti dalgalanır, arıza lambası yanar
-Alırken kontrol edin
-Gaz kelebeği ünitesinin değiştirilip değiştirilmediğini sorun; test sürüşünde ani güç kaybı ve rölanti dalgalanmasına dikkat edin
-Orta Karter havalandırma sisteminin (yağ buharı tutucu) tıkanması Onarım maliyeti orta
-Belirtiler
-Keçe ve contalardan yağ kaçağı başlar, emme tarafında ve turbo çevresinde yağ izi görülür, yağ tüketimi artar
-Alırken kontrol edin
-Motor üstünde, emme manifoldu ve turbo çevresinde yağ izi arayın; havalandırma sisteminin değişim kaydını sorun
-DV6-1.6TDCi motorunda · 4
-Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro thevolvolife.com carcomplaints.com ( ABD pazarı verisi )
+DV6-1.6TDCi motorunda 4 kayıt
+Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, turbodan ıslık sesi, mavi duman; kök neden giderilmezse yeni takılan turbo da kısa sürede bozulur
 Alırken kontrol edin
 Yağ değişim kayıtlarına bakın; turbo değiştiyse yağ besleme hatları ve karter süzgecinin de yenilendiğini sorun
-Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pmmonline.co.uk nissens.com fiches-auto.fr
+Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor üstünde siyah kurum birikir, tıslama sesi ve egzoz kokusu gelir; kaçan gaz motor yağını kirletir
 Alırken kontrol edin
 Motor kapağını kaldırıp enjektör diplerinde kurum ve yağlı kir olup olmadığına bakın
-Orta EGR valfi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: nissens.com fiches-auto.fr
+Orta EGR valfi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç acil moda geçer, güç düşer, rölanti bozulur ve arıza lambası yanar
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com ( Ford, aynı motor ailesi ) fiches-auto.fr
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarı lambası yanar, güç kısılır; yakıt yağa karışır, yağ seviyesi yükselir ve rölanti devri artar
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına, filtre katkı sıvısının zamanında yenilendiğine bakın
-SI6-3.0T motorunda · 3
-Yüksek Piston segmanı kusuruyla yağ tüketimi 2010–2013 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com ( Ford, aynı motor ailesi ) fiches-auto.fr
+SI6-3.0T motorunda 3 kayıt
+Yüksek Piston segmanı kusuruyla yağ tüketimi 2010–2013 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Bin kilometrede yarım ila bir litre yağ eksilir, düşük yağ uyarısı yanar
 Alırken kontrol edin
 Servis kayıtlarında yağ ilavesi ya da piston ve segman değişimi olup olmadığını sorun; 2013 ortasından sonra üretilen motorlar revize parçalı
-Orta Yağ buharı tutucusunun (karter havalandırması) tıkanması 80.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com
+Orta Yağ buharı tutucusunun (karter havalandırması) tıkanması 80.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor bölmesinden ıslık sesi gelir, yağ tüketimi artar, arıza lambası yanabilir
 Alırken kontrol edin
 Rölantide motor bölmesinden ıslık sesi gelip gelmediğini dinleyin; parçanın değişim kaydını sorun
-Düşük Vakum pompasından yağ kaçağı 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com
+Düşük Vakum pompasından yağ kaçağı 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motorun yan tarafında vakum pompası ve zincir kapağı çevresinde yağ sızıntısı görülür
 Alırken kontrol edin
 Motor altına ve zincir kapağı çevresine yağ izi için bakın
-MZR-2.0EcoBoost motorunda · 4
-Yüksek Triger zinciri ve gergi aşınması 80.000–120.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com
+MZR-2.0EcoBoost motorunda 4 kayıt
+Yüksek Triger zinciri ve gergi aşınması 80.000–120.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniyeden yarım dakikaya kadar tıkırtı; zincir atlarsa motor hasar görür
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin
-Orta Turbo arızası 120.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro go-parts.com lrenginespecialists.co.uk
+Orta Turbo arızası 120.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, yükte ıslık sesi, mavi duman, motor arıza lambası
-Düşük Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro lrenginespecialists.co.uk
+Düşük Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Düzensiz rölanti, yükte tutukluk, güç kaybı, ara sıra tekleme
-Düşük Karter havalandırma valfi arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro lrenginespecialists.co.uk
+Düşük Karter havalandırma valfi arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ kaçağı, yağ tüketiminde artış, buji kirlenmesi ve tekleme
-DuratecST-2.5T motorunda · 3
-Yüksek Silindir gömleğinin çatlaması 2005–2008 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro lrenginespecialists.co.uk
+DuratecST-2.5T motorunda 3 kayıt
+Yüksek Silindir gömleğinin çatlaması 2005–2008 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tekleme, egzozdan beyaz duman, su eksilmesi; yağ kapağı altında mayonez görünümlü tortu
 Alırken kontrol edin
 Yağ kapağının altına ve su seviyesine bakın; motorun ayarlı olup olmadığını sorun
-Orta Yağ filtre yuvası diyaframının yırtılması 2005–2008 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pistonheads.com ( Ford, aynı motor ailesi ) fastcar.co.uk ( Ford, aynı motor ailesi ) carchecker.pro ( Ford, aynı motor ailesi )
+Orta Yağ filtre yuvası diyaframının yırtılması 2005–2008 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide ıslık sesi duyulur; karter vakumu artar, keçelerden yağ kaçar, yağ trigere ulaşırsa motor hasar görebilir
 Alırken kontrol edin
 Rölantide yağ çubuğunu çekin; ıslık kesiliyorsa diyafram yırtıktır
-Orta Turbo basınç kontrol valfinin bozulması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pistonheads.com ( Ford, aynı motor ailesi ) fastcar.co.uk ( Ford, aynı motor ailesi ) carchecker.pro ( Ford, aynı motor ailesi )
+Orta Turbo basınç kontrol valfinin bozulması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Güç kesilir, turbo basıncı düzensiz dalgalanır ya da yükselmez
 Alırken kontrol edin
 Basınç göstergesinin hızlanmada yarıyı rahatça geçtiğini kontrol edin
-VEA-2.0T-MHEV motorunda · 1
-Orta 48 V batarya ve marş jeneratörü şarj arızası 2020–2024 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pistonheads.com ( Ford, aynı motor ailesi ) fastcar.co.uk ( Ford, aynı motor ailesi ) carchecker.pro ( Ford, aynı motor ailesi )
+VEA-2.0T-MHEV motorunda 1 kayıt
+Orta 48 V batarya ve marş jeneratörü şarj arızası 2020–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Şarj ya da batarya uyarısı, dur-kalk sistemi devre dışı, arıza lambası; bazen motor çalışmaz
 Alırken kontrol edin
 Arıza kayıtlarını okutun, 12 V ve 48 V bataryayı test ettirin, yazılımın güncel olduğunu sorun
-B5244T5-2.4T5 motorunda · 1
-Orta Karter havalandırma sisteminin (yağ buharı tutucu) tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi )
+B5244T5-2.4T5 motorunda 1 kayıt
+Orta Karter havalandırma sisteminin (yağ buharı tutucu) tıkanması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Keçe ve contalardan yağ kaçağı başlar, emme tarafında ve turbo çevresinde yağ izi görülür, yağ tüketimi artar
 Alırken kontrol edin
 Motor üstünde, emme manifoldu ve turbo çevresinde yağ izi arayın; havalandırma sisteminin değişim kaydını sorun
-D5204T-2.0D motorunda · 1
-Orta Partikül filtresinin dolması 100.000 km sonrası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: matthewsvolvosite.com thevolvolife.com
+D5204T-2.0D motorunda 1 kayıt
+Orta Partikül filtresinin dolması 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi ya da motor performansı düşük uyarısı yanar, araç çekişten düşer
 Alırken kontrol edin
 Aracın çoğunlukla şehir içinde mi kullanıldığını sorun; test sürüşünde uyarı mesajlarına bakın
-5 ileri Geartronic şanzımanında · 1
-Yüksek Sert vites geçişi, kayma ve şanzıman beyni arızası 2001–2007 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro fiches-auto.fr whatcar.com
+B5204T-2.0T motorunda 1 kayıt
+Orta Karter havalandırma sisteminin (yağ buharı tutucu) tıkanması Onarım maliyeti orta Kullanıcı bildirimleri
+Belirtiler
+Keçe ve contalardan yağ kaçağı başlar, emme tarafında ve turbo çevresinde yağ izi görülür, yağ tüketimi artar
+Alırken kontrol edin
+Motor üstünde, emme manifoldu ve turbo çevresinde yağ izi arayın; havalandırma sisteminin değişim kaydını sorun
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: matthewsvolvosite.com thevolvolife.com
+5 ileri Geartronic şanzımanında 1 kayıt
+Yüksek Sert vites geçişi, kayma ve şanzıman beyni arızası 2001–2007 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta ve vites geçişlerinde vuruntu, gecikmeli ya da kayan vites; ilerlerse şanzıman tek viteste kalır
 Alırken kontrol edin
 Soğuk ve sıcak şanzımanla dur-kalk trafikte vites geçişlerini deneyin; yazılım güncellemesi ve şanzıman yağı değişim kaydını sorun
-6 ileri Geartronic şanzımanında · 2
-Yüksek Valf gövdesi ve selenoid aşınması 150.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io youcanic.com transmissiondigest.com
+6 ileri Geartronic şanzımanında 2 kayıt
+Yüksek Valf gövdesi ve selenoid aşınması 150.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 İkiden üçe ve birden ikiye sert geçiş, devir fırlaması, düşük hızda titreme
 Alırken kontrol edin
 Sıcak şanzımanla dur-kalk trafikte vites geçişlerini deneyin; şanzıman yağı değişim kaydını isteyin
-Düşük Soğuk çalıştırmada ve vitese alırken sert geçiş (yazılım) 2007–2013 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: volvoforums.org.uk transmissiondigest.com automotivetechinfo.com
+Düşük Soğuk çalıştırmada ve vitese alırken sert geçiş (yazılım) 2007–2013 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Boştan sürüşe alırken vuruntu, soğukken kayma ya da sert geçiş; şanzıman beyni güncellemesiyle giderilir
 Alırken kontrol edin
 Serviste şanzıman beyni yazılım sürümünü sorun
-6 ileri PowerShift şanzımanında · 3
-Yüksek Kavrama damper parçalarının kırılması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi )
+6 ileri PowerShift (GETRAG-6DCT450) şanzımanında 3 kayıt
+Yüksek Kavrama damper parçalarının kırılması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kırılan plastik parçalar yağa karışır; vites takılı kalır ya da girmez, geri vites çalışmayabilir
 Alırken kontrol edin
 Şanzıman yağ ve filtre değişim kayıtlarını sorun; kayıt yoksa uzak durun
-Yüksek Şanzıman beyni valflerinin tıkanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de ( Ford, aynı şanzıman ) fordwreckers.com.au
+Yüksek Şanzıman beyni valflerinin tıkanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sert ya da sarsıntılı geçişler, bazı viteslerin kaybolması, şanzıman acil moda geçer
 Alırken kontrol edin
 Sıcak motorda dur-kalk trafikte bütün vitesleri deneyin; 60 bin km'de yağ değişimi yapılmış olsun
-Orta Ön kapak ve giriş mili keçesinden yağ kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de ( Ford, aynı şanzıman ) carchecker.pro ( Ford, aynı şanzıman ) carwiki.de ( Ford, aynı şanzıman )
+Orta Ön kapak ve giriş mili keçesinden yağ kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Şanzıman altında yağ izi; yağ kavramaya ulaşınca kavrama kayar
 Alırken kontrol edin
 Şanzıman ile motor birleşim yerinde yağ izi arayın
-8 ileri Geartronic şanzımanında · 1
-Düşük Park, geri ve sürüşe alırken sert geçiş (yazılım) 2017–2021 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de ( Ford, aynı şanzıman ) carwiki.de ( Ford, aynı şanzıman )
+8 ileri Geartronic şanzımanında 1 kayıt
+Düşük Park, geri ve sürüşe alırken sert geçiş (yazılım) 2017–2021 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Vites koluyla P, R ve D arasında geçerken vuruntu, frenlerken sert vites düşürme; yazılım güncellemesiyle giderilir
 Alırken kontrol edin
 Serviste motor ve şanzıman beyni yazılım sürümünü sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

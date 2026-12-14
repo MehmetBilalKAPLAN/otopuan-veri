@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/hyundai-i10/kronik-sorunlar
 
-Hyundai i10 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Hyundai i10 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Hyundai i10 Kronik Sorunları
-5 nesil · 6 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Hyundai i10 Bilinen Sorunlar
+5 nesil · 6 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Hyundai i10
 Hyundai i10 genel bakış
@@ -79,177 +80,242 @@ i10 IA 2013–2016 1.0 D-CVVT
 i10 PA 2008–2011 1.1
 1.1 CRDi
 Hyundai i10 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 31 Değerlendirmeler Dokümanlar
-Hyundai i10 Kronik Sorunları
-31 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 31 Değerlendirmeler Dokümanlar
+Hyundai i10 Bilinen Sorunlar ve Geri Çağırmalar
+28 bilinen sorun · 3 geri çağırma · önem sırasıyla · nesle göre
 6 kritik 10 yüksek 10 orta 5 düşük
-i10 AC3 makyajlı 2023–2025 1 i10 AC3 2020–2023 4 i10 IA makyajlı 2016–2019 3 i10 IA 2013–2016 5 i10 PA 2008–2011 7 Tüm nesiller 11
-i10 AC3 makyajlı 2023–2025 1 sorun
-Kritik Yakıt deposunda üretim hatası (geri çağırma) 2024–2024 Onarım maliyeti orta
+i10 AC3 makyajlı 2023–2025 1 i10 AC3 2020–2023 4 i10 IA makyajlı 2016–2019 3 i10 IA 2013–2016 5 i10 PA 2008–2011 7 Motor ve şanzıman 11
+i10 AC3 makyajlı 2023–2025 1 kayıt
+Kritik Geri çağırma: Yakıt deposunda üretim hatası olabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Depodaki üretim hatası nedeniyle yakıt sızabilir; araç altında ya da depo çevresinde benzin kokusu ve damlama görülür, yangın riski oluşur
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 51DT09 kodlu geri çağırmanın yapılıp yapılmadığını sorun; 2–25 Ekim 2024 üretimi araçlar kapsamda. Araç altında yakıt izi ve koku olup olmadığına bakın
-i10 AC3 2020–2023 4 sorun
-Kritik Yakıt pompası arızası (geri çağırma) 2021–2023 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de gebrauchtwagenberater.de
+i10 AC3 2020–2023 4 kayıt
+Kritik Geri çağırma: Yakıt pompasının arızalanabileceği Yaklaşık üretim dönemi: 2021–2023 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Yakıt pompasının içindeki pervane şişerek basınç düşer; motor arıza lambası yanar, motor seyir halinde stop edebilir ya da hiç çalışmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 61DT01 kodlu geri çağırmanın yapılıp yapılmadığını sorun; Kasım 2021 – Nisan 2023 arası üretilen araçlar kapsamda
-Kritik Emniyet kemeri gerdiricisinin kusurlu olması (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu honestjohn.co.uk oeamtc.at carwiki.de
+Kritik Geri çağırma: Emniyet kemeri gerdiricisinin kusurlu olabileceği Yaklaşık üretim dönemi: 2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Günlük kullanımda belirti vermez; kaza anında emniyet kemeri gerdiricisi doğru çalışmayabilir ve yaralanma riski artar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 21DT02 kodlu geri çağırmanın yapılıp yapılmadığını sorun; Eylül – Ekim 2020 üretimi araçlar kapsamda
-Yüksek El freninin zayıf tutması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com car-recalls.eu gebrauchtwagenberater.de
+Yüksek El freninin zayıf tutması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni çekildiğinde araç eğimde tam tutmaz, kol fazla yukarı kalkar; muayenede el freni etkisi yetersiz bulunur
 Alırken kontrol edin
 Eğimde el frenini çekip aracın kımıldamadığını kontrol edin; kolun kaç diş kalktığına bakın, gerekiyorsa el freni ayarı ve arka fren kontrolü yaptırın
-Yüksek Direksiyon sisteminde boşluk ve kusur Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de gebrauchtwagenberater.de
+Yüksek Direksiyon sisteminde boşluk ve kusur Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Muayenede direksiyon sisteminden kusur yazılır; direksiyonda boşluk ya da düşük hızda tıkırtı hissedilebilir
 Alırken kontrol edin
 Lifte kaldırtıp direksiyon kutusu körüklerini ve rot başlarını kontrol ettirin; muayene raporunda direksiyon notu olup olmadığına bakın
-i10 IA makyajlı 2016–2019 3 sorun
-Yüksek Fren disklerinin paslanması ve erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de gebrauchtwagenberater.de carwiki.de
+i10 IA makyajlı 2016–2019 3 kayıt
+Yüksek Fren disklerinin paslanması ve erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede sürtme ve gıcırtı sesi gelir, özellikle arka disklerde düşük kilometrede bile derin pas ve oyuklar oluşur
 Alırken kontrol edin
 Jant aralarından disk yüzeylerine bakın, kenarda kalın pas halkası ve oluk olup olmadığını kontrol edin; servis kayıtlarında fren değişimlerini sorun
-Yüksek El freninin yapışması ve sertleşmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autozine.nl honestjohn.co.uk autobild.de
+Yüksek El freninin yapışması ve sertleşmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni indirildikten sonra arka tekerlekler sürtünür ya da kilitli kalır; el freni kolu sertleşir, nadiren el freni teli kopar
 Alırken kontrol edin
 El frenini birkaç kez çekip indirin, kolun rahat hareket ettiğine ve aracın serbestçe yuvarlandığına bakın; eğimde aracı tutup tutmadığını deneyin
-Yüksek Direksiyon kutusu ve körüğü arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autozine.nl honestjohn.co.uk autobild.de
+Yüksek Direksiyon kutusu ve körüğü arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Direksiyon kutusu körüğü yerinden çıkar ya da yırtılır, direksiyonda boşluk ya da tıkırtı hissedilir; araç muayeneden kusurla döner
 Alırken kontrol edin
 Lifte kaldırtıp direksiyon kutusu körüklerinin yerinde ve sağlam olduğunu, rot başlarında boşluk olmadığını kontrol ettirin
-i10 IA 2013–2016 5 sorun
-Yüksek Fren disklerinin paslanması ve erken aşınması 25.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autozine.nl autobild.de cargarages.co.uk
+i10 IA 2013–2016 5 kayıt
+Yüksek Fren disklerinin paslanması ve erken aşınması 25.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede sürtme ve gıcırtı sesi gelir, özellikle arka disklerde derin pas ve oyuklar oluşur; disk ve balatalar 25-30 bin km civarında değişim isteyebilir
 Alırken kontrol edin
 Jant aralarından disk yüzeylerine bakın, kenarda kalın pas halkası ve oluk olup olmadığını kontrol edin; servis kayıtlarında fren değişimlerini sorun
-Yüksek El freninin yapışması ve sertleşmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: honestjohn.co.uk autozine.nl autobild.de assets.adac.de
+Yüksek El freninin yapışması ve sertleşmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni indirildikten sonra arka tekerlekler sürtünür ya da kilitli kalır, ilk harekette çatırtı duyulur; el freni kolu sertleşir, nadiren el freni teli kopar
 Alırken kontrol edin
 El frenini birkaç kez çekip indirin, kolun rahat hareket ettiğine ve aracın serbestçe yuvarlandığına bakın; eğimde aracı tutup tutmadığını deneyin
-Yüksek Direksiyon kutusu ve körüğü arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: honestjohn.co.uk honestjohn.co.uk autobild.de autozine.nl
+Yüksek Direksiyon kutusu ve körüğü arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Direksiyonda boşluk ya da tıkırtı hissedilir; direksiyon kutusu körüğü yerinden çıkar ya da yırtılır, araç muayeneden kusurla döner
 Alırken kontrol edin
 Lifte kaldırtıp direksiyon kutusu körüklerini ve rot başlarını kontrol ettirin; düz yolda direksiyonda boşluk olup olmadığını deneyin
-Orta Akünün boşalması 2014–2015 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de cargarages.co.uk carwiki.de
+Orta Akünün boşalması 2014–2015 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa mesafe kullanımında ya da birkaç gün beklemede araç çalışmaz; merkezi kilit tepki vermeyebilir
 Alırken kontrol edin
 Akünün üretim tarihine ve test sonucuna baktırın; araç bir süre bekledikten sonra ilk çalıştırmayı kendiniz yapın
-Düşük LED gündüz farının yanmaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: assets.adac.de car-recalls.eu carwiki.de
+Düşük LED gündüz farının yanmaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön tampondaki LED gündüz farlarından biri yanmaz; far ünite halinde değişir ve tampon sökülmeden ulaşılamaz
 Alırken kontrol edin
 Kontak açıkken iki gündüz farının da eşit yandığını kontrol edin; LED gündüz farı Türkiye'de üst donanımlarda (Elite) vardır
-i10 PA 2008–2011 7 sorun
-Kritik Fren borularının paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk honestjohn.co.uk
+i10 PA 2008–2011 7 kayıt
+Kritik Fren borularının paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Fren pedalı yumuşar ya da derine iner, fren hidroliği eksilir; ileri aşamada boru delinir ve fren etkisi kaybolur. Araç muayenede ağır kusurdan kalır
 Alırken kontrol edin
 Aracı lifte kaldırtıp alttaki metal fren borularını, özellikle arka aks ve yakıt deposu çevresinde pas, kabarma ve sızıntı için kontrol ettirin
-Kritik Elektrikli direksiyon desteğinin kesilmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: t-online.de autobild.de cargarages.co.uk
+Kritik Elektrikli direksiyon desteğinin kesilmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Göstergede EPS (elektrikli direksiyon) uyarı lambası yanar, direksiyon birden ağırlaşır; kontak kapatılıp açılınca bir süre düzelebilir, sonra tekrarlar
 Alırken kontrol edin
 Kontak açılınca EPS lambasının söndüğünü görün; park manevrasında direksiyonu iki yöne tam çevirip ağırlaşma, takılma ya da ses olup olmadığını kontrol edin
-Yüksek Arka frenlerin yapışması ve fren etkisinin düşmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de team-bhp.com startmycar.com
+Yüksek Arka frenlerin yapışması ve fren etkisinin düşmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Birkaç gün park halinde kalan araçta arka tekerlekler kilitli kalır, ilk harekette çatırtı duyulur; zamanla arka frenler tam bırakmaz, fren verimi düşer
 Alırken kontrol edin
 Bekletilmiş araçta ilk kalkışta arkadan ses gelip gelmediğine bakın; muayene raporundaki fren notlarını okuyun, arka kampanaları açtırıp pas ve yapışma kontrolü yaptırın
-Orta Rotil tozluklarının yırtılması ve aks bağlantılarında boşluk 90.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autozine.nl honestjohn.co.uk assets.adac.de
+Orta Rotil tozluklarının yırtılması ve aks bağlantılarında boşluk 90.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön takımdan tıkırtı ve vuruntu sesi gelir, direksiyonda boşluk hissedilir; yırtık tozluktan su ve toz girince rotil hızla aşınır
 Alırken kontrol edin
 Lifte kaldırtıp ön rotil tozluklarını, salıncak burçlarını ve aks bağlantılarını kontrol ettirin; bozuk yolda düşük hızda ses dinleyin
-Orta Akünün boşalması ve akü kutup başlarının temassızlığı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk autozine.nl assets.adac.de autobild.de
+Orta Akünün boşalması ve akü kutup başlarının temassızlığı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç birkaç gün beklediğinde çalışmaz ya da marş zayıf döner; kutup başı temassızlığında gösterge lambaları titrer, araç yolda stop edebilir
 Alırken kontrol edin
 Akünün yaşına ve test cihazıyla şarj durumuna baktırın; kutup başlarının sıkı ve oksitsiz olduğunu kontrol edin
-Orta Stop, park ve plaka lambalarının yanmaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: assets.adac.de gebrauchtwagenberater.de autopartspro.co.uk
+Orta Stop, park ve plaka lambalarının yanmaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arka stop, park ya da plaka lambası yanmaz; muayenede kusur olarak yazılır, ampul değişiminden sonra sorun tekrar edebilir
 Alırken kontrol edin
 Biri frene basarken tüm arka lambaları dışarıdan kontrol edin; park ve plaka lambalarını yakın, arka lamba soketlerinde kararma ve pas olup olmadığına bakın
-Düşük Far yükseklik ayarının kendiliğinden bozulması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk autozine.nl t-online.de autobild.de
+Düşük Far yükseklik ayarının kendiliğinden bozulması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa farlar fazla yukarı ya da aşağı bakar; karşıdan gelenleri rahatsız eder ya da yolu az aydınlatır, ayar düğmesi beklenen tepkiyi vermez
 Alırken kontrol edin
 Karanlıkta düz bir duvara karşı far yüksekliğine bakın; far ayar düğmesini tüm kademelerde deneyip farların hareket ettiğini görün
-Tüm nesillerde (motor ve şanzıman) 11 sorun
-EPSILON-1.1MPI motorunda · 4
-Kritik Krank dişlisi cıvatası ve kamasının gevşemesi 30.000–160.000 km 2004–2009 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de autobild.de
+Motor ve şanzıman sorunları 11 kayıt
+EPSILON-1.1MPI motorunda 4 kayıt
+Kritik Krank dişlisi cıvatası ve kamasının gevşemesi 30.000–160.000 km 2004–2009 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tekleme, güç kaybı, arıza lambası, stop etme; ileri aşamada triger kayışı atlar ve supaplar eğilir ya da krank mili kırılır
 Alırken kontrol edin
 Krank dişlisi, cıvatası ve kayışın yenilendiğini gösteren servis kaydını isteyin; rölantide düzensiz çalışmaya dikkat edin
-Orta Ateşleme bobini ve vuruntu sensörü arızası 80.000–120.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Kia, aynı motor ailesi ) hella.com carwiki.de ( Kia, aynı motor ailesi ) gebrauchtwagenberater.de ( Kia, aynı motor ailesi )
+Orta Ateşleme bobini ve vuruntu sensörü arızası 80.000–120.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, sarsıntılı çalışma, ani çalışmama
 Alırken kontrol edin
 Motoru rölantide ve yük altında dinleyin; arıza lambasının yanıp yanmadığına bakın
-Düşük Rölanti valfi ve gaz kelebeğinin kirlenmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro carwiki.de ( Kia, aynı motor ailesi ) gebrauchtwagenberater.de ( Kia, aynı motor ailesi )
+Düşük Rölanti valfi ve gaz kelebeğinin kirlenmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölanti inip çıkar ya da yüksek kalır, araç stop edebilir
 Alırken kontrol edin
 Sıcak motorda rölantinin sabit kalıp kalmadığına, klima açılınca düşüp düşmediğine bakın
-Düşük Motor yağ sızıntısı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: techtips.ie carchecker.pro breakeryard.com ( Kia, aynı motor ailesi )
+Düşük Motor yağ sızıntısı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor gövdesi yağlı görünür, yağ seviyesi yavaşça eksilir
 Alırken kontrol edin
 Motorun altına ve külbütör kapağı çevresine yağ izi için bakın
-U-1.1CRDi motorunda · 3
-Yüksek Enjektör arızası 60.000–90.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de ( Kia, aynı motor ailesi ) gebrauchtwagenberater.de ( Kia, aynı motor ailesi ) autozine.nl ( Kia, aynı motor ailesi )
+U-1.1CRDi motorunda 3 kayıt
+Yüksek Enjektör arızası 60.000–90.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma ya da hiç çalışmama, silkeleme, düzensiz rölanti, siyah duman
 Alırken kontrol edin
 Soğuk motoru çalıştırın, rölantide titreşimi ve egzoz dumanını izleyin; enjektör değişim kaydını sorun
-Orta EGR valfi ve emme manifoldunun kurumla tıkanması 50.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Kia, aynı motor ailesi ) carchecker.pro ( Kia, aynı motor ailesi ) elektroda.pl
+Orta EGR valfi ve emme manifoldunun kurumla tıkanması 50.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, hızlanmada silkeleme, düzensiz rölanti
 Alırken kontrol edin
 Yokuşta ve ara gazda çekişi deneyin; EGR temizlik ya da değişim kaydını sorun
-Orta Yakıt rampası basınç sensörü ya da regülatörü arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com fiches-auto.fr carchecker.pro ( Kia, aynı motor ailesi )
+Orta Yakıt rampası basınç sensörü ya da regülatörü arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, motor güç kısıtlamasına geçer
 Alırken kontrol edin
 Arıza tespit cihazıyla kayıtlı hata olup olmadığına baktırın
-KAPPA-1.25MPI motorunda · 2
-Orta Triger zinciri uzaması 100.000–200.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com fiches-auto.fr ( Kia, aynı motor ailesi )
+KAPPA-1.25MPI motorunda 2 kayıt
+Orta Triger zinciri uzaması 100.000–200.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada metalik zincir sesi; yoğun kullanılan araçta 100 bin km civarında başlar
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin
-Orta Yüksek kilometrede yağ eksiltme 100.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com autopartswd.com
+Orta Yüksek kilometrede yağ eksiltme 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bakım arasında yağ seviyesi düşer; segman, supap lastiği ya da karter havalandırma valfi kaynaklı
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, egzozda mavimsi duman olup olmadığına bakın
-KAPPA-1.0MPI motorunda · 2
-Orta Triger zinciri ve gergisinin aşınması 100.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com autopartswd.com
+KAPPA-1.0MPI motorunda 2 kayıt
+Orta Triger zinciri ve gergisinin aşınması 100.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniyeden uzun süren metalik zincir sesi
 Alırken kontrol edin
 Motoru soğukken çalıştırın; ilk saniyelerden sonra süren tıkırtı varsa zincir kontrol ettirin
-Düşük Motor yağ sızıntısı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Kia, aynı motor ailesi ) mymotorlist.com myrepaircost.co.uk ( Kia, aynı motor ailesi )
+Düşük Motor yağ sızıntısı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor altında yağ izi, muayenede yağ kaçağı tespiti
 Alırken kontrol edin
 Motor ve şanzıman birleşim yeri ile karter çevresine yağ izi için bakın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de ( Kia, aynı motor ailesi ) t-online.de ( Kia, aynı motor ailesi ) adac.de
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

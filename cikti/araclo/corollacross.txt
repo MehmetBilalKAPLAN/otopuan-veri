@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/toyota-corolla-cross/kronik-sorunlar
 
-Toyota Corolla Cross Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Toyota Corolla Cross Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Toyota Corolla Cross Kronik Sorunları
-2 nesil · 1 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Toyota Corolla Cross Bilinen Sorunlar
+2 nesil · 1 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Toyota Corolla Cross
 Toyota Corolla Cross genel bakış
@@ -73,40 +74,54 @@ Corolla Cross Hibrit 2022–2025 1.8 Hybrid
 Toyota Corolla ailesi
 Toyota Corolla
 Toyota Corolla Cross Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 5 Değerlendirmeler Dokümanlar
-Toyota Corolla Cross Kronik Sorunları
-5 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 5 Değerlendirmeler Dokümanlar
+Toyota Corolla Cross Bilinen Sorunlar ve Geri Çağırmalar
+1 bilinen sorun · 4 geri çağırma · önem sırasıyla · nesle göre
 1 kritik 1 yüksek 3 orta
-Corolla Cross 2022–2025 4 Tüm nesiller 1
-Corolla Cross 2022–2025 4 sorun
-Kritik Ön kameranın çarpışma önleme sistemini açmaması (geri çağırma) 2022–2024 Onarım maliyeti düşük
+Corolla Cross 2022–2025 4 Motor ve şanzıman 1
+Corolla Cross 2022–2025 4 kayıt
+Kritik Geri çağırma: Ön kameranın çarpışma önleme sistemini açmayabileceği Yaklaşık üretim dönemi: 2022–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Çalıştırmada çarpışma önleme sistemi uyarısı ve sesli ikaz çıkar; otomatik acil fren devre dışı kalır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; çalıştırmada sürüş destek uyarısı olmamalı
-Yüksek Dijital göstergenin açılışta boş kalması (geri çağırma) 2022–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at
+Yüksek Geri çağırma: Dijital göstergenin açılışta boş kalabileceği Yaklaşık üretim dönemi: 2022–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Araç çalıştırılınca dijital gösterge boş kalır; hız ve uyarı lambaları görünmez
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; aracı birkaç kez soğuk çalıştırıp göstergenin her seferinde açıldığını görün
-Orta Kamera gövdesinin ayrılıp su alması (geri çağırma) 2022–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu autohaus.de oeamtc.at
+Orta Geri çağırma: Kamera gövdesinin ayrılıp su alabileceği Yaklaşık üretim dönemi: 2022–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Geri görüş ya da ön kamera görüntü vermez, uyarı mesajı çıkar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; geri görüş kamerasının görüntüsünü deneyin
-Orta Acil çağrı modülünün yeniden başlamaması (geri çağırma) 2022–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at
+Orta Geri çağırma: Acil çağrı modülünün yeniden başlamayabileceği Yaklaşık üretim dönemi: 2022–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Genellikle belirti yoktur; acil çağrı sistemi çalışmaz durumda kalır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamışsa ücretsiz yaptırın; acil çağrı göstergesinde uyarı olmamalı
-Tüm nesillerde (motor ve şanzıman) 1 sorun
-Toyota-2ZR-FXE-1.8-HSD motorunda · 1
-Orta 12 V aküsünün erken bitmesi Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at
+Motor ve şanzıman sorunları 1 kayıt
+Toyota-2ZR-FXE-1.8-HSD motorunda 1 kayıt
+Orta 12 V aküsünün erken bitmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç hazır moda geçmez, birden çok uyarı lambası yanar; kısa mesafe kullanımda sıklaşır
 Alırken kontrol edin
 12 V akünün yaşını ve tipini kontrol ettirin; uzun bekleme sonrası çalıştırmayı deneyin
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: minbilkoll.se clubalfa.it
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

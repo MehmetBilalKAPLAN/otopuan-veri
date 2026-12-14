@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/toyota-hilux/kronik-sorunlar
 
-Toyota Hilux Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Toyota Hilux Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Toyota Hilux Kronik Sorunları
-4 nesil · 5 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Toyota Hilux Bilinen Sorunlar
+4 nesil · 5 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Toyota Hilux
 Toyota Hilux genel bakış
@@ -76,93 +77,127 @@ Hilux 8. nesil 2015–2020 2.4 D-4D
 Hilux 7. nesil (makyajlı) 2011–2015 2.5 D-4D
 3.0 D-4D
 Toyota Hilux Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 15 Değerlendirmeler Dokümanlar
-Toyota Hilux Kronik Sorunları
-15 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 15 Değerlendirmeler Dokümanlar
+Toyota Hilux Bilinen Sorunlar ve Geri Çağırmalar
+11 bilinen sorun · 4 geri çağırma · önem sırasıyla · nesle göre
 7 kritik 1 yüksek 5 orta 2 düşük
-Hilux 8. nesil 2015–2020 5 Hilux 7. nesil (makyajlı) 2011–2015 2 Tüm nesiller 8
-Hilux 8. nesil 2015–2020 5 sorun
-Kritik Şasinin içten paslanıp delinmesi 2015–2020 Onarım maliyeti yüksek
+Hilux 8. nesil 2015–2020 5 Hilux 7. nesil (makyajlı) 2011–2015 2 Motor ve şanzıman 8
+Hilux 8. nesil 2015–2020 5 kayıt
+Kritik Şasinin içten paslanıp delinmesi 2015–2020 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Dışı sağlam görünen şasi kirişleri içeriden çürür; arka süspansiyon ve kasa bağlantılarının yakınında 5–7 yılda delinme görülür, araç muayeneden kalır
 Alırken kontrol edin
 Aracı kaldırıp şasiyi özellikle arka sağ bölümde ve kasa bağlantı braketlerinde çekiçle yoklayın; tuzlu yolda kullanılmış araçta endoskopla iç kontrol yaptırın; yetkili servise şasi değişim kampanyası kapsamını sorun
-Kritik Fren servosunun iç arızası (geri çağırma) 2018–2019 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: farmersjournal.ie motcost-7su.pages.dev thestalkingdirectory.co.uk toyotaownersclub.com
+Kritik Geri çağırma: Fren servosunda iç arıza olabileceği Yaklaşık üretim dönemi: 2018–2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren servosundaki piston zayıflar; frene sürüş sırasında art arda basıldığında fren desteği kaybolur, pedal sertleşir ve duruş mesafesi uzar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla fren servosu geri çağırmasının yapılıp yapılmadığını sorun; deneme sürüşünde frene art arda basıp pedal sertliğini kontrol edin
-Kritik Hava yastığı sensör beynindeki çipin bozulması (geri çağırma) 2015–2016 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at vehiclerecalls.gov.au
+Kritik Geri çağırma: Hava yastığı sensör beynindeki çipin bozulabileceği Yaklaşık üretim dönemi: 2015–2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hava yastığı uyarı lambası yanar; ön, yan ve perde hava yastıkları kazada açılmayabilir
 Alırken kontrol edin
 Kontak açıldığında hava yastığı lambasının söndüğünü görün; yetkili serviste şasi numarasıyla hava yastığı sensörü geri çağırmasını sorun
-Kritik Sürücü hava yastığı şişiricisinin patlama riski (Takata geri çağırması) 2015–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: goauto.com.au caradvice.com.au 4x4australia.com.au
+Kritik Geri çağırma: Sürücü hava yastığı şişiricisinin (Takata) patlama riski Yaklaşık üretim dönemi: 2015–2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önceden belirti vermez; nem çekici içermeyen şişirici yıllar içinde bozulup kazada patlayabilir ve kabine metal parça saçabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü hava yastığının değişip değişmediğini sorun
-Düşük Arka kardan milinden vuruntu sesi 2015–2016 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu ccpc.ie
+Düşük Arka kardan milinden vuruntu sesi 2015–2016 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 P konumundan D ya da R'ye geçerken ve duruştan kalkışta arkadan tok bir vuruntu duyulur; kardan kayar kama yağlanınca kısa süre geçer, kalıcı çözüm kardan milinin değişmesidir
 Alırken kontrol edin
 Deneme sürüşünde vitesi birkaç kez P'den D ve R'ye alın, duruştan yavaşça kalkın; servis kaydında kardan mili değişimi olup olmadığına bakın
-Hilux 7. nesil (makyajlı) 2011–2015 2 sorun
-Kritik Şasinin içten paslanıp delinmesi 2012–2015 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews newhilux.net
+Hilux 7. nesil (makyajlı) 2011–2015 2 kayıt
+Kritik Şasinin içten paslanıp delinmesi 2012–2015 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Dışı sağlam görünen şasi kirişleri içeriden çürür; özellikle arka süspansiyon ve kasa bağlantılarının yakınında delinme olur, muayeneden kalır, ileri aşamada şasi kırılabilir
 Alırken kontrol edin
 Aracı kaldırıp şasiyi özellikle arka sağ bölümde ve kasa bağlantı braketlerinde çekiçle yoklayın; tuzlu yolda kullanılmış araçta endoskopla iç kontrol yaptırın; yetkili servise şasi değişim kampanyası kapsamını sorun
-Kritik Sürücü hava yastığı şişiricisinin patlama riski (Takata geri çağırması) 2011–2015 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: farmersjournal.ie motcost-7su.pages.dev thestalkingdirectory.co.uk toyotaownersclub.com
+Kritik Geri çağırma: Sürücü hava yastığı şişiricisinin (Takata) patlama riski Yaklaşık üretim dönemi: 2011–2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önceden belirti vermez; yıllar içinde bozulan şişirici kazada patlayıp kabine metal parça saçabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü hava yastığının değişip değişmediğini sorun
-Tüm nesillerde (motor ve şanzıman) 8 sorun
-Toyota-1KD-FTV-3.0D4D motorunda · 4
-Kritik Piston çatlaması 100.000–150.000 km Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Toyota yetkili servisinden öğrenin.
+Kaynaklar: ccpc.ie ccpc.ie autotrader.co.za
+Motor ve şanzıman sorunları 8 kayıt
+Toyota-1KD-FTV-3.0D4D motorunda 4 kayıt
+Kritik Piston çatlaması 100.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Ani güç kaybı, motor üç silindirle çalışır gibi titrer, vuruntu ve yağ kapağından basınçlı buhar
 Alırken kontrol edin
 Yağ doldurma kapağını açıp rölantide üflemeye bakın, kompresyon testi yaptırın, yazılımla güç artırılmış araçtan kaçının
-Yüksek Enjektör yuvası contası kaçağı ve kurum birikmesi 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: toyota-club.net australiancar.reviews australiancar.reviews
+Yüksek Enjektör yuvası contası kaçağı ve kurum birikmesi 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide beyaz ya da mavi duman, soğukta tıkırtı; ilerlerse kurum yağ süzgecini tıkar ve motor yağsız kalır
 Alırken kontrol edin
 Conta değişim faturasını isteyin, soğuk çalıştırmada sesi dinleyin, karter tapası deliğinden süzgece baktırın
-Orta Enjektör arızası 120.000–140.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: unsealed4x4.com.au australiancar.reviews carsguide.com.au toymods.org.au newhilux.net
+Orta Enjektör arızası 120.000–140.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğukta artan vuruntu, düzensiz rölanti, duman ve yakıt tüketiminde artış
 Alırken kontrol edin
 Enjektör geri dönüş testi yaptırın, enjektör değişim faturalarını sorun
-Düşük EGR valfi ve emme manifoldunda kurum birikmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews willysworkshop.com.au tlrangerdiesel.com
+Düşük EGR valfi ve emme manifoldunda kurum birikmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, gaz tepkisi zayıflar
 Alırken kontrol edin
 Yük altında çekişi deneyin, emme manifoldu temizliği yapılıp yapılmadığını sorun
-Toyota-2GD-FTV-2.4D4D motorunda · 1
-Orta Partikül filtresinin kendini temizleyememesi 2015–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: unsealed4x4.com.au tlrangerdiesel.com
+Toyota-2GD-FTV-2.4D4D motorunda 1 kayıt
+Orta Partikül filtresinin kendini temizleyememesi 2015–2020 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Egzozdan beyaz duman ve kötü koku, sık filtre uyarısı, güç kaybı modu ve yakıt tüketiminde artış
 Alırken kontrol edin
 2020 öncesi üretimde Toyota servisinde şasi numarasıyla filtre güncellemesinin yapıldığını sorun; uzun test sürüşünde dumana bakın
-Toyota-1GD-FTV-2.8D4D motorunda · 3
-Orta Partikül filtresinin kendini temizleyememesi 2015–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carexpert.com.au legal500.com carsales.com.au carsales.com.au
+Toyota-1GD-FTV-2.8D4D motorunda 3 kayıt
+Orta Partikül filtresinin kendini temizleyememesi 2015–2020 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Egzozdan beyaz duman ve kötü koku, sık filtre uyarısı, güç kaybı modu ve yakıt tüketiminde artış
 Alırken kontrol edin
 2020 öncesi üretimde Toyota servisinde şasi numarasıyla filtre güncellemesinin yapıldığını sorun; uzun test sürüşünde dumana bakın
-Orta EGR soğutucusunun kaçırması ve isle tıkanması 150.000–220.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carexpert.com.au legal500.com carexpert.com.au caradvice.com.au
+Orta EGR soğutucusunun kaçırması ve isle tıkanması 150.000–220.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Görünür kaçak olmadan antifriz eksilir, motor ısınmaya eğilim gösterir
 Alırken kontrol edin
 Antifriz seviyesinin geçmişini sorun, soğutma sistemine basınç testi yaptırın
-Orta Egzoza yakıt püskürten ek enjektörün tıkanması 2015–2020 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: unsealed4x4.com.au au.toyotaownersclub.com unsealed4x4.com.au
+Orta Egzoza yakıt püskürten ek enjektörün tıkanması 2015–2020 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, güç kaybı modu ve egzozdan duman
 Alırken kontrol edin
 Yetkili serviste ek enjektörün yenilenmiş parçayla değiştirilip değiştirilmediğini sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: unsealed4x4.com.au caradvice.com.au autohints.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

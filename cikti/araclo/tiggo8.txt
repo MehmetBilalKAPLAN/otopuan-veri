@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/chery-tiggo-8-pro/kronik-sorunlar
 
-Chery Tiggo 8 Pro Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Chery Tiggo 8 Pro Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Chery Tiggo 8 Pro Kronik Sorunları
-1 nesil · 1 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Chery Tiggo 8 Pro Bilinen Sorunlar
+1 nesil · 1 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Chery Tiggo 8 Pro
 Chery Tiggo 8 Pro genel bakış
@@ -72,75 +73,99 @@ Tiggo 8 (2. nesil) 2025– 1.6 TGDI
 Tiggo 8 Pro Max 2024–2025 1.6 TGDI
 Tiggo 8 Pro 2023–2024 1.6 TGDI
 Chery Tiggo 8 Pro Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 12 Değerlendirmeler Dokümanlar
-Chery Tiggo 8 Pro Kronik Sorunları
+Detaylar Bilinen Sorunlar 12 Değerlendirmeler Dokümanlar
+Chery Tiggo 8 Pro Bilinen Sorunlar ve Geri Çağırmalar
 12 bilinen sorun · önem sırasıyla · nesle göre
 1 yüksek 8 orta 3 düşük
-Tiggo 8 Pro 2023–2024 10 Tüm nesiller 2
-Tiggo 8 Pro 2023–2024 10 sorun
-Yüksek Klimanın soğutmaması: kompresör, kondenser ya da gaz kaçağı 2023–2024 Onarım maliyeti yüksek
+Tiggo 8 Pro 2023–2024 10 Motor ve şanzıman 2
+Tiggo 8 Pro 2023–2024 10 kayıt
+Yüksek Klimanın soğutmaması: kompresör, kondenser ya da gaz kaçağı 2023–2024 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Klima serin hava vermez ya da kısa sürede soğutması kesilir; serviste kompresör, kompresör kavraması ya da kondenser değişir, bazı araçlarda gaz kaçağı bulunur. Isıtmanın çalışmadığı vakalar da var
 Alırken kontrol edin
 Motor çalışırken klimayı en düşük sıcaklıkta 10 dakika çalıştırın, ön ve arka üfleme ağızlarından gelen havanın soğukluğunu kontrol edin; klima onarım kaydını sorun
-Orta Multimedya ekranının ve dijital göstergenin donması 2023–2024 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com drom.ru pakwheels.com
+Orta Multimedya ekranının ve dijital göstergenin donması 2023–2024 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Orta ekran donar, kararır ya da kendi kendine yeniden başlar; zaman zaman gösterge paneli de yeniden açılır. Kablosuz CarPlay / Android Auto ve Bluetooth bağlantısı kopar ya da hiç kurulmaz. Bir kısmı yazılım güncellemesiyle düzelir, bazı araçlarda ekran değişir
 Alırken kontrol edin
 Ekranı, navigasyonu ve telefon bağlantısını (kablosuz CarPlay / Android Auto) 15-20 dakika kullanın; yetkili serviste multimedya yazılım sürümünü ve ekranla ilgili garanti kaydını sorun
-Orta Geri görüş ve 360 derece kamera arızası 10.000–40.000 km 2023–2024 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com sikayetvar.com kolesa.ru
+Orta Geri görüş ve 360 derece kamera arızası 10.000–40.000 km 2023–2024 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Geri vitese takınca kamera görüntüsü gelmez ya da ekran siyah kalır; 360 derece sistemde bir ya da birkaç kamera çalışmaz. Kışın ve yıkamadan sonra daha sık görülür; parça bekleme süresi uzun olabiliyor
 Alırken kontrol edin
 Geri vitese birkaç kez takıp çıkarın, 360 derece görünümde her kamerayı tek tek açın; kamera değişimi yapılıp yapılmadığını servis kaydından sorun
-Orta Ön fren disklerinin çabuk ısınıp eğilmesi 10.000–30.000 km 2023–2024 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com drom.ru kolesa.ru
+Orta Ön fren disklerinin çabuk ısınıp eğilmesi 10.000–30.000 km 2023–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Art arda birkaç sert frenden sonra fren pedalında ve direksiyonda titreme başlar; diskler erken değişir, bazı araçlarda arka frenden sürekli ses gelir
 Alırken kontrol edin
 Test sürüşünde 80-100 km/sa hızdan birkaç kez sert frenleyin, direksiyonda titreme olup olmadığına bakın; disk ve balata değişim kaydını sorun
-Orta Park sensörü ve kör nokta radarının arızalanması 9.000 km sonrası 2023–2024 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru sikayetvar.com drom.ru
+Orta Park sensörü ve kör nokta radarının arızalanması 9.000 km sonrası 2023–2024 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Park sensörleri ya da kör nokta uyarısı çalışmaz veya yersiz uyarı verir; ekranda sistem arıza mesajı çıkar. Radar parçası için uzun süre beklenen vakalar var
 Alırken kontrol edin
 Park sensörlerini bir duvara yaklaşarak ön ve arkada deneyin, şerit değiştirirken aynadaki kör nokta ışığının yanıp yanmadığına bakın; gösterge panelinde arıza mesajı olmamalı
-Orta Ön takımda rotil, viraj demiri askı çubuğu ve salıncak burcu aşınması 15.000–70.000 km 2023–2024 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com drom.ru
+Orta Ön takımda rotil, viraj demiri askı çubuğu ve salıncak burcu aşınması 15.000–70.000 km 2023–2024 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda ön taraftan tık tık ya da vuruntu sesi gelir; rotil, viraj demiri askı çubukları, salıncak burçları ve bazen rot başı ya da teker rulmanı değişir. Fabrika rot ayarının bozuk olması nedeniyle lastiklerin içten yemesi de görülüyor
 Alırken kontrol edin
 Parke ve bozuk yolda yavaş sürerek ön taraftan ses dinleyin; lastiklerin iç kenarlarında düzensiz aşınma olup olmadığına bakın, rot ayarı ve ön takım değişim kaydını sorun
-Orta Boya kabarması ve erken paslanma 2023–2024 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: drom.ru kolesa.ru pakwheels.com sikayetvar.com
+Orta Boya kabarması ve erken paslanma 2023–2024 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Ayna kapaklarında ve bagaj kapağında boya kabarır, altından pas çıkar; çeki demiri kapağında boya atar. Akü altındaki şasi bölgesinde paslanma görülen araçlar var
 Alırken kontrol edin
 Ayna kapaklarını, bagaj kapağının alt kenarını ve kapı eşiklerini yakından inceleyin; kaputu açıp akü altındaki şasi bölümüne bakın
-Düşük Arka stop lambalarında çatlama, buğulanma ve renk atması 2023–2024 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com drom.ru
+Düşük Arka stop lambalarında çatlama, buğulanma ve renk atması 2023–2024 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Arka stop lambalarının ve bagaj kapağındaki orta lambanın içinde kendiliğinden çatlak oluşur, lamba buğulanır ya da sağ, sol ve orta lambaların rengi farklı tonlara döner
 Alırken kontrol edin
 Stop lambalarını güneş altında yakından inceleyin, iç yüzeyde çatlak, nem damlası ve renk farkı olup olmadığına bakın
-Düşük Panoramik cam tavanın tıkırdaması 2023–2024 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com drom.ru
+Düşük Panoramik cam tavanın tıkırdaması 2023–2024 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda tavandan, özellikle açılır cam tavan çevresinden tıkırtı ve gıcırtı gelir; ayar için birkaç kez servise gidilen araçlar var
 Alırken kontrol edin
 Bozuk yolda camlar kapalı sürüp tavandan ses dinleyin; cam tavanı birkaç kez tam açıp kapatın, fitillerde ezilme ya da kalkma olup olmadığına bakın
-Düşük Direksiyon, koltuk derisi ve krom süslerin soyulması 15.000–45.000 km 2023–2024 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com pakwheels.com kolesa.ru
+Düşük Direksiyon, koltuk derisi ve krom süslerin soyulması 15.000–45.000 km 2023–2024 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Direksiyon simidi kaplaması soyulur, sürücü koltuğunun yan tarafındaki suni deri aşınır ya da çatlar; orta konsoldaki ve kapı kollarındaki krom kaplamalar kalkar
 Alırken kontrol edin
 Direksiyonun tutma yerlerini, sürücü koltuğunun sol yan kenarını ve konsol ile kapı kolu kromlarını yakından inceleyin
-Tüm nesillerde (motor ve şanzıman) 2 sorun
-F4J16-1.6TGDI motorunda · 2
-Orta Emme supaplarında ve yanma odasında kurum birikmesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com drom.ru kolesa.ru
+Motor ve şanzıman sorunları 2 kayıt
+F4J16-1.6TGDI motorunda 2 kayıt
+Orta Emme supaplarında ve yanma odasında kurum birikmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide titreme, tekleme ve çekiş kaybı; düşük oktanlı yakıtla vuruntu artar
 Alırken kontrol edin
 Soğuk çalıştırmada rölanti düzgünlüğünü dinleyin, arıza kaydını okutun; düzenli 95+ oktan yakıt kullanılmış mı sorun
-Orta Yağ tüketimi ve piston segman aşınması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru sport24.ru
+Orta Yağ tüketimi ve piston segman aşınması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi iki bakım arasında düşer, egzozdan mavimsi duman gelebilir; ileri aşamada motor revizyonu gerekir
 Alırken kontrol edin
 Bakım kayıtlarında yağ ekleme olup olmadığına bakın; yağ çubuğunu ve egzoz çıkışını kontrol edin
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru sport24.ru
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

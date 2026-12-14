@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/honda-civic/kronik-sorunlar
 
-Honda Civic Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Honda Civic Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Honda Civic Kronik Sorunları
-11 nesil · 12 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Honda Civic Bilinen Sorunlar
+11 nesil · 12 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Honda Civic
 Honda Civic genel bakış
@@ -104,465 +105,635 @@ Civic VI (EK) 1996–2000 1.4
 1.6 VTi
 1.8 VTi
 Honda Civic Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 83 Değerlendirmeler Dokümanlar
-Honda Civic Kronik Sorunları
-83 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 83 Değerlendirmeler Dokümanlar
+Honda Civic Bilinen Sorunlar ve Geri Çağırmalar
+79 bilinen sorun · 4 geri çağırma · önem sırasıyla · nesle göre
 15 kritik 2 yüksek 41 orta 25 düşük
-Civic XI (FE) makyajlı 2025–2025 1 Civic XI (FE) 2021–2024 3 Civic X (FC) makyajlı 2019–2021 3 Civic X (FC) 2016–2019 5 Civic IX (FB) makyajlı 2014–2016 5 Civic IX (FB) 2012–2014 2 Civic VIII (FD) makyajlı 2009–2012 15 Civic VIII (FD) 2006–2008 19 Civic VII (ES) makyajlı 2004–2006 8 Civic VII (ES) 2001–2003 9 Civic VI (EK) 1996–2000 4 Tüm nesiller 9
-Civic XI (FE) makyajlı 2025–2025 1 sorun
-Kritik Elektrikli direksiyon kutusunda gresin azalıp direksiyonun takılması 2025–2025 Onarım maliyeti düşük
+Civic XI (FE) makyajlı 2025–2025 1 Civic XI (FE) 2021–2024 3 Civic X (FC) makyajlı 2019–2021 3 Civic X (FC) 2016–2019 5 Civic IX (FB) makyajlı 2014–2016 5 Civic IX (FB) 2012–2014 2 Civic VIII (FD) makyajlı 2009–2012 15 Civic VIII (FD) 2006–2008 19 Civic VII (ES) makyajlı 2004–2006 8 Civic VII (ES) 2001–2003 9 Civic VI (EK) 1996–2000 4 Motor ve şanzıman 9
+Civic XI (FE) makyajlı 2025–2025 1 kayıt
+Kritik Elektrikli direksiyon kutusunda gresin azalıp direksiyonun takılması 2025 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyon dönüşte takılır, aniden ağırlaşır ya da düzensiz döner; direksiyon kutusundan ses gelebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon kutusu geri çağırma işleminin yapılıp yapılmadığını sorun; park halinde ve yavaş virajlarda direksiyonu iki yöne çevirip takılma olup olmadığına bakın
-Civic XI (FE) 2021–2024 3 sorun
-Kritik Elektrikli direksiyon kutusunda gresin azalıp direksiyonun takılması 2022–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: npr.org au7o.io
+Civic XI (FE) 2021–2024 3 kayıt
+Kritik Elektrikli direksiyon kutusunda gresin azalıp direksiyonun takılması 2022–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyon dönüşte takılır, aniden ağırlaşır ya da düzensiz döner; direksiyon kutusundan ses gelebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon kutusu geri çağırma işleminin yapılıp yapılmadığını sorun; park halinde ve yavaş virajlarda direksiyonu iki yöne çevirip takılma olup olmadığına bakın
-Kritik Sürüş destek sistemlerinin yersiz frenlemesi ve devreden çıkması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: npr.org autoindustriya.com australiancar.reviews au7o.io
+Kritik Sürüş destek sistemlerinin yersiz frenlemesi ve devreden çıkması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Önde engel yokken çarpışma uyarısı verip sert fren yapar; uyarlanabilir hız sabitleyici ve şerit asistanı uyarı lambasıyla birlikte kendiliğinden kapanır, kontak kapatıp açınca düzelir
 Alırken kontrol edin
 Test sürüşünde hız sabitleyiciyi ve şerit asistanını açık yolda kullanın; radar ve kamera kalibrasyonu ile yazılım güncellemesi kaydını serviste sorun
-Orta Geri vites kamerasının ve multimedya ekranının kararması 2023–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io lemonlawexperts.com
+Orta Geri vites kamerasının ve multimedya ekranının kararması 2023–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Geri vitese takınca ekran siyah kalır, kamera görüntüsü gelmez; ekran zaman zaman boşalır ya da donar
 Alırken kontrol edin
 Geri vitese birkaç kez takıp kameranın her seferinde açıldığını kontrol edin; ekranı telefon bağlıyken 15 dakika kullanın
-Civic X (FC) makyajlı 2019–2021 3 sorun
-Orta Klima kondenserinin delinip gaz kaçırması 2019–2020 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io lemonlawexperts.com
+Civic X (FC) makyajlı 2019–2021 3 kayıt
+Orta Klima kondenserinin delinip gaz kaçırması 2019–2020 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima giderek daha az soğutur, gaz dolumundan kısa süre sonra yeniden ısınmaya başlar; kondenser borularında üretimden kalan zayıflık ve taş darbesi kaçağı
 Alırken kontrol edin
 Klimayı en soğukta 10 dakika çalıştırın; kondenserin değişip değişmediğini ve kaçak testi yapılıp yapılmadığını sorun
-Orta Multimedya ekranının donması ve yeniden başlaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autosphere.ca consumerreports.org ( ABD pazarı verisi )
+Orta Multimedya ekranının donması ve yeniden başlaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Dokunmatik ekran donar ya da kendiliğinden yeniden başlar, Bluetooth ve Apple CarPlay bağlantısı kopar; ekrandan kumanda edilen klima ayarları bir süre değiştirilemez
 Alırken kontrol edin
 Ekranı telefon bağlıyken 15 dakika kullanın, navigasyon, Bluetooth ve CarPlay arasında geçiş yapın; yazılım güncellemesi yapılıp yapılmadığını serviste sorun
-Düşük Yakıt kapağı kilit motorunun arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: news.bloomberglaw.com consumerreports.org ( ABD pazarı verisi )
+Düşük Yakıt kapağı kilit motorunun arızalanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç kilitlenirken arka taraftan makineli tüfek gibi tıkırtı ya da vızıltı gelir; yakıt kapağı açılmaz ya da kilitlenmez, soğukta daha sık görülür
 Alırken kontrol edin
 Aracı kumandayla birkaç kez kilitleyip açın, sesi dinleyin; yakıt kapağını kilit açıkken açıp kapatın
-Civic X (FC) 2016–2019 5 sorun
-Neslin tamamında · 3
-Orta Klima kondenserinin delinip gaz kaçırması 2016–2019 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: consumerreports.org ( ABD pazarı verisi ) motor1.com
+Civic X (FC) 2016–2019 5 kayıt
+Neslin tamamında 3 kayıt
+Orta Klima kondenserinin delinip gaz kaçırması 2016–2019 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima giderek daha az soğutur, gaz dolumundan kısa süre sonra yeniden ısınmaya başlar; kondenser borularında üretimden kalan zayıflık ve taş darbesi kaçağı
 Alırken kontrol edin
 Klimayı en soğukta 10 dakika çalıştırın; kondenserin değişip değişmediğini ve kaçak testi yapılıp yapılmadığını sorun
-Orta Multimedya ekranının donması ve yeniden başlaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autosphere.ca m.carcomplaints.com ( ABD pazarı verisi ) consumerreports.org ( ABD pazarı verisi ) tpautorepair.net
+Orta Multimedya ekranının donması ve yeniden başlaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Dokunmatik ekran donar ya da kendiliğinden yeniden başlar, Bluetooth ve Apple CarPlay bağlantısı kopar; ekrandan kumanda edilen klima ayarları bir süre değiştirilemez
 Alırken kontrol edin
 Ekranı telefon bağlıyken 15 dakika kullanın, navigasyon, Bluetooth ve CarPlay arasında geçiş yapın; yazılım güncellemesi yapılıp yapılmadığını serviste sorun
-Düşük Yakıt kapağı kilit motorunun arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: news.bloomberglaw.com autoexpress.co.uk consumerreports.org ( ABD pazarı verisi ) fastcar.co.uk
+Düşük Yakıt kapağı kilit motorunun arızalanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç kilitlenirken arka taraftan makineli tüfek gibi tıkırtı ya da vızıltı gelir; yakıt kapağı açılmaz ya da kilitlenmez, soğukta daha sık görülür
 Alırken kontrol edin
 Aracı kumandayla birkaç kez kilitleyip açın, sesi dinleyin; yakıt kapağını kilit açıkken açıp kapatın
-Hatchback gövdesinde · 1
-Kritik Yakıt pompasının arızalanması 2018–2019 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: motor1.com consumerreports.org ( ABD pazarı verisi )
+Hatchback gövdesinde 1 kayıt
+Kritik Yakıt pompasının arızalanması 2018–2019 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor seyir halinde tekler, güç kaybeder ya da stop eder, yeniden çalışmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yakıt pompası geri çağırma kaydını sorun
-Type R gövdesinde · 1
-Kritik Yakıt pompasının arızalanması 2018–2019 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: wxyz.com autoexpress.co.uk listers.co.uk
+Type R gövdesinde 1 kayıt
+Kritik Yakıt pompasının arızalanması 2018–2019 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor seyir halinde tekler, güç kaybeder ya da stop eder, yeniden çalışmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yakıt pompası geri çağırma kaydını sorun
-Civic IX (FB) makyajlı 2014–2016 5 sorun
-Neslin tamamında · 2
-Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: wxyz.com autoexpress.co.uk listers.co.uk
+Civic IX (FB) makyajlı 2014–2016 5 kayıt
+Neslin tamamında 2 kayıt
+Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima zayıf soğutur ya da hiç soğutmaz, kompresör devreye girmez, gaz kaçağı ve ses görülebilir
 Alırken kontrol edin
 Klimayı en soğukta 10 dakika çalıştırın; kompresörün düzenli devreye girdiğini ve havanın sürekli soğuk geldiğini kontrol edin
-Düşük Boyanın kolay taş izi alması ve vernik atması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io samarins.com
+Düşük Boyanın kolay taş izi alması ve vernik atması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön kaput, tavan ve aynalarda yoğun taş izi ve çizik; açık renklerde vernik kabarır ve soyulur
 Alırken kontrol edin
 Kaput, tavan, aynalar ve bagaj kapağını gün ışığında inceleyin; rötuş ve vernik kalkması arayın
-Type R gövdesinde · 3
-Düşük Arka spoyler içinde su birikmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io samarins.com autoexpress.co.uk
+Type R gövdesinde 3 kayıt
+Düşük Arka spoyler içinde su birikmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Spoylerin içine giren yağmur suyu dışarı çıkamaz, virajda ve frenlemede bagaj tarafından su çalkalanma sesi gelir
 Alırken kontrol edin
 Yağmurdan ya da yıkamadan sonra kısa bir sürüşte bagaj tarafını dinleyin; spoyler bağlantılarında boya kabarması arayın
-Düşük 19 inç jantlarda boyanın altından kabarması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fastcar.co.uk pistonheads.com
+Düşük 19 inç jantlarda boyanın altından kabarması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hafif alaşım jantların boyası kabarır ve pullanır, kaldırım sürtmesi izleri sık görülür
 Alırken kontrol edin
 Dört jantın iç ve dış yüzünü kabarma, çatlak ve sürtme açısından inceleyin
-Düşük Orta konsol bardaklık kapağının sıkışması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fastcar.co.uk pistonheads.com
+Düşük Orta konsol bardaklık kapağının sıkışması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bardaklığın kayar kapağı yarıda takılır ya da kapalı kalıp açılmaz
 Alırken kontrol edin
 Bardaklık kapağını birkaç kez tam açıp kapatın
-Civic IX (FB) 2012–2014 2 sorun
-Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fastcar.co.uk pistonheads.com
+Civic IX (FB) 2012–2014 2 kayıt
+Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima zayıf soğutur ya da hiç soğutmaz, kompresör devreye girmez, gaz kaçağı ve ses görülebilir
 Alırken kontrol edin
 Klimayı en soğukta 10 dakika çalıştırın; kompresörün düzenli devreye girdiğini ve havanın sürekli soğuk geldiğini kontrol edin
-Düşük Boyanın kolay taş izi alması ve vernik atması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io samarins.com
+Düşük Boyanın kolay taş izi alması ve vernik atması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön kaput, tavan ve aynalarda yoğun taş izi ve çizik; açık renklerde vernik kabarır ve soyulur, tampon rengi gövdeden farklı solar
 Alırken kontrol edin
 Kaput, tavan, aynalar ve bagaj kapağını gün ışığında inceleyin; rötuş ve vernik kalkması arayın
-Civic VIII (FD) makyajlı 2009–2012 15 sorun
-Neslin tamamında · 2
-Orta Boyanın kolay taş izi alması, vernik atması ve kaputta çatlaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carcomplaints.com ( ABD pazarı verisi ) au7o.io samarins.com autoexpress.co.uk
+Civic VIII (FD) makyajlı 2009–2012 15 kayıt
+Neslin tamamında 2 kayıt
+Orta Boyanın kolay taş izi alması, vernik atması ve kaputta çatlaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön kaput ve tamponda yoğun taş izi; tavan, kaput ve bagaj kapağında vernik matlaşır, kabarır ve soyulur
 Alırken kontrol edin
 Kaput, tavan ve bagaj kapağını gün ışığında inceleyin; matlaşma, vernik kalkması ve rötuş izi arayın
-Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) samarins.com parkers.co.uk
+Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima soğutmaz ya da arada bir soğutur, kompresör devreye girmez veya ses yapar
 Alırken kontrol edin
 Klimayı en soğukta 10 dakika çalıştırın; kompresörün devreye girip çıktığını ve havanın sürekli soğuk geldiğini kontrol edin
-Sedan gövdesinde · 4
-Kritik Takata yolcu hava yastığı şişiricisinin geri çağırması 2009–2011 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: samarins.com truedelta.com ( ABD pazarı verisi )
+Sedan gövdesinde 4 kayıt
+Kritik Geri çağırma: Takata yolcu hava yastığı şişiricisinin kazada parçalanabileceği Yaklaşık üretim dönemi: 2009–2011 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kaza anında şişirici patlayıp metal parça saçabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yolcu ve sürücü hava yastığı geri çağırma işleminin yapılıp yapılmadığını sorun; yapılmadıysa aracı kullanmadan önce yaptırın
-Orta Arka tekerleklerin iç kenardan düzensiz aşınması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Honda yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews productsafety.gov.au
+Orta Arka tekerleklerin iç kenardan düzensiz aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arka lastiklerin iç kenarı dalgalı ve hızlı aşınır, yolda uğultu ve titreşim yapar; rot ayarı sorunu çözmez
 Alırken kontrol edin
 Arka lastiklerin iç omuzlarına bakın; arka üst salıncak onarım setinin takılıp takılmadığını sorun
-Orta Sağ ön hidrolik motor takozunun yırtılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: samarins.com australiancar.reviews
+Orta Sağ ön hidrolik motor takozunun yırtılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasislerde sağ önden vuruntu, rölantide ve kalkışta kabine titreşim gelir; takozda yağ sızıntısı görülür
 Alırken kontrol edin
 Rölantide vitesi takıp kabin titreşimine bakın; kaputu açıp sağ motor takozunda yağ izi ve çatlak arayın
-Düşük Güneşliklerin kırılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: samarins.com australiancar.reviews wapcar.my
+Düşük Güneşliklerin kırılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Güneşlik yerinde durmaz, sarkar ya da bağlantı noktasından kırılır
 Alırken kontrol edin
 İki güneşliği de açıp kapatın, yan cama çevirin ve yerinde durduğunu kontrol edin
-Type-S gövdesinde · 3
-Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: samarins.com australiancar.reviews
+Type-S gövdesinde 3 kayıt
+Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj halısı ve yedek lastik yuvası ıslanır, içeride rutubet kokusu oluşur
 Alırken kontrol edin
 Bagaj halısını ve yedek lastik yuvasını kaldırıp nem ve pas izi arayın
-Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carbuyer.co.uk
+Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Nemli havada far ve stop lambalarının içinde buğu ve su damlası birikir, ışık zayıflar
 Alırken kontrol edin
 Aracı yıkama sonrası ya da nemli havada görün; far ve stopların içinde buğu ve su izi arayın
-Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com parkers.co.uk carbuyer.co.uk motorcheck.ie
+Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda gösterge paneli, tavan ve kapı kaplamalarından tıkırtı gelir; bazı araçlarda panel parçaları değiştirilmiştir
 Alırken kontrol edin
 Bozuk yolda radyoyu kapatıp kabini dinleyin; panoramik tavanlı araçlarda tavan çevresine dikkat edin
-Type R gövdesinde · 3
-Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com motorcheck.ie parkers.co.uk
+Type R gövdesinde 3 kayıt
+Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj halısı ve yedek lastik yuvası ıslanır, içeride rutubet kokusu oluşur
 Alırken kontrol edin
 Bagaj halısını ve yedek lastik yuvasını kaldırıp nem ve pas izi arayın
-Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carbuyer.co.uk
+Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Nemli havada far ve stop lambalarının içinde buğu ve su damlası birikir, ışık zayıflar
 Alırken kontrol edin
 Aracı yıkama sonrası ya da nemli havada görün; far ve stopların içinde buğu ve su izi arayın
-Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com parkers.co.uk carbuyer.co.uk motorcheck.ie
+Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda gösterge paneli, tavan ve kapı kaplamalarından tıkırtı gelir; bazı araçlarda panel parçaları değiştirilmiştir
 Alırken kontrol edin
 Bozuk yolda radyoyu kapatıp kabini dinleyin; panoramik tavanlı araçlarda tavan çevresine dikkat edin
-Hatchback gövdesinde · 3
-Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com motorcheck.ie parkers.co.uk
+Hatchback gövdesinde 3 kayıt
+Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj halısı ve yedek lastik yuvası ıslanır, içeride rutubet kokusu oluşur
 Alırken kontrol edin
 Bagaj halısını ve yedek lastik yuvasını kaldırıp nem ve pas izi arayın
-Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carbuyer.co.uk
+Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Nemli havada far ve stop lambalarının içinde buğu ve su damlası birikir, ışık zayıflar
 Alırken kontrol edin
 Aracı yıkama sonrası ya da nemli havada görün; far ve stopların içinde buğu ve su izi arayın
-Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com parkers.co.uk carbuyer.co.uk motorcheck.ie
+Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda gösterge paneli, tavan ve kapı kaplamalarından tıkırtı gelir; bazı araçlarda panel parçaları değiştirilmiştir
 Alırken kontrol edin
 Bozuk yolda radyoyu kapatıp kabini dinleyin; panoramik tavanlı araçlarda tavan çevresine dikkat edin
-Civic VIII (FD) 2006–2008 19 sorun
-Neslin tamamında · 3
-Kritik Direksiyon yardımının aniden kesilmesi 2006–2006 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com motorcheck.ie parkers.co.uk
+Civic VIII (FD) 2006–2008 19 kayıt
+Neslin tamamında 3 kayıt
+Kritik Direksiyon yardımının aniden kesilmesi 2006 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyon yolda uyarısız ağırlaşır, park manevraları zorlaşır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon yardımı geri çağırma kaydını sorun; park halinde direksiyonu iki yöne tam çevirip ağırlaşma olup olmadığına bakın
-Orta Boyanın kolay taş izi alması, vernik atması ve kaputta çatlaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com australiancar.reviews carbuyer.co.uk
+Orta Boyanın kolay taş izi alması, vernik atması ve kaputta çatlaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön kaput ve tamponda yoğun taş izi; tavan, kaput ve bagaj kapağında vernik matlaşır, kabarır ve soyulur
 Alırken kontrol edin
 Kaput, tavan ve bagaj kapağını gün ışığında inceleyin; matlaşma, vernik kalkması ve rötuş izi arayın
-Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) samarins.com parkers.co.uk whatcar.com
+Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima soğutmaz ya da arada bir soğutur, kompresör devreye girmez veya ses yapar
 Alırken kontrol edin
 Klimayı en soğukta 10 dakika çalıştırın; kompresörün devreye girip çıktığını ve havanın sürekli soğuk geldiğini kontrol edin
-Hatchback gövdesinde · 4
-Kritik El freninin eğimde tutmaması 2006–2007 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: samarins.com truedelta.com ( ABD pazarı verisi )
+Hatchback gövdesinde 4 kayıt
+Kritik El freninin eğimde tutmaması 2006–2007 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni çekilirken düğmesine basılırsa kilitlenmeyebilir, araç eğimde kendiliğinden kayar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla el freni geri çağırma kaydını sorun; eğimde el frenini çekip aracın kaymadığını deneyin
-Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fleetnews.co.uk autocar.co.uk whatcar.com
+Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj halısı ve yedek lastik yuvası ıslanır, içeride rutubet kokusu oluşur
 Alırken kontrol edin
 Bagaj halısını ve yedek lastik yuvasını kaldırıp nem ve pas izi arayın
-Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carbuyer.co.uk
+Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Nemli havada far ve stop lambalarının içinde buğu ve su damlası birikir, ışık zayıflar
 Alırken kontrol edin
 Aracı yıkama sonrası ya da nemli havada görün; far ve stopların içinde buğu ve su izi arayın
-Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com parkers.co.uk carbuyer.co.uk motorcheck.ie
+Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda gösterge paneli, tavan ve kapı kaplamalarından tıkırtı gelir; bazı araçlarda panel parçaları değiştirilmiştir
 Alırken kontrol edin
 Bozuk yolda radyoyu kapatıp kabini dinleyin; panoramik tavanlı araçlarda tavan çevresine dikkat edin
-Sedan gövdesinde · 4
-Kritik Takata yolcu hava yastığı şişiricisinin geri çağırması 2006–2008 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com motorcheck.ie parkers.co.uk
+Sedan gövdesinde 4 kayıt
+Kritik Geri çağırma: Takata yolcu hava yastığı şişiricisinin kazada parçalanabileceği Yaklaşık üretim dönemi: 2006–2008 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kaza anında şişirici patlayıp metal parça saçabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yolcu ve sürücü hava yastığı geri çağırma işleminin yapılıp yapılmadığını sorun; yapılmadıysa aracı kullanmadan önce yaptırın
-Orta Arka tekerleklerin iç kenardan düzensiz aşınması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Honda yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews productsafety.gov.au honda.ca
+Orta Arka tekerleklerin iç kenardan düzensiz aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arka lastiklerin iç kenarı dalgalı ve hızlı aşınır, yolda uğultu ve titreşim yapar; rot ayarı sorunu çözmez
 Alırken kontrol edin
 Arka lastiklerin iç omuzlarına bakın; arka üst salıncak onarım setinin takılıp takılmadığını sorun
-Orta Sağ ön hidrolik motor takozunun yırtılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: samarins.com australiancar.reviews
+Orta Sağ ön hidrolik motor takozunun yırtılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasislerde sağ önden vuruntu, rölantide ve kalkışta kabine titreşim gelir; takozda yağ sızıntısı görülür
 Alırken kontrol edin
 Rölantide vitesi takıp kabin titreşimine bakın; kaputu açıp sağ motor takozunda yağ izi ve çatlak arayın
-Düşük Güneşliklerin kırılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: samarins.com australiancar.reviews wapcar.my
+Düşük Güneşliklerin kırılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Güneşlik yerinde durmaz, sarkar ya da bağlantı noktasından kırılır
 Alırken kontrol edin
 İki güneşliği de açıp kapatın, yan cama çevirin ve yerinde durduğunu kontrol edin
-Type-S gövdesinde · 4
-Kritik El freninin eğimde tutmaması 2006–2007 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: samarins.com australiancar.reviews
+Type-S gövdesinde 4 kayıt
+Kritik El freninin eğimde tutmaması 2006–2007 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni çekilirken düğmesine basılırsa kilitlenmeyebilir, araç eğimde kendiliğinden kayar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla el freni geri çağırma kaydını sorun; eğimde el frenini çekip aracın kaymadığını deneyin
-Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fleetnews.co.uk autocar.co.uk whatcar.com
+Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj halısı ve yedek lastik yuvası ıslanır, içeride rutubet kokusu oluşur
 Alırken kontrol edin
 Bagaj halısını ve yedek lastik yuvasını kaldırıp nem ve pas izi arayın
-Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carbuyer.co.uk
+Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Nemli havada far ve stop lambalarının içinde buğu ve su damlası birikir, ışık zayıflar
 Alırken kontrol edin
 Aracı yıkama sonrası ya da nemli havada görün; far ve stopların içinde buğu ve su izi arayın
-Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com parkers.co.uk carbuyer.co.uk motorcheck.ie
+Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda gösterge paneli, tavan ve kapı kaplamalarından tıkırtı gelir; bazı araçlarda panel parçaları değiştirilmiştir
 Alırken kontrol edin
 Bozuk yolda radyoyu kapatıp kabini dinleyin; panoramik tavanlı araçlarda tavan çevresine dikkat edin
-Type R gövdesinde · 4
-Kritik El freninin eğimde tutmaması 2006–2007 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com motorcheck.ie parkers.co.uk
+Type R gövdesinde 4 kayıt
+Kritik El freninin eğimde tutmaması 2006–2007 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni çekilirken düğmesine basılırsa kilitlenmeyebilir, araç eğimde kendiliğinden kayar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla el freni geri çağırma kaydını sorun; eğimde el frenini çekip aracın kaymadığını deneyin
-Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fleetnews.co.uk autocar.co.uk whatcar.com
+Orta Arka cam fitillerinden bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj halısı ve yedek lastik yuvası ıslanır, içeride rutubet kokusu oluşur
 Alırken kontrol edin
 Bagaj halısını ve yedek lastik yuvasını kaldırıp nem ve pas izi arayın
-Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carbuyer.co.uk
+Düşük Ön far ve stop lambalarının içinin buğulanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Nemli havada far ve stop lambalarının içinde buğu ve su damlası birikir, ışık zayıflar
 Alırken kontrol edin
 Aracı yıkama sonrası ya da nemli havada görün; far ve stopların içinde buğu ve su izi arayın
-Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com parkers.co.uk carbuyer.co.uk motorcheck.ie
+Düşük Gösterge paneli ve kabinden gıcırtı ve tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda gösterge paneli, tavan ve kapı kaplamalarından tıkırtı gelir; bazı araçlarda panel parçaları değiştirilmiştir
 Alırken kontrol edin
 Bozuk yolda radyoyu kapatıp kabini dinleyin; panoramik tavanlı araçlarda tavan çevresine dikkat edin
-Civic VII (ES) makyajlı 2004–2006 8 sorun
-Neslin tamamında · 7
-Kritik Takata hava yastığı şişiricisinin geri çağırması 2004–2005 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com motorcheck.ie parkers.co.uk
+Civic VII (ES) makyajlı 2004–2006 8 kayıt
+Neslin tamamında 7 kayıt
+Kritik Geri çağırma: Takata hava yastığı şişiricisinin kazada parçalanabileceği Yaklaşık üretim dönemi: 2004–2005 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kaza anında şişirici patlayıp metal parça saçabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü ve yolcu hava yastığı geri çağırma işleminin yapılıp yapılmadığını sorun; yapılmadıysa aracı kullanmadan önce yaptırın
-Orta Klima kompresörünün arızalanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Honda yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) businesscar.co.uk car-recalls.eu
+Orta Klima kompresörünün arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima soğuk hava vermez ya da kompresör kavraması devreye girmez
 Alırken kontrol edin
 Klimayı en soğukta 10 dakika çalıştırın; havanın tüm menfezlerden soğuk geldiğini ve kompresörün düzenli devreye girip çıktığını kontrol edin
-Orta Cam krikosu ve cam motorunun arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: truedelta.com ( ABD pazarı verisi ) thedailystar.net
+Orta Cam krikosu ve cam motorunun arızalanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yavaş iner çıkar, yarıda takılır ya da krikonun teli koptuğu için cam hareket etmez
 Alırken kontrol edin
 Tüm camları sürücü düğmesinden ve kendi düğmelerinden birkaç kez tam açıp kapatın
-Orta Ön takım rotil ve salıncak burçlarının erken aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: truedelta.com ( ABD pazarı verisi ) au7o.io fiches-auto.fr
+Orta Ön takım rotil ve salıncak burçlarının erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasis ve çukurlarda ön takımdan tıkırtı, direksiyonda boşluk, lastiklerde düzensiz aşınma
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön takımı dinleyin; lifte rotil ve salıncak burçlarını kontrol ettirin
-Orta Arka fren kaliperlerinin sıkışması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: thedailystar.net amp.consumerreports.org ( ABD pazarı verisi )
+Orta Arka fren kaliperlerinin sıkışması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arka tekerlerden biri aşırı ısınır, fren balatası tek tarafta hızlı biter, araç yavaşlarken çeker
 Alırken kontrol edin
 Test sürüşünden sonra arka jantların sıcaklığını karşılaştırın; balataların eşit aşınıp aşınmadığına baktırın
-Düşük Kapı kilit motorlarının arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr fastcar.co.uk
+Düşük Kapı kilit motorlarının arızalanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Merkezi kilit bir kapıyı kilitlemez ya da açmaz, kapı içinden vızıltı veya tıkırtı gelir
 Alırken kontrol edin
 Kumandayla ve sürücü kapısındaki düğmeyle tüm kapıları birkaç kez kilitleyip açın
-Düşük Kalorifer fanı direncinin ve soketinin yanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: go-parts.com consumerreports.org ( ABD pazarı verisi ) fiches-auto.fr
+Düşük Kalorifer fanı direncinin ve soketinin yanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Fan yalnız en yüksek kademede çalışır, alt kademeler devre dışı kalır; torpido altından yanık kokusu gelebilir
 Alırken kontrol edin
 Fanı tüm kademelerde tek tek çalıştırın
-Type R gövdesinde · 1
-Orta Arka çamurluk kemerlerinin paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: go-parts.com au7o.io
+Type R gövdesinde 1 kayıt
+Orta Arka çamurluk kemerlerinin paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka teker kemerlerinde ve marşpiyellerde kabarma; kemer içindeki ses yalıtım kaplaması suyu tuttuğu için pas içeriden başlar
 Alırken kontrol edin
 Arka teker kemerlerinin iç dudağını ve marşpiyelleri kontrol edin; kemer içi kaplamanın altını baktırın
-Civic VII (ES) 2001–2003 9 sorun
-Neslin tamamında · 8
-Kritik Takata hava yastığı şişiricisinin geri çağırması 2001–2003 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fastcar.co.uk carchecker.pro
+Civic VII (ES) 2001–2003 9 kayıt
+Neslin tamamında 8 kayıt
+Kritik Geri çağırma: Takata hava yastığı şişiricisinin kazada parçalanabileceği Yaklaşık üretim dönemi: 2001–2003 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kaza anında şişirici patlayıp metal parça saçabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü ve yolcu hava yastığı geri çağırma işleminin yapılıp yapılmadığını sorun; yapılmadıysa aracı kullanmadan önce yaptırın
-Kritik Far kumanda kolu soketinin ısınıp kısa farların sönmesi 2001–2003 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Honda yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) businesscar.co.uk car-recalls.eu tr.motor1.com
+Kritik Far kumanda kolu soketinin ısınıp kısa farların sönmesi 2001–2003 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa farlar ampuller sağlamken birden ikisi birden söner, uzun far çalışır; sokette kararma ve erime görülür
 Alırken kontrol edin
 Farları 10 dakika açık tutup kumanda kolunu birkaç kez oynatın; serviste şasi numarasıyla far kumanda kolu geri çağırma kaydını sorun
-Orta Klima kompresörünün arızalanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) nbcnews.com caradvice.com.au fiches-auto.fr
+Orta Klima kompresörünün arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima soğuk hava vermez ya da kompresör devreye girerken ses yapar
 Alırken kontrol edin
 Klimayı en soğukta 10 dakika çalıştırın; havanın tüm menfezlerden soğuk geldiğini ve kompresörün düzenli devreye girip çıktığını kontrol edin
-Orta Cam krikosu ve cam motorunun arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: truedelta.com ( ABD pazarı verisi ) consumerreports.org ( ABD pazarı verisi ) thedailystar.net
+Orta Cam krikosu ve cam motorunun arızalanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yavaş iner çıkar, yarıda takılır ya da motor çalıştığı halde cam hareket etmez; cam kapının içine düşebilir
 Alırken kontrol edin
 Tüm camları sürücü düğmesinden ve kendi düğmelerinden birkaç kez tam açıp kapatın
-Orta Ön takım rotil ve salıncak burçlarının erken aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: truedelta.com ( ABD pazarı verisi ) truedelta.com ( ABD pazarı verisi ) fiches-auto.fr
+Orta Ön takım rotil ve salıncak burçlarının erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasis ve çukurlarda ön takımdan tıkırtı, direksiyonda boşluk, lastiklerde düzensiz aşınma
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön takımı dinleyin; lifte rotil ve salıncak burçlarını kontrol ettirin
-Orta Arka fren kaliperlerinin sıkışması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: thedailystar.net fiches-auto.fr
+Orta Arka fren kaliperlerinin sıkışması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arka tekerlerden biri aşırı ısınır, fren balatası tek tarafta hızlı biter, araç yavaşlarken çeker
 Alırken kontrol edin
 Test sürüşünden sonra arka jantların sıcaklığını karşılaştırın; balataların eşit aşınıp aşınmadığına baktırın
-Düşük Kapı kilit motorlarının arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr fastcar.co.uk
+Düşük Kapı kilit motorlarının arızalanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Merkezi kilit bir kapıyı kilitlemez ya da açmaz, kapı içinden vızıltı veya tıkırtı gelir; kumanda bazen çalışmaz
 Alırken kontrol edin
 Kumandayla ve sürücü kapısındaki düğmeyle tüm kapıları birkaç kez kilitleyip açın
-Düşük Kalorifer fanı direncinin ve soketinin yanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: go-parts.com enginepatrol.com fiches-auto.fr
+Düşük Kalorifer fanı direncinin ve soketinin yanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Fan yalnız en yüksek kademede çalışır, alt kademeler devre dışı kalır; torpido altından yanık kokusu gelebilir
 Alırken kontrol edin
 Fanı tüm kademelerde tek tek çalıştırın
-Type R gövdesinde · 1
-Orta Elektrikli direksiyon kutusunun aşınması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: go-parts.com au7o.io
+Type R gövdesinde 1 kayıt
+Orta Elektrikli direksiyon kutusunun aşınması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Direksiyon virajdan sonra kendiliğinden ortalanmaz, araç bırakınca sağa çeker; direksiyon kutusundan tıkırtı ya da gıcırtı gelir
 Alırken kontrol edin
 Düz yolda direksiyonu hafifçe bırakın ve virajdan çıkarken ortalanmasına bakın; direksiyon kutusu geri çağırma ve değişim kaydını sorun
-Civic VI (EK) 1996–2000 4 sorun
-Kritik Kontak anahtarı yuvasındaki elektrik kontaklarının aşınması 1998–2000 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fastcar.co.uk fiches-auto.fr
+Civic VI (EK) 1996–2000 4 kayıt
+Kritik Kontak anahtarı yuvasındaki elektrik kontaklarının aşınması 1998–2000 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor seyir halinde uyarısız stop eder, gösterge paneli bir anlığına söner; öncesinde zor çalışma görülebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla kontak şalteri geri çağırma kaydını sorun; test sürüşünde anahtarı hafifçe oynatıp motorun tekleyip teklemediğine bakın
-Yüksek Yakıt enjeksiyonu ana rölesinde lehim çatlaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: guideautoweb.com motor.com carcomplaints.com ( ABD pazarı verisi ) auto123.com
+Yüksek Yakıt enjeksiyonu ana rölesinde lehim çatlaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sıcak havada ya da motor ısındıktan sonra araç çalışmaz veya aniden stop eder; soğuyunca yeniden çalışır
 Alırken kontrol edin
 Motoru iyice ısıtıp kapatın, birkaç dakika sonra yeniden çalıştırın; torpido altındaki rölenin değişip değişmediğini sorun
-Orta Arka çamurluk kemerleri ve marşpiyellerin paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ericthecarguy.com tpautorepair.net au7o.io
+Orta Arka çamurluk kemerleri ve marşpiyellerin paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka teker kemerinin dudağında kabarma ve delinme, marşpiyel altında çürüme; pas içeriden dışarı doğru ilerler
 Alırken kontrol edin
 Arka teker kemerlerinin iç dudağını, marşpiyelleri ve bagaj halısının altını kontrol edin; macun ve boya farkına bakın
-Orta Ön rotil ve alt salıncak burçlarının erken aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: singletrackworld.com tpautorepair.net fatboysoffroad.com
+Orta Ön rotil ve alt salıncak burçlarının erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Çukur ve kasislerde ön takımdan tıkırtı, frenlemede yalpalama, direksiyonda boşluk hissi
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön takımı dinleyin; lifte rotil ve burçlarda çatlak ya da boşluk olup olmadığına baktırın
-Tüm nesillerde (motor ve şanzıman) 9 sorun
-L13-1.3IMA motorunda · 1
-Yüksek Hibrit bataryanın erken kapasite kaybı 2006–2008 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: thedailystar.net tpautorepair.net
+Motor ve şanzıman sorunları 9 kayıt
+L13-1.3IMA motorunda 1 kayıt
+Yüksek Hibrit bataryanın erken kapasite kaybı 2006–2008 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yakıt tüketimi artar, elektrik desteği zayıflar, batarya şarjı tutmaz; uyarı lambası yanabilir
 Alırken kontrol edin
 Sürüşte batarya göstergesinin hızla dolup boşalıp boşalmadığını izleyin; serviste batarya testi ve yazılım güncellemesini sorun
-R18-1.8iVTEC motorunda · 2
-Orta Yüksek kilometrede yağ tüketimi 100.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoguide.com clg.org electricvehicleforums.com
+R18-1.8iVTEC motorunda 2 kayıt
+Orta Yüksek kilometrede yağ tüketimi 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bakımlar arasında yağ eksilir, ağır durumda egzozdan mavimsi duman çıkar
 Alırken kontrol edin
 Yağ çubuğuna bakın; son değişimden beri yağ eklenip eklenmediğini ve değişim aralığını sorun
-Orta Yardımcı kayış gergisi ve makara cıvatası arızası 60.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru fiches-auto.fr carwiki.de
+Orta Yardımcı kayış gergisi ve makara cıvatası arızası 60.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor önünden ıslık ya da tıkırtı gelir; kayış atarsa akü şarjı ve direksiyon yardımı kesilir
 Alırken kontrol edin
 Motor çalışırken kayış bölgesini dinleyin; gergi ve makara değişim kaydını sorun
-D14-1.4 motorunda · 1
-Orta Distribütör içindeki ateşleme modülünün arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro gebrauchtwagenberater.de m.carcomplaints.com ( ABD pazarı verisi )
+D14-1.4 motorunda 1 kayıt
+Orta Distribütör içindeki ateşleme modülünün arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, gaz verince takılma; sıcakken motor çalışmaz, soğuyunca çalışır
 Alırken kontrol edin
 Motoru iyice ısıtıp kapatın ve hemen yeniden çalıştırın; distribütör kapağında yağ olup olmadığına bakın
-N16A-1.6iDTEC motorunda · 2
-Orta Dizel partikül filtresinin tıkanması 50.000–100.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro au7o.io
+N16A-1.6iDTEC motorunda 2 kayıt
+Orta Dizel partikül filtresinin tıkanması 50.000–100.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi lambası yanar, güç kısıtlanır; filtre temizliği ya da değişimi gerekir
 Alırken kontrol edin
 Aracın ağırlıkla şehir içinde kullanılıp kullanılmadığını sorun; arıza kaydını cihazla okutun
-Orta EGR valfinin karbonla tıkanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: totalrenting.es carchecker.pro
+Orta EGR valfinin karbonla tıkanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölanti düzensizleşir, düşük yükte sarsıntı
 Alırken kontrol edin
 EGR temizliği yapılıp yapılmadığını sorun; düşük devirde gaz vererek sarsıntı olup olmadığını deneyin
-L15B-1.5T motorunda · 1
-Orta Motor yağına yakıt karışması 2017–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: totalrenting.es carchecker.pro
+L15B-1.5T motorunda 1 kayıt
+Orta Motor yağına yakıt karışması 2017–2018 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi artar, yağda benzin kokusu; tekleme, güç kaybı ya da arıza lambası görülebilir
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına ve benzin kokusuna bakın; yazılım güncellemesinin yapıldığını serviste sorun
-K20-2.0iVTEC motorunda · 1
-Orta Yüksek kilometrede triger zincirinin uzaması ve gergi aşınması 160.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: wardsauto.com 8020automotive.com slashgear.com
+K20-2.0iVTEC motorunda 1 kayıt
+Orta Yüksek kilometrede triger zincirinin uzaması ve gergi aşınması 160.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada kısa süreli zincir şıkırtısı, sonra arıza lambası
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir ve gergi değişim kaydını sorun
-9 ileri otomatik şanzımanında · 1
-Orta Sert, sarsıntılı ya da gecikmeli vites geçişleri 2014–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fastcar.co.uk carchecker.pro jdmbuysell.com
+9 ileri otomatik (ZF-9HP) şanzımanında 1 kayıt
+Orta Sert, sarsıntılı ya da gecikmeli vites geçişleri 2014–2018 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalkışta ve düşük hızda vuruntulu geçiş, gaza basınca gecikme, vites arama
 Alırken kontrol edin
 Dur-kalk trafikte ve hafif gazla kalkışta geçişleri deneyin; şanzıman yazılım güncellemesinin yapıldığını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) jalopnik.com whocanfixmycar.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/nissan-x-trail/kronik-sorunlar
 
-Nissan X-Trail Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Nissan X-Trail Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Nissan X-Trail Kronik Sorunları
-7 nesil · 8 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Nissan X-Trail Bilinen Sorunlar
+7 nesil · 8 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Nissan X-Trail
 Nissan X-Trail genel bakış
@@ -82,388 +83,536 @@ X-Trail T30 2003–2008 2.0
 2.2 dCi
 X-Trail T30 2001–2003 2.0
 Nissan X-Trail Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 72 Değerlendirmeler Dokümanlar
-Nissan X-Trail Kronik Sorunları
-72 bilinen sorun · önem sırasıyla · nesle göre
-20 kritik 11 yüksek 31 orta 10 düşük
-X-Trail T33 2022– 4 X-Trail T32 2017–2021 6 X-Trail T32 2014–2017 7 X-Trail T31 2010–2014 6 X-Trail T31 2007–2010 7 X-Trail T30 2003–2008 6 X-Trail T30 2001–2003 6 Tüm nesiller 30
-X-Trail T33 2022– 4 sorun
-Orta Uyarlanır LED farların karşı yönden gelen sürücüleri kamaştırması (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 71 Değerlendirmeler Dokümanlar
+Nissan X-Trail Bilinen Sorunlar ve Geri Çağırmalar
+60 bilinen sorun · 11 geri çağırma · önem sırasıyla · nesle göre
+20 kritik 10 yüksek 31 orta 10 düşük
+X-Trail T33 2022– 4 X-Trail T32 2017–2021 6 X-Trail T32 2014–2017 7 X-Trail T31 2010–2014 6 X-Trail T31 2007–2010 7 X-Trail T30 2003–2008 6 X-Trail T30 2001–2003 6 Motor ve şanzıman 29
+X-Trail T33 2022– 4 kayıt
+Orta Geri çağırma: Uyarlanır LED farların karşı yönden gelen sürücüleri kamaştırabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Karşıdan araç gelirken uyarlanır farlar uzun ve kısa hüzme arasında beklenmedik biçimde geçiş yapar, karşı yöndeki sürücüleri kamaştırır
 Alırken kontrol edin
 Yetkili Nissan servisinde şasi numarasıyla far kontrol ünitesi yazılım güncellemesinin yapıldığını sorun; gece sürüşünde göstergedeki uyarlanır far lambasının yandığını kontrol edin
-Orta Sürüş destek sistemlerinin beklenmedik müdahalesi (şerit takip ve uyarlanır hız sabitleyici) 2022– Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu motcost-7su.pages.dev autokatalog.pl
+Orta Sürüş destek sistemlerinin beklenmedik müdahalesi (şerit takip ve uyarlanır hız sabitleyici) 2022– Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Şerit takip sistemi şeridin ortasındayken tek tarafı frenleyip aracı yönlendirir ya da güneş karşıdayken direksiyonda salınım yapar; uyarlanır hız sabitleyici virajlara girmeden gereksiz erken fren yapar
 Alırken kontrol edin
 Test sürüşünü otoyolda ProPILOT ve şerit takip açıkken yapın; ön camdaki kamera bölgesinin temiz ve çatlaksız olduğunu, ön cam değiştiyse kameranın yeniden ayarlandığını sorun
-Orta 12 V akünün zayıf kalıp elektronik arızalara yol açması 2022– Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carsguide.com.au carwiki.de
+Orta 12 V akünün zayıf kalıp elektronik arızalara yol açması 2022– Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç birkaç gün beklediğinde çalışmaz; göstergede yersiz motor ya da sistem arıza mesajları çıkar, aynalar kilitlemede katlanmaz. Aküyü değiştirmek çoğu belirtiyi giderir
 Alırken kontrol edin
 Serviste 12 V akünün sağlık testini yaptırın; aracın aküsünün değişip değişmediğini ve kayıtlı elektrik arızası olup olmadığını sorun
-Düşük Otomatik klimanın ayarlanan sıcaklığı tutamaması 2022– Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carexpert.com.au carwiki.de sikayetvar.com
+Düşük Otomatik klimanın ayarlanan sıcaklığı tutamaması 2022– Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Otomatik klima ayarlanan sıcaklıkta kabini gereğinden fazla soğutur ya da soğuk beklenirken sıcak hava üfler; sürücü sıcaklığı sürekli elle düzeltmek zorunda kalır
 Alırken kontrol edin
 Test sürüşünde klimayı otomatikte 22 derecede bırakıp 15 dakika boyunca üfleme sıcaklığını izleyin; klima yazılımı güncellemesi olup olmadığını serviste sorun
-X-Trail T32 2017–2021 6 sorun
-Kritik Acil fren sisteminin gereksiz yere fren yapması (geri çağırma) 2017–2019 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carexpert.com.au carwiki.de
+X-Trail T32 2017–2021 6 kayıt
+Kritik Geri çağırma: Acil fren sisteminin gereksiz yere fren yapabileceği Yaklaşık üretim dönemi: 2017–2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önde engel yokken acil fren sistemi aniden sert fren yapar; daha çok demiryolu geçitlerinde, otopark girişlerinde, köprü ve tabela altlarında görülür
 Alırken kontrol edin
 Yetkili Nissan servisinde şasi numarasıyla acil fren yazılım güncellemesinin yapıldığını doğrulatın; test sürüşünde ön radar ve kamera uyarısı olup olmadığına bakın
-Kritik Emniyet kemeri tokasının kilitlenmemesi Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de t-online.de carguide.ph
+Kritik Emniyet kemeri tokasının kilitlenmemesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kemer dili tokaya oturmaz ya da yolda kendiliğinden çözülür; çoğu zaman tokanın içine düşen yabancı cisim kilit mekanizmasını engeller
 Alırken kontrol edin
 Tüm koltuklarda (7 kişilik araçta üçüncü sıra dahil) kemeri takıp sertçe çekerek kilitlendiğini ve uyarı lambasının söndüğünü kontrol edin
-Orta Cam tavan tahliye borularının tıkanıp ön ayak boşluğuna su alması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au.haynes.com parkers.co.uk
+Orta Cam tavan tahliye borularının tıkanıp ön ayak boşluğuna su alması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağmurdan ya da yıkamadan sonra ön ayak boşluğunda ve sürücü koltuğunun altında halı ıslanır; su sigorta kutusuna ve kablolara ulaşırsa elektrik arızaları başlar
 Alırken kontrol edin
 Ön ayak boşluklarında halının altını elle yoklayın, nem ve koku arayın; tavan tahliye deliklerine az miktarda su dökün, suyun aracın altından hızla akması gerekir
-Orta Klimanın aniden çalışmayı bırakması (klima kontrol ünitesi ve kablo bağlantısı) Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) parkers.co.uk
+Orta Klimanın aniden çalışmayı bırakması (klima kontrol ünitesi ve kablo bağlantısı) Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima sıcak havada birden soğutmayı keser, panel tepki vermeyebilir; kontak kapatılıp açılınca bir süre düzelip yeniden kesilebilir
 Alırken kontrol edin
 Klimayı test sürüşü boyunca en düşük sıcaklıkta çalıştırın; serviste klima kontrol ünitesinde kayıtlı arıza olup olmadığına baktırın
-Orta Fren balata ve disklerinin erken aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au.haynes.com parkers.co.uk
+Orta Fren balata ve disklerinin erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreme, sürtünme ya da cızırtı sesi gelir; muayenede fren bileşenleri ve balatalar sık sorun çıkarır
 Alırken kontrol edin
 Disklerin kenarındaki çıkıntıya ve balata kalınlığına bakın; son fren bakımının tarihini ve kilometresini sorun
-Orta Süspansiyon burçları ve rotillerin erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk autoplenum.de carwiki.de
+Orta Süspansiyon burçları ve rotillerin erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan tıkırtı ve vuruntu gelir, direksiyon hassasiyeti azalır; lastikler düzensiz aşınır
 Alırken kontrol edin
 Test sürüşünde kasislerden yavaş geçip ses dinleyin; lifte rotil, salıncak burcu, viraj demiri bağlantısı ve rot başı boşluklarını kontrol ettirin
-X-Trail T32 2014–2017 7 sorun
-Kritik Acil fren sisteminin gereksiz yere fren yapması (geri çağırma) 2016–2017 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoplenum.de carwiki.de
+X-Trail T32 2014–2017 7 kayıt
+Kritik Geri çağırma: Acil fren sisteminin gereksiz yere fren yapabileceği Yaklaşık üretim dönemi: 2016–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önde engel yokken acil fren sistemi aniden sert fren yapar; daha çok demiryolu geçitlerinde, otopark girişlerinde, köprü ve tabela altlarında görülür
 Alırken kontrol edin
 Yetkili Nissan servisinde şasi numarasıyla acil fren yazılım güncellemesinin yapıldığını doğrulatın; test sürüşünde ön radar ve kamera uyarısı olup olmadığına bakın
-Kritik Emniyet kemeri tokasının kilitlenmemesi Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de t-online.de carwiki.de
+Kritik Emniyet kemeri tokasının kilitlenmemesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kemer dili tokaya oturmaz ya da yolda kendiliğinden çözülür; çoğu zaman tokanın içine düşen yabancı cisim kilit mekanizmasını engeller
 Alırken kontrol edin
 Tüm koltuklarda (7 kişilik araçta üçüncü sıra dahil) kemeri takıp sertçe çekerek kilitlendiğini ve uyarı lambasının söndüğünü kontrol edin
-Yüksek Bagaj kapağı gazlı amortisörlerinin paslanıp çatlaması (geri çağırma) 2014–2015 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au.haynes.com parkers.co.uk
+Yüksek Geri çağırma: Bagaj kapağı gazlı amortisörlerinin paslanıp çatlayabileceği Yaklaşık üretim dönemi: 2014–2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Bagaj kapağı açık durmaz, yavaşça ya da aniden kendiliğinden iner; amortisör gövdesinde pas görülür. Elektrikli bagaj kapaklı araçlar kapsam dışıdır
 Alırken kontrol edin
 Bagaj kapağını tam açıp bırakın, yerinde durmalı; amortisörlerde pas arayın. Yetkili Nissan servisinde şasi numarasıyla geri çağırma kaydını sorun; işlem ücretsizdir
-Orta Cam tavan tahliye borularının tıkanıp ön ayak boşluğuna su alması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: carsales.com.au oeamtc.at parkers.co.uk
+Orta Cam tavan tahliye borularının tıkanıp ön ayak boşluğuna su alması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağmurdan ya da yıkamadan sonra ön ayak boşluğunda ve sürücü koltuğunun altında halı ıslanır; su sigorta kutusuna ve kablolara ulaşırsa elektrik arızaları başlar
 Alırken kontrol edin
 Ön ayak boşluklarında halının altını elle yoklayın, nem ve koku arayın; tavan tahliye deliklerine az miktarda su dökün, suyun aracın altından hızla akması gerekir
-Orta Klimanın aniden çalışmayı bırakması (klima kontrol ünitesi ve kablo bağlantısı) Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) parkers.co.uk productreview.com.au
+Orta Klimanın aniden çalışmayı bırakması (klima kontrol ünitesi ve kablo bağlantısı) Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima sıcak havada birden soğutmayı keser, panel tepki vermeyebilir; kontak kapatılıp açılınca bir süre düzelip yeniden kesilebilir
 Alırken kontrol edin
 Klimayı test sürüşü boyunca en düşük sıcaklıkta çalıştırın; serviste klima kontrol ünitesinde kayıtlı arıza olup olmadığına baktırın
-Orta Fren balata ve disklerinin erken aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au.haynes.com parkers.co.uk
+Orta Fren balata ve disklerinin erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreme, sürtünme ya da cızırtı sesi gelir; muayenede fren bileşenleri ve balatalar sık sorun çıkarır
 Alırken kontrol edin
 Disklerin kenarındaki çıkıntıya ve balata kalınlığına bakın; son fren bakımının tarihini ve kilometresini sorun
-Orta Süspansiyon burçları ve rotillerin erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk autoplenum.de carwiki.de
+Orta Süspansiyon burçları ve rotillerin erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan tıkırtı ve vuruntu gelir, direksiyon hassasiyeti azalır; lastikler düzensiz aşınır
 Alırken kontrol edin
 Test sürüşünde kasislerden yavaş geçip ses dinleyin; lifte rotil, salıncak burcu, viraj demiri bağlantısı ve rot başı boşluklarını kontrol ettirin
-X-Trail T31 2010–2014 6 sorun
-Kritik Elektrikli direksiyon beyninin arızası (geri çağırma) 2010–2011 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoplenum.de carwiki.de good-garage-guide.honestjohn.co.uk
+X-Trail T31 2010–2014 6 kayıt
+Kritik Geri çağırma: Elektrikli direksiyon beyninin arızalanabileceği Yaklaşık üretim dönemi: 2010–2011 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon aniden ağırlaşır, özellikle park ederken çevirmek zorlaşır; göstergede direksiyon ya da ESP uyarı lambası yanar
 Alırken kontrol edin
 Yetkili Nissan servisinde şasi numarasıyla direksiyon beyni değişim kampanyasının yapıldığını doğrulatın; park manevrasında direksiyonu iki yana tam çevirip yardımın kesilmediğini kontrol edin
-Kritik Direksiyon spiral kablosunun (hava yastığı bağlantısı) kopması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: autobild.de vehiclerecalls.gov.au carwiki.de
+Kritik Direksiyon spiral kablosunun (hava yastığı bağlantısı) kopması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hava yastığı uyarı lambası yanık kalır, korna ve direksiyon üzerindeki tuşlar çalışmaz; sürücü hava yastığı devre dışı kalabilir
 Alırken kontrol edin
 Kontak açıldığında hava yastığı lambasının birkaç saniye sonra söndüğünü kontrol edin; direksiyonu iki yana tam çevirirken kornayı ve direksiyon tuşlarını deneyin
-Orta Ön süspansiyon rotilleri, salıncakları, viraj demiri bağlantıları ve rot başlarının erken aşınması 30.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carsguide.com.au drom.ru
+Orta Ön süspansiyon rotilleri, salıncakları, viraj demiri bağlantıları ve rot başlarının erken aşınması 30.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan tıkırtı gelir, direksiyonda boşluk hissedilir, virajda gövde fazla yatar; direksiyon çevrilirken amortisör üst takozlarından gıcırtı gelebilir; lastikler düzensiz aşınır
 Alırken kontrol edin
 Test sürüşünde kasislerden yavaş geçip ses dinleyin; lifte rotil, salıncak burcu, viraj demiri bağlantısı ve rot başı boşluklarını kontrol ettirin
-Orta El freni halatlarının aşınması ve fren veriminin düşmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk drom.ru t-online.de
+Orta El freni halatlarının aşınması ve fren veriminin düşmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni aracı yokuşta tutmaz ya da kolu çok yukarı çekmek gerekir; fren testinde fren gücü yetersiz çıkar, diskler ve balatalar erken aşınır
 Alırken kontrol edin
 El frenini dik bir yokuşta deneyin; serviste fren testi yaptırıp el freni ve sağ-sol fren dengesini sorun
-Düşük Kapı kilit motorlarının arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk drom.ru
+Düşük Kapı kilit motorlarının arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Merkezi kilitte bir ya da birkaç kapı kilitlenmez ya da açılmaz, kilitlerken kapıdan yüksek sesli vızıltı gelir
 Alırken kontrol edin
 Uzaktan kumandayla birkaç kez kilitleyip açın; her kapıyı ayrı ayrı içeriden ve dışarıdan deneyin
-Düşük Egzoz susturucusunun paslanıp delinmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: honestjohn.co.uk autopartspro.co.uk
+Düşük Egzoz susturucusunun paslanıp delinmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Egzoz sesi yükselir, alttan üfleme ya da tıkırtı sesi gelir; susturucu ve bağlantıları paslanmış görünür
 Alırken kontrol edin
 Aracın altından susturucu ve egzoz askılarını pas ve delik için kontrol edin; soğuk çalıştırmada ses dinleyin
-X-Trail T31 2007–2010 7 sorun
-Kritik Direksiyon kutusu kapak vidasının gevşemesi (geri çağırma) 2007–2009 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: t-online.de carwiki.de
+X-Trail T31 2007–2010 7 kayıt
+Kritik Geri çağırma: Direksiyon kutusu kapak vidasının gevşeyebileceği Yaklaşık üretim dönemi: 2007–2009 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Vida gevşedikçe direksiyonda boşluk ve tıkırtı başlar; ileri aşamada direksiyon hakimiyeti kaybolabilir
 Alırken kontrol edin
 Yetkili Nissan servisinde şasi numarasıyla 2009 direksiyon geri çağırmasının yapıldığını doğrulatın; test sürüşünde direksiyonda boşluk ve ses olup olmadığına bakın
-Kritik Yolcu hava yastığı şişiricisinin parçalanma riski (Takata geri çağırması) 2007–2008 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: goauto.com.au t-online.de carwiki.de
+Kritik Geri çağırma: Yolcu hava yastığı şişiricisinin (Takata) parçalanma riski Yaklaşık üretim dönemi: 2007–2008 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önceden belirti vermez; kaza anında yolcu hava yastığının şişiricisi aşırı basınçla parçalanıp kabine metal parça savurabilir
 Alırken kontrol edin
 Yetkili Nissan servisinde şasi numarasıyla Takata geri çağırmasının yapıldığını sorun; daha önce aynı tip şişiriciyle değiştirilmiş araçların ikinci kez değişmesi gerekir, işlem ücretsizdir
-Kritik Direksiyon spiral kablosunun (hava yastığı bağlantısı) kopması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: nissan.ie australiancar.reviews carwiki.de
+Kritik Direksiyon spiral kablosunun (hava yastığı bağlantısı) kopması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hava yastığı uyarı lambası yanık kalır, korna ve direksiyon üzerindeki tuşlar çalışmaz; sürücü hava yastığı devre dışı kalabilir
 Alırken kontrol edin
 Kontak açıldığında hava yastığı lambasının birkaç saniye sonra söndüğünü kontrol edin; direksiyonu iki yana tam çevirirken kornayı ve direksiyon tuşlarını deneyin
-Orta Ön süspansiyon rotilleri, salıncakları, viraj demiri bağlantıları ve rot başlarının erken aşınması 30.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: drom.ru carsguide.com.au
+Orta Ön süspansiyon rotilleri, salıncakları, viraj demiri bağlantıları ve rot başlarının erken aşınması 30.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan tıkırtı gelir, direksiyonda boşluk hissedilir, virajda gövde fazla yatar; direksiyon çevrilirken amortisör üst takozlarından gıcırtı gelebilir; lastikler düzensiz aşınır
 Alırken kontrol edin
 Test sürüşünde kasislerden yavaş geçip ses dinleyin; lifte rotil, salıncak burcu, viraj demiri bağlantısı ve rot başı boşluklarını kontrol ettirin
-Orta El freni halatlarının aşınması ve fren veriminin düşmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk drom.ru t-online.de
+Orta El freni halatlarının aşınması ve fren veriminin düşmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni aracı yokuşta tutmaz ya da kolu çok yukarı çekmek gerekir; fren testinde fren gücü yetersiz çıkar, diskler ve balatalar erken aşınır
 Alırken kontrol edin
 El frenini dik bir yokuşta deneyin; serviste fren testi yaptırıp el freni ve sağ-sol fren dengesini sorun
-Düşük Kapı kilit motorlarının arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk drom.ru
+Düşük Kapı kilit motorlarının arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Merkezi kilitte bir ya da birkaç kapı kilitlenmez ya da açılmaz, kilitlerken kapıdan yüksek sesli vızıltı gelir
 Alırken kontrol edin
 Uzaktan kumandayla birkaç kez kilitleyip açın; her kapıyı ayrı ayrı içeriden ve dışarıdan deneyin
-Düşük Egzoz susturucusunun paslanıp delinmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: honestjohn.co.uk autopartspro.co.uk
+Düşük Egzoz susturucusunun paslanıp delinmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Egzoz sesi yükselir, alttan üfleme ya da tıkırtı sesi gelir; susturucu ve bağlantıları paslanmış görünür
 Alırken kontrol edin
 Aracın altından susturucu ve egzoz askılarını pas ve delik için kontrol edin; soğuk çalıştırmada ses dinleyin
-X-Trail T30 2003–2008 6 sorun
-Kritik Yolcu hava yastığı şişiricisinin parçalanma riski (Takata geri çağırması) 2003–2008 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: t-online.de carwiki.de
+X-Trail T30 2003–2008 6 kayıt
+Kritik Geri çağırma: Yolcu hava yastığı şişiricisinin (Takata) parçalanma riski Yaklaşık üretim dönemi: 2003–2008 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önceden belirti vermez; kaza anında yolcu hava yastığının şişiricisi aşırı basınçla parçalanıp kabine metal parça savurabilir
 Alırken kontrol edin
 Yetkili Nissan servisinde şasi numarasıyla Takata geri çağırmasının yapıldığını sorun; daha önce aynı tip şişiriciyle değiştirilmiş araçların ikinci kez değişmesi gerekir, işlem ücretsizdir
-Kritik Yakıt doldurma borusunun paslanıp delinmesi (geri çağırma) 2003–2004 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews nissan.ie carsales.com.au
+Kritik Geri çağırma: Yakıt doldurma borusunun paslanıp delinebileceği Yaklaşık üretim dönemi: 2003–2004 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Depo doldururken boğaz çevresinden yakıt sızar, benzin ya da mazot kokusu gelir; delik büyürse yangın riski oluşur
 Alırken kontrol edin
 Yakıt kapağının arkasında ve arka çamurluk içinde doldurma borusunu ve bağlantı braketini pas için inceleyin; Yetkili Nissan servisinde şasi numarasıyla geri çağırma kaydını sorun; işlem ücretsizdir
-Yüksek Arka çamurluk kemerleri ve arka aks taşıyıcısında paslanma Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: carwiki.de australiancar.reviews
+Yüksek Arka çamurluk kemerleri ve arka aks taşıyıcısında paslanma Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka çamurluk kenarlarında boya kabarır, zamanla delinir; altta arka aks taşıyıcısı ve süspansiyon bağlantılarında ağır pas oluşur, araç muayeneden kalabilir. Kapı altı fitilleri aşınınca kapı eşiklerinin boyası da çizilir
 Alırken kontrol edin
 Aracı lifte kaldırıp arka aks taşıyıcısını, çamurluk içlerini ve kapı eşiklerini kontrol ettirin; yeni boyanmış ya da kalın pas önleyiciyle kapatılmış bölgelere dikkat edin
-Orta Ön süspansiyon rotilleri, viraj demiri bağlantıları ve rot başlarının erken aşınması 30.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: honestjohn.co.uk carwiki.de autopartspro.co.uk drom.ru
+Orta Ön süspansiyon rotilleri, viraj demiri bağlantıları ve rot başlarının erken aşınması 30.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan tıkırtı ve vuruntu gelir, virajda gövde fazla yatar, direksiyonda boşluk hissedilir; lastikler düzensiz aşınır; amortisörler de erken zayıflar
 Alırken kontrol edin
 Test sürüşünde kasislerden yavaş geçip ses dinleyin; lifte rotil, salıncak burcu, viraj demiri bağlantısı ve rot başı boşluklarını kontrol ettirin
-Orta Fren balata ve disklerinin erken aşınması, el freninin zayıf tutması 50.000–60.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk drom.ru carwiki.de
+Orta Fren balata ve disklerinin erken aşınması, el freninin zayıf tutması 50.000–60.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreme ve sürtünme sesi gelir, disk kenarında belirgin çıkıntı oluşur; el freni yokuşta aracı iyi tutmaz
 Alırken kontrol edin
 Disklerin kalınlığına ve yüzeyine bakın; el frenini dik bir yokuşta deneyin, fren testinde sağ ve sol arasındaki farkı sorun
-Düşük Kalorifer fanı rezistansı ve kontrol ünitesinin arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk drom.ru carwiki.de
+Düşük Kalorifer fanı rezistansı ve kontrol ünitesinin arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kalorifer ve klima fanı bazı kademelerde çalışmaz, yalnız en yüksek kademede döner ya da tamamen durur; camların buğusu açılmaz
 Alırken kontrol edin
 Fanı tüm kademelerde birkaç dakika çalıştırıp her kademede hava akışının değiştiğini kontrol edin
-X-Trail T30 2001–2003 6 sorun
-Kritik Yolcu hava yastığı şişiricisinin parçalanma riski (Takata geri çağırması) 2001–2003 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com drom.ru
+X-Trail T30 2001–2003 6 kayıt
+Kritik Geri çağırma: Yolcu hava yastığı şişiricisinin (Takata) parçalanma riski Yaklaşık üretim dönemi: 2001–2003 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önceden belirti vermez; kaza anında yolcu hava yastığının şişiricisi aşırı basınçla parçalanıp kabine metal parça savurabilir
 Alırken kontrol edin
 Yetkili Nissan servisinde şasi numarasıyla Takata geri çağırmasının yapıldığını sorun; daha önce aynı tip şişiriciyle değiştirilmiş araçların ikinci kez değişmesi gerekir, işlem ücretsizdir
-Kritik Yakıt doldurma borusunun paslanıp delinmesi (geri çağırma) 2001–2003 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: recalls.gov.au nissan.ie australiancar.reviews
+Kritik Geri çağırma: Yakıt doldurma borusunun paslanıp delinebileceği Yaklaşık üretim dönemi: 2001–2003 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Depo doldururken boğaz çevresinden yakıt sızar, benzin ya da mazot kokusu gelir; delik büyürse yangın riski oluşur
 Alırken kontrol edin
 Yakıt kapağının arkasında ve arka çamurluk içinde doldurma borusunu ve bağlantı braketini pas için inceleyin; Yetkili Nissan servisinde şasi numarasıyla geri çağırma kaydını sorun; işlem ücretsizdir
-Yüksek Arka çamurluk kemerleri ve arka aks taşıyıcısında paslanma Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews carwiki.de breakeryard.com
+Yüksek Arka çamurluk kemerleri ve arka aks taşıyıcısında paslanma Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka çamurluk kenarlarında boya kabarır, zamanla delinir; altta arka aks taşıyıcısı ve süspansiyon bağlantılarında ağır pas oluşur, araç muayeneden kalabilir. Kapı altı fitilleri aşınınca kapı eşiklerinin boyası da çizilir
 Alırken kontrol edin
 Aracı lifte kaldırıp arka aks taşıyıcısını, çamurluk içlerini ve kapı eşiklerini kontrol ettirin; yeni boyanmış ya da kalın pas önleyiciyle kapatılmış bölgelere dikkat edin
-Orta Ön süspansiyon rotilleri, viraj demiri bağlantıları ve rot başlarının erken aşınması 30.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: honestjohn.co.uk carwiki.de autopartspro.co.uk drom.ru
+Orta Ön süspansiyon rotilleri, viraj demiri bağlantıları ve rot başlarının erken aşınması 30.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön takımdan tıkırtı ve vuruntu gelir, virajda gövde fazla yatar, direksiyonda boşluk hissedilir; lastikler düzensiz aşınır
 Alırken kontrol edin
 Test sürüşünde kasislerden yavaş geçip ses dinleyin; lifte rotil, salıncak burcu, viraj demiri bağlantısı ve rot başı boşluklarını kontrol ettirin
-Orta Fren balata ve disklerinin erken aşınması, el freninin zayıf tutması 50.000–60.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk drom.ru carwiki.de
+Orta Fren balata ve disklerinin erken aşınması, el freninin zayıf tutması 50.000–60.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreme ve sürtünme sesi gelir, disk kenarında belirgin çıkıntı oluşur; el freni yokuşta aracı iyi tutmaz
 Alırken kontrol edin
 Disklerin kalınlığına ve yüzeyine bakın; el frenini dik bir yokuşta deneyin, fren testinde sağ ve sol arasındaki farkı sorun
-Düşük Kalorifer fanı rezistansı ve kontrol ünitesinin arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk drom.ru carwiki.de
+Düşük Kalorifer fanı rezistansı ve kontrol ünitesinin arızası Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Kalorifer ve klima fanı bazı kademelerde çalışmaz, yalnız en yüksek kademede döner ya da tamamen durur; camların buğusu açılmaz
 Alırken kontrol edin
 Fanı tüm kademelerde birkaç dakika çalıştırıp her kademede hava akışının değiştiğini kontrol edin
-Tüm nesillerde (motor ve şanzıman) 30 sorun
-Nissan-QR25DE-2.5 motorunda · 2
-Kritik Ön katalizörün dağılıp silindirlere emilmesi Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: drom.ru electronics-lab.com
+Motor ve şanzıman sorunları 29 kayıt
+Nissan-QR25DE-2.5 motorunda 2 kayıt
+Kritik Ön katalizörün dağılıp silindirlere emilmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ kirlenir, yağ tüketimi ve kompresyon kaybı başlar; motor kullanılamaz hale gelebilir
 Alırken kontrol edin
 Katalizör geri çağırmasının yapılıp yapılmadığını sorun, yağ tüketimini ve kompresyonu kontrol ettirin
-Yüksek Aşırı yağ tüketimi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: vehiclerecalls.gov.au 8020automotive.com go-parts.com
+Yüksek Aşırı yağ tüketimi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızla düşer; düşük yağla katalizör ve motor zarar görebilir
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, servisler arasında yağ eklenip eklenmediğini sorun
-KR15-1.5VCT-MHEV motorunda · 2
-Kritik Krank ve değişken sıkıştırma mekanizması yataklarında hasar Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) club.autodoc.co.uk 8020automotive.com
+KR15-1.5VCT-MHEV motorunda 2 kayıt
+Kritik Krank ve değişken sıkıştırma mekanizması yataklarında hasar Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motordan alışılmadık ses, zor çalışma ve stop etme; yatak sararsa motor tamamen bozulur
 Alırken kontrol edin
 ABD'de aynı motor geri çağrıldı; şasi numarasıyla yetkili serviste yatak ve yazılım kampanyalarını sorgulatın
-Orta Elektronik gaz kelebeği dişlisinin kırılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) aol.com motor1.com
+Orta Elektronik gaz kelebeği dişlisinin kırılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı; yeniden çalıştırmada ileri ya da geri vites alınamayabilir
 Alırken kontrol edin
 Gaz kelebeği kampanyasının yapılıp yapılmadığını şasi numarasıyla sorgulatın
-Nissan-QR20DE-2.0 motorunda · 2
-Kritik Egzoz manifoldundaki ön katalizörün dağılması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: motor1.com consumerreports.org ( ABD pazarı verisi )
+Nissan-QR20DE-2.0 motorunda 2 kayıt
+Kritik Egzoz manifoldundaki ön katalizörün dağılması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Seramik parçalar silindirlere emilir, silindirler çizilir; motor yağ yakmaya başlar, ileri aşamada kullanılamaz hale gelir
 Alırken kontrol edin
 Manifold bölgesinde tıkırtı dinleyin, yağ tüketimini sorun; şüphede kompresyon testi yaptırın
-Orta Segman ve supap lastiği kaynaklı yağ tüketimi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autohints.com club.autodoc.co.uk
+Orta Segman ve supap lastiği kaynaklı yağ tüketimi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi servis arasında belirgin düşer, egzozdan mavimsi duman
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, son servisten beri yağ eklenip eklenmediğini sorun
-KR15-1.5ePower motorunda · 1
-Kritik Hibrit batarya kontrol yazılımı arızası 2022–2026 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autohints.com carsguide.com.au
+KR15-1.5ePower motorunda 1 kayıt
+Kritik Hibrit batarya kontrol yazılımı arızası 2022–2026 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç seyir halinde koruma moduna geçer, çekiş gücü kesilir ve batarya şarj olmaz; araç yeniden çalışmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla batarya yönetim yazılımı geri çağırmasının yapılıp yapılmadığını sorun
-H5Ht-1.3TCe motorunda · 5
-Kritik Termostat gövdesinden soğutma suyu kaçağı 60.000–100.000 km 2018–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: vehiclerecalls.gov.au vehiclerecalls.gov.au alvolante.it autotrader.co.nz gebrauchtwagenberater.de
+H5Ht-1.3TCe motorunda 5 kayıt
+Kritik Termostat gövdesinden soğutma suyu kaçağı 60.000–100.000 km 2018–2020 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Soğutma suyu yavaşça eksilir, kalorifer ısıtmaz, motor hasarı riski uyarısı; fark edilmezse motor sarar
 Alırken kontrol edin
 Soğutma suyu seviyesine ve gövde çevresindeki ıslaklığa bakın; gövde değişim faturasını sorun
-Orta Enjeksiyon arızası ve yağa yakıt karışması 2018–2019 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: planeterenault.com nissanownersclub.com minbilkoll.se autoscore.pro ( Renault, aynı motor ailesi )
+Orta Enjeksiyon arızası ve yağa yakıt karışması 2018–2019 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Enjeksiyon uyarısı yanar, yağ seviyesi yükselir, yanlış motor uyarısı çıkar
 Alırken kontrol edin
 Motor beyni yazılım güncellemesinin yapıldığını belgeleyin; yağ seviyesinin yükselip yükselmediğine bakın
-Orta Eksantrik faz ayarlayıcısı ve yağ kontrol valfi arızası 25.000–90.000 km 2019–2020 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr largus.fr ( Renault, aynı motor ailesi ) planeterenault.com ( Renault, aynı motor ailesi )
+Orta Eksantrik faz ayarlayıcısı ve yağ kontrol valfi arızası 25.000–90.000 km 2019–2020 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, enjeksiyon uyarı lambası
 Alırken kontrol edin
 Arıza kodlarını okutun, faz ayarlayıcı değişim kaydını sorun
-Düşük Yağ tüketimi ve zincir kapağından yağ sızıntısı 30.000–95.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr ( Renault, aynı motor ailesi ) carverif.fr ( Renault, aynı motor ailesi ) planeterenault.com ( Renault, aynı motor ailesi )
+Düşük Yağ tüketimi ve zincir kapağından yağ sızıntısı 30.000–95.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bakım arası yağ eksilir, motor önünde yağ izi
 Alırken kontrol edin
 Yağ çubuğuna ve zincir kapağı çevresindeki yağlanmaya bakın
-Düşük Emme supaplarında kurum birikmesi 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr mymotorlist.com ( Renault, aynı motor ailesi ) kfz-dietrich.com ( Renault, aynı motor ailesi )
+Düşük Emme supaplarında kurum birikmesi 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti düzensizleşir, gaz tepkisi tembelleşir, tüketim artar
 Alırken kontrol edin
 Sıcak motorda rölantiyi ve gaz tepkisini izleyin
-Renault-M9R-2.0dCi motorunda · 5
-Kritik Yüksek devirde biyel yatağı aşınması (erken üretim) 2006–2013 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: minbilkoll.se mymotorlist.com ( Renault, aynı motor ailesi ) gebrauchtwagenberater.de ( Mercedes-Benz, aynı motor ailesi )
+Renault-M9R-2.0dCi motorunda 5 kayıt
+Kritik Yüksek devirde biyel yatağı aşınması (erken üretim) 2006–2013 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, devirle artan vuruntu, motor stop eder ya da kilitlenir
 Alırken kontrol edin
 Sıcak motorda vuruntu dinleyin, yağ değişim geçmişini sorun
-Orta Partikül filtresi tıkanması ve yağa yakıt karışması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr auto.cz ( Renault, aynı motor ailesi ) planeterenault.com ( Renault, aynı motor ailesi ) carchecker.pro ( Renault, aynı motor ailesi )
+Orta Partikül filtresi tıkanması ve yağa yakıt karışması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi uyarısı, güç kısıtlaması, yağ seviyesi yükselir
 Alırken kontrol edin
 Yağ çubuğunda seviyenin artmadığını ve yakıt kokusu olmadığını kontrol edin
-Orta EGR valfi ve gaz kelebeğinin kurumlanması 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto.cz ( Renault, aynı motor ailesi ) wheelstreet.lt auto-swiat.pl
+Orta EGR valfi ve gaz kelebeğinin kurumlanması 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, kısıtlı mod, rölanti dalgalanması
 Alırken kontrol edin
 Arıza kayıtlarını okutun
-Orta Triger zincirinin uzaması 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: wheelstreet.lt mymotorlist.com ( Renault, aynı motor ailesi ) autocentrum.pl ( Renault, aynı motor ailesi )
+Orta Triger zincirinin uzaması 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi, arıza lambası
 Alırken kontrol edin
 Soğuk motoru dinleyin; 200 bin km üstünde zincir değişimini sorun
-Orta Enjektörlerin yıpranması ve silindir kapağına yapışması 150.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl ( Renault, aynı motor ailesi ) carchecker.pro ( Renault, aynı motor ailesi ) mymotorlist.com ( Renault, aynı motor ailesi )
+Orta Enjektörlerin yıpranması ve silindir kapağına yapışması 150.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, tekleme; sökümde enjektör çıkmayabilir
 Alırken kontrol edin
 Enjektör geri dönüş değerlerini cihazla okutun
-R9M-1.6dCi motorunda · 3
-Yüksek Değişken kanatlı turbonun arızalanması 60.000–80.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Renault, aynı motor ailesi ) mymotorlist.com ( Renault, aynı motor ailesi ) wheelstreet.lt
+R9M-1.6dCi motorunda 2 kayıt
+Yüksek Değişken kanatlı turbonun arızalanması 60.000–80.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Gaz verince ıslık sesi, güç kaybı, motor kısıtlı moda geçer
 Alırken kontrol edin
 Yükte ıslık sesi dinleyin, arıza kayıtlarını okutun, yağ değişim geçmişini sorun
-Yüksek Triger zincirinin erken uzaması (2012 öncesi motorlar) 2011–2012 Onarım maliyeti yüksek
-Belirtiler
-Soğuk çalıştırmada ilk saniyelerde metalik şakırtı, arıza lambası
-Alırken kontrol edin
-Motoru tamamen soğukken çalıştırıp ilk saniyeleri dinleyin
-Orta EGR valfi ve partikül filtresi tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr minbilkoll.se planeterenault.com
+Orta EGR valfi ve partikül filtresi tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, çekiş düşer, sık rejenerasyon ve uyarı lambası
 Alırken kontrol edin
 Arıza kayıtlarını okutun; yalnız kısa yol kullanılmış araçta dikkatli olun
-Nissan-YD22-2.2 motorunda · 3
-Yüksek Turbo ve intercooler arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr minbilkoll.se autodoc.co.uk ( Renault, aynı motor ailesi )
+Nissan-YD22-2.2 motorunda 3 kayıt
+Yüksek Turbo ve intercooler arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Gaz verirken ıslık, siyah duman ve güç kaybı; intercooler çevresinden yağ sızar
 Alırken kontrol edin
 Motor altında ve intercooler bağlantılarında yağ izi arayın, turbo değişim kaydını sorun
-Yüksek Triger zinciri gergisi ve kılavuzlarının arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com good-garage-guide.honestjohn.co.uk carchecker.pro
+Yüksek Triger zinciri gergisi ve kılavuzlarının arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi; gergi takılırsa motor çalışmaz ve eksantrikler zarar görebilir
 Alırken kontrol edin
 Soğuk çalıştırmada 2-3 saniyeden uzun süren tıkırtıyı dinleyin
-Orta Enjektör tıkanması ve conta kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carchecker.pro
+Orta Enjektör tıkanması ve conta kaçağı Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Düzensiz çalışma, güç kaybı, siyah duman ve yakıt tüketiminde artış
-Nissan-MR20DE-2.0 motorunda · 4
-Yüksek Segman kaynaklı yağ tüketimi (2010 öncesi motorlar) 50.000–150.000 km 2007–2009 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carchecker.pro diynot.com
+Nissan-MR20DE-2.0 motorunda 4 kayıt
+Yüksek Segman kaynaklı yağ tüketimi (2010 öncesi motorlar) 50.000–150.000 km 2007–2009 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ sık eksilir, mavi duman, bujilerde yağ; seviye takip edilmezse motor zarar görür
 Alırken kontrol edin
 Yağ ekleme geçmişini sorun, çubuğu son bakımla kıyaslayın; çalıştırmada ve motor freninde duman arayın
-Yüksek Zincir uzaması ve gergi aşınması 100.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru kolesa.ru zr.ru
+Yüksek Zincir uzaması ve gergi aşınması 100.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniyelik zincir sesi, rölanti dalgalanması, güç kaybı; ihmal edilirse zincir diş atlayabilir
 Alırken kontrol edin
 Motoru tamamen soğukken çalıştırıp dinleyin; 120 bin km üstünde zincir değişimini sorun
-Yüksek Silindir kapağında buji yuvası çatlağı Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru zr.ru mymotorlist.com carchecker.pro
+Yüksek Silindir kapağında buji yuvası çatlağı Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Açıklanamayan soğutma suyu kaybı, tekleme, buji yuvasında antifriz
 Alırken kontrol edin
 Soğutma suyu eksilmesini sorun, buji yuvalarında antifriz izi arayın; bujiler soğuk motorda aşırı sıkmadan takılmalı
-Düşük Karter sızdırmazlığının yağ kaçırması 60.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru kolesa.ru zr.ru
+Düşük Karter sızdırmazlığının yağ kaçırması 60.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Karter ile blok birleşiminden yağ sızar
 Alırken kontrol edin
 Aracın altından karter kenarında yağ terlemesi arayın
-7 ileri EDC şanzımanında · 3
-Kritik Şanzıman beyni ve kavramanın tamamen arızalanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru zr.ru zr.ru
+7 ileri EDC şanzımanında 3 kayıt
+Kritik Şanzıman beyni ve kavramanın tamamen arızalanması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Devir oynar, geçişlerde vuruntu, uyarı lambası; araç kısıtlı moda geçer ya da yürümez
 Alırken kontrol edin
 Şanzıman beynindeki arıza kayıtlarını okutun, kavrama ya da şanzıman değişim geçmişini sorun
-Orta Kavrama paketi aşınması: 3'ten 4'e geçişte ses ve vuruntu 33.000–70.000 km Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr ( Renault, aynı şanzıman ) planeterenault.com planeterenault.com
+Orta Kavrama paketi aşınması: 3'ten 4'e geçişte ses ve vuruntu 33.000–70.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hafif gazda 3'ten 4'e geçerken uğultu sesi ve hafif silkeleme
 Alırken kontrol edin
 Sıcak motorda hafif gazla 3–4 geçişlerini dinleyin; garantide kavrama değişimi yapılmış mı ve şanzıman yağı değişti mi sorun
-Orta Kalkışta silkeleme ve yazılım güncellemesi gerektiren sert geçişler Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: sikayetvar.com ( Renault, aynı şanzıman ) andcetin.com fiches-auto.fr ( Renault, aynı şanzıman )
+Orta Kalkışta silkeleme ve yazılım güncellemesi gerektiren sert geçişler Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Soğukta birinci viteste kalkış sarsıntılı, dur-kalkta titreme
 Alırken kontrol edin
 Soğuk motorla dur-kalk trafikte ve hafif yokuşta deneyin; yazılım güncelleme geçmişini serviste sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr ( Renault, aynı şanzıman ) planeterenault.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

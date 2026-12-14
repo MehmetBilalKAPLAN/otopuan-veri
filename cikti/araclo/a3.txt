@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/audi-a3/kronik-sorunlar
 
-Audi A3 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Audi A3 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Audi A3 Kronik Sorunları
-4 nesil · 8 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Audi A3 Bilinen Sorunlar
+4 nesil · 8 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Audi A3
 Audi A3 genel bakış
@@ -80,145 +81,198 @@ A3 8V 2012–2016 1.4 TFSI
 1.6 TDI
 1.2 TFSI
 Audi A3 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 24 Değerlendirmeler Dokümanlar
-Audi A3 Kronik Sorunları
-24 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 24 Değerlendirmeler Dokümanlar
+Audi A3 Bilinen Sorunlar ve Geri Çağırmalar
+20 bilinen sorun · 4 geri çağırma · önem sırasıyla · nesle göre
 7 kritik 2 yüksek 10 orta 5 düşük
-A3 8Y 2021–2024 2 A3 8V makyajlı 2016–2020 3 A3 8V 2012–2016 3 Tüm nesiller 16
-A3 8Y 2021–2024 2 sorun
-Kritik Ön emniyet kemeri makarasının yetersiz tutması (geri çağırma) 2021–2022 Onarım maliyeti orta
+A3 8Y 2021–2024 2 A3 8V makyajlı 2016–2020 3 A3 8V 2012–2016 3 Motor ve şanzıman 16
+A3 8Y 2021–2024 2 kayıt
+Kritik Geri çağırma: Ön emniyet kemeri makarasının yeterince tutmayabileceği Yaklaşık üretim dönemi: 2021–2022 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Belirti vermez; kazada kemer yolcuyu yeterince tutamayabilir, yaralanma riski artar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ön emniyet kemeri geri çağırmasının kapsamda olup olmadığını ve yapılıp yapılmadığını sorun
-Orta Multimedya, dijital gösterge ve acil çağrı sisteminin yazılım arızaları 2021–2022 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Audi yetkili servisinden öğrenin.
+Kaynaklar: carchecker.pro audiworld.com
+Orta Multimedya, dijital gösterge ve acil çağrı sisteminin yazılım arızaları 2021–2022 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Multimedya ekranı donar ya da yeniden başlar, Bluetooth bağlantısı kopar; dijital gösterge veya acil çağrı sistemi arıza uyarısı verebilir
 Alırken kontrol edin
 Ekranı, telefon bağlantısını ve göstergeyi 15 dakika kullanın; serviste yazılım güncellemelerinin yapılıp yapılmadığını sorun
-A3 8V makyajlı 2016–2020 3 sorun
-Kritik Arka teker taşıyıcısının malzeme hatası (geri çağırma) 2017–2017 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de carchecker.pro europremiumparts.com
+A3 8V makyajlı 2016–2020 3 kayıt
+Kritik Geri çağırma: Arka teker taşıyıcısında malzeme hatası olabileceği Yaklaşık üretim dönemi: 2017 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Belirti vermeyebilir; arka teker taşıyıcısı ya da cıvata bağlantıları çözülüp kırılabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla arka teker taşıyıcısı geri çağırma kaydını sorun
-Kritik Arka koltuk baş desteği bağlantısının hatalı kaynağı (geri çağırma) 2018–2018 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Audi yetkili servisinden öğrenin.
+Kaynaklar: carwiki.de australiancar.reviews
+Kritik Geri çağırma: Arka koltuk baş desteği bağlantısının hatalı kaynatılmış olabileceği Yaklaşık üretim dönemi: 2018 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Belirti vermez; kazada arka baş desteği yolcuyu yeterince koruyamayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla arka koltuk geri çağırma kaydını sorun
-Orta Fren disklerinin erken aşınması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Audi yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews caradvice.com.au gebrauchtwagenberater.de carwiki.de
+Orta Fren disklerinin erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frende titreme ve ses olur; diskler ilk muayenelerde bile değişim sınırına inebilir
 Alırken kontrol edin
 Disk kenarlarında belirgin set ve paslı yüzey arayın; frende direksiyon titremesini deneyin, muayene raporuna bakın
-A3 8V 2012–2016 3 sorun
-Kritik Yakıt pompasının arızalanması (geri çağırma, benzinli) 2013–2014 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de firmenauto.de
+A3 8V 2012–2016 3 kayıt
+Kritik Geri çağırma: Benzinli motorda yakıt pompasının arızalanabileceği Yaklaşık üretim dönemi: 2013–2014 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Araç aniden durabilir ya da hiç çalışmaz; yolda kalma riski vardır
 Alırken kontrol edin
 Benzinli araçlarda yetkili serviste şasi numarasıyla yakıt pompası geri çağırma kaydını sorun
-Orta Fren disklerinin erken aşınması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Audi yetkili servisinden öğrenin.
+Kaynaklar: vehiclerecalls.gov.au australiancar.reviews carchecker.pro
+Orta Fren disklerinin erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frende titreme ve ses olur; diskler ilk muayenelerde bile değişim sınırına inebilir
 Alırken kontrol edin
 Disk kenarlarında belirgin set ve paslı yüzey arayın; frende direksiyon titremesini deneyin, muayene raporuna bakın
-Düşük Multimedya sistemi yazılım hataları ve açılır ekranın ses yapması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de firmenauto.de autoscout24.at
+Düşük Multimedya sistemi yazılım hataları ve açılır ekranın ses yapması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Multimedya sistemi takılır ya da yeniden başlar; elektrikli açılır ekran açılırken gıcırdar, bozuk yolda tıkırdar
 Alırken kontrol edin
 Ekranı birkaç kez açıp kapatın, bozuk yolda ses dinleyin; multimedya yazılımının güncel olup olmadığını serviste sorun
-Tüm nesillerde (motor ve şanzıman) 16 sorun
-EA211-1.0eTSI motorunda · 1
-Kritik 48 V marş-şarj ünitesi (alternatör) ya da 48 V akü arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de cars.co.za
+Motor ve şanzıman sorunları 16 kayıt
+EA211-1.0eTSI motorunda 1 kayıt
+Kritik 48 V marş-şarj ünitesi (alternatör) ya da 48 V akü arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 48 V sistem hata uyarısı; elektrik sistemi kapanır, araç çalışmaz ya da yolda aniden durabilir
 Alırken kontrol edin
 Serviste 48 V sistem arıza kaydını ve akü sağlık değerini okutun; marş-şarj ünitesi değişim kaydını ve geri çağırma işlemlerini şasi numarasıyla sorun
-EA211-1.5eTSI motorunda · 1
-Kritik 48 V marş-şarj ünitesi (alternatör) ya da 48 V akü arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: andcetin.com carwiki.de ( Volkswagen, aynı motor ailesi ) kfz-dietrich.com ( Volkswagen, aynı motor ailesi )
+EA211-1.5eTSI motorunda 1 kayıt
+Kritik 48 V marş-şarj ünitesi (alternatör) ya da 48 V akü arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 48 V sistem hata uyarısı; elektrik sistemi kapanır, araç çalışmaz ya da yolda aniden durabilir
 Alırken kontrol edin
 Serviste 48 V sistem arıza kaydını ve akü sağlık değerini okutun; marş-şarj ünitesi değişim kaydını ve geri çağırma işlemlerini şasi numarasıyla sorun
-EA288-1.6TDI motorunda · 4
-Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: andcetin.com carwiki.de ( Volkswagen, aynı motor ailesi ) kfz-dietrich.com ( Volkswagen, aynı motor ailesi )
+EA288-1.6TDI motorunda 4 kayıt
+Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hararet hızla yükselir, kırmızı uyarı lambası yanar; geç fark edilirse silindir kapağı contası yanar
 Alırken kontrol edin
 Hararet göstergesini uzun sürüşte izleyin; su pompası değişim kaydını ve soğutma suyu eksilmesini sorun
-Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro gebrauchtwagenberater.de ( Volkswagen, aynı motor ailesi )
+Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, güç kaybı, arıza lambası; araç acil moda geçebilir
 Alırken kontrol edin
 Arıza kaydını okutun; tam gazda çekiş kaybı olup olmadığını deneyin
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro gebrauchtwagenberater.de ( Volkswagen, aynı motor ailesi )
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Filtre uyarısı, güç kaybı ve yakıt tüketiminde artış; kısa mesafe kullanımda sıklaşır
 Alırken kontrol edin
 Kullanım şeklini sorun; filtre doluluk değerini okutun
-Orta AdBlue sistemi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro
+Orta AdBlue sistemi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 AdBlue uyarısı ve geri sayım; sonunda araç çalışmaz
 Alırken kontrol edin
 AdBlue uyarısı geçmişini sorun; serviste sistem arıza kaydını okutun
-EA211-1.2TSI motorunda · 2
-Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro
+EA211-1.2TSI motorunda 2 kayıt
+Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu yavaşça eksilir, hararet uyarısı çıkabilir
 Alırken kontrol edin
 Motor arkasında kurumuş antifriz izi arayın, soğutma suyu seviyesine bakın
-Düşük Yağ tüketimi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro mymotorlist.com ( Volkswagen, aynı motor ailesi )
+Düşük Yağ tüketimi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA211-1.4TSI motorunda · 2
-Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Volkswagen, aynı motor ailesi ) fiches-auto.fr
+EA211-1.4TSI motorunda 2 kayıt
+Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu yavaşça eksilir, yerel ısınma ve hararet uyarısı
 Alırken kontrol edin
 Motor arkasında kurumuş antifriz izi arayın, soğutma suyu seviyesine bakın
-Düşük Yağ tüketimi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro mymotorlist.com ( Volkswagen, aynı motor ailesi ) fiches-auto.fr
+Düşük Yağ tüketimi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA888-Gen4 motorunda · 1
-Orta Su pompası ve termostat gövdesi kaçağı 60.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Volkswagen, aynı motor ailesi ) fiches-auto.fr
+EA888-Gen4 motorunda 1 kayıt
+Orta Su pompası ve termostat gövdesi kaçağı 60.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu uyarısı, tatlı koku, araç altında antifriz damlası; geç fark edilirse motor ısınır
 Alırken kontrol edin
 Motor çevresinde ve araç altında antifriz izine bakın; termostat gövdesi değişim kaydını sorun
-EA211-1.0TSI motorunda · 1
-Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Volkswagen, aynı motor ailesi ) autoscore.pro
+EA211-1.0TSI motorunda 1 kayıt
+Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA211-1.5TSI-evo motorunda · 1
-Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carverif.fr ( Volkswagen, aynı motor ailesi )
+EA211-1.5TSI-evo motorunda 1 kayıt
+Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk motorla kalkışta ve yavaş seyirde kesik kesik çekiş, sarsıntı
 Alırken kontrol edin
 Soğuk motorla yavaş kalkış yapın; motor yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-7 ileri DSG şanzımanında · 3
-Kritik Mekatronik ünitesi (şanzıman beyni) arızası 2008–2013 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dev.honestjohn.co.uk ( Volkswagen, aynı motor ailesi ) autoscore.pro mymotorlist.com ( Volkswagen, aynı motor ailesi ) kfz-dietrich.com ( Volkswagen, aynı motor ailesi )
+7 ileri DSG (DQ200) şanzımanında 2 kayıt
+Kritik Mekatronik ünitesi (şanzıman beyni) arızası 2008–2013 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Vites boşa düşer, araç yürümez ya da çekiş kesilir, şanzıman uyarı lambası yanar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla mekatronik değişimi ve şanzıman yağı kampanyası kaydını sorun; dur-kalk trafikte deneyin
-Yüksek Mekatronik ünitesi (şanzıman beyni) arızası Onarım maliyeti yüksek
-Belirtiler
-Gecikmeli kalkış, düşük viteslerde vuruntu; tek ya da çift vitesler kaybolur, araç acil moda geçer, geri vites çalışmayabilir
-Alırken kontrol edin
-Sıcak şanzımanla tüm vitesleri ve geri vitesi deneyin; şanzıman yağ değişim kaydını isteyin
-Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: justcars.com.au ( Volkswagen, aynı şanzıman ) autocar.co.uk au7o.io ( Volkswagen, aynı şanzıman ) gebrauchtwagenberater.de ( Volkswagen, aynı şanzıman )
+Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme ve vuruntu, birinci ile ikinci vites arasında sarsıntı; şehir içinde kavrama erken biter
 Alırken kontrol edin
 Yokuşta ve dur-kalk trafikte birkaç kez kalkış yapın, titreme ve tıkırtı olup olmadığına bakın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com ( Volkswagen, aynı şanzıman ) au7o.io ( Volkswagen, aynı şanzıman ) gebrauchtwagenberater.de ( Volkswagen, aynı şanzıman )
+7 ileri DSG (DQ381) şanzımanında 1 kayıt
+Yüksek Mekatronik ünitesi (şanzıman beyni) arızası Onarım maliyeti yüksek Servis ve basın kaynakları
+Belirtiler
+Gecikmeli kalkış, düşük viteslerde vuruntu; tek ya da çift vitesler kaybolur, araç acil moda geçer, geri vites çalışmayabilir
+Alırken kontrol edin
+Sıcak şanzımanla tüm vitesleri ve geri vitesi deneyin; şanzıman yağ değişim kaydını isteyin
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ecutesting.com kfz-dietrich.com ( Volkswagen, aynı şanzıman )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

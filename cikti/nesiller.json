@@ -3566,8 +3566,7 @@
   ],
   "model_yillari": "",
   "nesil_basliklari": [
-   "Facelift 2010",
-   "Facelift 2011",
+   "Facelift (2011)",
    "Corsa G (2028)"
   ],
   "bilgi_kutulari": [
@@ -5422,43 +5421,44 @@
    "battery",
    "body_style",
    "caption",
+   "charging",
    "class",
    "designer",
-   "drivetrain",
-   "engine",
+   "electric_range",
    "height",
    "image",
    "layout",
    "length",
    "manufacturer",
+   "model_code",
+   "model_years",
    "motor",
    "name",
    "platform",
    "powerout",
-   "predecessor",
    "production",
    "related",
+   "sp",
    "successor",
-   "transmission",
-   "weight",
-   "wheelbase"
+   "weight"
   ],
-  "sayfa": "BYD Seal 6 DM-i",
-  "url": "https://en.wikipedia.org/wiki/BYD_Seal_6_DM-i",
-  "uretim": "April 2024 – present",
+  "sayfa": "BYD Seal",
+  "url": "https://en.wikipedia.org/wiki/BYD_Seal",
+  "uretim": "August 2022 – 2026 (China) ; 2023–present (export)",
   "uretim_yillari": [
-   2024
+   2022,
+   2026,
+   2023
   ],
-  "model_yillari": "",
+  "model_yillari": "2022–2025 (China)",
   "nesil_basliklari": [],
   "bilgi_kutulari": [
    {
-    "ad": "BYD Seal 6 DM-i",
-    "uretim": "April 2024 – present",
-    "model_yillari": ""
+    "ad": "BYD Seal",
+    "uretim": "August 2022 – 2026 (China) ; 2023–present (export)",
+    "model_yillari": "2022–2025 (China)"
    }
   ],
-  "yedek_arama": "sayfa BYD_Seal yerine BYD Seal 6 DM-i kullanıldı",
   "id": "seal",
   "marka": "BYD",
   "model": "Seal"
@@ -5519,7 +5519,8 @@
    "image",
    "manufacturer",
    "name",
-   "production"
+   "production",
+   "sp"
   ],
   "sayfa": "Chery Tiggo 7",
   "url": "https://en.wikipedia.org/wiki/Chery_Tiggo_7",
@@ -5535,7 +5536,7 @@
    "Second generation (2020)",
    "Tiggo 7 Plus (2021)",
    "2023 facelift",
-   "2025 facelift (Global Tiggo 7 series / Chinese-market Tiggo 7 Plus)",
+   "2025 facelift",
    "Third generation (2026)",
    "Tiggo 7 High Energy & Tiggo 7 C-DM (2024)",
    "Tiggo 7L (2026)"
@@ -5569,17 +5570,18 @@
    "image",
    "manufacturer",
    "name",
-   "production"
+   "production",
+   "sp"
   ],
   "sayfa": "Chery Tiggo 8",
   "url": "https://en.wikipedia.org/wiki/Chery_Tiggo_8",
-  "uretim": "2017–present",
+  "uretim": "2018–present",
   "uretim_yillari": [
-   2017
+   2018
   ],
   "model_yillari": "",
   "nesil_basliklari": [
-   "First generation (2017)",
+   "First generation (2018)",
    "Tiggo 8 Plus (2020–2024)",
    "Fulwin T8 (2025)",
    "Second generation (2025)"
@@ -5587,12 +5589,12 @@
   "bilgi_kutulari": [
    {
     "ad": "Chery Tiggo 8",
-    "uretim": "2017–present",
+    "uretim": "2018–present",
     "model_yillari": ""
    },
    {
     "ad": "First generation",
-    "uretim": "2017–present",
+    "uretim": "2018–present",
     "model_yillari": ""
    },
    {
@@ -5632,6 +5634,7 @@
    "platform",
    "production",
    "related",
+   "sp",
    "transmission",
    "weight",
    "wheelbase",
@@ -5665,6 +5668,7 @@
    "assembly",
    "battery",
    "body_style",
+   "caption",
    "class",
    "designer",
    "drivetrain",
@@ -5681,10 +5685,10 @@
    "platform",
    "production",
    "related",
+   "sp",
    "transmission",
    "weight",
-   "wheelbase",
-   "width"
+   "wheelbase"
   ],
   "sayfa": "Jaecoo J7",
   "url": "https://en.wikipedia.org/wiki/Jaecoo_J7",
@@ -6337,6 +6341,7 @@
    "manufacturer",
    "model_years",
    "name",
+   "predecessor",
    "production"
   ],
   "sayfa": "Jeep Compass",

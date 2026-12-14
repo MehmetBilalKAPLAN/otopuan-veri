@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/skoda-kodiaq/kronik-sorunlar
 
-Skoda Kodiaq Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Skoda Kodiaq Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Skoda Kodiaq Kronik Sorunları
-3 nesil · 5 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Skoda Kodiaq Bilinen Sorunlar
+3 nesil · 5 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Skoda Kodiaq
 Skoda Kodiaq genel bakış
@@ -78,124 +79,161 @@ Kodiaq I 2017–2021 1.4 TSI
 1.5 TSI
 2.0 TDI
 Skoda Kodiaq Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 20 Değerlendirmeler Dokümanlar
-Skoda Kodiaq Kronik Sorunları
-20 bilinen sorun · önem sırasıyla · nesle göre
-6 kritik 4 yüksek 8 orta 2 düşük
-Kodiaq II 2024– 3 Kodiaq I makyajlı 2021–2024 3 Kodiaq I 2017–2021 5 Tüm nesiller 9
-Kodiaq II 2024– 3 sorun
-Kritik Ön koltuk iç çerçevesinin yan hava yastığına zarar verebilmesi (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 19 Değerlendirmeler Dokümanlar
+Skoda Kodiaq Bilinen Sorunlar ve Geri Çağırmalar
+14 bilinen sorun · 5 geri çağırma · önem sırasıyla · nesle göre
+6 kritik 3 yüksek 8 orta 2 düşük
+Kodiaq II 2024– 3 Kodiaq I makyajlı 2021–2024 3 Kodiaq I 2017–2021 5 Motor ve şanzıman 8
+Kodiaq II 2024– 3 kayıt
+Kritik Geri çağırma: Ön koltuk iç çerçevesinin yan hava yastığına zarar verebileceği Yaklaşık üretim dönemi: 2024–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürüş sırasında belirti vermez; kazada koltuk iç çerçevesinin kenarı yan hava yastığına zarar verip korumayı azaltabilir
 Alırken kontrol edin
 21 Ağustos 2024 – 8 Aralık 2025 arasında üretilen araçlarda yetkili serviste şasi numarasıyla 72SG geri çağırma kaydını sorun; iki ön koltuğa koruyucu kaplama yapılmış olmalı
-Kritik Sürüş destek ve yolcu koruma sistemlerinde yazılım hatası ve gereksiz acil frenleme 2024–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Skoda yetkili servisinden öğrenin.
+Kaynaklar: vehiclerecalls.gov.au carvago.com carexpert.com.au
+Kritik Sürüş destek ve yolcu koruma sistemlerinde yazılım hatası ve gereksiz acil frenleme 2024–2025 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Açık yolda sebepsiz acil fren; gösterge panelinde ön çarpışma asistanı, şerit asistanı, ESC ve yolcu koruma sistemi arıza uyarıları. "12 V akü kısıtlı" uyarısıyla koltuk ısıtma gibi donanımlar kapanır, sabah çalıştırma zorlaşabilir
 Alırken kontrol edin
 Deneme sürüşünde gösterge panelinde uyarı çıkıp çıkmadığına bakın; multimedya ekranındaki servis kampanyaları menüsünü açın ve yazılım güncellemesinin yapıldığını serviste şasi numarasıyla doğrulatın
-Orta Multimedya ekranının geç açılması, donması ve kapanıp açılması 2024–2026 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: briskoda.net carvago.com sikayetvar.com
+Orta Multimedya ekranının geç açılması, donması ve kapanıp açılması 2024–2026 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ekran geç açılır, dokunmaya tepki vermez ya da kendiliğinden kapanıp açılır; navigasyon haritası yüklenmez
 Alırken kontrol edin
 Ekranı ve navigasyonu 15 dakika kullanın, aracı birkaç kez kapatıp açın; yazılım sürümünü ve yapılan güncellemeleri serviste sorun
-Kodiaq I makyajlı 2021–2024 3 sorun
-Kritik Direksiyon kutusu bağlantı cıvatasının paslanıp kırılması (geri çağırma) 2021–2024 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carvago.com sikayetvar.com briskoda.net
+Kodiaq I makyajlı 2021–2024 3 kayıt
+Kritik Geri çağırma: Direksiyon kutusu bağlantı cıvatasının paslanıp kırılabileceği Yaklaşık üretim dönemi: 2021–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyonda boşluk, ön takımdan tıkırtı ya da direksiyon uyarı lambası; cıvata kırılırsa direksiyon kutusu yerinden oynar ve direksiyon kontrolü kaybedilebilir. Tuzlu yol ve nem gören araçlarda risk artar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 48LS geri çağırma kampanyasının (paslanmaya dayanıklı yeni cıvata takılması) yapılıp yapılmadığını sorun
-Orta Direksiyondaki el algılama sensörünün arızası (Travel Assist uyarısı) 2021–2023 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Skoda yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu autoevolution.com autohaus.de
+Orta Direksiyondaki el algılama sensörünün arızası (Travel Assist uyarısı) 2021–2023 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Sürüş sırasında birkaç saniyede bir "Travel Assist kullanılamıyor" uyarısı ve ikaz sesi; şerit takip ve adaptif hız sabitleyici devreden çıkar. Isıtmalı direksiyonlu araçlarda ve serin havada daha sık görülür
 Alırken kontrol edin
 Travel Assist'i açıp en az 20 dakika kullanın; direksiyon simidinin yenisiyle değiştirilip değiştirilmediğini servis kaydından sorun
-Orta Yeni nesil multimedya sisteminin donması ya da açılmaması 2021–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carexpert.com.au briskoda.net static.nhtsa.gov ( ABD pazarı verisi )
+Orta Yeni nesil multimedya sisteminin donması ya da açılmaması 2021–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran açılışta takılı kalır ya da hiç açılmaz, ses kesilir, navigasyon çalışmaz; sistem sürüş sırasında kendini yeniden başlatır
 Alırken kontrol edin
 Aracı birkaç kez kapatıp açarak ekranın her seferinde açıldığını görün, radyo, navigasyon ve telefon bağlantısını deneyin; yazılım sürümünü serviste sorun
-Kodiaq I 2017–2021 5 sorun
-Neslin tamamında · 4
-Kritik Direksiyon kutusu bağlantı cıvatasının paslanıp kırılması (geri çağırma) 2017–2021 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: briskoda.net static.nhtsa.gov ( ABD pazarı verisi ) carz.com.my
+Kodiaq I 2017–2021 5 kayıt
+Neslin tamamında 4 kayıt
+Kritik Geri çağırma: Direksiyon kutusu bağlantı cıvatasının paslanıp kırılabileceği Yaklaşık üretim dönemi: 2017–2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyonda boşluk, ön takımdan tıkırtı ya da direksiyon uyarı lambası; cıvata kırılırsa direksiyon kutusu yerinden oynar ve direksiyon kontrolü kaybedilebilir. Tuzlu yol ve nem gören araçlarda risk artar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 48LS geri çağırma kampanyasının (paslanmaya dayanıklı yeni cıvata takılması) yapılıp yapılmadığını sorun
-Kritik Fren pedalı tablasının kaynağının yetersiz olması (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Skoda yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu autoevolution.com autohaus.de
+Kritik Geri çağırma: Fren pedalı tablasının kaynağının yetersiz olabileceği Yaklaşık üretim dönemi: 2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ani ve sert frende pedal tablası eğilebilir ya da yerinden kopabilir; frenleme zayıflar
 Alırken kontrol edin
 29 Haziran – 31 Ağustos 2020 arasında üretilen araçlarda yetkili serviste şasi numarasıyla 46i5 geri çağırma kaydını sorun; pedal kontrol edilip gerekirse değiştirilmiş olmalı
-Kritik Sürücü hava yastığının gerektiği gibi şişmemesi (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Skoda yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whatcar.com
+Kritik Geri çağırma: Sürücü hava yastığının gerektiği gibi şişmeyebileceği Yaklaşık üretim dönemi: 2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürüş sırasında belirti vermez; kazada sürücü hava yastığı yavaş ya da eksik açılabilir
 Alırken kontrol edin
 Ocak – Şubat 2018 üretimi araçlarda yetkili serviste şasi numarasıyla sürücü hava yastığı geri çağırma kaydını sorun
-Orta Multimedya ekranının donması ve kendiliğinden yeniden başlaması 2017–2021 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Skoda yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com caradvice.com.au australiancar.reviews
+Orta Multimedya ekranının donması ve kendiliğinden yeniden başlaması 2017–2021 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Dokunmatik ekran tepki vermez ya da kararır, sistem sürüş sırasında kendini yeniden başlatır; Apple CarPlay ve Android Auto bağlantısı kopar, navigasyon kullanılamaz
 Alırken kontrol edin
 Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın, geri vitese takıp kameranın açıldığını görün; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-2.0 TDI motorunda · 1
-Yüksek AdBlue deposundaki seviye sensörü ve ısıtıcının arızası 2017–2019 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com briskoda.net autopartspro.co.uk
+2.0 TDI motorunda 1 kayıt
+Yüksek AdBlue deposundaki seviye sensörü ve ısıtıcının arızası 2017–2019 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Depo dolu olduğu hâlde AdBlue uyarısı çıkar ve kalan kilometre geri sayımı başlar, motor arıza lambası yanabilir; geri sayım biterse motor yeniden çalıştırılamaz
 Alırken kontrol edin
 Gösterge panelinde AdBlue uyarısı olup olmadığına bakın ve arıza kaydını teşhis cihazıyla okutun; sensör, pompa ve ısıtıcı depoyla tek parça olduğundan onarım çoğu zaman depo değişimi demektir
-Tüm nesillerde (motor ve şanzıman) 9 sorun
-EA211-1.5eTSI-evo2 motorunda · 1
-Yüksek Geçici çalışmama ve 48 V sistem hata uyarısı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: club.autodoc.co.uk redriven.com au7o.io
+Motor ve şanzıman sorunları 8 kayıt
+EA211-1.5eTSI-evo2 motorunda 1 kayıt
+Yüksek Geçici çalışmama ve 48 V sistem hata uyarısı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor kısa süre çalışmaz, bekleyince düzelir; dur-kalk ve 48 V hafif hibrit uyarıları çıkar
 Alırken kontrol edin
 Birkaç kez soğuk ve sıcak çalıştırın; serviste 48 V ve 12 V akü kayıtlarını okutun
-EA288-2.0TDI motorunda · 3
-Yüksek Ayarlı su pompasının sıkışması 90.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de ( Volkswagen, aynı motor ailesi ) carchecker.pro ( Volkswagen, aynı motor ailesi )
+EA288-2.0TDI motorunda 3 kayıt
+Yüksek Ayarlı su pompasının sıkışması 90.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hararet hızla yükselir, kırmızı uyarı lambası yanar; geç fark edilirse silindir kapağı contası yanar
 Alırken kontrol edin
 Hararet göstergesini uzun sürüşte izleyin; su pompası değişim kaydını ve soğutma suyu eksilmesini sorun
-Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro gebrauchtwagenberater.de ( Volkswagen, aynı motor ailesi ) autocentrum.pl
+Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, arıza lambası yanar
 Alırken kontrol edin
 Arıza kaydını okutun; yokuşta ve tam gazda çekişi deneyin
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl wheelstreet.lt ( Volkswagen, aynı motor ailesi )
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kısıtlaması ve filtre uyarısı; şehir içi kısa mesafede sıklaşır
 Alırken kontrol edin
 Kullanım şeklini sorun; filtre doluluk değerini okutun
-EA211-1.4TSI motorunda · 2
-Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl wheelstreet.lt ( Volkswagen, aynı motor ailesi )
+EA211-1.4TSI motorunda 2 kayıt
+Orta Su pompası ve termostat gövdesi kaçağı 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu yavaşça eksilir, yerel ısınma ve hararet uyarısı
 Alırken kontrol edin
 Motor arkasında kurumuş antifriz izi arayın, soğutma suyu seviyesine bakın
-Düşük Yağ tüketimi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro mymotorlist.com ( Volkswagen, aynı motor ailesi ) fiches-auto.fr
+Düşük Yağ tüketimi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA888-Gen4 motorunda · 1
-Orta Su pompası ve termostat gövdesi kaçağı 60.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Volkswagen, aynı motor ailesi ) fiches-auto.fr
+EA888-Gen4 motorunda 1 kayıt
+Orta Su pompası ve termostat gövdesi kaçağı 60.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu uyarısı, tatlı koku, araç altında antifriz damlası; geç fark edilirse motor ısınır
 Alırken kontrol edin
 Motor çevresinde ve araç altında antifriz izine bakın; termostat gövdesi değişim kaydını sorun
-EA211-1.5TSI-evo motorunda · 1
-Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Volkswagen, aynı motor ailesi ) autoscore.pro
+EA211-1.5TSI-evo motorunda 1 kayıt
+Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk motorla kalkışta ve yavaş seyirde kesik kesik çekiş, sarsıntı
 Alırken kontrol edin
 Soğuk motorla yavaş kalkış yapın; motor yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-6 ileri DSG şanzımanında · 1
-Yüksek Mekatronik ünitesinde valf burcu aşınması 2007–2009 Onarım maliyeti yüksek
-Belirtiler
-Vites geçişleri sarsıntılı ve vuruntulu olur; bazı araçlarda şanzıman koruma moduna geçer
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla mekatronik kampanyası ve değişim kaydını sorun; dur-kalk trafikte vites geçişlerini deneyin
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dev.honestjohn.co.uk ( Volkswagen, aynı motor ailesi ) autoscore.pro mymotorlist.com ( Volkswagen, aynı motor ailesi ) kfz-dietrich.com ( Volkswagen, aynı motor ailesi )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

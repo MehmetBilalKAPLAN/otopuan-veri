@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/togg-t10f/kronik-sorunlar
 
-TOGG T10F Kronik Sorunlar ve Bilinen Arızalar | Araclo
+TOGG T10F Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-TOGG T10F Kronik Sorunları
-1 nesil · 3 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+TOGG T10F Bilinen Sorunlar
+1 nesil · 3 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 TOGG T10F
 TOGG T10F genel bakış
@@ -72,42 +73,54 @@ Togg T10F Elektrikli 2025– RWD Standart Menzil
 RWD Uzun Menzil
 4More AWD
 TOGG T10F Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 6 Değerlendirmeler Dokümanlar
-TOGG T10F Kronik Sorunları
+Detaylar Bilinen Sorunlar 6 Değerlendirmeler Dokümanlar
+TOGG T10F Bilinen Sorunlar ve Geri Çağırmalar
 6 bilinen sorun · önem sırasıyla · nesle göre
 4 yüksek 2 orta
-Togg T10F 2025– 6 sorun
-Yüksek Dahili AC şarj ünitesinin (araç içi şarj cihazı) arızalanması Onarım maliyeti yüksek
+Togg T10F 2025– 6 kayıt
+Yüksek Dahili AC şarj ünitesinin (araç içi şarj cihazı) arızalanması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Ev tipi kabloda ya da AC istasyonda şarj başlamaz veya hemen kesilir; araç yalnız DC hızlı şarjla doldurulabilir. Parça değişimi için servis bekleme süresi uzun
 Alırken kontrol edin
 Aracı alırken hem ev tipi kabloyla hem de bir AC istasyonda en az 15 dakika şarj edin; servis kaydında şarj ünitesi değişimi olup olmadığını ve garanti durumunu sorun
-Yüksek Klimanın tamamen çalışmaz hale gelmesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: webtekno.com sikayetvar.com sikayetvar.com sikayetvar.com forum.donanimhaber.com
+Yüksek Klimanın tamamen çalışmaz hale gelmesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Klima ve fan çalışmaz, camlar buğulanır; çoğu zaman ekranda acil çağrı (SOS) sistemi arızası uyarısıyla birlikte görülür. Modem değişimi ya da yazılım sıfırlamasından sonra tekrar edebilir
 Alırken kontrol edin
 Klimayı soğutma ve ısıtmada 15 dakika çalıştırın, ön cam buğu çözmeyi deneyin; ekranda SOS ya da bağlantı uyarısı olup olmadığına bakın, servis kaydında modem veya kontrol modülü değişimini sorun
-Yüksek 12 V akünün park halinde boşalması 2025–2026 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com sikayetvar.com sikayetvar.com
+Yüksek 12 V akünün park halinde boşalması 2025–2026 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bir süre park halinde kalan araç açılmaz ya da çalışmaz, ekranda enerji sistemi uyarıları çıkar; yol yardımı gerekir. Aynı araçta tekrar edebilir
 Alırken kontrol edin
 Servis kaydında 12 V akü değişimi ya da takviye kaydı olup olmadığını sorun; yazılımın güncel sürümde olduğunu kontrol edin, aracı birkaç gün bekletilmiş haldeyken çalıştırmayı deneyin
-Yüksek Lastik yanağının küçük darbede yarılması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: yuzde100yerli.com sikayetvar.com
+Yüksek Lastik yanağının küçük darbede yarılması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Fabrika çıkışı alçak profilli lastikler küçük bir çukurda ya da düz yolda yanaktan yarılır; araçta stepne olmadığı için araç yolda kalır
 Alırken kontrol edin
 Dört lastiğin yanaklarında şişlik, kesik ve jantta darbe izi arayın; lastik basıncını kontrol edin, araçta tamir kiti olup olmadığına bakın
-Orta Multimedya ve gösterge ekranlarının donması ya da kararması 2025–2026 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com sikayetvar.com
+Orta Multimedya ve gösterge ekranlarının donması ya da kararması 2025–2026 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Sürüş sırasında ekranlar kararır ya da donar, ses sistemi takılır; bazı araçlarda ekranlar günlerce açılmaz. Çoğu zaman yeniden başlatınca düzelir
 Alırken kontrol edin
 Ekranı, navigasyonu ve ses sistemini 15 dakika kullanın; yazılım sürümünü kontrol edin ve servis kaydında ekran ya da ana ünite değişimini sorun
-Orta Geri görüş ve çevre kameralarının arızalanması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: yuzde100yerli.com webtekno.com sikayetvar.com sikayetvar.com
+Orta Geri görüş ve çevre kameralarının arızalanması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Geri vitese alınca kamera görüntüsü gelmez ya da kamera hatası uyarısı çıkar; bazı araçlarda yazılım güncellemesinden sonra başlar, kamera değişimi gerekir
 Alırken kontrol edin
 Geri vitese birkaç kez geçip arka ve çevre kameralarının görüntüsünü kontrol edin; servis kaydında kamera değişimini sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/opel-insignia/kronik-sorunlar
 
-Opel Insignia Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Opel Insignia Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Opel Insignia Kronik Sorunları
-3 nesil · 9 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Opel Insignia Bilinen Sorunlar
+3 nesil · 9 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Opel Insignia
 Opel Insignia genel bakış
@@ -81,238 +82,315 @@ Insignia A (makyajlı) 2013–2017 1.4 Turbo
 2.0 CDTI
 2.0 BiTurbo CDTI
 Opel Insignia Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 42 Değerlendirmeler Dokümanlar
-Opel Insignia Kronik Sorunları
-42 bilinen sorun · önem sırasıyla · nesle göre
-14 kritik 7 yüksek 17 orta 4 düşük
-Insignia B (makyajlı) 2020–2022 5 Insignia B 2017–2020 9 Insignia A (makyajlı) 2013–2017 7 Tüm nesiller 21
-Insignia B (makyajlı) 2020–2022 5 sorun
-Kritik Fren pedalı plakasının yük altında yerinden çıkması 2021–2021 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 41 Değerlendirmeler Dokümanlar
+Opel Insignia Bilinen Sorunlar ve Geri Çağırmalar
+41 bilinen sorun · önem sırasıyla · nesle göre
+14 kritik 6 yüksek 17 orta 4 düşük
+Insignia B (makyajlı) 2020–2022 5 Insignia B 2017–2020 9 Insignia A (makyajlı) 2013–2017 7 Motor ve şanzıman 20
+Insignia B (makyajlı) 2020–2022 5 kayıt
+Kritik Fren pedalı plakasının yük altında yerinden çıkması 2021 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sert frenlemede pedal plakası yerinden çıkabilir, frene tam basılamaz ve fren mesafesi uzar
 Alırken kontrol edin
 5 Şubat - 7 Nisan 2021 üretimi araçlarda yetkili serviste şasi numarasıyla fren pedalı geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Hidrolik fren desteğinin devreye girmemesi 2020–2020 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: car-recalls.eu autohaus.de gebrauchtwagenberater.de
+Kritik Hidrolik fren desteğinin devreye girmemesi 2020 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ani frende pedal beklenen tepkiyi vermez, fren mesafesi uzar
 Alırken kontrol edin
 2020 üretimi araçlarda yetkili serviste şasi numarasıyla fren kontrol ünitesi yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Bijon somunlarının yeterince sıkılmamış olması 2020–2020 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-motor-und-sport.de autohaus.de gebrauchtwagenberater.de
+Kritik Bijon somunlarının yeterince sıkılmamış olması 2020 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekerlekten vuruntu ve titreşim gelir; somunlar gevşerse sürüş sırasında tekerlek çıkabilir
 Alırken kontrol edin
 Temmuz 2019 - Kasım 2020 üretimi araçlarda yetkili serviste şasi numarasıyla bijon geri çağırmasının yapılıp yapılmadığını sorun
-Orta Multimedya ekranının donması ve yeniden başlaması 2020–2022 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-motor-und-sport.de car-recalls.eu autohaus.de
+Orta Multimedya ekranının donması ve yeniden başlaması 2020–2022 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran donar, kararır ya da yarım görüntü verir, dokunmaya tepki vermez; radyo ve navigasyon kendiliğinden yeniden başlar
 Alırken kontrol edin
 Multimedya ekranını, navigasyonu ve telefon bağlantısını 15 dakika kullanın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-Orta Akünün boşalması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io gebrauchtwagenberater.de
+Orta Akünün boşalması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç birkaç gün park halinde bekledikten sonra marş basmaz, elektronik sistemlerde rastgele uyarılar çıkar
 Alırken kontrol edin
 Akü testi yaptırın; aracı kilitledikten sonra multimedya ekranının ve iç aydınlatmanın kapandığını kontrol edin
-Insignia B 2017–2020 9 sorun
-Neslin tamamında · 8
-Kritik Arka emniyet kemerlerinin yanlış bağlantı noktasına takılması 2017–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carvago.com gebrauchtwagenberater.de
+Insignia B 2017–2020 9 kayıt
+Neslin tamamında 8 kayıt
+Kritik Arka emniyet kemerlerinin yanlış bağlantı noktasına takılması 2017–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Belirgin bir belirti vermez; sert önden çarpmada arka yolcuları yeterince korumayabilir
 Alırken kontrol edin
 Haziran 2017 - Şubat 2018 üretimi araçlarda yetkili serviste şasi numarasıyla kemer geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Merkezi kilit kontrol ünitesine nem girmesi 2017–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de oeamtc.at car-recalls.eu
+Kritik Merkezi kilit kontrol ünitesine nem girmesi 2017–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Merkezi kilit düzensiz çalışır, kapılar kilitlenmez ya da açılmaz; nem kaynaklı kısa devre yangına yol açabilir
 Alırken kontrol edin
 Şubat 2017 - Mart 2018 üretimi araçlarda yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; ön sütun dibindeki halıda nem arayın
-Kritik Hidrolik fren desteğinin devreye girmemesi 2018–2020 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de car-recalls.eu
+Kritik Hidrolik fren desteğinin devreye girmemesi 2018–2020 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ani frende pedal beklenen tepkiyi vermez, fren mesafesi uzar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla fren kontrol ünitesi yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Ön camın hatalı yapıştırılması 2017–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-motor-und-sport.de gebrauchtwagenberater.de
+Kritik Ön camın hatalı yapıştırılması 2017–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön cam kenarından rüzgâr sesi ya da su sızıntısı olabilir; hatalı yapıştırılmış cam kazada yerinden çıkabilir
 Alırken kontrol edin
 2018 başı üretimi araçlarda yetkili serviste şasi numarasıyla ön cam geri çağırmasının yapılıp yapılmadığını sorun; cam kenarındaki fitil ve yapıştırma hattını kontrol edin
-Orta Multimedya ekranının (Navi Pro) donması ve yeniden başlaması 2017–2020 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: oeamtc.at autobild.de
+Orta Multimedya ekranının (Navi Pro) donması ve yeniden başlaması 2017–2020 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ekran donar ya da kararır, radyo ve navigasyon kendiliğinden yeniden başlar, bölünmüş ana ekranda çöker; kablosuz şarj zaman zaman çalışmaz
 Alırken kontrol edin
 Multimedya ekranını, navigasyonu ve telefon bağlantısını 15 dakika kullanın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-Orta Akünün boşalması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de motor-talk.de motor-talk.de
+Orta Akünün boşalması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç park halinde bekledikten sonra marş basmaz; zaman zaman multimedya ünitesi kontak kapalıyken açık kalarak aküyü tüketir
 Alırken kontrol edin
 Akü testi yaptırın; aracı kilitledikten sonra multimedya ekranının kapandığını kontrol edin
-Orta Fren disklerinin erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de auto-motor-und-sport.de motor-talk.de
+Orta Fren disklerinin erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede direksiyonda titreme, disk yüzeyinde basamak ve pas; muayenede fren diski kusuru çıkar
 Alırken kontrol edin
 Jant arasından disk yüzeyine ve kenarındaki basamağa bakın; deneme sürüşünde frenlemede titreşim olup olmadığını kontrol edin
-Düşük Torpido ve kapı panellerinde tıkırtı ve gıcırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de gebrauchtwagenberater.de
+Düşük Torpido ve kapı panellerinde tıkırtı ve gıcırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda torpido, orta konsol ve kapı panellerinden tıkırtı, çıtırtı gelir
 Alırken kontrol edin
 Deneme sürüşünü bozuk yolda yapın, radyo kapalıyken iç mekân seslerini dinleyin; kapıların gövdeyle aynı hizada kapandığına bakın
-2.0 BiTurbo CDTI motorunda · 1
-Kritik Yakıt hattının kelepçeye sürtünüp delinmesi 2017–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de autobild.de gebrauchtwagenberater.de
+2.0 BiTurbo CDTI motorunda 1 kayıt
+Kritik Yakıt hattının kelepçeye sürtünüp delinmesi 2017–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor bölümünde mazot kokusu ve sızıntı izi görülür; sızan yakıt sıcak parçalara değerse yangın çıkabilir
 Alırken kontrol edin
 Temmuz 2016 - Kasım 2018 üretimi 2.0 dizel araçlarda yetkili serviste şasi numarasıyla yakıt hattı geri çağırmasının yapılıp yapılmadığını sorun; motor bölümünde mazot kokusu arayın
-Insignia A (makyajlı) 2013–2017 7 sorun
-Neslin tamamında · 6
-Kritik Direksiyon bağlantı parçalarının yanlış sıkılması 2016–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: leinetal24.de oeamtc.at car-recalls.eu
+Insignia A (makyajlı) 2013–2017 7 kayıt
+Neslin tamamında 6 kayıt
+Kritik Direksiyon bağlantı parçalarının yanlış sıkılması 2016 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyondan boşluk ve tıkırtı gelir, araç düz giderken yön tutmaz; bağlantı çözülürse direksiyon hakimiyeti kaybolur
 Alırken kontrol edin
 2016 üretimi araçlarda yetkili serviste şasi numarasıyla direksiyon geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Ön emniyet kemeri tokası bağlantısının gevşek olması 2016–2017 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk mobile.de
+Kritik Ön emniyet kemeri tokası bağlantısının gevşek olması 2016–2017 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Belirgin bir belirti vermez; kazada kemer tokası koltuk iskeletinden ayrılabilir
 Alırken kontrol edin
 2017 model yılı araçlarda yetkili serviste şasi numarasıyla kemer tokası geri çağırmasının yapılıp yapılmadığını sorun
-Yüksek Elektronik el freninin arızalanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: oeamtc.at car-recalls.eu
+Yüksek Elektronik el freninin arızalanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 El freni geç ya da hiç devreye girmez veya çözülmez, gösterge panelinde el freni uyarısı yanar; kontrol ünitesi bozulursa araç park yerinde kalabilir
 Alırken kontrol edin
 El frenini düz zeminde ve yokuşta birkaç kez çekip bırakın, tepki süresine ve uyarı lambasına bakın; servis geçmişinde el freni ünitesi değişimi olup olmadığını sorun
-Orta Amortisör kaçağı (FlexRide dahil) ve helezon yay kırılması 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de mobile.de parkers.co.uk
+Orta Amortisör kaçağı (FlexRide dahil) ve helezon yay kırılması 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kasisten geçerken tok ses ve vuruntu, araç bir köşeye çöker; FlexRide'lı (ayarlanabilir süspansiyon) araçlarda amortisörden yağ sızar, süspansiyon uyarısı çıkabilir
 Alırken kontrol edin
 Lifte kaldırıp amortisörlerde yağ izi ve yaylarda kırık uç arayın; FlexRide'lı araçta Sport ve Tour modlarının farkının hissedildiğini deneyin
-Orta Şerit değiştirme asistanı radar sensörüne su girmesi 2013–2015 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de mobile.de autobild.de
+Orta Şerit değiştirme asistanı radar sensörüne su girmesi 2013–2015 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Park sensörü, radyo, klima, elektrikli bagaj kapağı ve gösterge panelinde aynı anda ya da sırayla arızalar görülür; şerit değiştirme ve kör nokta uyarısı devre dışı kalır
 Alırken kontrol edin
 Şerit değiştirme asistanlı araçta tüm bu sistemleri sırayla deneyin; serviste arıza taraması yaptırıp sol arka tampondaki radar sensörü ve soketinde nem ve oksit olup olmadığını sorun
-Orta Akünün erken zayıflaması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: hella.com motor-talk.de
+Orta Akünün erken zayıflaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk sabahlarda marş zor basar ya da hiç basmaz, start-stop devre dışı kalır, elektronik sistemlerde rastgele uyarılar çıkar
 Alırken kontrol edin
 Akünün yaşını ve tipine bakın (start-stop'lu araçta AGM olmalı); akü testi yaptırın
-Sports Tourer gövdesinde · 1
-Yüksek Elektrikli bagaj kapağı amortisörünün basınç kaybetmesi 2013–2015 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de parkers.co.uk autobild.de
+Sports Tourer gövdesinde 1 kayıt
+Yüksek Elektrikli bagaj kapağı amortisörünün basınç kaybetmesi 2013–2015 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj kapağı açık konumda durmaz, yavaşça ya da aniden kendiliğinden kapanır
 Alırken kontrol edin
 Bagaj kapağını tam açıp bir süre bekleyin, kendiliğinden inip inmediğine bakın; Mart 2015'e kadar üretilen araçlarda yetkili serviste şasi numarasıyla amortisör geri çağırmasının yapılıp yapılmadığını sorun
-Tüm nesillerde (motor ve şanzıman) 21 sorun
-MDE-1.6CDTI motorunda · 3
-Kritik Zincir gergisinin yağ kaçırması ve zincir uzaması 80.000–130.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de autoexpress.co.uk carbuyer.co.uk
+Motor ve şanzıman sorunları 20 kayıt
+MDE-1.6CDTI motorunda 3 kayıt
+Kritik Zincir gergisinin yağ kaçırması ve zincir uzaması 80.000–130.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ilk saniyelerde zincir şakırtısı; ilerlerse zincir atlar, supaplar eğilir
 Alırken kontrol edin
 Gece bekleyen motoru çalıştırıp ilk saniyeleri dinleyin; zincir ve gergi değişim faturasını sorun
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kısıtlaması, filtre uyarısı; yarım kalan rejenerasyonlarda yağa mazot karışır
 Alırken kontrol edin
 Kullanım şeklini sorun; filtre doluluk değerini okutun, yağ seviyesinin artıp artmadığına bakın
-Orta EGR valfi kurumlanması ve EGR soğutucusu iç kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro kfz-dietrich.com wheelstreet.lt
+Orta EGR valfi kurumlanması ve EGR soğutucusu iç kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, güç kaybı; soğutucu kaçağında ilk çalıştırmada beyaz duman ve soğutma suyu eksilmesi
 Alırken kontrol edin
 Soğutma suyu seviyesini ve ilk çalıştırmadaki dumanı kontrol edin; arıza kaydını okutun
-MGE-1.6SIDI-T motorunda · 2
-Kritik Piston kırılması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com carchecker.pro au7o.io
+MGE-1.6SIDI-T motorunda 2 kayıt
+Kritik Piston kırılması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tekleme, kompresyon kaybı; motor revizyonu gerekir
 Alırken kontrol edin
 Kompresyon ölçümü yaptırın; motor yazılım güncellemesini ve yağ şartnamesini sorun
-Yüksek Zincir uzaması 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com andcetin.com
+Yüksek Zincir uzaması 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada şakırtı; zincir değişimi pahalı
 Alırken kontrol edin
 Soğuk motoru çalıştırıp dinleyin; zamanlama arıza kaydını okutun
-FamilyB-2.0CDTI motorunda · 5
-Kritik Yağ pompası emme borusu contasının sertleşmesi 80.000–250.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com wheelstreet.lt
+FamilyB-2.0CDTI motorunda 5 kayıt
+Kritik Yağ pompası emme borusu contasının sertleşmesi 80.000–250.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada yağ lambası geç söner ya da yanıp söner, sonra motordan vuruntu gelir; ihmal edilirse yatak sarar ve motor kilitlenir
 Alırken kontrol edin
 Soğuk çalıştırmada yağ lambasını izleyin, conta değişim faturasını isteyin
-Yüksek Partikül filtresi tıkanması ve yağa mazot karışması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: insignia-drivers.uk auto-swiat.pl gebrauchtwagenberater.de pressreader.com
+Yüksek Partikül filtresi tıkanması ve yağa mazot karışması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi uyarısı yanar, güç düşer; yağ seviyesi kendiliğinden yükselir ve yağ mazot kokar
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına bakın, cihazla filtre doluluğunu okutun
-Orta EGR soğutucusu gövdesinin çatlaması 100.000–180.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de pressreader.com kfz-dietrich.com insignia-drivers.uk
+Orta EGR soğutucusu gövdesinin çatlaması 100.000–180.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Görünür kaçak olmadan antifriz eksilir, bazen egzozdan beyaz duman gelir
 Alırken kontrol edin
 Antifriz seviyesini ve EGR gövdesi çevresinde kurumuş antifriz izini kontrol edin
-Orta EGR valfinin kurumlanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com auto-swiat.pl
+Orta EGR valfinin kurumlanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, rölanti dalgalanır, araç güç kaybı moduna geçer
 Alırken kontrol edin
 Arıza kodlarını okutun ve yük altında hızlanmayı deneyin
-Düşük Turbo hava hortumlarının çatlaması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com buycarparts.co.uk
+Düşük Turbo hava hortumlarının çatlaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ani güç kaybı, ıslık sesi ve servis uyarısı
 Alırken kontrol edin
 Yüksek viteste tam gaz çekişi deneyin, arıza kodlarını okutun
-FamilyB-2.0BiCDTI motorunda · 1
-Kritik Yağ pompası emme borusu contasının sertleşmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: techtips.ie auto-swiat.pl insignia-drivers.uk
+FamilyB-2.0BiCDTI motorunda 1 kayıt
+Kritik Yağ pompası emme borusu contasının sertleşmesi Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada yağ lambası geç söner ya da yanıp söner; ihmal edilirse yatak sarar ve motor kilitlenir
 Alırken kontrol edin
 Soğuk çalıştırmada yağ lambasını izleyin, conta değişim faturasını isteyin; 4x4 ve manuelde onarım daha uzun sürer
-Family0-1.4T motorunda · 2
-Yüksek Turbo arızası 100.000 km sonrası Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: insignia-drivers.uk insignia-drivers.uk autohints.com
+Family0-1.4T motorunda 2 kayıt
+Yüksek Turbo arızası 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, uyarı lambası; turbodan ıslık ya da yağ kaçağı
 Alırken kontrol edin
 Tam gazda çekişi ve turbodan gelen sesleri kontrol edin; yağ değişim kayıtlarını isteyin
-Orta Su pompası arızası ve soğutma suyu kaybı 80.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com carverif.fr
+Orta Su pompası arızası ve soğutma suyu kaybı 80.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet yükselir
 Alırken kontrol edin
 Soğutma suyu seviyesine ve pompa çevresinde antifriz izine bakın
-LTG-2.0T motorunda · 2
-Yüksek Düşük devirde ön ateşleme ile piston hasarı Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com autocentrum.pl mymotorlist.com
+LTG-2.0T motorunda 2 kayıt
+Yüksek Düşük devirde ön ateşleme ile piston hasarı Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tekleme, vuruntu, yağ eksilmesi ve egzozdan duman
 Alırken kontrol edin
 Kompresyon testi yaptırın, üreticinin onayladığı yağın kullanıldığını ve yazılım değişikliği olmadığını sorun
-Orta Emme supaplarında kurum birikmesi 60.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) 8020automotive.com cherishyourcar.com
+Orta Emme supaplarında kurum birikmesi 60.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, soğukta tekleme olur
 Alırken kontrol edin
 Soğuk çalıştırmada rölantiyi dinleyin, tekleme kaydına bakın
-HFV6-2.8T motorunda · 4
-Yüksek Triger zinciri, gergi ve kılavuzlarının aşınması 100.000–150.000 km 2009–2010 Onarım maliyeti yüksek
-Belirtiler
-Soğuk çalıştırmada zincir sesi, arıza lambası ve düzensiz çalışma; gergi koparsa zincir atlayıp motor hasar görür
-Alırken kontrol edin
-Soğuk çalıştırmada motoru dinleyin, eksantrik konum arıza kayıtlarına bakın, zincir değişim faturasını isteyin
-Orta Soğutma suyu genleşme deposu ve hortumlarının çatlaması 70.000–200.000 km Onarım maliyeti düşük
-Belirtiler
-Antifriz azaldı uyarısı, motor bölmesinde antifriz kokusu ve buhar; fark edilmezse motor hararet yapar
-Alırken kontrol edin
-Depo plastiğinde sararma ve çatlak arayın, hortumları ve antifriz seviyesini kontrol edin
-Düşük Turbo yağ ve su hatlarında kaçak Onarım maliyeti düşük
-Belirtiler
-Antifriz eksilir ya da turbo çevresinde yağ sızıntısı görülür
-Alırken kontrol edin
-Turbo hatları ve rakor bağlantılarında ıslaklık arayın
-Düşük Isıdan ateşleme bobini ve buji arızası Onarım maliyeti düşük
-Belirtiler
-Tekleme ve arıza lambası, motor sarsıntılı çalışır
-Alırken kontrol edin
-Arıza kayıtlarında tekleme koduna bakın, rölantide titreşimi gözleyin
-F20SH-2.0T motorunda · 2
-Orta Soğutma suyu kontrol valfi arızası ve kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com carchecker.pro
+F20SH-2.0T motorunda 2 kayıt
+Orta Soğutma suyu kontrol valfi arızası ve kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, valf çevresinde antifriz izi ve seviye düşmesi
 Alırken kontrol edin
 Arıza kayıtlarını okutun, valf çevresinde kurumuş antifriz izi arayın
-Orta Hararet sensörünün yanlış değer okuması 2019–2022 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) m.carcomplaints.com ( ABD pazarı verisi )
+Orta Hararet sensörünün yanlış değer okuması 2019–2022 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor normal sıcaklıktayken aşırı ısınma uyarısı verir
 Alırken kontrol edin
 Gösterge sıcaklığını test sürüşünde izleyin, sensör güncellemesinin yapılıp yapılmadığını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gm-techlink.com gm-techlink.com enginelabs.com
+HFV6-2.8T motorunda 3 kayıt
+Orta Soğutma suyu genleşme deposu ve hortumlarının çatlaması 70.000–200.000 km Onarım maliyeti düşük Servis ve basın kaynakları
+Belirtiler
+Antifriz azaldı uyarısı, motor bölmesinde antifriz kokusu ve buhar; fark edilmezse motor hararet yapar
+Alırken kontrol edin
+Depo plastiğinde sararma ve çatlak arayın, hortumları ve antifriz seviyesini kontrol edin
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autohints.com insignia-drivers.uk truedelta.com ( ABD pazarı verisi ) carchecker.pro
+Düşük Turbo yağ ve su hatlarında kaçak Onarım maliyeti düşük Servis ve basın kaynakları
+Belirtiler
+Antifriz eksilir ya da turbo çevresinde yağ sızıntısı görülür
+Alırken kontrol edin
+Turbo hatları ve rakor bağlantılarında ıslaklık arayın
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: truedelta.com ( ABD pazarı verisi ) carchecker.pro
+Düşük Isıdan ateşleme bobini ve buji arızası Onarım maliyeti düşük Servis ve basın kaynakları
+Belirtiler
+Tekleme ve arıza lambası, motor sarsıntılı çalışır
+Alırken kontrol edin
+Arıza kayıtlarında tekleme koduna bakın, rölantide titreşimi gözleyin
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autohints.com truedelta.com ( ABD pazarı verisi )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

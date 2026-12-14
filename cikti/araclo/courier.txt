@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/ford-tourneo-courier/kronik-sorunlar
 
-Ford Tourneo Courier Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Ford Tourneo Courier Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Ford Tourneo Courier Kronik Sorunları
-3 nesil · 5 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Ford Tourneo Courier Bilinen Sorunlar
+3 nesil · 5 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Ford Tourneo Courier
 Ford Tourneo Courier genel bakış
@@ -76,110 +77,123 @@ Tourneo Courier Mk1 (makyajlı) 2018–2023 1.5 TDCi
 Tourneo Courier Mk1 2014–2018 1.5 TDCi
 1.6 TDCi
 Ford Tourneo Courier Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 18 Değerlendirmeler Dokümanlar
-Ford Tourneo Courier Kronik Sorunları
-18 bilinen sorun · önem sırasıyla · nesle göre
-7 kritik 3 yüksek 8 orta
-Tourneo Courier Mk2 2024– 5 Tourneo Courier Mk1 (makyajlı) 2018–2023 2 Tourneo Courier Mk1 2014–2018 1 Tüm nesiller 10
-Tourneo Courier Mk2 2024– 5 sorun
-Neslin tamamında · 4
-Kritik Direksiyon kolonundaki kablo demetinin sürtünüp hasarlanması (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 14 Değerlendirmeler Dokümanlar
+Ford Tourneo Courier Bilinen Sorunlar ve Geri Çağırmalar
+8 bilinen sorun · 6 geri çağırma · önem sırasıyla · nesle göre
+5 kritik 2 yüksek 7 orta
+Tourneo Courier Mk2 2024– 5 Tourneo Courier Mk1 (makyajlı) 2018–2023 2 Tourneo Courier Mk1 2014–2018 1 Motor ve şanzıman 6
+Tourneo Courier Mk2 2024– 5 kayıt
+Neslin tamamında 4 kayıt
+Kritik Geri çağırma: Direksiyon kolonundaki kablo demetinin sürtünüp hasarlanabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Uyarısız olarak farlar sönebilir ya da araç çekişini kaybedebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon kolonu kablo demeti geri çağırmasının yapılıp yapılmadığını sorun
-Kritik El freni halatının yerinden çıkması (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de
+Kritik Geri çağırma: El freni halatının yerinden çıkabileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 El freni çekili olsa da araç tutulmayabilir, eğimde kayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla el freni geri çağırmasının yapılıp yapılmadığını sorun; eğimde el frenini çekip aracın tutulduğunu deneyin
-Yüksek Kısa farların geç yanması (gövde beyni yazılımı, geri çağırma) 2024–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de
+Yüksek Geri çağırma: Gövde beyni yazılımı nedeniyle kısa farların geç yanabileceği Yaklaşık üretim dönemi: 2024–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Karanlık ya da tünelde kısa farlar gecikmeli açılır; yazılım güncellemesiyle giderilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla gövde beyni yazılım güncellemesinin yapılıp yapılmadığını sorun; far anahtarını otomatikte bırakıp karanlıkta farların hemen yandığını deneyin
-Orta Güvenlik ve sürüş destek uyarılarının yazılım kaynaklı yanması 2024–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de
+Orta Güvenlik ve sürüş destek uyarılarının yazılım kaynaklı yanması 2024–2025 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 ESP, yokuş kalkış desteği, çarpışma önleme ya da hava yastığı uyarıları sürüşte yanıp söner; serviste yazılım güncellemesi beklenir
 Alırken kontrol edin
 Test sürüşünde gösterge uyarılarını izleyin; servis kayıtlarında tekrarlayan elektronik arıza ve yazılım güncellemesi girişi olup olmadığını sorun
-1.0 EcoBoost motorunda · 1
-Kritik Yakıt hattının tutucusunda aşınıp kaçırması (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com altroconsumo.it
+1.0 EcoBoost motorunda 1 kayıt
+Kritik Geri çağırma: Yakıt hattının tutucusunda aşınıp kaçırabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bölmesinde benzin kokusu, sızıntı; sızan yakıt sıcak parçalara değerse yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yakıt hattı geri çağırmasının yapılıp yapılmadığını sorun; motor bölmesinde benzin kokusu ve ıslaklık arayın
-Tourneo Courier Mk1 (makyajlı) 2018–2023 2 sorun
-Kritik Direksiyon spiral kablosunun hasarlı çıkması (geri çağırma) 2022–2022 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de
+Tourneo Courier Mk1 (makyajlı) 2018–2023 2 kayıt
+Kritik Geri çağırma: Direksiyon spiral kablosunun hasarlı olabileceği Yaklaşık üretim dönemi: 2022 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hava yastığı uyarı lambası yanar; sürücü hava yastığı, korna ve direksiyon üstü tuşlar çalışmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon spiral kablosu geri çağırmasının yapılıp yapılmadığını sorun; kontakta hava yastığı lambasının sönmesini ve kornayı deneyin
-Orta Stop ve plaka lambalarının sık arızalanması 2018–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu adac.de carwiki.de
+Orta Stop ve plaka lambalarının sık arızalanması 2018–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Fren yapınca stop lambalarından biri yanmaz, plaka lambası söner; araç muayenede bu yüzden kalabilir
 Alırken kontrol edin
 Biri frene basarken arkadan stop lambalarına bakın; farları açıp plaka lambasını kontrol edin
-Tourneo Courier Mk1 2014–2018 1 sorun
-Orta Stop ve plaka lambalarının sık arızalanması 2014–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk vehiclestats.co.uk
+Tourneo Courier Mk1 2014–2018 1 kayıt
+Orta Stop ve plaka lambalarının sık arızalanması 2014–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Fren yapınca stop lambalarından biri ya da ikisi yanmaz, plaka lambası söner; araç muayenede bu yüzden kalabilir
 Alırken kontrol edin
 Biri frene basarken arkadan stop lambalarına bakın; farları açıp plaka lambasını ve duy bağlantılarında oksit olup olmadığını kontrol edin
-Tüm nesillerde (motor ve şanzıman) 10 sorun
-DV5-1.5BlueHDi motorunda · 2
-Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
-Belirtiler
-Motordan anormal metalik ses gelir; zincir koparsa supaplar pistona çarpar ve motor ağır hasar görür
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla zincir kontrol kampanyası ve garanti uzatması kaydını sorun; soğuk çalıştırmada motoru dinleyin
-Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek
-Belirtiler
-AdBlue uyarısı yanar, depo dolu olsa da boş görünür; geri sayım bitince motor çalışmaz ya da güç kısılır
-Alırken kontrol edin
-AdBlue uyarı geçmişini ve depo değişim kaydını sorun; yetkili serviste özel kapsam kaydına baktırın
-Fox-1.0EcoBoost motorunda · 2
-Kritik Soğutma hortumu çatlağı ve aşırı ısınma (geri çağırma) 2011–2013 Onarım maliyeti yüksek
-Belirtiler
-Ani soğutma suyu kaybı, hararet; silindir kapağı ve motor hasarı
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla soğutma hortumu geri çağırmasının yapılıp yapılmadığını sorun; hararet geçmişini sorun
-Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: classics.honestjohn.co.uk good-garage-guide.honestjohn.co.uk vehiclestats.co.uk
+Motor ve şanzıman sorunları 6 kayıt
+Fox-1.0EcoBoost motorunda 1 kayıt
+Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış parçaları yağ süzgecini tıkar; yağ basıncı uyarısı, takırtı, kayış koparsa motor ağır hasar görür
 Alırken kontrol edin
 Kayış değişim ve şartnameye uygun yağ kullanım faturalarını isteyin; motor kodu ve kayış / zincir bilgisini şasi numarasıyla teyit edin
-DV6-1.6TDCi motorunda · 4
-Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: prestigecarskent.co.uk autoscore.pro parkers.co.uk
+DV6-1.6TDCi motorunda 3 kayıt
+Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, turbodan ıslık sesi, mavi duman; kök neden giderilmezse yeni takılan turbo da kısa sürede bozulur
 Alırken kontrol edin
 Yağ değişim kayıtlarına bakın; turbo değiştiyse yağ besleme hatları ve karter süzgecinin de yenilendiğini sorun
-Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta
-Belirtiler
-Motor üstünde siyah kurum birikir, tıslama sesi ve egzoz kokusu gelir; kaçan gaz motor yağını kirletir
-Alırken kontrol edin
-Motor kapağını kaldırıp enjektör diplerinde kurum ve yağlı kir olup olmadığına bakın
-Orta EGR valfi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pmmonline.co.uk nissens.com fiches-auto.fr
+Orta EGR valfi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç acil moda geçer, güç düşer, rölanti bozulur ve arıza lambası yanar
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com fiches-auto.fr
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarı lambası yanar, güç kısılır; yakıt yağa karışır, yağ seviyesi yükselir ve rölanti devri artar
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına, filtre katkı sıvısının zamanında yenilendiğine bakın
-DV6-1.5TDCi motorunda · 2
-Orta Partikül filtresinin çatlaması (geri çağırma) 2014–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com fiches-auto.fr
+DV6-1.5TDCi motorunda 2 kayıt
+Orta Geri çağırma: Partikül filtresinin çatlayabileceği Yaklaşık üretim dönemi: 2014–2018 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Arıza lambası yanar, egzoz emisyon muayenesinden kalabilir; kısa yolda filtre tıkanır, güç düşer
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla partikül filtresi geri çağırma işleminin yapılıp yapılmadığını sorun
-Orta EGR valfinin kurumla tıkanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de fordauthority.com carchecker.pro
+Orta EGR valfinin kurumla tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, gaza basınca tutukluk ve çekiş kaybı olur, duman ve arıza lambası görülür
 Alırken kontrol edin
 Soğuk motorda rölantiyi dinleyin, sert hızlanmada tutukluk ve kara duman olup olmadığına bakın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: totalrenting.es carchecker.pro
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

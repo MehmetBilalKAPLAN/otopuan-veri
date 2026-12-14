@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/jeep-renegade/kronik-sorunlar
 
-Jeep Renegade Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Jeep Renegade Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Jeep Renegade Kronik Sorunları
-2 nesil · 7 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Jeep Renegade Bilinen Sorunlar
+2 nesil · 7 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Jeep Renegade
 Jeep Renegade genel bakış
@@ -77,189 +78,262 @@ Renegade BU 2014–2019 1.4 MultiAir
 1.6 Multijet
 2.0 Multijet
 Jeep Renegade Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 33 Değerlendirmeler Dokümanlar
-Jeep Renegade Kronik Sorunları
-33 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 33 Değerlendirmeler Dokümanlar
+Jeep Renegade Bilinen Sorunlar ve Geri Çağırmalar
+26 bilinen sorun · 7 geri çağırma · önem sırasıyla · nesle göre
 6 kritik 7 yüksek 16 orta 4 düşük
-Renegade BU (makyajlı) 2019–2025 7 Renegade BU 2014–2019 7 Tüm nesiller 19
-Renegade BU (makyajlı) 2019–2025 7 sorun
-Neslin tamamında · 5
-Kritik Emniyet kemeri tokası sensörünün bağlantı hatası (geri çağırma) 2019–2023 Onarım maliyeti düşük
+Renegade BU (makyajlı) 2019–2025 7 Renegade BU 2014–2019 7 Motor ve şanzıman 19
+Renegade BU (makyajlı) 2019–2025 7 kayıt
+Neslin tamamında 5 kayıt
+Kritik Geri çağırma: Emniyet kemeri tokası sensöründe bağlantı hatası olabileceği Yaklaşık üretim dönemi: 2019–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kemer takılı olduğu halde hava yastığı lambası yanar ve kemer uyarısı öter; kazada ön koltuk hava yastığı açılmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; iki ön kemeri takıp hava yastığı lambasının ve uyarı sesinin sönüp sönmediğine bakın
-Kritik Yan perde hava yastığının bağlanmamış olması (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Jeep yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu wardsauto.com moparinsiders.com
+Kritik Geri çağırma: Yan perde hava yastığının bağlanmamış olabileceği Yaklaşık üretim dönemi: 2020–2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü ve yolcu tarafı perde hava yastıklarının bağlantısı üretimde takılmamış olabilir; kazada perde hava yastığı açılmaz. Sürücü bunu fark etmez
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; Aralık 2020 ile Temmuz 2021 arasında üretilen araçlar kapsamda
-Orta Uconnect ekranında çizgiler çıkması ve kararması 2019–2022 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Jeep yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu car-recalls.eu carwiki.de
+Orta Uconnect ekranında çizgiler çıkması ve kararması 2019–2022 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 7 inç ekranda dikey çizgiler ya da gölgeli görüntü çıkar, zamanla ekranın bir kısmı ya da tamamı kararır; dokunmatik çalışsa bile geri görüş kamerası ve radyo kullanılamaz
 Alırken kontrol edin
 Ekranı soğuk çalıştırmadan itibaren 15 dakika kullanın, kenarlarda çizgi ya da gölge var mı bakın, vitesi geriye takıp kameranın açıldığını görün
-Düşük Start-stop sisteminin çalışmaması, akü şarj uyarısı 2019–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: minitools.com vehicleflaws.com carcomplaintdata.com static.nhtsa.gov ( ABD pazarı verisi )
+Düşük Start-stop sisteminin çalışmaması, akü şarj uyarısı 2019–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor trafikte durduğunda kendiliğinden kapanmaz, göstergede start-stop ya da akü şarj uyarısı yanar; akü sensörü şarj durumunu yanlış okur
 Alırken kontrol edin
 Isınmış motorla trafikte durup start-stop'un devreye girdiğine bakın; göstergede akü ya da start-stop uyarısı var mı kontrol edin, akü sensörü ile ilgili servis işlemini sorun
-Düşük Ön kapı cam fitillerinin şekil bozması ve çatlaması 2019–2022 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carcomplaints.com ( ABD pazarı verisi ) m.carcomplaints.com ( ABD pazarı verisi )
+Düşük Ön kapı cam fitillerinin şekil bozması ve çatlaması 2019–2022 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön kapı camlarının fitili sertleşir, çatlar ya da yerinden oynar; yüksek hızda rüzgar sesi ve ıslık sesi artar
 Alırken kontrol edin
 Ön kapı cam fitillerini gözle kontrol edin, camı açıp kapatın; 100 km/s üzerinde kapı üst kenarından ıslık sesi gelip gelmediğini dinleyin
-1.5 e-Hybrid motorunda · 1
-Kritik Fren pedalının kırılabilmesi (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) carwiki.de
+1.5 e-Hybrid motorunda 1 kayıt
+Kritik Geri çağırma: Fren pedalının kırılabileceği Yaklaşık üretim dönemi: 2023–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hafif hibritlerde kullanılan fren pedalı grubu sürüş sırasında kırılıp ayrılabilir; fren tutmaz. Önceden belirti vermeyebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; Temmuz 2023 ile Eylül 2024 arasında üretilen e-Hybrid araçlar kapsamda, pedalın güçlendirilmiş olması gerekir
-1.3 T4 4xe motorunda · 1
-Kritik Fren pedalının kırılabilmesi (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Jeep yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu auto-motor-und-sport.de alvolante.it
+1.3 T4 4xe motorunda 1 kayıt
+Kritik Geri çağırma: Fren pedalının kırılabileceği Yaklaşık üretim dönemi: 2023–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Şarj edilebilir hibritlerde kullanılan fren pedalı grubu sürüş sırasında kırılıp ayrılabilir; fren tutmaz. Önceden belirti vermeyebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; Temmuz 2023 sonrası üretilen 4xe araçlar kapsamda, pedalın güçlendirilmiş olması gerekir
-Renegade BU 2014–2019 7 sorun
-Kritik Çeki demiri bağlantı elemanlarının eksik olması (geri çağırma) 2014–2016 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Jeep yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu auto-motor-und-sport.de alvolante.it
+Renegade BU 2014–2019 7 kayıt
+Kritik Geri çağırma: Çeki demiri bağlantı elemanlarının eksik olabileceği Yaklaşık üretim dönemi: 2014–2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fabrika çıkışlı çeki demirinde bazı bağlantı cıvataları eksik ya da gevşek takılmış olabilir; römork çekerken bağlantı zayıflar
 Alırken kontrol edin
 Fabrika çeki demiri varsa yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; altından bağlantı cıvatalarının tam olduğuna baktırın
-Yüksek Akünün park halinde boşalması, aracın çalışmaması 2015–2017 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Jeep yetkili servisinden öğrenin.
+Kaynaklar: adac.de carwiki.de
+Yüksek Akünün park halinde boşalması, aracın çalışmaması 2015–2017 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç bir süre durduktan sonra çalışmaz, anahtarsız giriş ve uzaktan kumanda tepki vermez; akü yeni ya da sağlam çıksa bile sorun tekrarlar, start-stop ve akü uyarısı yanabilir
 Alırken kontrol edin
 Akünün yaşını ve şarj durumunu ölçtürün, motor kapalıyken sızıntı akımı ölçtürün; akü sensörü ile ilgili servis işleminin yapılıp yapılmadığını sorun
-Orta Uconnect multimedya ekranının donması ya da kararması 2015–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carcomplaints.com ( ABD pazarı verisi ) truedelta.com ( ABD pazarı verisi ) m.carcomplaints.com ( ABD pazarı verisi )
+Orta Uconnect multimedya ekranının donması ya da kararması 2015–2018 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran donar, kararır ya da üzerinde çizgiler çıkar; radyo kendiliğinden yeniden başlar, ses ayarlanamaz, geri görüş kamerası görüntü vermez. Kontak kapatılıp açılınca bir süre düzelebilir
 Alırken kontrol edin
 Ekranı, Bluetooth'u ve geri görüş kamerasını en az 15 dakika kullanın, vitesi geriye birkaç kez takıp çıkarın; 8,4 inç ekranda kabarcık ya da dokunmatik tepkisizliği var mı bakın, yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-Orta Klimanın soğutmaması, soğutucu gaz kaçağı 2015–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carcomplaints.com ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi ) minitools.com
+Orta Klimanın soğutmaması, soğutucu gaz kaçağı 2015–2018 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima ılık üfler ya da kısa süre soğutup ılır; gaz doldurulduktan bir süre sonra soğutma yeniden azalır
 Alırken kontrol edin
 Sıcak bir günde araç dururken klimayı açın, birkaç saniyede soğuk hava gelmeli ve sürüşte de soğuk kalmalı; serviste gaz miktarını ve kaçak testini yaptırın
-Orta My Sky tavan panellerinde gıcırtı, tıkırtı ve conta boşluğu 2014–2015 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autotrader.ca repairpal.com
+Orta My Sky tavan panellerinde gıcırtı, tıkırtı ve conta boşluğu 2014–2015 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sökülebilir tavan panellerinden, özellikle ön kenardan bozuk yolda gıcırtı ve tıkırtı gelir; havaya göre artıp azalabilir, paneller arasındaki contada boşluk görülür
 Alırken kontrol edin
 My Sky tavanlı araçta bozuk yolda camlar kapalı sürün, tavana elle hafif yukarı bastırınca ses kesiliyorsa sorun paneldedir; panellerin ve contanın oturuşuna, tavan kenarında su izi olup olmadığına bakın
-Düşük Ön kapı cam fitillerinin şekil bozması ve çatlaması 2015–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) autotrader.ca truedelta.com ( ABD pazarı verisi )
+Düşük Ön kapı cam fitillerinin şekil bozması ve çatlaması 2015–2018 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön kapı camlarının fitili sertleşir, çatlar ya da yerinden oynar; yüksek hızda rüzgar sesi ve ıslık sesi artar
 Alırken kontrol edin
 Ön kapı cam fitillerini gözle kontrol edin, camı açıp kapatın; 100 km/s üzerinde kapı üst kenarından ıslık sesi gelip gelmediğini dinleyin
-Düşük Ön frenlerde ötme, disklerin erken çizilmesi ve paslanması 2015–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) carwiki.de gebrauchtwagenberater.de
+Düşük Ön frenlerde ötme, disklerin erken çizilmesi ve paslanması 2015–2016 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yeni sayılabilecek araçta frene basınca ötme ve gıcırtı olur, soğukta artar; ön diskler düşük kilometrede çizilir ya da paslanır, frenlemede sürtme hissedilir
 Alırken kontrol edin
 Test sürüşünde düşük hızda birkaç kez fren yapıp ses dinleyin; ön disklerde derin çizik ve pas olup olmadığına jantın arasından bakın
-Tüm nesillerde (motor ve şanzıman) 19 sorun
-GSE-1.3T4-PHEV motorunda · 1
-Kritik Şarj ünitesi kablosunun gevşek kalması geri çağırması 2021–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carcomplaints.com ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi ) truedelta.com ( ABD pazarı verisi )
+Motor ve şanzıman sorunları 19 kayıt
+GSE-1.3T4-PHEV motorunda 1 kayıt
+Kritik Geri çağırma: Şarj ünitesi kablosunun gevşek kalmış olabileceği Yaklaşık üretim dönemi: 2021–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 12 V akü şarj olmaz, araç yolda aniden durabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma işleminin yapılıp yapılmadığını sorun
-FIRE-1.4-MultiAir-Turbo motorunda · 2
-Yüksek Supapları yağ basıncıyla açan ünitenin arızası 30.000–150.000 km Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Jeep yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carverif.fr
+FIRE-1.4-MultiAir-Turbo motorunda 2 kayıt
+Yüksek Supapları yağ basıncıyla açan ünitenin arızası 30.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor üç silindirli gibi çalışır, tekleme, tıkırtı, arıza lambası ve güç kaybı
 Alırken kontrol edin
 Soğuk çalıştırmada rölantiyi dinleyin, arıza kayıtlarını okutun; 8-10 bin km'de yapılmış yağ değişimi faturalarını isteyin
-Orta Turbo ve wastegate arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl carverif.fr wheelstreet.lt fiatforum.com
+Orta Turbo ve wastegate arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tam gazda güç kesilir, motor kısıtlı moda geçer, gaz bırakınca tıkırtı gelir
 Alırken kontrol edin
 Tam gazda uzun hızlanma deneyin; gaz bırakınca turbo bölgesinden tıkırtı gelip gelmediğini dinleyin
-GSE-1.5T4-MHEV motorunda · 3
-Yüksek 48V hibrit bataryada aşırı ısınma riski (geri çağırma) 2022–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carwiki.de wheelstreet.lt carverif.fr
+GSE-1.5T4-MHEV motorunda 3 kayıt
+Yüksek Geri çağırma: 48V hibrit bataryada aşırı ısınma riski Yaklaşık üretim dönemi: 2022–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Batarya basınç valfi arızası nedeniyle aşırı ısınma riski
 Alırken kontrol edin
 Kasım 2022 – Mayıs 2023 üretimlerde geri çağırma işleminin yapıldığını yetkili servise şasiden sorgulatın
-Orta Hibrit geçişlerinde ve vites küçültmede vuruntu 2022– Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Jeep yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu ( Fiat, aynı motor ailesi ) sikayetvar.com ( Fiat, aynı motor ailesi )
+Orta Hibrit geçişlerinde ve vites küçültmede vuruntu 2022– Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Elektrikten benzine geçişte ve yavaşlarken sarsıntı, istenmeyen vites düşürme
 Alırken kontrol edin
 Dur-kalk trafikte ve yokuşta yavaşlayıp hızlanarak geçişleri deneyin; yazılım güncellemesi yapılmış mı sorun
-Orta Hibrit sistemin devre dışı kalması, elektrikli su pompası arızası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com ( Fiat, aynı motor ailesi ) sikayetvar.com ( Fiat, aynı motor ailesi ) forum.quattroruote.it ( Fiat, aynı motor ailesi ) alvolante.it ( Fiat, aynı motor ailesi )
+Orta Hibrit sistemin devre dışı kalması, elektrikli su pompası arızası Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Hibrit sistem uyarısı, elektrikli sürüş devreden çıkar, akü boşalır
-MJT-2.0 motorunda · 4
-Yüksek Turbo aşınması ve turbo kumanda ünitesinin takılması 120.000–150.000 km Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com ( Fiat, aynı motor ailesi ) sikayetvar.com ( Fiat, aynı motor ailesi ) alvolante.it
+MJT-2.0 motorunda 4 kayıt
+Yüksek Turbo aşınması ve turbo kumanda ünitesinin takılması 120.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yük altında güç kaybı, motor kısıtlı moda geçer, ıslık ve duman
 Alırken kontrol edin
 Yokuşta ya da tam gazda çekişi deneyin, egzozdan duman ve turbodan ıslık gelip gelmediğine bakın
-Orta Partikül filtresinin tıkanması 80.000–180.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autodoc.co.uk autodoc.co.uk ( Fiat, aynı motor ailesi ) auto-swiat.pl fiches-auto.fr
+Orta Partikül filtresinin tıkanması 80.000–180.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi uyarısı yanar, motor güç kısıtlamasına geçer, yağ seviyesi yükselebilir; kısa yolda kullanılan araçlarda sık
 Alırken kontrol edin
 Arıza kayıtlarını ve filtre doluluk değerini okutun; yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına bakın
-Orta EGR valfi tıkanması ve EGR soğutucusu kaçağı 90.000–190.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) autokarma.pl carchecker.pro
+Orta EGR valfi tıkanması ve EGR soğutucusu kaçağı 90.000–190.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti düzensizleşir, çekiş düşer, arıza lambası yanar; görünür kaçak olmadan antifriz eksilir
 Alırken kontrol edin
 Antifriz seviyesinin düşüp düşmediğini sorun, rölanti düzgünlüğünü ve arıza kayıtlarını kontrol edin
-Orta Çift kütleli volan ve debriyaj arızası 120.000–220.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autokarma.pl autokarma.pl otomoto.pl
+Orta Çift kütleli volan ve debriyaj arızası 120.000–220.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme, rölantide tıkırtı, debriyaj kaçırır
 Alırken kontrol edin
 Rölantide tıkırtı dinleyin, birinci viteste yavaş kalkışta titremeye bakın
-MJT-1.6 motorunda · 4
-Yüksek Triger kayışı gergisi ve devirdaim arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autokarma.pl auto-swiat.pl fiches-auto.fr
+MJT-1.6 motorunda 4 kayıt
+Yüksek Triger kayışı gergisi ve devirdaim arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gergi ve makaralardan ses, devirdaimden sızıntı; kayış koparsa motor hasarı
 Alırken kontrol edin
 Triger seti, gergi ve devirdaim değişim faturasını isteyin; 100 bin km civarında yenileyin
-Orta EGR soğutucusu ve termostat yuvasından antifriz kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Fiat, aynı motor ailesi ) auto-swiat.pl autocentrum.pl ( Fiat, aynı motor ailesi )
+Orta EGR soğutucusu ve termostat yuvasından antifriz kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Antifriz yavaşça eksilir, çoğu zaman uyarı vermeden; genleşme kabında yağ görülebilir
 Alırken kontrol edin
 Antifriz seviyesini ve EGR soğutucusu çevresinde kalıntı olup olmadığını kontrol edin
-Orta Kısa yol kullanımında partikül filtresi tıkanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Fiat, aynı motor ailesi ) auto-swiat.pl carchecker.pro
+Orta Kısa yol kullanımında partikül filtresi tıkanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi yükselir, yakıt tüketimi artar, güç kaybı ve uyarı lambası
 Alırken kontrol edin
 Yağ seviyesini ve kurum doluluğunu cihazla okutun; kullanım profilini sorun
-Orta EGR valfi tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl ( Fiat, aynı motor ailesi ) auto-swiat.pl carchecker.pro ( Fiat, aynı motor ailesi )
+Orta EGR valfi tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, rölanti dalgalanır, arıza lambası yanar
 Alırken kontrol edin
 Arıza kayıtlarını okutun
-GSE-1.0T3 motorunda · 2
-Orta Yağ eksiltme, yağ seviyesinin hızla düşmesi 3.000 km sonrası 2021–2022 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl carchecker.pro ( Fiat, aynı motor ailesi ) fiches-auto.fr ( Fiat, aynı motor ailesi )
+GSE-1.0T3 motorunda 2 kayıt
+Orta Yağ eksiltme, yağ seviyesinin hızla düşmesi 3.000 km sonrası 2021–2022 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ uyarı lambası yanar, çubukta seviye bakım aralığından önce düşer
 Alırken kontrol edin
 Yağ çubuğuna bakın, servis kayıtlarında ara yağ ekleme ya da yağ pompası işlemi var mı sorun
-Orta Zincir gergisi arızası, zincirin atlaması (nadir) 45.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: alvolante.it autotest.com.ar ( Fiat, aynı motor ailesi ) garagem360.com.br ( Fiat, aynı motor ailesi )
+Orta Zincir gergisi arızası, zincirin atlaması (nadir) 45.000 km sonrası Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada şakırtı, çalışma düzensizliği; atlarsa motor hasarı
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyelerdeki sesi dinleyin; doğru şartnameli yağ kullanılmış mı sorun
-6 ileri DCT şanzımanında · 2
-Yüksek Kuru kavrama aşınması ve kalkışta titreme 40.000–120.000 km Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: alvolante.it fiatforum.com fiatforum.com
+6 ileri DCT şanzımanında 2 kayıt
+Yüksek Kuru kavrama aşınması ve kalkışta titreme 40.000–120.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme, düşük hızda tereddüt ve kavrama kayması
 Alırken kontrol edin
 Dur-kalk trafikte ve yokuşta kalkış deneyin; kavrama aşınma değerini cihazla okutun
-Yüksek Hidrolik ünite ve şanzıman beyni arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gearsmagazine.com carchecker.pro forum.donanimhaber.com
+Yüksek Hidrolik ünite ve şanzıman beyni arızası Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Şanzıman arıza uyarısı, boşta ya da tek viteste kalma, trafikte aşırı ısınma uyarısı
 Alırken kontrol edin
 Uzun ve sıcak deneme sürüşü yapın, şanzıman beynindeki arıza kayıtlarını okutun, hidrolik kaçağına bakın
-9 ileri otomatik şanzımanında · 1
-Orta Sert, sarsıntılı ya da gecikmeli vites geçişleri 2014–2018 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gearsmagazine.com service4service.co.uk fiatforum.com fiat500owners.com ( Fiat, aynı şanzıman )
+9 ileri otomatik (ZF-9HP) şanzımanında 1 kayıt
+Orta Sert, sarsıntılı ya da gecikmeli vites geçişleri 2014–2018 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalkışta ve düşük hızda vuruntulu geçiş, gaza basınca gecikme, vites arama
 Alırken kontrol edin
 Dur-kalk trafikte ve hafif gazla kalkışta geçişleri deneyin; şanzıman yazılım güncellemesinin yapıldığını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) jalopnik.com whocanfixmycar.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

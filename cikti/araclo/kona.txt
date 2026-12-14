@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/hyundai-kona-elektrik/kronik-sorunlar
 
-Hyundai Kona Elektrik Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Hyundai Kona Elektrik Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Hyundai Kona Elektrik Kronik Sorunları
-2 nesil · 3 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Hyundai Kona Elektrik Bilinen Sorunlar
+2 nesil · 3 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Hyundai Kona Elektrik
 Hyundai Kona Elektrik genel bakış
@@ -75,75 +76,102 @@ Kona OS 2018–2020 1.0 T-GDI
 1.6 T-GDI
 1.6 CRDi
 Hyundai Kona Elektrik Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 11 Değerlendirmeler Dokümanlar
-Hyundai Kona Elektrik Kronik Sorunları
-11 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 11 Değerlendirmeler Dokümanlar
+Hyundai Kona Elektrik Bilinen Sorunlar ve Geri Çağırmalar
+6 bilinen sorun · 5 geri çağırma · önem sırasıyla · nesle göre
 4 kritik 1 yüksek 5 orta 1 düşük
-Kona SX2 2023– 5 Kona OS (makyajlı) 2020–2023 2 Tüm nesiller 4
-Kona SX2 2023– 5 sorun
-Neslin tamamında · 4
-Kritik Arka emniyet kemeri makarası ve orta kemer tokasının arızası (geri çağırma) 2023–2026 Onarım maliyeti düşük
+Kona SX2 2023– 5 Kona OS (makyajlı) 2020–2023 2 Motor ve şanzıman 4
+Kona SX2 2023– 5 kayıt
+Neslin tamamında 4 kayıt
+Kritik Geri çağırma: Arka emniyet kemeri makarası ve orta kemer tokasının arızalanabileceği Yaklaşık üretim dönemi: 2023–2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Arka yan koltuklarda kemer çekilemez ya da geri sarılmaz; arka orta koltuğun kemer tokası kaza anında yolcuyu tutmayabilir
 Alırken kontrol edin
 Arka üç kemeri de sonuna kadar çekip bırakın ve tokaya takıp çıkarın; yetkili serviste şasi numarasıyla arka kemer makarası ve orta kemer tokası geri çağırmalarının yapılıp yapılmadığını sorun
-Yüksek Dijital göstergenin sürüş sırasında kararması (geri çağırma) 2025–2026 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi ) wardsauto.com
+Yüksek Geri çağırma: Dijital göstergenin sürüş sırasında kararabileceği Yaklaşık üretim dönemi: 2025–2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürüş sırasında gösterge paneli kendini yeniden başlatır ve bir süre kapkara kalır; hız ve uyarı mesajları görünmez
 Alırken kontrol edin
 Test sürüşünde göstergenin hiç kararmadığını kontrol edin; yetkili serviste şasi numarasıyla gösterge yazılımı güncelleme geri çağırmasının yapılıp yapılmadığını sorun
-Orta Park halinde 12 V akünün boşalması (yazılım) 2023–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: adac.de hyundai.co.nz carchecker.pro
+Orta Park halinde 12 V akünün boşalması (yazılım) 2023–2025 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç birkaç gün park edildiğinde 12 V akü biter, araç açılmaz ya da çalışmaz. Multimedya tuş takımı ve gövde beyni araç kapandıktan sonra uyku moduna geçmediği için akü boşalır
 Alırken kontrol edin
 Satıcıya akü takviyesi ya da akü değişimi geçmişini sorun; serviste multimedya tuş takımı ve gövde beyni yazılım güncellemelerinin yapılıp yapılmadığını şasi numarasıyla kontrol ettirin
-Düşük Bluetooth ve kablosuz telefon yansıtma bağlantısının kurulamaması 2023–2024 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) update.hyundai.com
+Düşük Bluetooth ve kablosuz telefon yansıtma bağlantısının kurulamaması 2023–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Telefon Bluetooth'a bağlanmaz ya da araç adı listede görünmez; kablosuz Android Auto ve Apple CarPlay ancak birkaç denemeden sonra bağlanır ya da hiç bağlanmaz
 Alırken kontrol edin
 Kendi telefonunuzu hem kablolu hem kablosuz bağlayıp birkaç kez deneyin; sorun sürekliyse serviste multimedya ünitesi değişimi bülteninin aracı kapsayıp kapsamadığını sorun
-Elektrik gövdesinde · 1
-Orta AC şarjın yarıda kesilmesi ya da yavaşlaması 2024–2025 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) eu.community.samsung.com reddit.birdcat.cafe
+Elektrik gövdesinde 1 kayıt
+Orta AC şarjın yarıda kesilmesi ya da yavaşlaması 2024–2025 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ev ya da halka açık AC istasyonda şarj başladıktan sonra kesilir ya da gücü yarıya düşer ve geri yükselmez; şarj soketi ısındığında araç şarjı kısar
 Alırken kontrol edin
 AC istasyonda en az 30 dakika şarj ederek gücün sabit kaldığını izleyin; serviste şarj yönetim yazılımı güncellemesinin yapılıp yapılmadığını sorun
-Kona OS (makyajlı) 2020–2023 2 sorun
-Elektrik gövdesinde · 2
-Kritik Hava yastığı kontrol ünitesi yazılımının hava yastıklarını devre dışı bırakması (geri çağırma) 2021–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) recharged.com
+Kona OS (makyajlı) 2020–2023 2 kayıt
+Elektrik gövdesinde 2 kayıt
+Kritik Geri çağırma: Hava yastığı kontrol ünitesi yazılımının hava yastıklarını devre dışı bırakabileceği Yaklaşık üretim dönemi: 2021–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kontrol ünitesi hafızaya yazarken yazılım bozulur; gösterge panelinde hava yastığı uyarı lambası yanar ve kaza anında hava yastıkları ile emniyet kemeri gergileri çalışmayabilir
 Alırken kontrol edin
 Kontak açıldığında hava yastığı lambasının birkaç saniye sonra söndüğünü kontrol edin. Geri çağırma ABD'de duyuruldu; yetkili serviste şasi numarasıyla hava yastığı kontrol ünitesi yazılım güncellemesinin aracınızı kapsayıp kapsamadığını sorun
-Orta Batarya ve güç elektroniği soğutma devresinde tortu birikmesi 2021–2022 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) kbb.com insideevs.com
+Orta Batarya ve güç elektroniği soğutma devresinde tortu birikmesi 2021–2022 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma sıvısındaki tortu akışı kısıtlar; elektrikli su pompası sürekli yüksek devirde çalışır, gösterge panelinde soğutma sıvısı ekleyin ya da elektrikli araç sistemini kontrol edin uyarısı çıkar
 Alırken kontrol edin
 Gösterge panelinde soğutma sıvısı ya da elektrikli araç sistemi uyarısı olup olmadığını kontrol edin; serviste soğutma devresi temizliği ve soğutma sıvısı değişimi kampanyasının yapılıp yapılmadığını şasi numarasıyla sorun
-Tüm nesillerde (motor ve şanzıman) 4 sorun
-HMG-EV-100kW-FWD-39 motorunda · 2
-Kritik Batarya yönetim yazılımı hatası, yangın riski geri çağırması 2021–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: m.carcomplaints.com ( ABD pazarı verisi ) insideevsforum.com insideevsforum.com
+Motor ve şanzıman sorunları 4 kayıt
+HMG-EV-100kW-FWD-39 motorunda 2 kayıt
+Kritik Geri çağırma: Batarya yönetim yazılımında hata olabileceği (yangın riski) Yaklaşık üretim dönemi: 2021–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Çoğu zaman belirti vermez; park ya da şarj sırasında bataryada kısa devre ve yangın riski oluşabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 2026 batarya yazılımı geri çağırmasının yapıldığını sorun
-Orta 12 V akünün boşalması 2021–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: electrive.com car-recalls.eu thedriven.io
+Orta 12 V akünün boşalması 2021–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç çalışmaz ya da elektrikli araç sistemi uyarısı çıkar; takviyeyle çalışır, sorun tekrarlayabilir
 Alırken kontrol edin
 12 V akü testini isteyin; servis kaydında 12 V şarj yazılımı güncellemesinin yapıldığını sorun
-HMG-EV-150kW-FWD-64 motorunda · 2
-Kritik Batarya yönetim yazılımı hatası, yangın riski geri çağırması 2021–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: adac.de insideevsforum.com lemberglaw.com
+HMG-EV-150kW-FWD-64 motorunda 2 kayıt
+Kritik Geri çağırma: Batarya yönetim yazılımında hata olabileceği (yangın riski) Yaklaşık üretim dönemi: 2021–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Çoğu zaman belirti vermez; park ya da şarj sırasında bataryada kısa devre ve yangın riski oluşabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla 2026 batarya yazılımı geri çağırmasının yapıldığını sorun
-Orta 12 V akünün boşalması 2021–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: electrive.com car-recalls.eu thedriven.io
+Orta 12 V akünün boşalması 2021–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç çalışmaz ya da elektrikli araç sistemi uyarısı çıkar; takviyeyle çalışır, sorun tekrarlayabilir
 Alırken kontrol edin
 12 V akü testini isteyin; servis kaydında 12 V şarj yazılımı güncellemesinin yapıldığını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: adac.de insideevsforum.com lemberglaw.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

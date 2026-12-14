@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/skoda-kamiq/kronik-sorunlar
 
-Skoda Kamiq Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Skoda Kamiq Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Skoda Kamiq Kronik Sorunları
-2 nesil · 3 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Skoda Kamiq Bilinen Sorunlar
+2 nesil · 3 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Skoda Kamiq
 Skoda Kamiq genel bakış
@@ -74,109 +75,140 @@ Kamiq 2020–2023 1.0 TSI
 1.5 TSI
 1.6 TDI
 Skoda Kamiq Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 18 Değerlendirmeler Dokümanlar
-Skoda Kamiq Kronik Sorunları
-18 bilinen sorun · önem sırasıyla · nesle göre
-2 kritik 3 yüksek 8 orta 5 düşük
-Kamiq (makyajlı) 2024– 2 Kamiq 2020–2023 8 Tüm nesiller 8
-Kamiq (makyajlı) 2024– 2 sorun
-Yüksek Yolcu koltuğu oturma algılayıcısı kaynaklı hava yastığı uyarısı 2024–2024 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 17 Değerlendirmeler Dokümanlar
+Skoda Kamiq Bilinen Sorunlar ve Geri Çağırmalar
+15 bilinen sorun · 2 geri çağırma · önem sırasıyla · nesle göre
+1 kritik 3 yüksek 8 orta 5 düşük
+Kamiq (makyajlı) 2024– 2 Kamiq 2020–2023 8 Motor ve şanzıman 7
+Kamiq (makyajlı) 2024– 2 kayıt
+Yüksek Yolcu koltuğu oturma algılayıcısı kaynaklı hava yastığı uyarısı 2024 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Göstergede hava yastığı arıza lambası rastgele yanar; servis hatayı silse de geri gelir. Neden ön yolcu koltuğundaki oturma algılayıcısının hatalı sinyal vermesi; uyarı yanarken hava yastığı sistemi tam çalışmayabilir
 Alırken kontrol edin
 Kontağı açınca hava yastığı lambasının birkaç saniyede söndüğünü kontrol edin, test sürüşünde ön koltuğa yolcu alın; serviste 69VL servis kampanyasının (yazılım güncellemesi) yapılıp yapılmadığını sorun
-Orta Multimedya ekranının donması ya da açılmaması 2024–2024 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: briskoda.net sikayetvar.com
+Orta Multimedya ekranının donması ya da açılmaması 2024 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ekran anlamsız bir görüntüde takılır ya da hiç açılmaz, bazı araçlarda sürekli yeniden başlar; Apple CarPlay bağlantısı zaman zaman kurulmaz. Motor kapatılıp açılınca düzelir
 Alırken kontrol edin
 Ekranı ve CarPlay ya da Android Auto bağlantısını 15 dakika kullanın, motoru birkaç kez kapatıp açın; serviste son multimedya yazılımının yüklü olup olmadığını sorun
-Kamiq 2020–2023 8 sorun
-Kritik Ön koltuk kılıfı dikişlerinin yan hava yastığını engellemesi (geri çağırma) 2020–2020 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: production.whatcar.com briskoda.net
+Kamiq 2020–2023 8 kayıt
+Kritik Geri çağırma: Ön koltuk kılıfı dikişlerinin yan hava yastığını engelleyebileceği Yaklaşık üretim dönemi: 2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez. Kusurlu koltuk kılıfı dikişi çarpışmada ön yan hava yastığının düzgün açılmasını engelleyebilir. Temmuz–Eylül 2019 üretimi az sayıda aracı kapsar
 Alırken kontrol edin
 Yetkili Skoda servisinde şasi numarasıyla 74D7 kodlu geri çağırmanın yapılıp yapılmadığını sorun
-Yüksek Acil çağrı (eCall) sisteminin çalışmayabilmesi (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Skoda yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de gebrauchtwagenberater.de
+Yüksek Geri çağırma: Acil çağrı (eCall) sisteminin çalışmayabileceği Yaklaşık üretim dönemi: 2020–2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Multimedya açılış ekranı donar, tavandaki SOS düğmesinin ışığı sarı yanıp söner; kaza sonrası otomatik acil çağrı yapılamayabilir
 Alırken kontrol edin
 Kontak açıkken SOS düğmesi ışığının sürekli sarı yanıp sönmediğini kontrol edin; yetkili serviste şasi numarasıyla acil çağrı geri çağırmalarının (yazılım güncellemesi ya da çevrim içi bağlantı ünitesi değişimi) yapılıp yapılmadığını sorun
-Orta Multimedya ekranının donması ve kendi kendine yeniden başlaması 2020–2023 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Skoda yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com oeamtc.at car-recalls.eu carwiki.de
+Orta Multimedya ekranının donması ve kendi kendine yeniden başlaması 2020–2023 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran navigasyon sırasında donar ya da kararıp yeniden açılır; "Bileşen koruması etkin" uyarısı çıkar, radyo, telefon ve park sensörü görüntüsü bir süre kullanılamaz. Soğukta ve aşırı sıcakta sıklaşır; Apple CarPlay ve Android Auto bağlantısı kopabilir
 Alırken kontrol edin
 Ekranı, navigasyonu ve telefon bağlantısını 15–20 dakika kullanın; serviste multimedya yazılım sürümünü ve servis geçmişinde ünite değişimi olup olmadığını sorun
-Orta Fren disklerinin erken aşınması ve paslanması 2020–2023 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carwiki.de autopartspro.co.uk nl.ifixit.com
+Orta Fren disklerinin erken aşınması ve paslanması 2020–2023 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreme ya da ses, disk yüzeyinde pas ve kenarda basamak oluşur. Almanya'daki araç muayenesinde (TÜV) disk kusuru ilk muayenede ortalamanın yaklaşık dört katı çıkıyor
 Alırken kontrol edin
 Jant aralarından disk yüzeyine bakın, kenarda basamak ve yoğun pas olmamalı; test sürüşünde sert frenleyin, direksiyonda ve pedalda titreme olmamalı
-Orta Amortisör ve ön takım bağlantılarının erken aşınması 2020–2023 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autohled.cz firmenauto.de autobild.de
+Orta Amortisör ve ön takım bağlantılarının erken aşınması 2020–2023 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Kasis ve bozuk yolda ön taraftan gıcırtı ve tok vuruntu, direksiyon çevrilirken ses, amortisörde yağ kaçağı. Almanya muayenesinde 5 yaşa kadar araçlarda aks bağlantısı ve amortisör kusuru ortalamanın üzerinde
 Alırken kontrol edin
 Test sürüşünü kasisli ve bozuk yolda yapın, dururken direksiyonu sağa sola tam çevirin; aracı lifte kaldırtıp amortisör kaçağını, salıncak burçlarını ve viraj demiri bağlantılarını kontrol ettirin
-Düşük Üst stop lambasının çatlaması ve içine su girmesi 2020–2023 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: autozeitung.de autopartspro.co.uk club.autodoc.co.uk briskoda.net
+Düşük Üst stop lambasının çatlaması ve içine su girmesi 2020–2023 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Bagaj kapağı üstündeki üçüncü stop lambasının içinde buğu ve su damlaları oluşur, plastikte kılcal çatlaklar görülür; zamanla lamba yanmaz. Değişim için bagaj kapağı spoyleri sökülür, değişen lambada dert tekrarlayabilir
 Alırken kontrol edin
 Arka camın üstündeki stop lambasına yakından bakın, içinde nem ya da çatlak olmamalı; frene bastırıp lambanın tam yandığını kontrol edin
-Düşük Start-stop sisteminin çalışmaması 2020–2023 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forum.donanimhaber.com briskoda.net carwiki.de
+Düşük Start-stop sisteminin çalışmaması 2020–2023 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Göstergede "güç tüketimi çok yüksek" mesajıyla start-stop devreye girmez ya da motor durup hemen yeniden çalışır; çoğunlukla akü şarjı düşük ya da akü yıpranmışken görülür
 Alırken kontrol edin
 Motor ısındıktan sonra trafikte start-stop'un çalıştığını görün; akünün yaşını ve değişen akünün araca tanıtılıp tanıtılmadığını sorun
-Düşük Gösterge paneli ve havalandırma ızgarasından tıkırtı 2020–2023 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: briskoda.net briskoda.net carwiki.de
+Düşük Gösterge paneli ve havalandırma ızgarasından tıkırtı 2020–2023 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda torpido içinden, direksiyon arkasındaki kaplamadan ya da havalandırma ızgarasından tıkırtı ve cırcır sesi gelir; elle bastırınca kesilir
 Alırken kontrol edin
 Test sürüşünü parke taşlı ve bozuk yolda radyo kapalıyken yapın
-Tüm nesillerde (motor ve şanzıman) 8 sorun
-EA288-1.6TDI motorunda · 4
-Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: briskoda.net briskoda.net
+Motor ve şanzıman sorunları 7 kayıt
+EA288-1.6TDI motorunda 4 kayıt
+Yüksek Ayarlı su pompasının sıkışması 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hararet hızla yükselir, kırmızı uyarı lambası yanar; geç fark edilirse silindir kapağı contası yanar
 Alırken kontrol edin
 Hararet göstergesini uzun sürüşte izleyin; su pompası değişim kaydını ve soğutma suyu eksilmesini sorun
-Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro gebrauchtwagenberater.de ( Volkswagen, aynı motor ailesi )
+Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, güç kaybı, arıza lambası; araç acil moda geçebilir
 Alırken kontrol edin
 Arıza kaydını okutun; tam gazda çekiş kaybı olup olmadığını deneyin
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Audi, aynı motor ailesi ) gebrauchtwagenberater.de ( Volkswagen, aynı motor ailesi )
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Filtre uyarısı, güç kaybı ve yakıt tüketiminde artış; kısa mesafe kullanımda sıklaşır
 Alırken kontrol edin
 Kullanım şeklini sorun; filtre doluluk değerini okutun
-Orta AdBlue sistemi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro ( Audi, aynı motor ailesi )
+Orta AdBlue sistemi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 AdBlue uyarısı ve geri sayım; sonunda araç çalışmaz
 Alırken kontrol edin
 AdBlue uyarısı geçmişini sorun; serviste sistem arıza kaydını okutun
-EA211-1.0TSI motorunda · 1
-Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro ( Audi, aynı motor ailesi )
+EA211-1.0TSI motorunda 1 kayıt
+Düşük Yağ tüketimi 60.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralıkları arasında düşer, ek yağ gerekir
 Alırken kontrol edin
 Yağ çubuğuna bakın; sahibine bakım arasında yağ eklenip eklenmediğini sorun
-EA211-1.5TSI-evo motorunda · 1
-Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carverif.fr ( Volkswagen, aynı motor ailesi )
+EA211-1.5TSI-evo motorunda 1 kayıt
+Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk motorla kalkışta ve yavaş seyirde kesik kesik çekiş, sarsıntı
 Alırken kontrol edin
 Soğuk motorla yavaş kalkış yapın; motor yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-7 ileri DSG şanzımanında · 2
-Kritik Mekatronik ünitesi (şanzıman beyni) arızası 2008–2013 Onarım maliyeti yüksek
-Belirtiler
-Vites boşa düşer, araç yürümez ya da çekiş kesilir, şanzıman uyarı lambası yanar
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla mekatronik değişimi ve şanzıman yağı kampanyası kaydını sorun; dur-kalk trafikte deneyin
-Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dev.honestjohn.co.uk ( Volkswagen, aynı motor ailesi ) autoscore.pro mymotorlist.com ( Volkswagen, aynı motor ailesi ) kfz-dietrich.com ( Volkswagen, aynı motor ailesi )
+7 ileri DSG (DQ200) şanzımanında 1 kayıt
+Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme ve vuruntu, birinci ile ikinci vites arasında sarsıntı; şehir içinde kavrama erken biter
 Alırken kontrol edin
 Yokuşta ve dur-kalk trafikte birkaç kez kalkış yapın, titreme ve tıkırtı olup olmadığına bakın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com ( Volkswagen, aynı şanzıman ) au7o.io ( Volkswagen, aynı şanzıman ) gebrauchtwagenberater.de ( Volkswagen, aynı şanzıman )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

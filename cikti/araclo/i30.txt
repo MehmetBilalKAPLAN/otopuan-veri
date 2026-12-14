@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/hyundai-i30/kronik-sorunlar
 
-Hyundai i30 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Hyundai i30 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Hyundai i30 Kronik Sorunları
-6 nesil · 8 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Hyundai i30 Bilinen Sorunlar
+6 nesil · 8 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Hyundai i30
 Hyundai i30 genel bakış
@@ -86,298 +87,408 @@ i30 FD 2007–2010 1.4 CVVT
 1.6 CVVT
 1.6 CRDi
 Hyundai i30 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 54 Değerlendirmeler Dokümanlar
-Hyundai i30 Kronik Sorunları
-54 bilinen sorun · önem sırasıyla · nesle göre
-13 kritik 14 yüksek 13 orta 14 düşük
-i30 PD (makyajlı) 2025– 1 i30 PD 2017–2019 3 i30 GD (makyajlı) 2015–2017 3 i30 GD 2012–2015 6 i30 FD (makyajlı) 2010–2012 9 i30 FD 2007–2010 10 Tüm nesiller 22
-i30 PD (makyajlı) 2025– 1 sorun
-Kritik Arka orta emniyet kemeri tokasının tam kilitlenmemesi (geri çağırma) 2026–2026 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 53 Değerlendirmeler Dokümanlar
+Hyundai i30 Bilinen Sorunlar ve Geri Çağırmalar
+43 bilinen sorun · 10 geri çağırma · önem sırasıyla · nesle göre
+13 kritik 14 yüksek 13 orta 13 düşük
+i30 PD (makyajlı) 2025– 1 i30 PD 2017–2019 3 i30 GD (makyajlı) 2015–2017 3 i30 GD 2012–2015 6 i30 FD (makyajlı) 2010–2012 9 i30 FD 2007–2010 10 Motor ve şanzıman 21
+i30 PD (makyajlı) 2025– 1 kayıt
+Kritik Geri çağırma: Arka orta emniyet kemeri tokasının tam kilitlenmeyebileceği Yaklaşık üretim dönemi: 2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Arka orta koltuğun emniyet kemeri dili tokaya takılınca tam oturmaz, kemer çekilince çıkabilir
 Alırken kontrol edin
 Arka orta kemeri takıp sertçe çekin, tokadan çıkmamalı; Ocak-Şubat 2026 üretim araçta serviste şasi numarasıyla toka değişim kaydını sorun
-i30 PD 2017–2019 3 sorun
-Neslin tamamında · 2
-Kritik Cam tavanın sıkışma önleyici korumasının çalışmaması (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at
+i30 PD 2017–2019 3 kayıt
+Neslin tamamında 2 kayıt
+Kritik Geri çağırma: Cam tavanın sıkışma önleyici korumasının çalışmayabileceği Yaklaşık üretim dönemi: 2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Cam tavan kapanırken önüne bir engel (el, kol) gelse de durmaz ve geri açılmaz
 Alırken kontrol edin
 Cam tavanı kapatırken yumuşak bir cisimle önünü kesin, tavan durup geri açılmalı; 2018 üretim araçta serviste tavan ve güneşlik motoru değişim kaydını sorun
-Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: autoexpress.co.uk carchecker.pro gebrauchtwagenberater.de assets.adac.de
+Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran donar, kararır ya da kendiliğinden yeniden başlar; çoğunlukla telefon USB ile bağlanınca görülür, Apple CarPlay ve Android Auto bağlantısı kopar
 Alırken kontrol edin
 Telefonu USB ile bağlayıp ekranı, navigasyonu ve geri görüş kamerasını 15 dakika kullanın; serviste multimedya yazılımının son sürümde olup olmadığını sorun
-1.6 CRDi motorunda · 1
-Kritik Fren vakumunu da üreten tandem pompanın süzgecinin tıkanması (geri çağırma) 2018–2019 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro gebrauchtwagenberater.de
+1.6 CRDi motorunda 1 kayıt
+Kritik Geri çağırma: Fren vakumunu da üreten tandem pompanın süzgecinin tıkanabileceği Yaklaşık üretim dönemi: 2018–2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren pedalı sertleşir ve fren desteği azalır; yağ basıncı düşüp uyarı lambası yanabilir, ileri aşamada motor hasar görebilir
 Alırken kontrol edin
 Ekim 2018 sonrası üretim dizel araçta yetkili serviste şasi numarasıyla tandem pompa süzgeci geri çağırmasının yapıldığını doğrulayın; motor çalışırken fren pedalının normal sertlikte olduğunu kontrol edin
-i30 GD (makyajlı) 2015–2017 3 sorun
-Yüksek El freninin zayıf tutması ya da arka kaliperde takılması 80.000 km sonrası Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de gebrauchtwagenberater.de carchecker.pro
+i30 GD (makyajlı) 2015–2017 3 kayıt
+Yüksek El freninin zayıf tutması ya da arka kaliperde takılması 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 El freni yokuşta aracı tutmaz, kolu çok yukarı çekmek gerekir; bazı araçlarda el freni indirildikten sonra arka fren tam çözülmez ve arka jant ısınır
 Alırken kontrol edin
 Eğimli bir yolda el frenini çekip aracı bırakın; kısa bir sürüşten sonra arka jantların ön jantlardan belirgin sıcak olmadığını elle kontrol edin
-Orta Rotbaşı ve viraj demiri bağlantılarının erken boşluk yapması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk assets.adac.de autobild.de autodoc.co.uk
+Orta Rotbaşı ve viraj demiri bağlantılarının erken boşluk yapması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ve kasislerde ön takımdan tıkırtı ya da vuruntu gelir; direksiyonda boşluk hissedilir, lastikler düzensiz aşınabilir
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön takımdan gelen seslere kulak verin; lift üzerinde rotbaşı ve viraj demiri bağlantılarındaki boşluğu kontrol ettirin, ön lastiklerin iç ve dış kenarlarına bakın
-Düşük İç plastiklerin kolay çizilmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: assets.adac.de cargarages.co.uk carchecker.pro
+Düşük İç plastiklerin kolay çizilmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyon kolonu çevresi, ayak boşluğu ve kapı plastikleri kolayca çizilir ve izi kalır
 Alırken kontrol edin
 Konsol, ayak boşluğu ve kapı plastiklerindeki çizik yoğunluğunu kilometreyle karşılaştırın; aşırı yıpranma ağır kullanım işaretidir
-i30 GD 2012–2015 6 sorun
-Kritik El freni mekanizmasının paslanıp tam çözülmemesi ya da zayıf tutması 2012–2015 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: racv.com.au carbuyer.co.uk
+i30 GD 2012–2015 6 kayıt
+Kritik El freni mekanizmasının paslanıp tam çözülmemesi ya da zayıf tutması 2012–2015 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 El freni indirildiği halde arka frenler sürter ve arka jant ısınır; ya da el freni yokuşta aracı tutmaz. 2012 başı üretim manuel araçlar için arka kaliperlere su girmesi nedeniyle geri çağırma var
 Alırken kontrol edin
 Eğimli yolda el frenini deneyin, sürüş sonrası arka jantların ısısını elle kontrol edin; Ocak-Şubat 2012 üretim manuel araçta serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Ani manevrada direksiyon desteğinin bir anlığına kesilmesi 2013–2014 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: motcost-7su.pages.dev carbuyer.co.uk cargarages.co.uk carchecker.pro
+Kritik Ani manevrada direksiyon desteğinin bir anlığına kesilmesi 2013–2014 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ani şerit değiştirme ya da kaçış manevrasında direksiyon bir anlığına sertleşir; normal sürüşte belirti vermez
 Alırken kontrol edin
 Ekim 2013 ile Haziran 2014 arası üretim araçlarda serviste direksiyon beyni yazılımının güncellendiğini sorun
-Düşük Direksiyon kolonundaki esnek kaplinin aşınmasıyla tıkırtı 50.000–100.000 km 2012–2014 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de autoview.co.kr carchecker.pro
+Düşük Direksiyon kolonundaki esnek kaplinin aşınmasıyla tıkırtı 50.000–100.000 km 2012–2014 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyon çevrilirken ya da bozuk yolda 20-60 km/s civarında direksiyondan tıkırtı veya tok vuruntu gelir; direksiyonda hafif boşluk hissedilir
 Alırken kontrol edin
 Araç dururken direksiyonu sağa sola kısa kısa çevirin, bozuk yolda yavaş sürün; kolondan tıkırtı geliyorsa kaplinin yenilenmiş parçayla değiştirilip değiştirilmediğini sorun
-Düşük Viraj demiri burçları ve rotbaşlarının erken aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews carchecker.pro carchecker.pro
+Düşük Viraj demiri burçları ve rotbaşlarının erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ve kasislerde ön ya da arka takımdan vuruntu, soğuk havada gıcırtı gelir; ilerledikçe direksiyonda boşluk hissedilir
 Alırken kontrol edin
 Bozuk yolda ve kasislerde yavaş sürüp alttan gelen seslere kulak verin; lift üzerinde rotbaşı boşluğuna ve viraj demiri lastiklerine baktırın
-Düşük Direksiyon simidi kaplamasının soyulması 2012–2012 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro catmag.co.uk cargarages.co.uk
+Düşük Direksiyon simidi kaplamasının soyulması 2012 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyon simidinin deri görünümlü kaplaması tutma yerlerinden soyulur, simit yıpranmış görünür
 Alırken kontrol edin
 Direksiyonun tutma yerlerine bakın; Aralık 2012 öncesi üretim araçlarda serviste simit değişim kaydını sorun
-Düşük İç plastiklerin kolay çizilmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews racv.com.au
+Düşük İç plastiklerin kolay çizilmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyon kolonu çevresi, ayak boşluğu ve kapı plastikleri kolayca çizilir ve izi kalır
 Alırken kontrol edin
 Konsol, ayak boşluğu ve kapı plastiklerindeki çizik yoğunluğunu kilometreyle karşılaştırın; aşırı yıpranma ağır kullanım işaretidir
-i30 FD (makyajlı) 2010–2012 9 sorun
-Kritik ABS beyninin nem alıp kısa devre yapması (yangın riski, geri çağırma) 2010–2010 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: racv.com.au carbuyer.co.uk
+i30 FD (makyajlı) 2010–2012 9 kayıt
+Kritik Geri çağırma: ABS beyninin nem alıp kısa devre yapabileceği (yangın riski) Yaklaşık üretim dönemi: 2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 ABS ve ESP uyarı lambaları yanabilir; araç park halinde ve kontak kapalıyken bile motor bölmesinden yanık kokusu ya da duman gelebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; ABS beyninin akımını kontak kapanınca kesen ek rölenin sigorta kutusuna takıldığını doğrulayın
-Kritik Direksiyon kolonu kardan mafsalı cıvatalarının gevşemesi (geri çağırma) 2010–2011 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu australiancar.reviews carchecker.pro
+Kritik Geri çağırma: Direksiyon kolonu kardan mafsalı cıvatalarının gevşeyebileceği Yaklaşık üretim dönemi: 2010–2011 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Manevra sırasında direksiyon kolonunun alt kısmından vuruntu sesi gelir; ileri aşamada mafsal ayrılıp direksiyon hakimiyeti kaybolabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; park manevrasında direksiyonu çevirirken ayak boşluğundan gelen tıkırtıya dikkat edin
-Kritik Hava yastığı beyninin yazılım hatası (geri çağırma) 2010–2012 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: regit.cars carsguide.com.au
+Kritik Geri çağırma: Hava yastığı beyninde yazılım hatası olabileceği Yaklaşık üretim dönemi: 2010–2012 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Çoğu zaman belirti vermez; alttan sert bir darbede (kaldırım, derin çukur) hava yastıkları ve kemer gergileri gereksiz yere açılabilir ya da kazada açılmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla hava yastığı beyninin yeniden programlandığını doğrulayın; kontak açılınca hava yastığı lambasının yanıp birkaç saniyede söndüğüne bakın
-Yüksek İmmobilizerin anahtarı tanımaması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews vehiclerecalls.gov.au carchecker.pro
+Yüksek İmmobilizerin anahtarı tanımaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor çalışmaz, gösterge panelindeki immobilizer lambası yanıp söner; yedek anahtarla ya da birkaç denemeden sonra çalışabilir
 Alırken kontrol edin
 İki anahtarla da aracı soğukken birkaç kez çalıştırın; marş gecikmesi ya da immobilizer lambasının yanıp sönmesi olmamalı
-Yüksek El freninin zayıf tutması ya da arka kaliperde takılması 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews carchecker.pro autodoc.co.uk
+Yüksek El freninin zayıf tutması ya da arka kaliperde takılması 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 El freni yokuşta aracı tutmaz, kolu çok yukarı çekmek gerekir; bazı araçlarda el freni indirildikten sonra arka fren tam çözülmez ve arka jant ısınır
 Alırken kontrol edin
 Eğimli bir yolda el frenini çekip aracı bırakın; kısa bir sürüşten sonra arka jantların ön jantlardan belirgin sıcak olmadığını elle kontrol edin
-Orta Kapı kilit motorlarının nem alıp çalışmaması 60.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk autodoc.co.uk
+Orta Kapı kilit motorlarının nem alıp çalışmaması 60.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kumandayla kapılar açılmaz ya da bir kapı kilitlenmez; özellikle soğuk ve nemli sabahlarda görülür
 Alırken kontrol edin
 Kumandayla ve anahtarla dört kapıyı birkaç kez kilitleyip açın, her kapının kilit sesini ayrı ayrı dinleyin
-Düşük Direksiyon kolonundaki esnek kaplinin aşınmasıyla tıkırtı 80.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: local.honestjohn.co.uk autodoc.co.uk
+Düşük Direksiyon kolonundaki esnek kaplinin aşınmasıyla tıkırtı 80.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyon çevrilirken ya da bozuk yolda 20-60 km/s civarında direksiyondan tıkırtı veya tok vuruntu gelir; direksiyonda hafif boşluk hissedilir
 Alırken kontrol edin
 Araç dururken direksiyonu sağa sola kısa kısa çevirin, bozuk yolda yavaş sürün; kolondan tıkırtı geliyorsa kaplinin yenilenmiş parçayla değiştirilip değiştirilmediğini sorun
-Düşük Far ampullerinin sık sık yanması 2010–2011 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews carchecker.pro carchecker.pro
+Düşük Far ampullerinin sık sık yanması 2010–2011 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa ya da uzun far ampulü kısa aralıklarla yanar, gece tek farla kalınabilir
 Alırken kontrol edin
 Farları ve uzunları birkaç kez yakıp söndürün; serviste far devresine dirençli yeni kablo demetinin takılıp takılmadığını sorun
-Düşük Lastik basınç sensörü valflerinin paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews carsguide.com.au carchecker.pro
+Düşük Lastik basınç sensörü valflerinin paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Lastik basınç uyarı lambası sürekli yanar ya da yanıp söner; paslanan valften yavaş hava kaçabilir
 Alırken kontrol edin
 Kontak açıldıktan sonra lastik basınç lambasının söndüğünü kontrol edin; valf gövdelerinde pas ve beyaz tortu olup olmadığına bakın
-i30 FD 2007–2010 10 sorun
-Kritik ABS beyninin nem alıp kısa devre yapması (yangın riski, geri çağırma) 2007–2010 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: local.honestjohn.co.uk australiancar.reviews
+i30 FD 2007–2010 10 kayıt
+Kritik Geri çağırma: ABS beyninin nem alıp kısa devre yapabileceği (yangın riski) Yaklaşık üretim dönemi: 2007–2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 ABS ve ESP uyarı lambaları yanabilir; araç park halinde ve kontak kapalıyken bile motor bölmesinden yanık kokusu ya da duman gelebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; ABS beyninin akımını kontak kapanınca kesen ek rölenin sigorta kutusuna takıldığını doğrulayın
-Kritik Elektrikli direksiyon desteğinin aniden kesilmesi 2009–2010 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu australiancar.reviews carchecker.pro
+Kritik Elektrikli direksiyon desteğinin aniden kesilmesi 2009–2010 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Direksiyon birden ağırlaşır, gösterge panelinde direksiyon (EPS) uyarı lambası yanar; bazı araçlarda direksiyon kolonu kilitlenip zorlanınca açılır
 Alırken kontrol edin
 Düşük hızda ve park manevrasında direksiyonu iki yöne sonuna kadar çevirin, ağırlaşma ve uyarı lambası olmamalı; serviste şasi numarasıyla direksiyon beyni yazılımı ve tork sensörü geri çağırmasının yapıldığını doğrulayın
-Kritik Direksiyon kolonu kardan mafsalı cıvatalarının gevşemesi (geri çağırma) 2007–2008 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: regit.cars goauto.com.au local.honestjohn.co.uk
+Kritik Geri çağırma: Direksiyon kolonu kardan mafsalı cıvatalarının gevşeyebileceği Yaklaşık üretim dönemi: 2007–2008 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Manevra sırasında direksiyon kolonunun alt kısmından vuruntu sesi gelir; ileri aşamada mafsal ayrılıp direksiyon hakimiyeti kaybolabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; park manevrasında direksiyonu çevirirken ayak boşluğundan gelen tıkırtıya dikkat edin
-Kritik Hava yastığı beyninin yazılım hatası (geri çağırma) 2007–2010 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: regit.cars carsguide.com.au carsguide.com.au
+Kritik Geri çağırma: Hava yastığı beyninde yazılım hatası olabileceği Yaklaşık üretim dönemi: 2007–2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Çoğu zaman belirti vermez; alttan sert bir darbede (kaldırım, derin çukur) hava yastıkları ve kemer gergileri gereksiz yere açılabilir ya da kazada açılmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla hava yastığı beyninin yeniden programlandığını doğrulayın; kontak açılınca hava yastığı lambasının yanıp birkaç saniyede söndüğüne bakın
-Kritik Sürücü hava yastığı şişiricisinin parçalanma riski (geri çağırma) 2008–2009 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews vehiclerecalls.gov.au carchecker.pro
+Kritik Geri çağırma: Sürücü hava yastığı şişiricisinin parçalanma riski Yaklaşık üretim dönemi: 2008–2009 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kazada sürücü hava yastığı tam şişmeyebilir ya da şişiriciden kabine parça fırlayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü hava yastığı şişiricisinin değiştirildiğini doğrulayın; 2008 sonu ile 2009 ortası üretim araçlarda bu kayıt mutlaka sorulmalı
-Yüksek İmmobilizerin anahtarı tanımaması ve katlanır anahtar sapının kırılması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Hyundai yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu motcost-7su.pages.dev carchecker.pro
+Yüksek İmmobilizerin anahtarı tanımaması ve katlanır anahtar sapının kırılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor çalışmaz, immobilizer lambası yanıp söner; yedek anahtarla çalışabilir. Katlanır anahtarın metal sapı zamanla gevşer ve kontakta çevirirken kırılabilir
 Alırken kontrol edin
 İki anahtarla da aracı birkaç kez çalıştırın; katlanır anahtarın sapında boşluk ya da çatlak olup olmadığına bakın
-Yüksek El freninin zayıf tutması ya da arka kaliperde takılması 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews local.honestjohn.co.uk carsguide.com.au carchecker.pro
+Yüksek El freninin zayıf tutması ya da arka kaliperde takılması 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 El freni yokuşta aracı tutmaz, kolu çok yukarı çekmek gerekir; bazı araçlarda el freni indirildikten sonra arka fren tam çözülmez ve arka jant ısınır
 Alırken kontrol edin
 Eğimli bir yolda el frenini çekip aracı bırakın; kısa bir sürüşten sonra arka jantların ön jantlardan belirgin sıcak olmadığını elle kontrol edin
-Düşük Direksiyon kolonundaki esnek kaplinin aşınmasıyla tıkırtı 80.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk autodoc.co.uk
+Düşük Direksiyon kolonundaki esnek kaplinin aşınmasıyla tıkırtı 80.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Direksiyon çevrilirken ya da bozuk yolda 20-60 km/s civarında direksiyondan tıkırtı veya tok vuruntu gelir; direksiyonda hafif boşluk hissedilir
 Alırken kontrol edin
 Araç dururken direksiyonu sağa sola kısa kısa çevirin, bozuk yolda yavaş sürün; kolondan tıkırtı geliyorsa kaplinin yenilenmiş parçayla değiştirilip değiştirilmediğini sorun
-Düşük Far ampullerinin sık sık yanması 2007–2010 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews carchecker.pro carchecker.pro
+Düşük Far ampullerinin sık sık yanması 2007–2010 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa ya da uzun far ampulü kısa aralıklarla yanar, gece tek farla kalınabilir
 Alırken kontrol edin
 Farları ve uzunları birkaç kez yakıp söndürün; serviste far devresine dirençli yeni kablo demetinin takılıp takılmadığını sorun
-Düşük Lastik basınç sensörü valflerinin paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews carsguide.com.au carchecker.pro
+Düşük Lastik basınç sensörü valflerinin paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Lastik basınç uyarı lambası sürekli yanar ya da yanıp söner; paslanan valften yavaş hava kaçabilir
 Alırken kontrol edin
 Kontak açıldıktan sonra lastik basınç lambasının söndüğünü kontrol edin; valf gövdelerinde pas ve beyaz tortu olup olmadığına bakın
-Tüm nesillerde (motor ve şanzıman) 22 sorun
-GAMMA-1.6MPI motorunda · 2
-Yüksek Katalizörün dağılması ve silindir çizilmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: local.honestjohn.co.uk australiancar.reviews
+Motor ve şanzıman sorunları 21 kayıt
+GAMMA-1.6MPI motorunda 2 kayıt
+Yüksek Katalizörün dağılması ve silindir çizilmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor yağ eksiltmeye başlar, çekiş düşer, egzozdan tıkırtı gelir; ileri aşamada kompresyon düşer ve motor tekler
 Alırken kontrol edin
 Yağ seviyesini ve egzozdan mavi duman çıkıp çıkmadığını kontrol edin; kompresyon ölçümü ve katalizör kontrolü isteyin
-Orta Triger zinciri ve gergisinin erken aşınması 80.000–200.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru motoryzacja.interia.pl kolesa.ru
+Orta Triger zinciri ve gergisinin erken aşınması 80.000–200.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada motordan metalik şakırtı gelir, ilerledikçe motor arıza lambası yanar
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir setinin değişip değişmediğini sorun
-U2-1.6CRDi motorunda · 3
-Yüksek Triger zincirinin uzaması 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru motoryzacja.interia.pl auto-swiat.pl
+U2-1.6CRDi motorunda 3 kayıt
+Yüksek Triger zincirinin uzaması 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniye metalik takırtı duyulur; ihmal edilirse zincir atlayıp motoru bozabilir
 Alırken kontrol edin
 Motoru soğukken çalıştırın, ilk saniyelerdeki sesi dinleyin; zincir değişim kaydını sorun
-Yüksek Turbonun değişken kanatçıklarının takılması 100.000–180.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com autodoc.co.uk carchecker.pro
+Yüksek Turbonun değişken kanatçıklarının takılması 100.000–180.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hızlanırken güç aniden kesilir, araç acil moda geçer, arıza lambası yanar
 Alırken kontrol edin
 Yokuşta ve tam gazda güç kesilmesi olup olmadığını deneyin; turbodan ıslık ya da yağ kaçağına bakın
-Orta EGR valfi ve emme manifoldu kurumlanması 80.000–130.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com carchecker.pro carchecker.pro ( Kia, aynı motor ailesi )
+Orta EGR valfi ve emme manifoldu kurumlanması 80.000–130.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, rölanti dalgalanır, arıza lambası yanabilir; şehir içi kullanımda daha erken görülür
 Alırken kontrol edin
 Düşük devirde hızlanmayı deneyin; EGR ve emme temizliğinin ne zaman yapıldığını sorun
-GAMMA-1.6GDI motorunda · 4
-Yüksek Silindir çizilmesine bağlı yağ tüketimi 70.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com carchecker.pro carchecker.pro ( Kia, aynı motor ailesi )
+GAMMA-1.6GDI motorunda 4 kayıt
+Yüksek Silindir çizilmesine bağlı yağ tüketimi 70.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızla düşer, soğukken motordan vuruntu sesi gelir; katalizör zarar görebilir
 Alırken kontrol edin
 Soğuk çalıştırmada motoru dinleyin, yağ ekleme geçmişini sorun; şüphede yağ tüketim testi isteyin
-Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Kia, aynı motor ailesi ) carchecker.pro australiancar.reviews mymotorlist.com
+Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide titreme, tekleme, çekiş kaybı ve yakıt tüketiminde artış
 Alırken kontrol edin
 Soğuk çalıştırmada ve rölantide motorun düzgün çalıştığını kontrol edin
-Orta Yüksek basınç yakıt pompası ve enjektör arızası 80.000–150.000 km Onarım maliyeti orta
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: carchecker.pro auto-swiat.pl mymotorlist.com dailydriven.ro
+Orta Yüksek basınç yakıt pompası ve enjektör arızası 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, tekleme, çekiş kaybı ve arıza lambası
-Düşük Külbütör kapağı contasından yağ kaçağı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro autopartswd.com auto-swiat.pl
+Düşük Külbütör kapağı contasından yağ kaçağı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor üstünde yağ izi, sıcak motordan yanık yağ kokusu
 Alırken kontrol edin
 Külbütör kapağı kenarlarını yağ sızıntısına karşı kontrol edin
-GAMMA-1.6TGDI motorunda · 4
-Yüksek Piston segmanı kaynaklı yağ tüketimi 100.000 km sonrası 2016–2018 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dailydriven.ro mymotorlist.com 8020automotive.com
+GAMMA-1.6TGDI motorunda 4 kayıt
+Yüksek Piston segmanı kaynaklı yağ tüketimi 100.000 km sonrası 2016–2018 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi sık düşer, egzozdan mavimsi duman çıkar; ilerlerse katalizör tıkanır ve arıza lambası yanar
 Alırken kontrol edin
 Yağ ekleme geçmişini sorun, egzoz ucunda yağlı kurum arayın; şüphede serviste yağ tüketim testi isteyin
-Yüksek Erken ateşleme kaynaklı buji ve piston hasarı Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: reidasofficial.lt wheelstreet.lt carchecker.pro mymotorlist.com
+Yüksek Erken ateşleme kaynaklı buji ve piston hasarı Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Ani tekleme ve arıza lambası; ağır durumda bir silindirde buji erir, supap ya da piston zarar görür
 Alırken kontrol edin
 Motor yazılımının güncel olduğunu ve üreticinin onayladığı yağın kullanıldığını sorun
-Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com bobistheoilguy.com reidasofficial.lt
+Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide titreme, tekleme, çekiş kaybı ve yakıt tüketiminde artış
 Alırken kontrol edin
 Soğuk çalıştırmada ve rölantide motorun düzgün çalıştığını kontrol edin
-Orta Turbo yağ hattı kaçağı ve atık gaz klapesi arızası Onarım maliyeti orta
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: auto-swiat.pl wheelstreet.lt carchecker.pro
+Orta Turbo yağ hattı kaçağı ve atık gaz klapesi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Turbo çevresinde yağ izi, güç kaybı, arıza lambası ve motorun güç kısıtlı moda geçmesi
 Alırken kontrol edin
 Motor bölmesinde turbo çevresini yağ kaçağına karşı kontrol edin
-GAMMA-1.4MPI motorunda · 3
-Yüksek Katalizörün parçalanıp silindirleri çizmesi 2010–2014 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl mymotorlist.com carchecker.pro
+GAMMA-1.4MPI motorunda 3 kayıt
+Yüksek Katalizörün parçalanıp silindirleri çizmesi 2010–2014 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Egzozdan tıkırtı, güç kaybı; kırıntı motora geçerse yağ eksiltme ve kompresyon kaybı
 Alırken kontrol edin
 Egzoz tarafından tıkırtı var mı dinleyin, mümkünse kompresyon ölçümü yaptırın
-Orta Triger zinciri uzaması ve gergi arızası 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru mymotorlist.com
+Orta Triger zinciri uzaması ve gergi arızası 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir şakırtısı; yağı geç değişen araçta daha erken başlar
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin; yağ değişim kayıtlarını isteyin
-Orta Silindirlerin ovalleşmesiyle yağ eksiltme Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru mymotorlist.com carchecker.pro
+Orta Silindirlerin ovalleşmesiyle yağ eksiltme Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Bakım arasında yağ seviyesi düşer; motor bir kez hararet yaptıysa daha belirgin
 Alırken kontrol edin
 Yağ seviyesini ve hararet geçmişini sorun, egzozda mavimsi duman olup olmadığına bakın
-KAPPA-1.4MPI motorunda · 2
-Orta Yüksek kilometrede segman aşınmasıyla yağ eksiltme 150.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru mymotorlist.com
+KAPPA-1.4MPI motorunda 2 kayıt
+Orta Yüksek kilometrede segman aşınmasıyla yağ eksiltme 150.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Bakım arasında yağ seviyesi düşer, ileri aşamada egzozdan mavimsi duman çıkar
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, sahibine bakım arasında yağ ekleyip eklemediğini sorun
-Orta Triger zinciri gergisi aşınması 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com carchecker.pro
+Orta Triger zinciri gergisi aşınması 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ilk saniyelerde zincir şakırtısı duyulur
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin
-KAPPA-1.5TGDI-48V motorunda · 1
-Düşük Emme supaplarında kurum birikmesi 50.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com
+KAPPA-1.5TGDI-48V motorunda 1 kayıt
+Düşük Emme supaplarında kurum birikmesi 50.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide titreme, gaza basınca gecikme ve yakıt tüketiminde artış
 Alırken kontrol edin
 Soğuk ve sıcak rölantide titreme olup olmadığına bakın; servis kaydında supap temizliğini sorun
-GAMMA2-1.6TGDI motorunda · 1
-Düşük Debriyaja basınca devrin geç düşmesi 2021–2022 Onarım maliyeti düşük
-Belirtiler
-Vites değişirken devir yüksekte asılı kalır, geçişler sarsıntılı olur; motor beyni yazılımıyla giderilir
-Alırken kontrol edin
-Yetkili serviste motor beyni yazılım güncellemesinin yapılıp yapılmadığını sorun
-7 ileri DCT şanzımanında · 2
-Yüksek Kuru kavrama setinin düşük hızda titremesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro wheelstreet.lt ( Kia, aynı motor ailesi )
+7 ileri DCT (HYUNDAI-D7GF1) şanzımanında 2 kayıt
+Yüksek Kuru kavrama setinin düşük hızda titremesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta ve 1.-2. viteste sarsıntı, dur-kalk trafikte vuruntulu geçişler
 Alırken kontrol edin
 Sıcak motorla dur-kalk trafikte ve hafif yokuşta kalkış deneyin; şanzıman yazılımı güncel mi serviste sorun
-Yüksek Kalkışta kavrama gecikmesi ve şanzıman aşırı ısınma uyarısı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) au7o.io carchecker.pro habergazetesi.com.tr
+Yüksek Kalkışta kavrama gecikmesi ve şanzıman aşırı ısınma uyarısı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Devir yükselir ama araç geç yürür; yoğun trafikte şanzıman ısındı uyarısı çıkar
 Alırken kontrol edin
 Sıcak havada dur-kalk trafikte 15 dakika kullanın, gösterge uyarılarını izleyin; yazılım güncellemesini serviste sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) au7o.io forum.donanimhaber.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

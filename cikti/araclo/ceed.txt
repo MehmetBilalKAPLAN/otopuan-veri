@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/kia-ceed/kronik-sorunlar
 
-Kia Ceed Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Kia Ceed Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Kia Ceed Kronik Sorunları
-6 nesil · 9 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Kia Ceed Bilinen Sorunlar
+6 nesil · 9 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Kia Ceed
 Kia Ceed genel bakış
@@ -82,279 +83,384 @@ Ceed I (ED) makyajlı 2010–2012 1.6 CRDi
 1.6 CVVT
 Ceed I (ED) 2008–2010 1.6 CRDi
 Kia Ceed Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 51 Değerlendirmeler Dokümanlar
-Kia Ceed Kronik Sorunları
-51 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 51 Değerlendirmeler Dokümanlar
+Kia Ceed Bilinen Sorunlar ve Geri Çağırmalar
+48 bilinen sorun · 3 geri çağırma · önem sırasıyla · nesle göre
 6 kritik 5 yüksek 29 orta 11 düşük
-Ceed III (CD) makyajlı 2021–2025 3 Ceed III (CD) 2019–2021 3 Ceed II (JD) makyajlı 2015–2018 6 Ceed II (JD) 2012–2015 6 Ceed I (ED) makyajlı 2010–2012 5 Ceed I (ED) 2008–2010 6 Tüm nesiller 22
-Ceed III (CD) makyajlı 2021–2025 3 sorun
-Kritik Ön emniyet kemeri gergisinin arızası (geri çağırma) 2021–2022 Onarım maliyeti düşük
+Ceed III (CD) makyajlı 2021–2025 3 Ceed III (CD) 2019–2021 3 Ceed II (JD) makyajlı 2015–2018 6 Ceed II (JD) 2012–2015 6 Ceed I (ED) makyajlı 2010–2012 5 Ceed I (ED) 2008–2010 6 Motor ve şanzıman 22
+Ceed III (CD) makyajlı 2021–2025 3 kayıt
+Kritik Geri çağırma: Ön emniyet kemeri gergisinin arızalanabileceği Yaklaşık üretim dönemi: 2021–2022 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; çarpışmada ön emniyet kemeri gergisi doğru çalışmayabilir, gergi kapağı yerinden çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla emniyet kemeri gergisi geri çağırma işleminin yapılıp yapılmadığını sorun; 10 Kasım 2021 – 2 Şubat 2022 arası üretilmiş araçlar kapsamdadır
-Orta Elektronik park freninin çözülmemesi ve Auto Hold'un devreden çıkması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu gebrauchtwagenberater.de autobild.de
+Orta Elektronik park freninin çözülmemesi ve Auto Hold'un devreden çıkması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Park freni düğmesine basıldığında fren bırakmaz ya da geç bırakır, uyarı lambası yanar; trafikte aracı tutan Auto Hold (otomatik bekletme) özelliği ara ara kendiliğinden kapanır
 Alırken kontrol edin
 Elektronik park freni olan donanımlarda freni birkaç kez çekip bırakın, uyarı lambası sönüyor mu bakın; yol testinde Auto Hold'u açıp birkaç kez durup kalkın
-Düşük Multimedya ekranının donması ve kararması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de autobild.de
+Düşük Multimedya ekranının donması ve kararması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Dokunmatik ekran tepki vermez, görüntü kararır ya da müzik ve navigasyon durur; ekran yeniden başlayınca ya da kontak kapatılıp açılınca düzelir
 Alırken kontrol edin
 Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın, geri görüş kamerasını birkaç kez açıp kapatın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-Ceed III (CD) 2019–2021 3 sorun
-Orta Elektronik park freninin çözülmemesi ve Auto Hold'un devreden çıkması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carchecker.pro
+Ceed III (CD) 2019–2021 3 kayıt
+Orta Elektronik park freninin çözülmemesi ve Auto Hold'un devreden çıkması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Park freni düğmesine basıldığında fren bırakmaz ya da geç bırakır, uyarı lambası yanar; trafikte aracı tutan Auto Hold (otomatik bekletme) özelliği ara ara kendiliğinden kapanır
 Alırken kontrol edin
 Elektronik park freni olan donanımlarda freni birkaç kez çekip bırakın, uyarı lambası sönüyor mu bakın; yol testinde Auto Hold'u açıp birkaç kez durup kalkın
-Düşük Fren disklerinin erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de autobild.de
+Düşük Fren disklerinin erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreşim, disk kenarında belirgin çapak; 4–5 yaşındaki araçlarda muayenede disk aşınması notu çıkar
 Alırken kontrol edin
 Disk yüzeyine ve kenar çapağına bakın, frenlemede titreşim olup olmadığını deneyin, son bakımda disk ölçüsünü sorun
-Düşük Multimedya ekranının donması ve kararması 2019–2019 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de gebrauchtwagenberater.de
+Düşük Multimedya ekranının donması ve kararması 2019 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Dokunmatik ekran tepki vermez, görüntü kararır ya da müzik ve navigasyon durur; ekran yeniden başlayınca ya da kontak kapatılıp açılınca düzelir
 Alırken kontrol edin
 Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın, geri görüş kamerasını birkaç kez açıp kapatın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-Ceed II (JD) makyajlı 2015–2018 6 sorun
-Orta LED gündüz farının titremesi ve sönmesi 2015–2018 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carchecker.pro
+Ceed II (JD) makyajlı 2015–2018 6 kayıt
+Orta LED gündüz farının titremesi ve sönmesi 2015–2018 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Far içindeki LED şerit önce titrer ya da kısmen yanar, sonra bir ya da iki tarafta tamamen söner; sebebi far içindeki LED besleme kartının ısınıp bozulmasıdır
 Alırken kontrol edin
 Kontağı açıp iki gündüz farını yakından izleyin, titreme, kısık yanma ya da yarım yanan şerit var mı bakın; far değişim kaydını sorun
-Orta Rot başı, rotil ve ön takım bağlantılarının aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: jamescooke.me.uk carchecker.pro gebrauchtwagenberater.de
+Orta Rot başı, rotil ve ön takım bağlantılarının aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kasiste önden takırtı, direksiyonda boşluk hissi, lastiklerin düzensiz aşınması; muayenede rot başı ve rotil kusuru çıkar
 Alırken kontrol edin
 Lifte rot başlarında ve rotillerde boşluk baktırın, son muayene raporunda aks ve direksiyon notu var mı bakın
-Orta Fren disklerinin erken aşınması ve kaliper yapışması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de adac.de carwiki.de
+Orta Fren disklerinin erken aşınması ve kaliper yapışması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreşim, tek tekerden ısınma ve koku, balataların düzensiz bitmesi; muayenede fren ve el freni kusuru çıkar
 Alırken kontrol edin
 Disk kalınlığına ve kenar çapağına bakın, yol testinden sonra jantların sıcaklığını karşılaştırın; el frenini yokuşta deneyin
-Orta Akünün erken bitmesi ve start-stop sisteminin devre dışı kalması 2015–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de assets.adac.de gebrauchtwagenberater.de
+Orta Akünün erken bitmesi ve start-stop sisteminin devre dışı kalması 2015–2016 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa mesafe kullanımda marş zor basar ya da hiç basmaz; start-stop çalışmayı bırakır; akü birkaç yılda değişir
 Alırken kontrol edin
 Akü yaşını ve tipini (start-stoplu araçta EFB ya da AGM olmalı) kontrol edin, soğuk motorla ilk çalıştırmayı deneyin; trafikte start-stop motoru durdurup yeniden çalıştırıyor mu bakın
-Orta Kapıların kumandayla kilitlenmemesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: assets.adac.de gebrauchtwagenberater.de carwiki.de
+Orta Kapıların kumandayla kilitlenmemesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kumandaya basınca bir ya da birkaç kapı kilitlenmez, kapı içinden vızıltı ya da tıklama gelir; sebebi kapı kilit motorunun arızasıdır
 Alırken kontrol edin
 Kumandayla kilitleyip her kapıyı dışarıdan tek tek çekin; anahtarla da kilitlemeyi deneyin
-Düşük Kısa far, stop ve sinyal lambalarında arıza Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autopartspro.co.uk
+Düşük Kısa far, stop ve sinyal lambalarında arıza Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa far, arka lamba ya da sinyal yanmaz veya yanıp söner; araç yaşlandıkça muayenede aydınlatma kusuru sık çıkar
 Alırken kontrol edin
 Tüm dış lambaları tek tek yakıp kontrol edin, far ve stop içinde nem olup olmadığına bakın
-Ceed II (JD) 2012–2015 6 sorun
-Orta LED gündüz farının titremesi ve sönmesi 2012–2015 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de adac.de carwiki.de
+Ceed II (JD) 2012–2015 6 kayıt
+Orta LED gündüz farının titremesi ve sönmesi 2012–2015 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Far içindeki LED şerit önce titrer ya da kısmen yanar, sonra bir ya da iki tarafta tamamen söner; sebebi far içindeki LED besleme kartının ısınıp bozulmasıdır
 Alırken kontrol edin
 Kontağı açıp iki gündüz farını yakından izleyin, titreme, kısık yanma ya da yarım yanan şerit var mı bakın; far değişim kaydını sorun
-Orta Akünün erken bitmesi ve start-stop sisteminin devre dışı kalması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com jamescooke.me.uk honestjohn.co.uk gebrauchtwagenberater.de carcomplaints.com ( ABD pazarı verisi )
+Orta Akünün erken bitmesi ve start-stop sisteminin devre dışı kalması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa mesafe kullanımda marş zor basar ya da hiç basmaz; start-stop çalışmayı bırakır; akü birkaç yılda değişir
 Alırken kontrol edin
 Akü yaşını ve tipini (start-stoplu araçta EFB ya da AGM olmalı) kontrol edin, soğuk motorla ilk çalıştırmayı deneyin; trafikte start-stop motoru durdurup yeniden çalıştırıyor mu bakın
-Orta Rot başı, rotil ve ön takım bağlantılarının aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: assets.adac.de autobild.de gebrauchtwagenberater.de carwiki.de
+Orta Rot başı, rotil ve ön takım bağlantılarının aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kasiste önden takırtı, direksiyonda boşluk hissi, lastiklerin düzensiz aşınması; muayenede rot başı ve rotil kusuru çıkar
 Alırken kontrol edin
 Lifte rot başlarında ve rotillerde boşluk baktırın, son muayene raporunda aks ve direksiyon notu var mı bakın
-Orta Fren disklerinin erken aşınması ve kaliper yapışması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de adac.de carwiki.de
+Orta Fren disklerinin erken aşınması ve kaliper yapışması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreşim, tek tekerden ısınma ve koku, balataların düzensiz bitmesi; muayenede fren ve el freni kusuru çıkar
 Alırken kontrol edin
 Disk kalınlığına ve kenar çapağına bakın, yol testinden sonra jantların sıcaklığını karşılaştırın; el frenini yokuşta deneyin
-Orta Kapıların kumandayla kilitlenmemesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de assets.adac.de gebrauchtwagenberater.de honestjohn.co.uk
+Orta Kapıların kumandayla kilitlenmemesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kumandaya basınca bir ya da birkaç kapı kilitlenmez, kapı içinden vızıltı ya da tıklama gelir; sebebi kapı kilit motorunun arızasıdır
 Alırken kontrol edin
 Kumandayla kilitleyip her kapıyı dışarıdan tek tek çekin; anahtarla da kilitlemeyi deneyin
-Düşük Kısa far, stop ve sinyal lambalarında arıza Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autopartspro.co.uk
+Düşük Kısa far, stop ve sinyal lambalarında arıza Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa far, arka lamba ya da sinyal yanmaz veya yanıp söner; araç yaşlandıkça muayenede aydınlatma kusuru sık çıkar
 Alırken kontrol edin
 Tüm dış lambaları tek tek yakıp kontrol edin, far ve stop içinde nem olup olmadığına bakın
-Ceed I (ED) makyajlı 2010–2012 5 sorun
-Kritik Elektrikli direksiyon kolonunda tıkırtı ve direksiyon yardımının kesilmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de adac.de carwiki.de
+Ceed I (ED) makyajlı 2010–2012 5 kayıt
+Kritik Elektrikli direksiyon kolonunda tıkırtı ve direksiyon yardımının kesilmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Direksiyonu çevirirken ya da bozuk yolda direksiyondan tok bir tıkırtı gelir; ileri aşamada direksiyon uyarı lambası yanar, direksiyon birden ağırlaşır ya da nadiren kilitlenir
 Alırken kontrol edin
 Araç dururken ve yavaş giderken direksiyonu iki yöne tam çevirin, tıkırtı ve sertleşme olup olmadığına bakın; gösterge panelinde direksiyon uyarısı kalıyor mu kontrol edin, kolon motoru ile mil arasındaki lastik kaplinin değişip değişmediğini sorun
-Orta Ön takım rotil, rot başı ve süspansiyon bağlantılarının erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: honestjohn.co.uk autotitre.com carchecker.pro
+Orta Ön takım rotil, rot başı ve süspansiyon bağlantılarının erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kasisli yolda önden vuruntu ve takırtı, direksiyonda boşluk, lastiklerin iç ya da dış kenardan düzensiz aşınması; muayenede aks bağlantısı ve rotil kusuru çıkar
 Alırken kontrol edin
 Aracı lifte aldırıp rotil, rot başı, viraj demiri bağlantı çubukları ve salıncak burçlarında boşluk var mı baktırın; yol testinde kasisten geçerken önden ses gelip gelmediğini dinleyin, son muayene raporunu isteyin
-Orta Fren disklerinin erken aşınması ve el freninin zayıf tutması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de web.de autoscout24.at carwiki.de
+Orta Fren disklerinin erken aşınması ve el freninin zayıf tutması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreşim ve gıcırtı, disk kenarında belirgin çapak; el freni yokuşta aracı tam tutmaz ya da çok yukarı çekilmesi gerekir; muayenede fren ve el freni kusuru çıkar
 Alırken kontrol edin
 Disk yüzeyine ve kenar çapağına bakın, frenlemede titreşim var mı deneyin; el frenini 6–8 tıkta yokuşta deneyin, son muayene raporunda fren notu var mı kontrol edin
-Orta Merkezi kilidin uzaktan kumandayla çalışmaması ve kapı kilidinin takılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de breakeryard.com carwiki.de
+Orta Merkezi kilidin uzaktan kumandayla çalışmaması ve kapı kilidinin takılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kumandayla kapılar zaman zaman kilitlenmez ya da açılmaz; soğuk havada sürücü kapısı kilidi takılır. Sebebi çoğu zaman kontak anahtarının takılı olduğunu algılayan anahtarın yapışması ya da kapı kilit motorudur
 Alırken kontrol edin
 Kumandayla ve anahtarla tüm kapıları birkaç kez kilitleyip açın, her kapının kilit pimine bakın; anahtar kontaktan çıkarıldıktan sonra kumandanın çalıştığını doğrulayın
-Düşük Park lambası, far ve stop lambalarında sık arıza Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pmmonline.co.uk honestjohn.co.uk breakeryard.com
+Düşük Park lambası, far ve stop lambalarında sık arıza Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Park ya da kısa far, stop veya sinyal lambası yanmaz; muayenede aydınlatma kusurundan ceza alınır
 Alırken kontrol edin
 Tüm dış lambaları, stop ve sinyalleri tek tek yakıp kontrol edin; far içinde nem ya da kararma olup olmadığına bakın
-Ceed I (ED) 2008–2010 6 sorun
-Kritik Fren ana merkezinin yetersiz fren gücü vermesi (geri çağırma) 2008–2009 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk autobild.de carwiki.de
+Ceed I (ED) 2008–2010 6 kayıt
+Kritik Geri çağırma: Fren ana merkezinin yetersiz fren gücü verebileceği Yaklaşık üretim dönemi: 2008–2009 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 ESP'li araçlarda fren devrelerinden biri devre dışı kalabilir, pedal uzar ve fren gücü belirgin biçimde azalır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla fren ana merkezi geri çağırma işleminin yapılıp yapılmadığını sorun; Nisan 2008 – Mart 2009 arası üretilmiş ESP'li araçlar kapsamdadır, fren pedalının sert ve kısa kaldığını deneyin
-Kritik Elektrikli direksiyon kolonunda tıkırtı ve direksiyon yardımının kesilmesi Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: honestjohn.co.uk autobild.de parkers.co.uk
+Kritik Elektrikli direksiyon kolonunda tıkırtı ve direksiyon yardımının kesilmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Direksiyonu çevirirken ya da bozuk yolda direksiyondan tok bir tıkırtı gelir; ileri aşamada direksiyon uyarı lambası yanar, direksiyon birden ağırlaşır ya da nadiren kilitlenir
 Alırken kontrol edin
 Araç dururken ve yavaş giderken direksiyonu iki yöne tam çevirin, tıkırtı ve sertleşme olup olmadığına bakın; gösterge panelinde direksiyon uyarısı kalıyor mu kontrol edin, kolon motoru ile mil arasındaki lastik kaplinin değişip değişmediğini sorun
-Orta Ön takım rotil, rot başı ve süspansiyon bağlantılarının erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: honestjohn.co.uk autotitre.com carchecker.pro
+Orta Ön takım rotil, rot başı ve süspansiyon bağlantılarının erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kasisli yolda önden vuruntu ve takırtı, direksiyonda boşluk, lastiklerin iç ya da dış kenardan düzensiz aşınması; muayenede aks bağlantısı ve rotil kusuru çıkar
 Alırken kontrol edin
 Aracı lifte aldırıp rotil, rot başı, viraj demiri bağlantı çubukları ve salıncak burçlarında boşluk var mı baktırın; yol testinde kasisten geçerken önden ses gelip gelmediğini dinleyin, son muayene raporunu isteyin
-Orta Fren disklerinin erken aşınması ve el freninin zayıf tutması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de web.de autoscout24.at carwiki.de
+Orta Fren disklerinin erken aşınması ve el freninin zayıf tutması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreşim ve gıcırtı, disk kenarında belirgin çapak; el freni yokuşta aracı tam tutmaz ya da çok yukarı çekilmesi gerekir; muayenede fren ve el freni kusuru çıkar
 Alırken kontrol edin
 Disk yüzeyine ve kenar çapağına bakın, frenlemede titreşim var mı deneyin; el frenini 6–8 tıkta yokuşta deneyin, son muayene raporunda fren notu var mı kontrol edin
-Orta Merkezi kilidin uzaktan kumandayla çalışmaması ve kapı kilidinin takılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de classics.honestjohn.co.uk breakeryard.com carwiki.de
+Orta Merkezi kilidin uzaktan kumandayla çalışmaması ve kapı kilidinin takılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kumandayla kapılar zaman zaman kilitlenmez ya da açılmaz; soğuk havada sürücü kapısı kilidi takılır. Sebebi çoğu zaman kontak anahtarının takılı olduğunu algılayan anahtarın yapışması ya da kapı kilit motorudur
 Alırken kontrol edin
 Kumandayla ve anahtarla tüm kapıları birkaç kez kilitleyip açın, her kapının kilit pimine bakın; anahtar kontaktan çıkarıldıktan sonra kumandanın çalıştığını doğrulayın
-Düşük Park lambası, far ve stop lambalarında sık arıza Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pmmonline.co.uk honestjohn.co.uk breakeryard.com
+Düşük Park lambası, far ve stop lambalarında sık arıza Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Park ya da kısa far, stop veya sinyal lambası yanmaz; muayenede aydınlatma kusurundan ceza alınır
 Alırken kontrol edin
 Tüm dış lambaları, stop ve sinyalleri tek tek yakıp kontrol edin; far içinde nem ya da kararma olup olmadığına bakın
-Tüm nesillerde (motor ve şanzıman) 22 sorun
-U3-1.6CRDi motorunda · 4
-Kritik Vakum ve yağ pompası ön filtresinin tıkanması (geri çağırma) 2018–2020 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargarages.co.uk autobild.de carwiki.de
+Motor ve şanzıman sorunları 22 kayıt
+U3-1.6CRDi motorunda 4 kayıt
+Kritik Geri çağırma: Vakum ve yağ pompası ön filtresinin tıkanabileceği Yaklaşık üretim dönemi: 2018–2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Pompa kayışından kopan lifler filtreyi tıkar; fren pedalı sertleşir, fren desteği ve yağ beslemesi azalabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Yüksek Enjektör arızası 120.000–180.000 km Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at
+Yüksek Enjektör arızası 120.000–180.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, tekleme, duman ve yakıt tüketiminde artış; ihmal edilirse motor hasar görebilir
 Alırken kontrol edin
 Soğuk çalıştırmayı ve rölantiyi kontrol edin, serviste enjektör düzeltme değerlerine baktırın
-Orta EGR valfi ve alçak basınç EGR süzgecinin tıkanması 30.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) test-aankoop.be fiches-auto.fr ( Hyundai, aynı motor ailesi )
+Orta EGR valfi ve alçak basınç EGR süzgecinin tıkanması 30.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, arıza lambası yanar; şehir içi kullanımda erken görülür
-Orta Dizel partikül filtresinin tıkanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi ) fiches-auto.fr ( Hyundai, aynı motor ailesi )
+Orta Dizel partikül filtresinin tıkanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi uyarısı, sık rejenerasyon ve güç kısıtlı mod
 Alırken kontrol edin
 Aracın kısa mesafe mi uzun yol mu kullanıldığını sorun, serviste filtre doluluk değerine baktırın
-U3-1.6CRDi-48V motorunda · 3
-Kritik Marş-şarj ünitesi kayış gergisi ve krank kasnağı kamasının arızası 3.000–75.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi )
+U3-1.6CRDi-48V motorunda 3 kayıt
+Kritik Marş-şarj ünitesi kayış gergisi ve krank kasnağı kamasının arızası 3.000–75.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor önünden hırıltı ya da tıkırtı, 48 V sistem uyarısı; ilerlerse kasnak boşalır, krank mili ve motor ağır hasar görür
 Alırken kontrol edin
 Kayış gergisi ve kasnak değişim kaydını ve yapılmış servis kampanyalarını şasi numarasıyla sorun; motor önünden gelen sesi dinleyin
-Orta Dizel partikül filtresi ve egzoz sensörü arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Hyundai, aynı motor ailesi ) fiches-auto.fr ( Hyundai, aynı motor ailesi ) fiches-auto.fr fiches-auto.fr carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Dizel partikül filtresi ve egzoz sensörü arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sık rejenerasyon, arıza lambası ve güç kısıtlı mod; çoğunlukla kısa mesafe kullanımda
 Alırken kontrol edin
 Uzun bir yol testinde güç kısıtlı moda geçmediğini kontrol edin, serviste arıza kayıtlarına baktırın
-Orta 48 V ve 12 V akünün boşalması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) autohled.cz ( Hyundai, aynı motor ailesi )
+Orta 48 V ve 12 V akünün boşalması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç çalışmaz ya da 48 V sistem uyarısı yanar; birkaç gün park sonrası akü biter
 Alırken kontrol edin
 Akü test sonucunu ve 48 V sistem arıza kaydını serviste sorun
-GAMMA-1.6MPI motorunda · 2
-Yüksek Katalizörün dağılması ve silindir çizilmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) web.de ( Hyundai, aynı motor ailesi )
+GAMMA-1.6MPI motorunda 2 kayıt
+Yüksek Katalizörün dağılması ve silindir çizilmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor yağ eksiltmeye başlar, çekiş düşer, egzozdan tıkırtı gelir; ileri aşamada kompresyon düşer ve motor tekler
 Alırken kontrol edin
 Yağ seviyesini ve egzozdan mavi duman çıkıp çıkmadığını kontrol edin; kompresyon ölçümü ve katalizör kontrolü isteyin
-Orta Triger zinciri ve gergisinin erken aşınması 80.000–200.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru motoryzacja.interia.pl kolesa.ru ( Hyundai, aynı motor ailesi )
+Orta Triger zinciri ve gergisinin erken aşınması 80.000–200.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada motordan metalik şakırtı gelir, ilerledikçe motor arıza lambası yanar
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir setinin değişip değişmediğini sorun
-U2-1.6CRDi motorunda · 3
-Yüksek Triger zincirinin uzaması 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru motoryzacja.interia.pl auto-swiat.pl
+U2-1.6CRDi motorunda 3 kayıt
+Yüksek Triger zincirinin uzaması 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniye metalik takırtı duyulur; ihmal edilirse zincir atlayıp motoru bozabilir
 Alırken kontrol edin
 Motoru soğukken çalıştırın, ilk saniyelerdeki sesi dinleyin; zincir değişim kaydını sorun
-Yüksek Turbonun değişken kanatçıklarının takılması 100.000–180.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) autodoc.co.uk ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+Yüksek Turbonun değişken kanatçıklarının takılması 100.000–180.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hızlanırken güç aniden kesilir, araç acil moda geçer, arıza lambası yanar
 Alırken kontrol edin
 Yokuşta ve tam gazda güç kesilmesi olup olmadığını deneyin; turbodan ıslık ya da yağ kaçağına bakın
-Orta EGR valfi ve emme manifoldu kurumlanması 80.000–130.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) carchecker.pro
+Orta EGR valfi ve emme manifoldu kurumlanması 80.000–130.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, rölanti dalgalanır, arıza lambası yanabilir; şehir içi kullanımda daha erken görülür
 Alırken kontrol edin
 Düşük devirde hızlanmayı deneyin; EGR ve emme temizliğinin ne zaman yapıldığını sorun
-GAMMA-1.6GDI motorunda · 4
-Yüksek Silindir çizilmesine bağlı yağ tüketimi 70.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) carchecker.pro
+GAMMA-1.6GDI motorunda 4 kayıt
+Yüksek Silindir çizilmesine bağlı yağ tüketimi 70.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızla düşer, soğukken motordan vuruntu sesi gelir; katalizör zarar görebilir
 Alırken kontrol edin
 Soğuk çalıştırmada motoru dinleyin, yağ ekleme geçmişini sorun; şüphede yağ tüketim testi isteyin
-Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro carchecker.pro ( Hyundai, aynı motor ailesi ) australiancar.reviews ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi )
+Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide titreme, tekleme, çekiş kaybı ve yakıt tüketiminde artış
 Alırken kontrol edin
 Soğuk çalıştırmada ve rölantide motorun düzgün çalıştığını kontrol edin
-Orta Yüksek basınç yakıt pompası ve enjektör arızası 80.000–150.000 km Onarım maliyeti orta
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) auto-swiat.pl mymotorlist.com ( Hyundai, aynı motor ailesi ) dailydriven.ro
+Orta Yüksek basınç yakıt pompası ve enjektör arızası 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, tekleme, çekiş kaybı ve arıza lambası
-Düşük Külbütör kapağı contasından yağ kaçağı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) autopartswd.com ( Hyundai, aynı motor ailesi ) auto-swiat.pl
+Düşük Külbütör kapağı contasından yağ kaçağı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor üstünde yağ izi, sıcak motordan yanık yağ kokusu
 Alırken kontrol edin
 Külbütör kapağı kenarlarını yağ sızıntısına karşı kontrol edin
-KAPPA-1.4MPI motorunda · 2
-Orta Yüksek kilometrede segman aşınmasıyla yağ eksiltme 150.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dailydriven.ro mymotorlist.com ( Hyundai, aynı motor ailesi ) 8020automotive.com ( Hyundai, aynı motor ailesi )
+KAPPA-1.4MPI motorunda 2 kayıt
+Orta Yüksek kilometrede segman aşınmasıyla yağ eksiltme 150.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Bakım arasında yağ seviyesi düşer, ileri aşamada egzozdan mavimsi duman çıkar
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, sahibine bakım arasında yağ ekleyip eklemediğini sorun
-Orta Triger zinciri gergisi aşınması 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Triger zinciri gergisi aşınması 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ilk saniyelerde zincir şakırtısı duyulur
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin
-KAPPA-1.0TGDI-48V motorunda · 2
-Orta Turbo klape aktüatöründe boşluk ve tıkırtı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi )
+KAPPA-1.0TGDI-48V motorunda 2 kayıt
+Orta Turbo klape aktüatöründe boşluk ve tıkırtı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gaz kesince ya da düşük devirde turbodan metalik tıkırtı, ileri aşamada güç kaybı
 Alırken kontrol edin
 Motor ısınınca gaz verip bırakın, turbo tarafından tıkırtı gelip gelmediğini dinleyin
-Düşük Emme supaplarında karbon birikmesi 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) autoscore.pro
+Düşük Emme supaplarında karbon birikmesi 80.000–120.000 km Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide düzensizlik, gaza geç tepki, tüketimde artış
 Alırken kontrol edin
 Rölantide titreşimi ve ilk kalkıştaki tepkiyi deneyin
-KAPPA-1.5TGDI motorunda · 1
-Düşük Emme supaplarında kurum birikmesi 50.000 km sonrası Onarım maliyeti orta
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: autoscore.pro carchecker.pro ( Hyundai, aynı motor ailesi )
+KAPPA-1.5TGDI motorunda 1 kayıt
+Düşük Emme supaplarında kurum birikmesi 50.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide titreme, gaza basınca gecikme ve yakıt tüketiminde artış
 Alırken kontrol edin
 Soğuk ve sıcak rölantide titreme olup olmadığına bakın; servis kaydında supap temizliğini sorun
-KAPPA-1.5TGDI-48V motorunda · 1
-Düşük Emme supaplarında kurum birikmesi 50.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro wheelstreet.lt
+KAPPA-1.5TGDI-48V motorunda 1 kayıt
+Düşük Emme supaplarında kurum birikmesi 50.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide titreme, gaza basınca gecikme ve yakıt tüketiminde artış
 Alırken kontrol edin
 Soğuk ve sıcak rölantide titreme olup olmadığına bakın; servis kaydında supap temizliğini sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) wheelstreet.lt
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

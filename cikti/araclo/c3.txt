@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/citroen-c3/kronik-sorunlar
 
-Citroen C3 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Citroen C3 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Citroen C3 Kronik Sorunları
-6 nesil · 14 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Citroen C3 Bilinen Sorunlar
+6 nesil · 14 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Citroen C3
 Citroen C3 genel bakış
@@ -92,491 +93,698 @@ Citroen C3 ailesi
 Citroen C3 AirCross
 Citroen C3 Picasso
 Citroen C3 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 92 Değerlendirmeler Dokümanlar
-Citroen C3 Kronik Sorunları
-92 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 92 Değerlendirmeler Dokümanlar
+Citroen C3 Bilinen Sorunlar ve Geri Çağırmalar
+69 bilinen sorun · 23 geri çağırma · önem sırasıyla · nesle göre
 26 kritik 14 yüksek 35 orta 17 düşük
-C3 IV 2025– 10 C3 III makyajlı 2020–2024 10 C3 III 2016–2020 10 C3 II makyajlı 2013–2016 10 C3 II 2010–2013 10 C3 I makyajlı 2005–2010 12 Tüm nesiller 30
-C3 IV 2025– 10 sorun
-Neslin tamamında · 9
-Kritik Elektrikli direksiyon kablo demetinin sürtünmesi (geri çağırma) 2025–2025 Onarım maliyeti düşük
+C3 IV 2025– 10 C3 III makyajlı 2020–2024 10 C3 III 2016–2020 10 C3 II makyajlı 2013–2016 10 C3 II 2010–2013 10 C3 I makyajlı 2005–2010 12 Motor ve şanzıman 30
+C3 IV 2025– 10 kayıt
+Neslin tamamında 9 kayıt
+Kritik Geri çağırma: Elektrikli direksiyon kablo demetinin sürtünebileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kablo yalıtımı aşınır; kısa devre, direksiyon yardımının kesilmesi ve kabinde yangın riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Fren pedalı pim montajının eksik ya da hatalı olması (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu sicurauto.it
+Kritik Geri çağırma: Fren pedalı pim montajının eksik ya da hatalı olabileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren pedalı yerinden çıkabilir, araç frenlenemez
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; fren pedalında boşluk ve oynama olup olmadığına bakın
-Orta Hız sınırı uyarısı ve ön kamera yazılımı hatası (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu eauto.org.ua motorsactu.com
+Orta Geri çağırma: Hız sınırı uyarısı ve ön kamera yazılımında hata olabileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hız sınırı yanlış okunduğunda uyarı çıkmaz, ön kamera bağlantısı kopunca sürücüye bildirilmez
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta Merkezi kilit ve anahtarsız kilitleme arızası Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu lautomobiliste.fr oeamtc.at
+Orta Merkezi kilit ve anahtarsız kilitleme arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç kilitlenmez ya da kilit ara ara çalışır; parça beklemesi uzun sürebilir
 Alırken kontrol edin
 Kumandayla ve kapı kolundan birkaç kez kilitleyip açın
-Orta Ön kameranın hız sınırını yanlış okuması ve şerit asistanı hataları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr caradisiac.com presse-citron.net
+Orta Ön kameranın hız sınırını yanlış okuması ve şerit asistanı hataları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Otoyolda 30 ya da 50 km/sa gibi yanlış hız sınırı gösterilir ya da hiç gösterilmez, şerit asistanı hata verir
 Alırken kontrol edin
 Trafik levhalarının olduğu yolda test sürüşü yapın; kamera uyarı lambasına bakın, geri çağırma işlemlerinin yapıldığını sorun
-Orta Kendiliğinden sinyal, otomatik silecek ve far arızaları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: caradisiac.com presse-citron.net
+Orta Kendiliğinden sinyal, otomatik silecek ve far arızaları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sinyaller düzensiz çalışır, otomatik silecek ve farlar kendi kendine devreye girer ya da girmez
 Alırken kontrol edin
 Otomatik far ve sileceği deneyin, sinyalleri birkaç kez açıp kapatın; yazılım güncellemesini sorun
-Orta Yolcu hava yastığı uyarı lambasının sürekli yanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr presse-citron.net caradisiac.com
+Orta Yolcu hava yastığı uyarı lambasının sürekli yanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tavan konsolundaki yolcu hava yastığı lambası sürekli yanar; hava yastığının etkin olup olmadığı anlaşılmaz
 Alırken kontrol edin
 Kontakta ve sürüşte yolcu hava yastığı lambasını kontrol edin
-Düşük Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: caradisiac.com fiches-auto.fr
+Düşük Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kablosuz CarPlay ve Android Auto donar ya da kararır, ekran açılışta logoda kalır, telefon eşleşmez
 Alırken kontrol edin
 Kendi telefonunuzu eşleştirip aracı birkaç kez kapatıp açın
-Düşük Gösterge panelinde bilgilerin kaybolması ve menzil tahmininin tutarsızlığı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forum.quattroruote.it presse-citron.net fiches-auto.fr
+Düşük Gösterge panelinde bilgilerin kaybolması ve menzil tahmininin tutarsızlığı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Dış sıcaklık, menzil ve saat rastgele kaybolur; menzil tahmini her şarjdan sonra gerçekçi olmayan değere döner
 Alırken kontrol edin
 Test sürüşünde gösterge panelini izleyin; yazılım güncellemesini sorun
-ë-C3 motorunda · 1
-Kritik Yazılım ve elektrik arızasıyla aracın hareket edememesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: caradisiac.com fiches-auto.fr largus.fr
+ë-C3 motorunda 1 kayıt
+Kritik Yazılım ve elektrik arızasıyla aracın hareket edememesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç çalışmaz ya da uyanmaz, elektrikli sürüş sistemi arızası uyarısı çıkar; şarj kablosu çıkarıldığı halde algılanmaz, şarj soketi kilitli kalır ya da şarj başlamaz
 Alırken kontrol edin
 Yapılan yazılım güncellemelerini ve servis kayıtlarını sorun; aracı şarj edip kabloyu çıkarın ve hemen yola çıkmayı deneyin
-C3 III makyajlı 2020–2024 10 sorun
-Kritik Sağ aks mili dış dişlisinin ısıl işlemsiz üretilmesi (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr sikayetvar.com hh-autos.com
+C3 III makyajlı 2020–2024 10 kayıt
+Kritik Geri çağırma: Sağ aks mili dış dişlisinin ısıl işlemsiz üretilmiş olabileceği Yaklaşık üretim dönemi: 2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Aks mili kırılabilir, araç yolda tahriksiz kalır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Arka aks bağlantılarının yanlış sıkılması (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: largus.fr car-recalls.eu
+Kritik Geri çağırma: Arka aks bağlantılarının yanlış sıkılmış olabileceği Yaklaşık üretim dönemi: 2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Arka düzenden ses ve yol tutuşunda bozulma; bağlantı gevşerse araç kontrolü zorlaşır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Arka aks traversinin yumuşak çelikten üretilip çatlaması (geri çağırma) 2022–2022 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: fiches-auto.fr caradisiac.com
+Kritik Geri çağırma: Arka aks traversinin yumuşak çelikten üretilmiş olabileceği ve çatlayabileceği Yaklaşık üretim dönemi: 2022 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Arka travers çatlayabilir ya da kırılabilir; yol tutuşu ve araç kontrolü kaybolur
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; arka traverste çatlak arayın
-Kritik Ön alt rotil vidalarının eksik takılması (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carexpert.com.au australiancar.reviews
+Kritik Geri çağırma: Ön alt rotil vidalarının eksik takılmış olabileceği Yaklaşık üretim dönemi: 2020–2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önden tıkırtı gelir; vida eksikse rotil ayrılıp direksiyon hâkimiyeti kaybolabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta Multimedya ekranının donması, kararması ve Bluetooth bağlantısının kopması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu caradisiac.com
+Orta Multimedya ekranının donması, kararması ve Bluetooth bağlantısının kopması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran yavaş tepki verir, görüntü kesilir ya da sürüşte kapanıp açılır; Bluetooth ve Android Auto bağlantısı kopar. Klima da ekrandan kontrol edildiği için ayar yapılamaz
 Alırken kontrol edin
 Telefonu eşleştirip CarPlay ya da Android Auto ile 20 dakika kullanın; geri görüş kamerasını ve klima menüsünü deneyin, yazılım güncellemesini sorun
-Orta Arka stop lambalarının su alması ve lamba arızaları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: caradisiac.com fiches-auto.fr
+Orta Arka stop lambalarının su alması ve lamba arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka lamba içinde buğu ve su birikir, ön ve arka lambalar ile sinyaller yanmaz, kısa far ayarı bozuk çıkar
 Alırken kontrol edin
 Arka lambalarda buğu ve su çizgisi arayın; tüm lambaları yakın, far ayarını kontrol ettirin
-Düşük Ön fren disklerinin erken aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de firmenauto.de
+Düşük Ön fren disklerinin erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Disklerde kenar çıkıntısı ve çizik, beklenenden erken değişim
 Alırken kontrol edin
 Disk yüzeyine ve kenarına bakın, bakım kayıtlarında disk değişimini sorun
-Düşük Egzoz borusu ve susturucunun paslanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de firmenauto.de
+Düşük Egzoz borusu ve susturucunun paslanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Egzoz sesi artar, bağlantılardan kaçak olur; ikinci muayeneden itibaren sık görülür
 Alırken kontrol edin
 Araç altında arka susturucu ve bağlantılarda pas ve kaçak arayın
-Düşük Airbump kapı koruyucularının sıcakta şişmesi ve kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de firmenauto.de
+Düşük Airbump kapı koruyucularının sıcakta şişmesi ve kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kapı yanlarındaki hava kabarcıklı plastik koruyucular sıcakta şişer, arka kapı kenarı takılır; koruyucu yerinden çıkabilir
 Alırken kontrol edin
 Tüm kapıları birkaç kez açıp kapatın; koruyucuların düzgün oturduğuna ve kapı kenarında sürtme izi olmadığına bakın
-Düşük Ön panel ve kapı trimlerinden tıkırtı, plastiklerin çabuk çizilmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl otomoto.pl
+Düşük Ön panel ve kapı trimlerinden tıkırtı, plastiklerin çabuk çizilmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön panelden, bagajdan ve kapı kaplamalarından tıkırtı gelir; plastikler çizilir ve lekelenir
 Alırken kontrol edin
 Bozuk yolda radyo kapalı test sürüşü yapın; iç trimlerde çatlak ve leke arayın
-C3 III 2016–2020 10 sorun
-Kritik Marş rölesinin kendiliğinden devreye girmesi (geri çağırma) 2016–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: caradisiac.com fiches-auto.fr whatcar.com
+C3 III 2016–2020 10 kayıt
+Kritik Geri çağırma: Marş rölesinin kendiliğinden devreye girebileceği Yaklaşık üretim dönemi: 2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Marş motoru kendiliğinden çalışabilir; yangın ya da aracın hareket etme riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Perde hava yastığı bağlantı saplamalarının kusurlu kaynağı (geri çağırma) 2017–2017 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu caradisiac.com
+Kritik Geri çağırma: Perde hava yastığı bağlantı saplamalarında kaynak kusuru olabileceği Yaklaşık üretim dönemi: 2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kullanımda belirti vermez; yan çarpışmada perde hava yastığı doğru açılmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Direksiyon kolonunun hatalı montajı (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu caradisiac.com fiches-auto.fr
+Kritik Geri çağırma: Direksiyon kolonunun hatalı monte edilmiş olabileceği Yaklaşık üretim dönemi: 2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyonda boşluk ya da tutukluk; en kötü durumda direksiyon hâkimiyeti kaybı
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Arka denge ağırlığının eksik takılması (geri çağırma) 2018–2019 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu caradisiac.com
+Kritik Geri çağırma: Arka denge ağırlığının eksik takılmış olabileceği Yaklaşık üretim dönemi: 2018–2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Arka taraf hafif kalır, yüksek hızda ve şerit değiştirirken yol tutuşu bozulur
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Yüksek Ön düzen rot ayarının fabrikadan hatalı çıkması (geri çağırma) 2019–2020 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de gebrauchtwagenberater.de
+Yüksek Geri çağırma: Ön düzen rot ayarının fabrikada hatalı yapılmış olabileceği Yaklaşık üretim dönemi: 2019–2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Araç bir yana çeker, ön lastikler düzensiz aşınır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; düz yolda aracın çekip çekmediğine ve lastik aşınmasına bakın
-Orta Multimedya ekranının donması, kararması ve Bluetooth bağlantısının kopması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu eauto.org.ua caradisiac.com
+Orta Multimedya ekranının donması, kararması ve Bluetooth bağlantısının kopması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran yavaş tepki verir, görüntü kesilir ya da sürüşte kapanıp açılır; Bluetooth ve Android Auto bağlantısı kopar. Klima da ekrandan kontrol edildiği için ayar yapılamaz
 Alırken kontrol edin
 Telefonu eşleştirip CarPlay ya da Android Auto ile 20 dakika kullanın; geri görüş kamerasını ve klima menüsünü deneyin, yazılım güncellemesini sorun
-Orta Arka stop lambalarının su alması ve lamba arızaları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: caradisiac.com fiches-auto.fr otomoto.pl autocentrum.pl
+Orta Arka stop lambalarının su alması ve lamba arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka lamba içinde buğu ve su birikir, ön ve arka lambalar ile sinyaller yanmaz, kısa far ayarı bozuk çıkar
 Alırken kontrol edin
 Arka lambalarda buğu ve su çizgisi arayın; tüm lambaları yakın, far ayarını kontrol ettirin
-Düşük Airbump kapı koruyucularının sıcakta şişmesi ve kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: caradisiac.com fiches-auto.fr autobild.de firmenauto.de
+Düşük Airbump kapı koruyucularının sıcakta şişmesi ve kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kapı yanlarındaki hava kabarcıklı plastik koruyucular sıcakta şişer, arka kapı kenarı takılır; koruyucu yerinden çıkabilir
 Alırken kontrol edin
 Tüm kapıları birkaç kez açıp kapatın; koruyucuların düzgün oturduğuna ve kapı kenarında sürtme izi olmadığına bakın
-Düşük Tümseklerde arka düzenden vuruntu sesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl otomoto.pl altroconsumo.it
+Düşük Tümseklerde arka düzenden vuruntu sesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasis ve tümsekten geçerken arka sol ya da sağdan sert bir tak sesi gelir; amortisör ve yay değişimi her zaman çözmez
 Alırken kontrol edin
 Camlar açıkken kasisten yavaşça geçip arkadan gelen sesi dinleyin
-Düşük Ön panel ve kapı trimlerinden tıkırtı, plastiklerin çabuk çizilmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: caradisiac.com fiches-auto.fr fiches-auto.fr
+Düşük Ön panel ve kapı trimlerinden tıkırtı, plastiklerin çabuk çizilmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön panelden, bagajdan ve kapı kaplamalarından tıkırtı gelir; plastikler çizilir ve lekelenir
 Alırken kontrol edin
 Bozuk yolda radyo kapalı test sürüşü yapın; iç trimlerde çatlak ve leke arayın
-C3 II makyajlı 2013–2016 10 sorun
-Kritik Takata ön hava yastığı şişiricisinin parçalanma riski (geri çağırma) 2013–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: caradisiac.com fiches-auto.fr whatcar.com
+C3 II makyajlı 2013–2016 10 kayıt
+Kritik Geri çağırma: Takata ön hava yastığı şişiricisinin parçalanma riski Yaklaşık üretim dönemi: 2013–2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kullanımda belirti vermez; kaza anında şişirici patlayıp kabine metal parça savurabilir, ölümlü kazalar bildirildi
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; sürücü ve yolcu hava yastığı modüllerinin değiştirildiğine dair belge isteyin. Değiştirilmemiş araç kullanılmamalı
-Kritik Ön salıncak bağlantı cıvatalarının yetersiz sıkılması ya da kırılması (geri çağırma) 2013–2013 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whatcar.com forbes.com.tr
+Kritik Geri çağırma: Ön salıncak bağlantı cıvatalarının yetersiz sıkılmış olabileceği ya da kırılabileceği Yaklaşık üretim dönemi: 2013 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önden vuruntu gelir, ardından araç yolda kayar; cıvata kırılırsa salıncak ayrılabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; tümsekte önden gelen tıkırtıyı dinleyin
-Kritik Elektrikli direksiyon yardımının ara ara ya da tamamen kesilmesi Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews car-recalls.eu vehiclerecalls.gov.au
+Kritik Elektrikli direksiyon yardımının ara ara ya da tamamen kesilmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Direksiyon aniden ağırlaşır, direksiyon uyarı lambası yanar, kolondan ses gelebilir
 Alırken kontrol edin
 Durarak ve düşük hızda direksiyonu tam sağa sola çevirin; uyarı lambasına bakın, arıza tespit cihazıyla direksiyon kayıtlarını okutun
-Yüksek Nem kaynaklı gövde beyni ve sigorta kutusu arızaları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr autoexpress.co.uk
+Yüksek Nem kaynaklı gövde beyni ve sigorta kutusu arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Merkezi kilit ve camlar çalışmaz, uyarı lambaları sebepsiz yanar; sigorta kutusu soketi oksitlenince ABS, direksiyon yardımı ve hız göstergesi kesilebilir
 Alırken kontrol edin
 Tüm elektrikli donanımı deneyin; cam önü su tahliye kanallarını açtırın, motor bölmesindeki sigorta kutusu soketlerinde yeşil oksit arayın, aküyü test ettirin
-Orta Ön düzen viraj demiri bağlantısı, rotil ve rot başı aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk carchecker.pro auto-swiat.pl
+Orta Ön düzen viraj demiri bağlantısı, rotil ve rot başı aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tümsekte önden vuruntu ve tıkırtı gelir, direksiyonda boşluk hissedilir
 Alırken kontrol edin
 Bozuk yolda test sürüşü yapın; lifte ön düzen boşluk kontrolü yaptırın
-Orta Amortisör yağ kaçırması ve helezon yay kırılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk auto-swiat.pl autobild.de carwiki.de
+Orta Amortisör yağ kaçırması ve helezon yay kırılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda arkadan vuruntu gelir, araç bir köşeden çöker
 Alırken kontrol edin
 Amortisörlerde yağ izi arayın, dört köşede yerden yüksekliği karşılaştırın, yaylarda kırık sarım arayın
-Orta Fren disklerinin erken aşınması ve arka kampanada el freni kolunun sıkışması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl autoexpress.co.uk gebrauchtwagenberater.de
+Orta Fren disklerinin erken aşınması ve arka kampanada el freni kolunun sıkışması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Disklerde kenar çıkıntısı ve paslanma; el freni aracı tutmaz
 Alırken kontrol edin
 Disk yüzeyine ve kenarına bakın; aracı yokuşta el freniyle bekletin
-Düşük Radyo ünitesinin Bluetooth eşleştirmede donması ve ekranın kararması 2013–2014 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de gebrauchtwagenberater.de uk.haynes.com fiches-auto.fr
+Düşük Radyo ünitesinin Bluetooth eşleştirmede donması ve ekranın kararması 2013–2014 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Telefon eşleştirilirken radyo donar, çok işlevli ekran söner; 2014 ortasından sonra üretilenlerde ve yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Telefonu eşleştirin, USB'den müzik çalın, ekranı birkaç dakika kullanın; yazılım güncellemesinin yapılıp yapılmadığını sorun
-Düşük Far ayarının bozulması ve lamba arızaları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr
+Düşük Far ayarının bozulması ve lamba arızaları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kısa far yanlış ayarlı çıkar, ön ve arka lambalar ile sinyaller yanmaz; muayenede en sık kusur
 Alırken kontrol edin
 Tüm lambaları yakın, far ayarını kontrol ettirin
-Düşük Ön panel, Zenith ön cam çerçevesi ve tavan trimlerinden tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de gebrauchtwagenberater.de passyourmot.co.uk
+Düşük Ön panel, Zenith ön cam çerçevesi ve tavan trimlerinden tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön panelden vuruntu, panoramik ön cam çerçevesinden ve güneşlikten titreşim sesi, ön koltuklardan gıcırtı gelir
 Alırken kontrol edin
 Bozuk yolda radyo kapalı test sürüşü yapın; Zenith güneşliğini açıp kapatarak ses dinleyin
-C3 II 2010–2013 10 sorun
-Kritik Takata ön hava yastığı şişiricisinin parçalanma riski (geri çağırma) 2010–2013 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr gebrauchtwagenberater.de auto-swiat.pl
+C3 II 2010–2013 10 kayıt
+Kritik Geri çağırma: Takata ön hava yastığı şişiricisinin parçalanma riski Yaklaşık üretim dönemi: 2010–2013 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kullanımda belirti vermez; kaza anında şişirici patlayıp kabine metal parça savurabilir, ölümlü kazalar bildirildi
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; sürücü ve yolcu hava yastığı modüllerinin değiştirildiğine dair belge isteyin. Değiştirilmemiş araç kullanılmamalı
-Kritik ABS ve ESP hidrolik bloğunun kusurlu çıkması (geri çağırma) 2011–2012 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu content.govdelivery.com forbes.com.tr
+Kritik Geri çağırma: ABS ve ESP hidrolik bloğunun kusurlu olabileceği Yaklaşık üretim dönemi: 2011–2012 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 ABS ve ESP frenlemede doğru çalışmayabilir, uyarı lambası yanabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; ABS ve ESP lambalarının kontakta sönüp sönmediğine bakın
-Kritik Şanzıman üzerindeki akü şase kablosunun kopması (geri çağırma) 2010–2011 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu australiancar.reviews goauto.com.au
+Kritik Geri çağırma: Şanzıman üzerindeki akü şase kablosunun kopabileceği Yaklaşık üretim dönemi: 2010–2011 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Araç sürüş sırasında aniden stop eder ya da elektrik arızaları başlar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; şanzıman üzerindeki şase kablosunun sağlamlığına bakın
-Kritik Elektrikli direksiyon yardımının ara ara ya da tamamen kesilmesi Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu australiancar.reviews gebrauchtwagenberater.de
+Kritik Elektrikli direksiyon yardımının ara ara ya da tamamen kesilmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Direksiyon aniden ağırlaşır, direksiyon uyarı lambası yanar, kolondan ses gelebilir
 Alırken kontrol edin
 Durarak ve düşük hızda direksiyonu tam sağa sola çevirin; uyarı lambasına bakın, arıza tespit cihazıyla direksiyon kayıtlarını okutun
-Yüksek Arka fren balatalarının el frenini tutmaması (geri çağırma) 2010–2010 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr fiches-auto.fr autoexpress.co.uk
+Yüksek Geri çağırma: Arka fren balatalarının el frenini tutmayabileceği Yaklaşık üretim dönemi: 2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 El freni kolu uzun çekilir, araç yokuşta tam tutulmaz
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; aracı yokuşta el freniyle bekletin
-Yüksek Nem kaynaklı gövde beyni ve sigorta kutusu arızaları Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: largus.fr carwiki.de carchecker.pro
+Yüksek Nem kaynaklı gövde beyni ve sigorta kutusu arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Merkezi kilit ve camlar çalışmaz, uyarı lambaları sebepsiz yanar; sigorta kutusu soketi oksitlenince ABS, direksiyon yardımı ve hız göstergesi kesilebilir
 Alırken kontrol edin
 Tüm elektrikli donanımı deneyin; cam önü su tahliye kanallarını açtırın, motor bölmesindeki sigorta kutusu soketlerinde yeşil oksit arayın, aküyü test ettirin
-Orta Ön düzen viraj demiri bağlantısı, rotil ve rot başı aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk carchecker.pro auto-swiat.pl
+Orta Ön düzen viraj demiri bağlantısı, rotil ve rot başı aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tümsekte önden vuruntu ve tıkırtı gelir, direksiyonda boşluk hissedilir
 Alırken kontrol edin
 Bozuk yolda test sürüşü yapın; lifte ön düzen boşluk kontrolü yaptırın
-Orta Amortisör yağ kaçırması ve helezon yay kırılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk auto-swiat.pl autobild.de gebrauchtwagenberater.de
+Orta Amortisör yağ kaçırması ve helezon yay kırılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda arkadan vuruntu gelir, araç bir köşeden çöker
 Alırken kontrol edin
 Amortisörlerde yağ izi arayın, dört köşede yerden yüksekliği karşılaştırın, yaylarda kırık sarım arayın
-Düşük Radyo ünitesinin Bluetooth eşleştirmede donması ve ekranın kararması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl autoexpress.co.uk gebrauchtwagenberater.de passyourmot.co.uk
+Düşük Radyo ünitesinin Bluetooth eşleştirmede donması ve ekranın kararması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Telefon eşleştirilirken radyo donar, çok işlevli ekran söner; yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Telefonu eşleştirin, USB'den müzik çalın, ekranı birkaç dakika kullanın; yazılım güncellemesinin yapılıp yapılmadığını sorun
-Düşük Ön panel, Zenith ön cam çerçevesi ve tavan trimlerinden tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr carbuyer.co.uk fiches-auto.fr
+Düşük Ön panel, Zenith ön cam çerçevesi ve tavan trimlerinden tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ön panelden vuruntu, panoramik ön cam çerçevesinden ve güneşlikten titreşim sesi, ön koltuklardan gıcırtı gelir
 Alırken kontrol edin
 Bozuk yolda radyo kapalı test sürüşü yapın; Zenith güneşliğini açıp kapatarak ses dinleyin
-C3 I makyajlı 2005–2010 12 sorun
-Neslin tamamında · 10
-Kritik Düşük akü geriliminde ABS beyninin arızalanması (geri çağırma) 2006–2006 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr gebrauchtwagenberater.de auto-swiat.pl carbuyer.co.uk
+C3 I makyajlı 2005–2010 12 kayıt
+Neslin tamamında 10 kayıt
+Kritik Geri çağırma: Düşük akü geriliminde ABS beyninin arızalanabileceği Yaklaşık üretim dönemi: 2006 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 ABS arıza uyarısı çıkar, fren etkinliği azalabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; ABS lambasına bakın, arıza tespit cihazıyla ABS kayıtlarını okutun
-Kritik Far düğmesi konumunun yanlış okunmasıyla farların kendiliğinden sönmesi (geri çağırma) 2006–2008 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: adac.de carwiki.de australiancar.reviews
+Kritik Geri çağırma: Far düğmesi konumunun yanlış okunmasıyla farların kendiliğinden sönebileceği Yaklaşık üretim dönemi: 2006–2008 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürüş sırasında farlar ve lambalar kendiliğinden söner
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; far kolunu tüm konumlarda deneyin
-Kritik Ön salıncak bağlantı somunlarının yetersiz sıkılması (geri çağırma) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de australiancar.reviews
+Kritik Geri çağırma: Ön salıncak bağlantı somunlarının yetersiz sıkılmış olabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önden tıkırtı gelir, araç yolda kayar; en kötü durumda salıncak bağlantısı ayrılır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; salıncak cıvatalarında işaret ve boşluk kontrolü yaptırın
-Kritik Elektrikli direksiyon yardımının zayıflaması ya da kesilmesi Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews largus.fr carverif.fr
+Kritik Elektrikli direksiyon yardımının zayıflaması ya da kesilmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Direksiyon ağırlaşır, yardım ara ara kesilir; motor yeniden çalıştırılınca düzelebilir
 Alırken kontrol edin
 Durarak ve hareket halinde direksiyonu tam sağa sola çevirin; direksiyon uyarı lambasına bakın, arıza tespit cihazıyla kayıtları okutun
-Yüksek Gövde beyni ve sigorta kutusu ünitesinin kusurlu çıkması (geri çağırma) 2008–2008 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com fiches-auto.fr carmag.co.za
+Yüksek Geri çağırma: Gövde beyni ve sigorta kutusu ünitesinin kusurlu olabileceği Yaklaşık üretim dönemi: 2008 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Akü şarj olmaz, farlar ve silecekler çalışmaz
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta Gövde beyni (BSI) kaynaklı elektrik arızaları Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: adac.de carwiki.de australiancar.reviews
+Orta Gövde beyni (BSI) kaynaklı elektrik arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Farlar, silecek, sinyal ve merkezi kilit ara ara çalışmaz, uyarı lambaları sebepsiz yanar; makyaj öncesine göre seyrek
 Alırken kontrol edin
 Tüm elektrikli donanımı tek tek çalıştırın; arıza tespit cihazıyla gövde beynindeki kayıtları okutun
-Orta Ön düzen rotil, rot başı, burç ve amortisörlerin erken aşınması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autobild.de whatcar.com largus.fr
+Orta Ön düzen rotil, rot başı, burç ve amortisörlerin erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden vuruntu gelir, direksiyonda boşluk hissedilir, amortisörden yağ sızar
 Alırken kontrol edin
 Aracı lifte kaldırıp ön düzende boşluk kontrolü yaptırın; amortisörlerde yağ izi arayın
-Orta Cam mekanizması, cam düğmesi ve merkezi kilit arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de fiches-auto.fr adac.de carmag.co.za
+Orta Cam mekanizması, cam düğmesi ve merkezi kilit arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Cam yavaş iner çıkar ya da yarıda kalır, sürücü cam düğmesi tepki vermez
 Alırken kontrol edin
 Tüm camları birkaç kez tam açıp kapatın; merkezi kilidi anahtarla ve kumandayla deneyin
-Orta Sinyal ve stop lambası arızası, farların nem alması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de fiches-auto.fr carmag.co.za
+Orta Sinyal ve stop lambası arızası, farların nem alması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sinyal ya da arka lamba yanmaz, ampul sık yanar; far camının içinde buğu oluşur, arka lamba soketi su alıp kısa devre yapar
 Alırken kontrol edin
 Tüm lambaları tek tek yakın; far ve stop camlarında buğu, arka lamba soketlerinde oksitlenme arayın
-Orta Kabine ve bagaja su girmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: adac.de gebrauchtwagenberater.de carmag.co.za fiches-auto.fr
+Orta Kabine ve bagaja su girmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Halılar ve bagaj tabanı ıslanır, camlar buğulanır; ardından elektrik arızaları başlar
 Alırken kontrol edin
 Halıları ve bagaj tabanını kaldırıp nem arayın; üçüncü stop lambası contasını ve cam önü su tahliye kanallarını kontrol edin
-Pluriel gövdesinde · 2
-Yüksek Pluriel tavanının ve fitillerinin su alması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autocentrum.pl carmag.co.za
+Pluriel gövdesinde 2 kayıt
+Yüksek Pluriel tavanının ve fitillerinin su alması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Tavanın ön köşelerinden ve kapı üstünden içeri su girer; fitil iyileştirmesine rağmen sürer
 Alırken kontrol edin
 Hortumla su testi yapın; tavan fitillerini, ön tahliye kanallarını ve döşemede su lekesini kontrol edin
-Yüksek Elektrikli tavanın takılması ve bagaj kapağı kablo demetinin kopması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carmag.co.za fiches-auto.fr forum-auto.matmut.fr
+Yüksek Elektrikli tavanın takılması ve bagaj kapağı kablo demetinin kopması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tavan açılıp kapanırken yarıda durur; bagaj kapağı açılmaz ya da kapanmaz, kilit çalışmaz
 Alırken kontrol edin
 Tavanı birkaç kez tam açıp kapatın, bagaj kapağını ve arka camı deneyin; bagaj kapağının sol tarafındaki kablo geçişine bakın
-Tüm nesillerde (motor ve şanzıman) 30 sorun
-EB-1.2PureTech-T motorunda · 2
-Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com fiches-auto.fr forum-auto.matmut.fr
+Motor ve şanzıman sorunları 30 kayıt
+EB-1.2PureTech-T motorunda 2 kayıt
+Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış şişer ve parçalanır, parçalar yağ süzgecini tıkar; yağ basıncı uyarısı, kayış koparsa motor ağır hasar görür
 Alırken kontrol edin
 Kayış değişim ve bakım faturalarını isteyin; uzatılmış garanti kapsamını şasi numarasıyla yetkili serviste sorun
-Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de ( Opel, aynı motor ailesi ) largus.fr
+Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, kısa mesafe kullanımda yağ yakıtla incelir ve kayışı bozar
 Alırken kontrol edin
 Yağ çubuğuna bakın; bakım arasında yağ eklenip eklenmediğini sorun
-EB-1.2PureTech-NA motorunda · 2
-Kritik Piston soğutma yağ memesi kusuru (geri çağırma) 2022–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr autobild.de ( Opel, aynı motor ailesi )
+EB-1.2PureTech-NA motorunda 2 kayıt
+Kritik Geri çağırma: Piston soğutma yağ memesinin kusurlu olabileceği Yaklaşık üretim dönemi: 2022–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hasarlı meme krank milini ve yatakları bozabilir; motor arızası ve egzoza yağ kaçağıyla yangın riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Yüksek Yağ içindeki triger kayışının dağılması Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Citroen yetkili servisinden öğrenin.
+Kaynaklar: leocare.eu
+Yüksek Yağ içindeki triger kayışının dağılması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış parçaları yağ pompası süzgecini tıkar; yağ basıncı uyarısı yanar, ileri aşamada eksantrik ve supaplar zarar görür
 Alırken kontrol edin
 Kayış kontrol ve değişim kayıtlarını isteyin; serviste kayış genişliğini yağ dolum ağzından ölçtürün
-N12-1.4 motorunda · 3
-Yüksek Triger zinciri gergisinin zayıflaması ve zincir sesi 100.000–150.000 km 2009–2013 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ntn-snr.com gebrauchtwagenberater.de ( Opel, aynı motor ailesi ) vauxhall.co.uk
+N12-1.4 motorunda 3 kayıt
+Yüksek Triger zinciri gergisinin zayıflaması ve zincir sesi 100.000–150.000 km 2009–2013 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ilk saniyelerde metalik zincir sesi; ihmal edilirse kızak kırılır ve motor hasar görür
 Alırken kontrol edin
 Soğuk motoru siz çalıştırın ve ilk 30 saniyeyi dinleyin; zincir seti değişim kaydı arayın
-Orta Termostat gövdesinin çatlaması ve su kaçağı 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: lohen.co.uk carchecker.pro autodoc.co.uk
+Orta Termostat gövdesinin çatlaması ve su kaçağı 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, motor geç ısınır ya da hararet yapar
 Alırken kontrol edin
 Termostat çevresinde beyaz su kalıntısı ve genleşme kabı seviyesine bakın
-Orta Supap kapağı havalandırma diyaframının yırtılması ve yağ kaçağı 60.000–100.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro autodoc.co.uk
+Orta Supap kapağı havalandırma diyaframının yırtılması ve yağ kaçağı 60.000–100.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Çalıştırmada mavi duman, düzensiz rölanti, motor çevresinde yağ sızıntısı
 Alırken kontrol edin
 Supap kapağı ve conta çevresinde yağ izine bakın; yağ eksiltip eksiltmediğini sorun
-EP6-1.6VTi motorunda · 5
-Yüksek Triger zinciri uzaması ve gergi arızası 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro lohen.co.uk
+EP6-1.6VTi motorunda 5 kayıt
+Yüksek Triger zinciri uzaması ve gergi arızası 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada metalik takırtı, arıza lambası; ihmal edilirse zincir atlayıp motor hasar görebilir
 Alırken kontrol edin
 Motoru tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir setinin değiştiğini gösteren kayıt isteyin
-Orta Termostat, su pompası ve genleşme kabı kaçağı 70.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Peugeot, aynı motor ailesi ) mymotorlist.com ( Peugeot, aynı motor ailesi )
+Orta Termostat, su pompası ve genleşme kabı kaçağı 70.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Antifriz eksilir, hararet göstergesi oynar; ihmal edilirse silindir kapak contası yanabilir
 Alırken kontrol edin
 Antifriz seviyesini ve motorun arkasındaki termostat ve su borusu çevresini sızıntı izi için kontrol edin
-Orta Değişken supap kontrol (Valvetronic) sistemi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Peugeot, aynı motor ailesi ) mymotorlist.com ( Peugeot, aynı motor ailesi ) fiches-auto.fr
+Orta Değişken supap kontrol (Valvetronic) sistemi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, motor devir almaz ya da çekişi düşer, rölantide düzensizlik
 Alırken kontrol edin
 Arıza tespit cihazıyla supap kontrol sistemine ait kayıtlı hata olup olmadığına baktırın
-Orta Yağ tüketimi ve yağ kaçakları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Peugeot, aynı motor ailesi ) fiches-auto.fr
+Orta Yağ tüketimi ve yağ kaçakları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakımlar arasında düşer; motor üzerinde ve altında yağ izi
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, sahibine ne sıklıkla yağ eklediğini sorun; motor altında yağ izi arayın
-Orta Eksantrik faz ayar selenoidi ve dişlisi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Peugeot, aynı motor ailesi ) mymotorlist.com ( Peugeot, aynı motor ailesi ) fiches-auto.fr
+Orta Eksantrik faz ayar selenoidi ve dişlisi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, egzoz emisyon arıza lambası; temizlik geçici çözüm olur, sorun geri döner
 Alırken kontrol edin
 Arıza tespit cihazıyla eksantrik zamanlamasına ait hata kaydı olup olmadığına baktırın
-DV6-1.6TDCi motorunda · 4
-Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Peugeot, aynı motor ailesi ) mymotorlist.com ( Peugeot, aynı motor ailesi )
+DV6-1.6TDCi motorunda 4 kayıt
+Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, turbodan ıslık sesi, mavi duman; kök neden giderilmezse yeni takılan turbo da kısa sürede bozulur
 Alırken kontrol edin
 Yağ değişim kayıtlarına bakın; turbo değiştiyse yağ besleme hatları ve karter süzgecinin de yenilendiğini sorun
-Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pmmonline.co.uk nissens.com fiches-auto.fr
+Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor üstünde siyah kurum birikir, tıslama sesi ve egzoz kokusu gelir; kaçan gaz motor yağını kirletir
 Alırken kontrol edin
 Motor kapağını kaldırıp enjektör diplerinde kurum ve yağlı kir olup olmadığına bakın
-Orta EGR valfi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: nissens.com fiches-auto.fr
+Orta EGR valfi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç acil moda geçer, güç düşer, rölanti bozulur ve arıza lambası yanar
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com ( Ford, aynı motor ailesi ) fiches-auto.fr
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarı lambası yanar, güç kısılır; yakıt yağa karışır, yağ seviyesi yükselir ve rölanti devri artar
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına, filtre katkı sıvısının zamanında yenilendiğine bakın
-DV4-1.4TDCi motorunda · 3
-Yüksek Turbo yağ besleme hattının tıkanması ve turbo arızası 80.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com ( Ford, aynı motor ailesi ) fiches-auto.fr
+DV4-1.4TDCi motorunda 3 kayıt
+Yüksek Turbo yağ besleme hattının tıkanması ve turbo arızası 80.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç düşer, mavi ya da beyaz duman çıkar, turbodan ıslık sesi gelir
 Alırken kontrol edin
 Bakım kayıtlarında yağ değişim aralığına bakın; turbo milinde boşluk ve egzozda duman kontrol ettirin
-Orta Enjektör pulu (bakır conta) kaçağı ve enjektör arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro fiches-auto.fr
+Orta Enjektör pulu (bakır conta) kaçağı ve enjektör arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor bölmesinde yanık kokusu, enjektör çevresinde siyah kurum; zor çalışma ve tekleme
 Alırken kontrol edin
 Enjektörlerin dibinde siyah, katran gibi kurum olup olmadığına bakın; soğuk çalıştırmayı dinleyin
-Orta EGR valfinin kurumla tıkanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carchecker.pro frenchcarforum.co.uk
+Orta EGR valfinin kurumla tıkanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, siyah duman çıkar, arıza lambası yanar
 Alırken kontrol edin
 Test sürüşünde ara hızlanmada tıkanma ve duman olup olmadığına bakın
-TU5-1.6-16V motorunda · 3
-Orta Ateşleme bobini arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carchecker.pro
+TU5-1.6-16V motorunda 3 kayıt
+Orta Ateşleme bobini arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor üç silindire düşüp tekler, çekiş belirgin azalır, arıza lambası yanar
 Alırken kontrol edin
 Rölantide titreşimi ve hızlanırken teklemeyi kontrol edin; arıza lambası yanıyorsa teşhis cihazı bağlatın
-Orta Yağ kaçağı ve yüksek kilometrede yağ eksiltme Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl fiches-auto.fr largus.fr
+Orta Yağ kaçağı ve yüksek kilometrede yağ eksiltme Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor çevresinde yağ izi görülür, yağ seviyesi bakım aralarında düşer
 Alırken kontrol edin
 Motor altını ve külbütör kapağı çevresini kontrol edin, yağ çubuğuna bakın, sahibine yağ ekleme sıklığını sorun
-Düşük Gaz kelebeği arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl
+Düşük Gaz kelebeği arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti düşer ya da dalgalanır, motor durabilir, gaz tepkisi gecikir
 Alırken kontrol edin
 Motoru rölantide çalıştırıp klimayı açıp kapatın, devrin sabit kalıp kalmadığına bakın
-ET3-1.4-16V motorunda · 3
-Orta Supap keçesi aşınmasıyla yağ eksiltme Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl
+ET3-1.4-16V motorunda 3 kayıt
+Orta Supap keçesi aşınmasıyla yağ eksiltme Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakım aralarında düşer, soğuk çalıştırmada egzozdan mavimsi duman gelir; motorda yağ kaçağı izi görülebilir
 Alırken kontrol edin
 Yağ çubuğunu ve motor altını kontrol edin, soğuk çalıştırmada egzozu izleyin, son yağ değişiminden bu yana eksilmeyi sorun
-Orta Triger kayışı gergi makarasının erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Peugeot, aynı motor ailesi ) auto-swiat.pl fiches-auto.fr
+Orta Triger kayışı gergi makarasının erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motorun ön tarafından uğultu ya da ıslık sesi gelir; ihmal edilirse kayış kopabilir
 Alırken kontrol edin
 Triger setinin ne zaman ve makaralarıyla birlikte değiştiğini fatura ile sorun, rölantide motor önünü dinleyin
-Orta Ateşleme bobini arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Peugeot, aynı motor ailesi ) largus.fr
+Orta Ateşleme bobini arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor tekler, çekiş düşer, arıza lambası yanabilir; uzun süre böyle kullanılırsa katalitik konvertör zarar görür
 Alırken kontrol edin
 Rölantide ve hızlanırken tekleme olup olmadığına bakın, arıza lambası yanıyorsa servise teşhis cihazı bağlatın
-TU3-1.4-8V motorunda · 2
-Düşük Ateşleme bobini arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Peugeot, aynı motor ailesi ) fiches-auto.fr
+TU3-1.4-8V motorunda 2 kayıt
+Düşük Ateşleme bobini arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Nemli havada motor tekler, güç düşer, arıza lambası yanar
 Alırken kontrol edin
 Nemli havada soğuk çalıştırıp rölantiyi ve hızlanmayı deneyin
-Düşük Gaz kelebeği ve rölanti motorunun kirlenmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com ( Peugeot, aynı motor ailesi )
+Düşük Gaz kelebeği ve rölanti motorunun kirlenmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölanti devri inip çıkar, dururken motor stop eder, soğuk ve sıcak çalıştırmada devir garipleşir
 Alırken kontrol edin
 Soğuk ve sıcak çalıştırmada rölanti devrini izleyin, kırmızı ışıkta durunca stop edip etmediğine bakın
-4 ileri otomatik (DP0) şanzımanında · 3
-Kritik Aşırı ısınma ve şanzıman yağının bozulması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com ( Peugeot, aynı motor ailesi ) tat.net.au
+4 ileri otomatik (DP0) şanzımanında 3 kayıt
+Kritik Aşırı ısınma ve şanzıman yağının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sıcakken kayma, vites geçmeme; yağ yanık kokar
 Alırken kontrol edin
 Uzun deneme sürüşü yapın, yağın rengine ve kokusuna bakın; LPG'li ve radyatörü tıkalı araçta dikkatli olun
-Kritik Valf gövdesi ve filtre kirlenmesiyle kavrama aşınması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru ( Renault, aynı şanzıman ) en.clickpetroleoegas.com.br forum.donanimhaber.com
+Kritik Valf gövdesi ve filtre kirlenmesiyle kavrama aşınması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Yükte devir kaçırma ve kayma, sert ya da gecikmeli geçişler
 Alırken kontrol edin
 Sıcak motorda yükte kayma olup olmadığını deneyin; şanzıman yağı değişim kaydını sorun
-Yüksek Basınç ayar selenoidi arızası: şanzımanın 3. viteste kalması 100.000 km sonrası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: kolesa.ru ( Renault, aynı şanzıman ) planeterenault.com forum.donanimhaber.com
+Yüksek Basınç ayar selenoidi arızası: şanzımanın 3. viteste kalması 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırdıktan birkaç dakika sonra sert geçiş, 'vites kutusunu kontrol ettirin' uyarısı, 3. viteste kalır
 Alırken kontrol edin
 Soğuk motorla 5–10 dakika sürün, uyarı ve 3. viteste kalma olup olmadığına bakın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: youcanic.com ( Renault, aynı şanzıman ) tat.net.au service4service.co.uk ( Renault, aynı şanzıman ) forum.donanimhaber.com planeterenault.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

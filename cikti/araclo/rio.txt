@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/kia-rio/kronik-sorunlar
 
-Kia Rio Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Kia Rio Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Kia Rio Kronik Sorunları
-5 nesil · 9 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Kia Rio Bilinen Sorunlar
+5 nesil · 9 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Kia Rio
 Kia Rio genel bakış
@@ -83,195 +84,261 @@ Rio III (UB) 2011–2014 1.25 CVVT
 Rio II (JB) makyajlı 2010–2011 1.4
 1.5 CRDi
 Kia Rio Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 34 Değerlendirmeler Dokümanlar
-Kia Rio Kronik Sorunları
-34 bilinen sorun · önem sırasıyla · nesle göre
-6 kritik 6 yüksek 14 orta 8 düşük
-Rio IV (YB) makyajlı 2020–2023 1 Rio IV (YB) 2017–2020 3 Rio III (UB) makyajlı 2015–2017 3 Rio III (UB) 2011–2014 5 Rio II (JB) makyajlı 2010–2011 3 Tüm nesiller 19
-Rio IV (YB) makyajlı 2020–2023 1 sorun
-Düşük Ön viraj demiri bağlantı çubukları (z-rot) ve amortisör üst takozlarının erken aşınması Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 33 Değerlendirmeler Dokümanlar
+Kia Rio Bilinen Sorunlar ve Geri Çağırmalar
+28 bilinen sorun · 5 geri çağırma · önem sırasıyla · nesle göre
+6 kritik 6 yüksek 13 orta 8 düşük
+Rio IV (YB) makyajlı 2020–2023 1 Rio IV (YB) 2017–2020 3 Rio III (UB) makyajlı 2015–2017 3 Rio III (UB) 2011–2014 5 Rio II (JB) makyajlı 2010–2011 3 Motor ve şanzıman 18
+Rio IV (YB) makyajlı 2020–2023 1 kayıt
+Düşük Ön viraj demiri bağlantı çubukları (z-rot) ve amortisör üst takozlarının erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasis ve bozuk yolda ön taraftan tok vuruntu sesi gelir; ilerleyen aşamada ön lastiklerin iç kenarı erken aşınır
 Alırken kontrol edin
 Kasislerden yavaşça geçip ön taraftan gelen sesleri dinleyin; lifte z-rot mafsallarını ve amortisör üst takozlarını kontrol ettirin, ön lastiklerin iç kenarına bakın
-Rio IV (YB) 2017–2020 3 sorun
-Kritik Hava yastığı beyninin arızalanması (geri çağırma) 2017–2019 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carvago.com au7o.io
+Rio IV (YB) 2017–2020 3 kayıt
+Kritik Geri çağırma: Hava yastığı beyninin arızalanabileceği Yaklaşık üretim dönemi: 2017–2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Airbag uyarı lambası yanar; arıza durumunda çarpışmada hava yastıkları ve kemer gergileri devreye girmeyebilir
 Alırken kontrol edin
 Kontak açıldığında airbag lambasının birkaç saniyede söndüğünü kontrol edin; yetkili serviste şasi numarasıyla hava yastığı beyni geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Arka kapı çocuk kilidinin çalışmaması (geri çağırma) 2017–2017 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: autohaus.de carvago.com
+Kritik Geri çağırma: Arka kapı çocuk kilidinin çalışmayabileceği Yaklaşık üretim dönemi: 2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Çocuk kilidi kapalı görünse de arka kapılar içeriden açılabilir
 Alırken kontrol edin
 Arka kapılarda çocuk kilidini kapatıp kapıyı içeriden açmayı deneyin; yetkili serviste şasi numarasıyla kilit kablosu değişimi geri çağırmasının yapılıp yapılmadığını sorun
-Düşük Ön viraj demiri bağlantı çubukları (z-rot) ve amortisör üst takozlarının erken aşınması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: autoexpress.co.uk whatcar.com australiancar.reviews
+Düşük Ön viraj demiri bağlantı çubukları (z-rot) ve amortisör üst takozlarının erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasis ve bozuk yolda ön taraftan tok vuruntu sesi gelir; ilerleyen aşamada ön lastiklerin iç kenarı erken aşınır
 Alırken kontrol edin
 Kasislerden yavaşça geçip ön taraftan gelen sesleri dinleyin; lifte z-rot mafsallarını ve amortisör üst takozlarını kontrol ettirin, ön lastiklerin iç kenarına bakın
-Rio III (UB) makyajlı 2015–2017 3 sorun
-Kritik ABS / ESP hidrolik beyninde kısa devre ve yangın riski (geri çağırma) 2015–2017 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carvago.com au7o.io
+Rio III (UB) makyajlı 2015–2017 3 kayıt
+Kritik Geri çağırma: ABS / ESP hidrolik beyninde kısa devre ve yangın riski Yaklaşık üretim dönemi: 2015–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 ABS, ESP ve lastik basıncı uyarı lambaları yanar, motor bölmesinden yanık kokusu ya da duman gelebilir; araç park halindeyken de yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ABS beyni sigortası değişimi geri çağırmasının yapılıp yapılmadığını sorun
-Orta Denge kontrol sistemi (ESP) ve yokuş kalkış desteğinin arızalanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at carwhere.com
+Orta Denge kontrol sistemi (ESP) ve yokuş kalkış desteğinin arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 ESP uyarı lambası yanar, yokuşta kalkışta araç geri kaçar; sistem zaman zaman devreden çıkar
 Alırken kontrol edin
 Gösterge panelinde ESP lambasının söndüğünü kontrol edin, yokuşta frenden ayağınızı çekip aracın birkaç saniye tutulduğunu deneyin; arıza kayıtlarını cihazla okutun
-Düşük Torpido ve direksiyon kolonundan tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk whatcar.com
+Düşük Torpido ve direksiyon kolonundan tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda torpido ya da direksiyon kolonu çevresinden tıkırtı ve gıcırtı gelir; giderilmesi için torpidonun sökülmesi gerekebilir
 Alırken kontrol edin
 Test sürüşünü radyo kapalıyken bozuk yolda yapın, torpido ve direksiyon çevresinden gelen sesleri dinleyin
-Rio III (UB) 2011–2014 5 sorun
-Kritik ABS / ESP hidrolik beyninde kısa devre ve yangın riski (geri çağırma) 2011–2014 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autotrader.ca autoexpress.co.uk
+Rio III (UB) 2011–2014 5 kayıt
+Kritik Geri çağırma: ABS / ESP hidrolik beyninde kısa devre ve yangın riski Yaklaşık üretim dönemi: 2011–2014 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 ABS, ESP ve lastik basıncı uyarı lambaları yanar, motor bölmesinden yanık kokusu ya da duman gelebilir; araç park halindeyken de yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ABS beyni sigortası değişimi geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Direksiyon airbag spiral kablosunun arızalanması 2011–2013 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at carwhere.com
+Kritik Direksiyon airbag spiral kablosunun arızalanması 2011–2013 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Airbag uyarı lambası yanık kalır, korna ve direksiyon tuşları çalışmayabilir; arızalıyken sürücü hava yastığı açılmayabilir
 Alırken kontrol edin
 Kontak açıkken airbag lambasının birkaç saniyede söndüğünü, korna ve direksiyon tuşlarının direksiyon her iki yöne çevrilirken çalıştığını kontrol edin; spiral kablonun değişip değişmediğini serviste sorun
-Orta Denge kontrol sistemi (ESP) ve yokuş kalkış desteğinin arızalanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi )
+Orta Denge kontrol sistemi (ESP) ve yokuş kalkış desteğinin arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 ESP uyarı lambası yanar, yokuşta kalkışta araç geri kaçar; sistem zaman zaman devreden çıkar
 Alırken kontrol edin
 Gösterge panelinde ESP lambasının söndüğünü kontrol edin, yokuşta frenden ayağınızı çekip aracın birkaç saniye tutulduğunu deneyin; arıza kayıtlarını cihazla okutun
-Düşük Torpido ve direksiyon kolonundan tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk whatcar.com
+Düşük Torpido ve direksiyon kolonundan tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda torpido ya da direksiyon kolonu çevresinden tıkırtı ve gıcırtı gelir; giderilmesi için torpidonun sökülmesi gerekebilir
 Alırken kontrol edin
 Test sürüşünü radyo kapalıyken bozuk yolda yapın, torpido ve direksiyon çevresinden gelen sesleri dinleyin
-Düşük Ön viraj demiri bağlantı çubuklarından (z-rot) ses Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autotrader.ca autoexpress.co.uk
+Düşük Ön viraj demiri bağlantı çubuklarından (z-rot) ses Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kasis ve bozuk zeminde ön taraftan tok vuruntu ve tıkırtı sesi gelir
 Alırken kontrol edin
 Kasislerden yavaşça geçip ön taraftan gelen sesleri dinleyin; lifte z-rot mafsallarında boşluk olup olmadığına baktırın
-Rio II (JB) makyajlı 2010–2011 3 sorun
-Kritik ABS / ESP hidrolik beyninde kısa devre ve yangın riski (geri çağırma) 2010–2011 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: m.carcomplaints.com ( ABD pazarı verisi ) autopartspro.co.uk
+Rio II (JB) makyajlı 2010–2011 3 kayıt
+Kritik Geri çağırma: ABS / ESP hidrolik beyninde kısa devre ve yangın riski Yaklaşık üretim dönemi: 2010–2011 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 ABS ve ESP uyarı lambaları yanar, motor bölmesinden yanık kokusu ya da duman gelebilir; araç park halindeyken de yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ABS beyni sigortası değişimi geri çağırmasının yapılıp yapılmadığını sorun
-Yüksek Alt takımda paslanma: arka aks kirişi, fren ve yakıt boruları, yakıt deposu 120.000 km sonrası Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at
+Yüksek Alt takımda paslanma: arka aks kirişi, fren ve yakıt boruları, yakıt deposu 120.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Fren pedalı yumuşar, yakıt kokusu gelir ya da depo altından sızıntı olur; muayenede fren borusu ve depo paslı diye not düşülür
 Alırken kontrol edin
 Lifte kaldırıp arka aks kirişini, fren ve yakıt borularını ve yakıt deposunu pas açısından inceletin; tuzlu yolda kullanılmış araçlarda daha dikkatli bakın
-Yüksek Ön helezon yayın kırılması 2010–2011 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) cargarages.co.uk
+Yüksek Ön helezon yayın kırılması 2010–2011 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön taraftan çatırtı ya da vuruntu sesi gelir, araç bir yana yatar; kırık yay ucu lastiğe sürtüp lastiği kesebilir
 Alırken kontrol edin
 Ön yayları tekerlek içinden el feneriyle kontrol edin, kırık ya da çatlak uç olup olmadığına ve aracın yatay durup durmadığına bakın
-Tüm nesillerde (motor ve şanzıman) 19 sorun
-U-1.5CRDi motorunda · 2
-Yüksek Eksantrik zincirlerinin uzaması 100.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io carcomplaints.com ( ABD pazarı verisi )
+Motor ve şanzıman sorunları 18 kayıt
+U-1.5CRDi motorunda 2 kayıt
+Yüksek Eksantrik zincirlerinin uzaması 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada motorun önünden zincir şakırtısı gelir; ihmal edilirse zincir atlayıp motor zarar görebilir
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyelerdeki sesi dinleyin, zincir değişim kaydını sorun
-Orta Emme manifoldu ve EGR valfinin kurumlanması 50.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) motorist.expert ( Hyundai, aynı motor ailesi )
+Orta Emme manifoldu ve EGR valfinin kurumlanması 50.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, motor tekler, devir belli bir noktanın üstüne çıkmakta zorlanır
 Alırken kontrol edin
 Yokuşta tam gazda çekişi deneyin, emme temizliği yapılıp yapılmadığını sorun
-ALPHA2-1.4 motorunda · 4
-Yüksek Triger kayışının kopması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) motorist.expert ( Hyundai, aynı motor ailesi )
+ALPHA2-1.4 motorunda 4 kayıt
+Yüksek Triger kayışının kopması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor seyir halinde aniden durur ve yeniden çalışmaz; supaplar eğilir, silindir kapağı onarımı gerekir
 Alırken kontrol edin
 Triger kayışı ve su pompasının son değişim faturasını isteyin; belge yoksa hemen değiştirin
-Orta Supap lastikleri ya da segmanlardan yağ eksiltme 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) zr.ru ( Hyundai, aynı motor ailesi ) zr.ru
+Orta Supap lastikleri ya da segmanlardan yağ eksiltme 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızlı düşer, ağır durumda bin kilometrede bir litreye yakın yağ yakar
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, soğuk çalıştırmada egzoz dumanına bakın
-Düşük Gaz kelebeği, rölanti motoru ve enjektörlerin kirlenmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) zr.ru ( Hyundai, aynı motor ailesi )
+Düşük Gaz kelebeği, rölanti motoru ve enjektörlerin kirlenmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölanti devri dalgalanır, motor tekler ya da durmaya yaklaşır
 Alırken kontrol edin
 Sıcak motorda rölantide devir göstergesini birkaç dakika izleyin
-Düşük Ateşleme bobini ve buji kablolarının arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) zr.ru ( Hyundai, aynı motor ailesi )
+Düşük Ateşleme bobini ve buji kablolarının arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor tekler, nemli havada zor çalışır, motor arıza lambası yanar
 Alırken kontrol edin
 Yağmurlu ya da nemli havada soğuk çalıştırıp rölantiyi dinleyin
-GAMMA-1.4MPI motorunda · 3
-Yüksek Katalizörün parçalanıp silindirleri çizmesi 2010–2014 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) zr.ru
+GAMMA-1.4MPI motorunda 3 kayıt
+Yüksek Katalizörün parçalanıp silindirleri çizmesi 2010–2014 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Egzozdan tıkırtı, güç kaybı; kırıntı motora geçerse yağ eksiltme ve kompresyon kaybı
 Alırken kontrol edin
 Egzoz tarafından tıkırtı var mı dinleyin, mümkünse kompresyon ölçümü yaptırın
-Orta Triger zinciri uzaması ve gergi arızası 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru mymotorlist.com ( Hyundai, aynı motor ailesi )
+Orta Triger zinciri uzaması ve gergi arızası 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir şakırtısı; yağı geç değişen araçta daha erken başlar
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin; yağ değişim kayıtlarını isteyin
-Orta Silindirlerin ovalleşmesiyle yağ eksiltme Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Silindirlerin ovalleşmesiyle yağ eksiltme Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Bakım arasında yağ seviyesi düşer; motor bir kez hararet yaptıysa daha belirgin
 Alırken kontrol edin
 Yağ seviyesini ve hararet geçmişini sorun, egzozda mavimsi duman olup olmadığına bakın
-U2-1.4CRDi motorunda · 3
-Yüksek Triger zinciri uzaması 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru mymotorlist.com ( Hyundai, aynı motor ailesi )
+U2-1.4CRDi motorunda 3 kayıt
+Yüksek Triger zinciri uzaması 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir şakırtısı; ihmal edilirse zincir atlayıp supaplar eğilebilir
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ön taraftan gelen şakırtıyı dinleyin
-Orta EGR valfi ve emme manifoldunun kurumla tıkanması 50.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta EGR valfi ve emme manifoldunun kurumla tıkanması 50.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, motor arıza lambası yanar, rölantide düzensizlik olur
 Alırken kontrol edin
 Araç çoğunlukla şehir içinde kullanıldıysa EGR temizliğinin yapılıp yapılmadığını sorun
-Orta Krank mili konum sensörü arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Krank mili konum sensörü arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor zor çalışır ya da yolda stop eder, arıza lambası yanar
 Alırken kontrol edin
 Sıcak motoru kapatıp yeniden çalıştırın, ilk denemede çalışıyor mu bakın
-KAPPA-1.4MPI motorunda · 2
-Orta Yüksek kilometrede segman aşınmasıyla yağ eksiltme 150.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+KAPPA-1.4MPI motorunda 2 kayıt
+Orta Yüksek kilometrede segman aşınmasıyla yağ eksiltme 150.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Bakım arasında yağ seviyesi düşer, ileri aşamada egzozdan mavimsi duman çıkar
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, sahibine bakım arasında yağ ekleyip eklemediğini sorun
-Orta Triger zinciri gergisi aşınması 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Triger zinciri gergisi aşınması 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ilk saniyelerde zincir şakırtısı duyulur
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin
-KAPPA-1.0TGDI motorunda · 3
-Orta Triger zinciri gergisi ve kılavuzlarının aşınması 2016–2019 Onarım maliyeti orta
-Belirtiler
-Soğuk çalıştırmada birkaç saniye süren zincir şakırtısı
-Alırken kontrol edin
-Motoru soğukken çalıştırın; birkaç saniyeden uzun süren şakırtı varsa uzak durun
-Orta Turbo klape aktüatöründe boşluk ve tıkırtı Onarım maliyeti orta
-Belirtiler
-Gaz kesince ya da düşük devirde turbodan metalik tıkırtı, ileri aşamada güç kaybı
-Alırken kontrol edin
-Motor ısınınca gaz verip bırakın, turbo tarafından tıkırtı gelip gelmediğini dinleyin
-Düşük Emme supaplarında karbon birikmesi 80.000–120.000 km Onarım maliyeti orta
-Belirtiler
-Rölantide düzensizlik, gaza geç tepki, tüketimde artış
-Alırken kontrol edin
-Rölantide titreşimi ve ilk kalkıştaki tepkiyi deneyin
-KAPPA-1.25MPI motorunda · 2
-Orta Triger zinciri uzaması 100.000–200.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi )
+KAPPA-1.25MPI motorunda 2 kayıt
+Orta Triger zinciri uzaması 100.000–200.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada metalik zincir sesi; yoğun kullanılan araçta 100 bin km civarında başlar
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin
-Orta Yüksek kilometrede yağ eksiltme 100.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) autopartswd.com
+Orta Yüksek kilometrede yağ eksiltme 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bakım arasında yağ seviyesi düşer; segman, supap lastiği ya da karter havalandırma valfi kaynaklı
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, egzozda mavimsi duman olup olmadığına bakın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi ) autopartswd.com
+KAPPA-1.0TGDI motorunda 2 kayıt
+Orta Turbo klape aktüatöründe boşluk ve tıkırtı Onarım maliyeti orta Servis ve basın kaynakları
+Belirtiler
+Gaz kesince ya da düşük devirde turbodan metalik tıkırtı, ileri aşamada güç kaybı
+Alırken kontrol edin
+Motor ısınınca gaz verip bırakın, turbo tarafından tıkırtı gelip gelmediğini dinleyin
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) autoscore.pro
+Düşük Emme supaplarında karbon birikmesi 80.000–120.000 km Onarım maliyeti orta Genel teknik bilgi
+Belirtiler
+Rölantide düzensizlik, gaza geç tepki, tüketimde artış
+Alırken kontrol edin
+Rölantide titreşimi ve ilk kalkıştaki tepkiyi deneyin
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: autoscore.pro carchecker.pro ( Hyundai, aynı motor ailesi )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

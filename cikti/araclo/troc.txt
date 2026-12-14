@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/volkswagen-t-roc/kronik-sorunlar
 
-Volkswagen T-Roc Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Volkswagen T-Roc Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Volkswagen T-Roc Kronik Sorunları
-3 nesil · 2 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Volkswagen T-Roc Bilinen Sorunlar
+3 nesil · 2 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Volkswagen T-Roc
 Volkswagen T-Roc genel bakış
@@ -72,99 +73,128 @@ T-Roc 2. nesil 2026– 1.5 eTSI
 T-Roc A1 makyajlı 2022–2026 1.5 TSI
 T-Roc A1 2019–2022 1.5 TSI
 Volkswagen T-Roc Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 16 Değerlendirmeler Dokümanlar
-Volkswagen T-Roc Kronik Sorunları
-16 bilinen sorun · önem sırasıyla · nesle göre
-6 kritik 1 yüksek 5 orta 4 düşük
-T-Roc 2. nesil 2026– 1 T-Roc A1 makyajlı 2022–2026 3 T-Roc A1 2019–2022 8 Tüm nesiller 4
-T-Roc 2. nesil 2026– 1 sorun
-Kritik Rot kolu bağlantı cıvatasının yetersiz sıkılması (geri çağırma) 2026–2026 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 15 Değerlendirmeler Dokümanlar
+Volkswagen T-Roc Bilinen Sorunlar ve Geri Çağırmalar
+11 bilinen sorun · 4 geri çağırma · önem sırasıyla · nesle göre
+5 kritik 1 yüksek 5 orta 4 düşük
+T-Roc 2. nesil 2026– 1 T-Roc A1 makyajlı 2022–2026 3 T-Roc A1 2019–2022 8 Motor ve şanzıman 3
+T-Roc 2. nesil 2026– 1 kayıt
+Kritik Geri çağırma: Rot kolu bağlantı cıvatasının yetersiz sıkılmış olabileceği Yaklaşık üretim dönemi: 2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Rot kolu tekerlek yuvasından gevşeyebilir; direksiyon kısmen ya da tamamen etkisini kaybeder
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; işlem yapılmamış araç onarılana kadar kullanılmamalı
-T-Roc A1 makyajlı 2022–2026 3 sorun
-Kritik Dijital göstergenin açılmaması (yazılım geri çağırması) 2024–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu autohaus.de
+T-Roc A1 makyajlı 2022–2026 3 kayıt
+Kritik Geri çağırma: Yazılım hatası nedeniyle dijital göstergenin açılmayabileceği Yaklaşık üretim dönemi: 2024–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kontak açılınca gösterge kararık kalır; hız, yakıt ve uyarı lambaları görünmez
 Alırken kontrol edin
 Kontağı birkaç kez açıp göstergenin hemen geldiğini görün; yetkili serviste şasi numarasıyla yazılım geri çağırması kaydını sorun
-Kritik Matrix LED farların yanlış ayarlı olması (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: carexpert.com.au vehiclerecalls.gov.au
+Kritik Geri çağırma: Matrix LED farların yanlış ayarlı olabileceği Yaklaşık üretim dönemi: 2024–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kısa far karşıdan gelen sürücüyü kamaştırır ya da yolu yeterince aydınlatmaz
 Alırken kontrol edin
 Farı karanlıkta düz bir duvara tutup yüksekliğe bakın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta Multimedya ekranının donması ya da kendiliğinden yeniden başlaması 2022–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: broomead.com.au vehiclerecalls.gov.au
+Orta Multimedya ekranının donması ya da kendiliğinden yeniden başlaması 2022–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran donar ya da yeniden başlar; telefon bağlantısı kopar
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, telefonu kablosuz ve kablolu bağlayıp deneyin; serviste yazılım sürümünü sorun
-T-Roc A1 2019–2022 8 sorun
-Kritik Önden çarpışma uyarısı ve acil fren sisteminin (Front Assist) yersiz fren yapması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io whocanfixmycar.com
+T-Roc A1 2019–2022 8 kayıt
+Kritik Önden çarpışma uyarısı ve acil fren sisteminin (Front Assist) yersiz fren yapması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Park etmiş araçları ya da yan şeritteki aracı engel sanıp uyarı verir, gereksiz yere frene basar; yağmurda "sensör görüşü yok" uyarısıyla devre dışı kalır
 Alırken kontrol edin
 Bu sistem TR'de bu yıllarda opsiyondu; araçta varsa yoğun trafikte ve yağmurda deneyin, menüdeki hassasiyet ayarını ve ön radar bölgesinde darbe izi olup olmadığını kontrol edin
-Kritik Ön sağ emniyet kemeri sarıcısının arızası (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com bumper.co carwiki.de
+Kritik Geri çağırma: Ön sağ emniyet kemeri sarıcısının arızalanabileceği Yaklaşık üretim dönemi: 2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sert frende kemer kilitlenmeyebilir ya da kemer takılıp sarılmaz
 Alırken kontrol edin
 Kemeri hızlıca çekip kilitlendiğini deneyin; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta Multimedya ekranının donması ya da kendiliğinden yeniden başlaması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Volkswagen yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu au7o.io whocanfixmycar.com
+Orta Multimedya ekranının donması ya da kendiliğinden yeniden başlaması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran tepki vermez ya da kararıp yeniden açılır; navigasyon ve telefon bağlantısı kesilir
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, telefonu bağlayıp ayırın; serviste yazılım güncellemesinin yapılıp yapılmadığını sorun
-Orta Kabine ve stepne yuvasına su girmesi 2019–2021 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io whocanfixmycar.com
+Orta Kabine ve stepne yuvasına su girmesi 2019–2021 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ayak boşluğunda ya da bagaj altında nemli halı, camlarda buğu ve rutubet kokusu; bazen elektrikli aksamda arıza
 Alırken kontrol edin
 Paspasların ve stepne yuvasının altını elle kontrol edin; varsa cam tavanın tahliye kanallarını ve kapı fitillerini inceletin
-Orta Start-stop aküsünün erken zayıflaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io gebrauchtwagenberater.de
+Orta Start-stop aküsünün erken zayıflaması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Akü kısa sürede boşalır, start-stop çalışmaz ya da akü yönetimi uyarısı çıkar; soğukta ilk çalıştırma zorlaşır
 Alırken kontrol edin
 Gösterge menüsünde start-stop durumunu kontrol edin; akünün yaşını ve serviste ölçülen sağlık değerini sorun
-Düşük Fren balatalarının gıcırdaması ve disklerin erken aşınması 25.000–40.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de autodoc.co.uk
+Düşük Fren balatalarının gıcırdaması ve disklerin erken aşınması 25.000–40.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Geri giderken ya da yavaşlarken gıcırtı; disklerde çizik ve paslanma, muayenede fren diski notu
 Alırken kontrol edin
 Disk yüzeyinde çizik ve kenarda çıkıntı olup olmadığına bakın; yavaşça geri giderken frenden ses gelip gelmediğini dinleyin
-Düşük İç mekanda sert plastik aksamın tıkırdaması ve koltuk kumaşının yıpranması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de autodoc.co.uk
+Düşük İç mekanda sert plastik aksamın tıkırdaması ve koltuk kumaşının yıpranması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Torpido ve kapı döşemesinden tıkırtı ve gıcırtı; koltuk kumaşında iplik çıkması
 Alırken kontrol edin
 Bozuk yolda radyo kapalıyken torpido ve kapılardan ses dinleyin; koltuk kenarlarını kontrol edin
-Düşük Boyanın kolay çizilmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io gebrauchtwagenberater.de carwiki.de
+Düşük Boyanın kolay çizilmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Otomatik yıkamadan sonra ince çizikler, kapı yanlarında yüzey pası
 Alırken kontrol edin
 Aracı güneş altında çizik ve boya farkı için dolaşın
-Tüm nesillerde (motor ve şanzıman) 4 sorun
-EA211-1.5eTSI-evo2 motorunda · 1
-Yüksek Geçici çalışmama ve 48 V sistem hata uyarısı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de
+Motor ve şanzıman sorunları 3 kayıt
+EA211-1.5eTSI-evo2 motorunda 1 kayıt
+Yüksek Geçici çalışmama ve 48 V sistem hata uyarısı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor kısa süre çalışmaz, bekleyince düzelir; dur-kalk ve 48 V hafif hibrit uyarıları çıkar
 Alırken kontrol edin
 Birkaç kez soğuk ve sıcak çalıştırın; serviste 48 V ve 12 V akü kayıtlarını okutun
-EA211-1.5TSI-evo motorunda · 1
-Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carchecker.pro
+EA211-1.5TSI-evo motorunda 1 kayıt
+Düşük Soğukta düşük devirde silkeleme Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk motorla kalkışta ve yavaş seyirde kesik kesik çekiş, sarsıntı
 Alırken kontrol edin
 Soğuk motorla yavaş kalkış yapın; motor yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-7 ileri DSG şanzımanında · 2
-Kritik Mekatronik ünitesi (şanzıman beyni) arızası 2008–2013 Onarım maliyeti yüksek
-Belirtiler
-Vites boşa düşer, araç yürümez ya da çekiş kesilir, şanzıman uyarı lambası yanar
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla mekatronik değişimi ve şanzıman yağı kampanyası kaydını sorun; dur-kalk trafikte deneyin
-Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dev.honestjohn.co.uk autoscore.pro mymotorlist.com kfz-dietrich.com
+7 ileri DSG (DQ200) şanzımanında 1 kayıt
+Orta Kuru kavramanın titremesi ve erken aşınması 80.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme ve vuruntu, birinci ile ikinci vites arasında sarsıntı; şehir içinde kavrama erken biter
 Alırken kontrol edin
 Yokuşta ve dur-kalk trafikte birkaç kez kalkış yapın, titreme ve tıkırtı olup olmadığına bakın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com au7o.io gebrauchtwagenberater.de
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

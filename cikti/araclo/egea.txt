@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/fiat-egea/kronik-sorunlar
 
-Fiat Egea Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Fiat Egea Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Fiat Egea Kronik Sorunları
-2 nesil · 8 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Fiat Egea Bilinen Sorunlar
+2 nesil · 8 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Fiat Egea
 Fiat Egea genel bakış
@@ -81,190 +82,263 @@ Egea 2015–2020 1.4 Fire 95
 Fiat Egea ailesi
 Fiat Egea Cross
 Fiat Egea Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 34 Değerlendirmeler Dokümanlar
-Fiat Egea Kronik Sorunları
-34 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 34 Değerlendirmeler Dokümanlar
+Fiat Egea Bilinen Sorunlar ve Geri Çağırmalar
+29 bilinen sorun · 5 geri çağırma · önem sırasıyla · nesle göre
 4 kritik 8 yüksek 19 orta 3 düşük
-Egea (makyajlı) 2021– 4 Egea 2015–2020 7 Tüm nesiller 23
-Egea (makyajlı) 2021– 4 sorun
-Kritik Hava yastığı beyninde yazılım hatası (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Egea (makyajlı) 2021– 4 Egea 2015–2020 7 Motor ve şanzıman 23
+Egea (makyajlı) 2021– 4 kayıt
+Kritik Geri çağırma: Hava yastığı beyninde yazılım hatası olabileceği Yaklaşık üretim dönemi: 2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hızlı art arda motor çalıştırıp durdurmada hava yastığı sistemi devreye girmeyebilir; çoğu zaman belirti vermez
 Alırken kontrol edin
 2020 sonu ve 2021 başı üretimlerde yetkili serviste şasi numarasıyla hava yastığı yazılım güncellemesinin yapıldığını teyit ettirin
-Kritik Üretim hatalı jantlarda yorulma çatlağı (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Fiat yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de car-recalls.eu carwiki.de
+Kritik Geri çağırma: Üretim hatası nedeniyle jantlarda yorulma çatlağı oluşabileceği Yaklaşık üretim dönemi: 2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Jantta çatlak oluşabilir; ileri aşamada jant kırılır ve yol tutuş bozulur
 Alırken kontrol edin
 2021 üretimlerde yetkili serviste şasi numarasıyla jant geri çağırmasının araca uygulanıp uygulanmadığını sorun; jantların iç yüzünde çatlak arayın
-Orta 10,25 inç multimedya ekranının kararması ve kendiliğinden yeniden başlaması 2021– Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Fiat yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de
+Orta 10,25 inç multimedya ekranının kararması ve kendiliğinden yeniden başlaması 2021– Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Ekran ses verirken görüntü vermez ya da sürekli kapanıp açılır; dokunmatik tepki vermez, Android Auto bağlanmaz, ayarlar kendiliğinden sıfırlanır, geri görüş kamerası gri ekranda kalır
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, telefon yansıtmayı ve geri görüş kamerasını birkaç kez deneyin; serviste yazılım güncellemesi yapılıp yapılmadığını sorun
-Orta Sürüş destek sistemlerinin kendiliğinden devre dışı kalması 2021– Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com webtekno.com
+Orta Sürüş destek sistemlerinin kendiliğinden devre dışı kalması 2021– Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Yolda şerit, çarpışma uyarısı ve yokuş kalkış desteği gibi sistemler için devre dışı uyarısı çıkar, ayarlar sıfırlanır; kontak kapatıp açınca çoğu zaman düzelir
 Alırken kontrol edin
 Uzun deneme sürüşünde göstergede sürüş destek uyarısı çıkıp çıkmadığını izleyin, arıza kayıtlarını okutun
-Egea 2015–2020 7 sorun
-Kritik Sürücü hava yastığı kablosunun direksiyonda aşınması (geri çağırma) 2015–2016 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com carwiki.de
+Egea 2015–2020 7 kayıt
+Kritik Geri çağırma: Sürücü hava yastığı kablosunun direksiyonda aşınabileceği Yaklaşık üretim dönemi: 2015–2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyondaki hava yastığı kablosu kelepçeye sürtünerek aşınır; kısa devre olursa hava yastığı istemsiz açılabilir ya da arıza lambası yanar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla hava yastığı kablo geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Sürücü hava yastığı şişiricisinin uygunsuz olması (geri çağırma) 2016–2017 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Fiat yetkili servisinden öğrenin.
+Kaynaklar: forum.donanimhaber.com gebrauchtwagenberater.de car-recalls.eu
+Kritik Geri çağırma: Sürücü hava yastığı şişiricisinin uygunsuz olabileceği Yaklaşık üretim dönemi: 2016–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kaza anında sürücü hava yastığı doğru açılmayabilir
 Alırken kontrol edin
 2016 sonu ve 2017 başı üretimlerde yetkili servise şasi numarasıyla hava yastığı geri çağırma kaydını sorgulatın
-Yüksek Akünün erken bitmesi ve akü şasi bağlantısının gevşemesiyle toplu elektrik arızası 2016–2020 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Fiat yetkili servisinden öğrenin.
+Kaynaklar: carwiki.de carchecker.pro
+Yüksek Akünün erken bitmesi ve akü şasi bağlantısının gevşemesiyle toplu elektrik arızası 2016–2020 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Araç çalışmaz ya da yolda ESP, yokuş kalkış desteği, park sensörü ve direksiyon uyarıları birlikte yanar; direksiyon ağırlaşır, camlar ve ekran devre dışı kalabilir
 Alırken kontrol edin
 Aküyü test cihazıyla ölçtürün, akünün eksi kutup ve şasi kablosunun sıkılığına ve oksitlenmesine bakın
-Orta Ön takımdan takırtı: salıncak burcu, amortisör, rot başı ve viraj demiri bağlantı çubuklarının erken aşınması 60.000 km sonrası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de forum.donanimhaber.com sikayetvar.com sikayetvar.com
+Orta Ön takımdan takırtı: salıncak burcu, amortisör, rot başı ve viraj demiri bağlantı çubuklarının erken aşınması 60.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ve kasislerde önden tok vuruntu ve takırtı, direksiyonda boşluk; muayenede rot başı ve bağlantı çubuğu boşluğu çıkar
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp önden gelen sesleri dinleyin; lifte kaldırıp rot başı, salıncak burçları ve viraj demiri bağlantı çubuklarındaki boşluğa baktırın
-Orta Multimedya ekranında Bluetooth kopması, donma ve geri görüş kamerasının açılmaması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: arabalar.com.tr carwiki.de gebrauchtwagenberater.de carchecker.pro
+Orta Multimedya ekranında Bluetooth kopması, donma ve geri görüş kamerasının açılmaması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Telefon eşleşir ama ses aktarılmaz ya da bağlantı kopar; ekran donar veya kendiliğinden yeniden başlar, geri vitese takınca kamera görüntüsü gelmez ya da siyah kalır
 Alırken kontrol edin
 Telefonu eşleştirip 15 dakika müzik çalın, geri vitese birkaç kez takıp kamerayı deneyin; serviste yazılım sürümünü sorun
-Orta Elektrikli cam mekanizmasının plastik kızaklarının kırılması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: webtekno.com fiatforum.com fiatforum.com
+Orta Elektrikli cam mekanizmasının plastik kızaklarının kırılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Cam yavaş ya da sarsılarak iner çıkar, motor çalışır ama cam hareket etmez ya da cam kapının içine düşer; en çok sürücü kapısında
 Alırken kontrol edin
 Dört camı birkaç kez tam açıp kapatın; yavaşlama, takılma ya da hırıltı sesi olup olmadığını dinleyin
-Düşük Merkezi kilit motorunun ya da kapı geçiş kablolarının arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro carwiki.de fiatforum.com
+Düşük Merkezi kilit motorunun ya da kapı geçiş kablolarının arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bir kapı kumandayla kilitlenmez ya da açılmaz; çoğunlukla sürücü kapısında, kapı menteşe bölgesindeki kablolar kopar
 Alırken kontrol edin
 Kumanda ve iç düğmeyle birkaç kez kilitleyip açın, her kapının tepki verdiğini kontrol edin
-Tüm nesillerde (motor ve şanzıman) 23 sorun
-SDE-1.3MJ motorunda · 5
-Yüksek Partikül filtresi tıkanması ve yağa yakıt karışması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro carwiki.de
+Motor ve şanzıman sorunları 23 kayıt
+SDE-1.3MJ motorunda 5 kayıt
+Yüksek Partikül filtresi tıkanması ve yağa yakıt karışması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi uyarısı, kısıtlı mod, yağ seviyesi yükselir; en kötü durumda motor kendi yağıyla devirlenir
 Alırken kontrol edin
 Yağ çubuğunda fazla yağ ve mazot kokusu arayın; yalnız kısa şehir içi kullanılmış araçtan kaçının
-Yüksek Triger zinciri ve gergisinin uzaması 100.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dev.honestjohn.co.uk ( Opel, aynı motor ailesi ) catmag.co.uk ( Opel, aynı motor ailesi ) fiches-auto.fr autokarma.pl
+Yüksek Triger zinciri ve gergisinin uzaması 100.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada şakırtı; zincir atlarsa supap hasarı
 Alırken kontrol edin
 Soğuk çalıştırmada ilk saniyeleri dinleyin; yağ değişim kayıtlarını (en fazla 15 bin km aralık) isteyin
-Yüksek Turbo arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl mymotorlist.com ( Opel, aynı motor ailesi )
+Yüksek Turbo arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kısıtlı mod, duman, intercooler hortumlarında yağ
 Alırken kontrol edin
 Turbo milinde boşluk ve emişte yağ olup olmadığına baktırın
-Orta EGR valfi tıkanması 100.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr auto-swiat.pl forum.donanimhaber.com
+Orta EGR valfi tıkanması 100.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, rölanti dalgalanır, çalıştıktan hemen sonra stop edebilir
 Alırken kontrol edin
 Rölantiyi ve sert hızlanmayı deneyin, arıza kayıtlarını okutun
-Orta Enjektör arızası 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr arabalar.com.tr mymotorlist.com ( Opel, aynı motor ailesi ) autokarma.pl
+Orta Enjektör arızası 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğukta düzensiz rölanti, siyah duman, güç kaybı
 Alırken kontrol edin
 Enjektör düzeltme değerlerini cihazla okutun
-GSE-1.5T4-MHEV motorunda · 3
-Yüksek 48V hibrit bataryada aşırı ısınma riski (geri çağırma) 2022–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autokarma.pl
+GSE-1.5T4-MHEV motorunda 3 kayıt
+Yüksek Geri çağırma: 48V hibrit bataryada aşırı ısınma riski Yaklaşık üretim dönemi: 2022–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Batarya basınç valfi arızası nedeniyle aşırı ısınma riski
 Alırken kontrol edin
 Kasım 2022 – Mayıs 2023 üretimlerde geri çağırma işleminin yapıldığını yetkili servise şasiden sorgulatın
-Orta Hibrit geçişlerinde ve vites küçültmede vuruntu 2022– Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Fiat yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu sikayetvar.com
+Orta Hibrit geçişlerinde ve vites küçültmede vuruntu 2022– Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Elektrikten benzine geçişte ve yavaşlarken sarsıntı, istenmeyen vites düşürme
 Alırken kontrol edin
 Dur-kalk trafikte ve yokuşta yavaşlayıp hızlanarak geçişleri deneyin; yazılım güncellemesi yapılmış mı sorun
-Orta Hibrit sistemin devre dışı kalması, elektrikli su pompası arızası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com forum.quattroruote.it alvolante.it
+Orta Hibrit sistemin devre dışı kalması, elektrikli su pompası arızası Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Hibrit sistem uyarısı, elektrikli sürüş devreden çıkar, akü boşalır
-MJT-1.6 motorunda · 4
-Yüksek Triger kayışı gergisi ve devirdaim arızası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com sikayetvar.com alvolante.it
+MJT-1.6 motorunda 4 kayıt
+Yüksek Triger kayışı gergisi ve devirdaim arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gergi ve makaralardan ses, devirdaimden sızıntı; kayış koparsa motor hasarı
 Alırken kontrol edin
 Triger seti, gergi ve devirdaim değişim faturasını isteyin; 100 bin km civarında yenileyin
-Orta EGR soğutucusu ve termostat yuvasından antifriz kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr auto-swiat.pl autocentrum.pl
+Orta EGR soğutucusu ve termostat yuvasından antifriz kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Antifriz yavaşça eksilir, çoğu zaman uyarı vermeden; genleşme kabında yağ görülebilir
 Alırken kontrol edin
 Antifriz seviyesini ve EGR soğutucusu çevresinde kalıntı olup olmadığını kontrol edin
-Orta Kısa yol kullanımında partikül filtresi tıkanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr auto-swiat.pl carchecker.pro ( Jeep, aynı motor ailesi )
+Orta Kısa yol kullanımında partikül filtresi tıkanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi yükselir, yakıt tüketimi artar, güç kaybı ve uyarı lambası
 Alırken kontrol edin
 Yağ seviyesini ve kurum doluluğunu cihazla okutun; kullanım profilini sorun
-Orta EGR valfi tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl auto-swiat.pl carchecker.pro
+Orta EGR valfi tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, rölanti dalgalanır, arıza lambası yanar
 Alırken kontrol edin
 Arıza kayıtlarını okutun
-GSE-1.0T3 motorunda · 2
-Orta Yağ eksiltme, yağ seviyesinin hızla düşmesi 3.000 km sonrası 2021–2022 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl carchecker.pro fiches-auto.fr
+GSE-1.0T3 motorunda 2 kayıt
+Orta Yağ eksiltme, yağ seviyesinin hızla düşmesi 3.000 km sonrası 2021–2022 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ uyarı lambası yanar, çubukta seviye bakım aralığından önce düşer
 Alırken kontrol edin
 Yağ çubuğuna bakın, servis kayıtlarında ara yağ ekleme ya da yağ pompası işlemi var mı sorun
-Orta Zincir gergisi arızası, zincirin atlaması (nadir) 45.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: alvolante.it autotest.com.ar garagem360.com.br
+Orta Zincir gergisi arızası, zincirin atlaması (nadir) 45.000 km sonrası Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada şakırtı, çalışma düzensizliği; atlarsa motor hasarı
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyelerdeki sesi dinleyin; doğru şartnameli yağ kullanılmış mı sorun
-FIRE-1.4 motorunda · 3
-Orta Yağ eksiltme Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: alvolante.it fiatforum.com fiatforum.com
+FIRE-1.4 motorunda 3 kayıt
+Orta Yağ eksiltme Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Yağ seviyesi iki bakım arasında minimumun altına iner; serviste çoğunlukla yalnız yağ eklenir
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, sahibinden iki bakım arası ne kadar yağ eklendiğini sorun
-Orta LPG'de supap ayarı ihmalinde supap ve supap yuvası aşınması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: sikayetvar.com forum.donanimhaber.com forum.donanimarsivi.com webtekno.com
+Orta LPG'de supap ayarı ihmalinde supap ve supap yuvası aşınması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 LPG'de tekleme, güç kaybı ve düzensiz rölanti
 Alırken kontrol edin
 LPG'li araçta supap ayarının ne zaman yapıldığını sorun; soğuk motorda teklemeyi dinleyin
-Düşük Ateşleme bobini ve buji arızası Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: webtekno.com fiatforum.com
+Düşük Ateşleme bobini ve buji arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, çekiş düşer, arıza lambası yanabilir
 Alırken kontrol edin
 Rölantide ve yokuşta motorun düzgün çalıştığını kontrol edin
-Fiat-1.4-TJet motorunda · 4
-Orta Turbo gövdesi ve egzoz manifoldu çatlaması 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: webtekno.com oficinabrasil.com.br
+Fiat-1.4-TJet motorunda 4 kayıt
+Orta Turbo gövdesi ve egzoz manifoldu çatlaması 80.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, hızlanırken ıslık sesi, egzozdan duman
 Alırken kontrol edin
 Yük altında hızlanırken ıslık ve tıslama dinleyin; turbonun sıcak tarafına baktırın
-Orta Turbo atık gaz klapesi kumandasının takılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl autocentrum.pl mymotorlist.com
+Orta Turbo atık gaz klapesi kumandasının takılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor arıza lambası yanar, turbo basıncı ve çekiş düşer
 Alırken kontrol edin
 Arıza kodlarını okutun, yolda turbo basıncını cihazla izletin
-Orta Radyatör ve termostat borusundan soğutma suyu kaçağı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com
+Orta Radyatör ve termostat borusundan soğutma suyu kaçağı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu seviyesi düşer, araç altında sızıntı, hararet
 Alırken kontrol edin
 Soğutma suyu seviyesine ve radyatör çevresinde kuruyan su izine bakın
-Düşük Karter havalandırma (yağ ayırıcı) zarının yırtılması 60.000–100.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl autocentrum.pl
+Düşük Karter havalandırma (yağ ayırıcı) zarının yırtılması 60.000–100.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ eksilir, emme borularında yağ görülür, çekiş azalır
 Alırken kontrol edin
 Yağ seviyesini ve turbo emme hortumlarında yağ olup olmadığını kontrol edin
-6 ileri DCT şanzımanında · 2
-Yüksek Kuru kavrama aşınması ve kalkışta titreme 40.000–120.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com fiatforum.com
+6 ileri DCT şanzımanında 2 kayıt
+Yüksek Kuru kavrama aşınması ve kalkışta titreme 40.000–120.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kalkışta titreme, düşük hızda tereddüt ve kavrama kayması
 Alırken kontrol edin
 Dur-kalk trafikte ve yokuşta kalkış deneyin; kavrama aşınma değerini cihazla okutun
-Yüksek Hidrolik ünite ve şanzıman beyni arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gearsmagazine.com carchecker.pro ( Jeep, aynı şanzıman ) forum.donanimhaber.com
+Yüksek Hidrolik ünite ve şanzıman beyni arızası Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Şanzıman arıza uyarısı, boşta ya da tek viteste kalma, trafikte aşırı ısınma uyarısı
 Alırken kontrol edin
 Uzun ve sıcak deneme sürüşü yapın, şanzıman beynindeki arıza kayıtlarını okutun, hidrolik kaçağına bakın
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gearsmagazine.com service4service.co.uk fiatforum.com fiat500owners.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

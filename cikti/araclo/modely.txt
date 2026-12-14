@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar
 
-Tesla Model Y Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Tesla Model Y Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Tesla Model Y Kronik Sorunları
-2 nesil · 4 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Tesla Model Y Bilinen Sorunlar
+2 nesil · 4 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Tesla Model Y
 Tesla Model Y genel bakış
@@ -76,76 +77,103 @@ Model Y Elektrikli 2023–2025 RWD
 Long Range AWD
 Performance
 Tesla Model Y Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 12 Değerlendirmeler Dokümanlar
-Tesla Model Y Kronik Sorunları
-12 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 12 Değerlendirmeler Dokümanlar
+Tesla Model Y Bilinen Sorunlar ve Geri Çağırmalar
+9 bilinen sorun · 3 geri çağırma · önem sırasıyla · nesle göre
 4 kritik 4 yüksek 2 orta 2 düşük
 Model Y (Juniper) 2025– 2 Model Y 2023–2025 10
-Model Y (Juniper) 2025– 2 sorun
-Neslin tamamında · 1
-Orta Geri vites lambasının yanmaması (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Model Y (Juniper) 2025– 2 kayıt
+Neslin tamamında 1 kayıt
+Orta Geri çağırma: Geri vites lambasının yanmayabileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Geri vitese takınca arka tampondaki geri vites lambaları yanmaz; arkadaki sürücü ve yayalar aracın geri geldiğini fark etmeyebilir
 Alırken kontrol edin
 Geri vitese takıp arkadan lambalara bakın; şasi numarasıyla geri çağırma kaydını sorun. 6 Şubat - 26 Temmuz 2025 arası üretilen araçlar kapsamda
-Long Range AWD motorunda · 1
-Düşük Ön frenlerin soğuk ve nemli havada ötmesi 2025–2026 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Tesla yetkili servisinden öğrenin.
+Kaynaklar: tesla.com driveteslacanada.ca motcost-7su.pages.dev
+Long Range AWD motorunda 1 kayıt
+Düşük Ön frenlerin soğuk ve nemli havada ötmesi 2025–2026 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soğuk ya da nemli havada frene basınca önden tiz bir ses gelir; Tesla önce normal dedi, sonra servis bülteniyle Berlin üretimi çift motorlu araçlarda ön diskleri değiştirmeye başladı
 Alırken kontrol edin
 Sabah soğukken ya da yağmurdan sonra birkaç yavaş fren yapıp ses dinleyin; servis kaydında ön disk değişimi yapılıp yapılmadığını sorun
-Model Y 2023–2025 10 sorun
-Kritik Elektrikli direksiyonun soğukta takılması ya da yardımın kesilmesi (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: thebrakereport.com driveteslacanada.ca elektroquatsch.de
+Model Y 2023–2025 10 kayıt
+Kritik Geri çağırma: Elektrikli direksiyonun soğukta takılabileceği ya da yardımın kesilebileceği Yaklaşık üretim dönemi: 2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Soğuk havada direksiyon tırtıklı, sert ve takılır gibi döner; bazı 2023 üretimi araçlarda durup yeniden hareket ederken direksiyon yardımı kesilir, direksiyon ağırlaşır
 Alırken kontrol edin
 Tesla'nın şasi numarasıyla geri çağırma sorgusunda direksiyon yazılımı kampanyalarının yapıldığını görün; test sürüşünde dur-kalk yapıp düşük hızda direksiyonu tam çevirin
-Kritik Fren borularında korozyon (geri çağırma) 2024–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Tesla yetkili servisinden öğrenin.
+Kaynaklar: tesla.com tesla.com auto-motor-und-sport.de car-recalls.eu
+Kritik Geri çağırma: Fren borularında korozyon olabileceği Yaklaşık üretim dönemi: 2024–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren hidroliği kirlenir, fren borularında pas oluşur; uzun vadede fren performansı düşebilir. Berlin fabrikasında üretilen 2024-2025 araçları kapsar
 Alırken kontrol edin
 Şasi numarasıyla geri çağırma kaydını sorun; fren hidroliği değişimi ve boru kontrolünün yapıldığını servis kaydında görün
-Kritik Sürücü destek sisteminde sebepsiz fren (hayalet frenleme) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Tesla yetkili servisinden öğrenin.
+Kaynaklar: paultan.org tparts.com
+Kritik Sürücü destek sisteminde sebepsiz fren (hayalet frenleme) Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Otomatik hız sabitleyici ya da Autopilot açıkken, önde engel yokken araç aniden sert fren yapar; arkadan çarpma riski doğar
 Alırken kontrol edin
 Otoyolda hız sabitleyiciyle 20-30 dakika sürün; yazılımın güncel olduğunu ekrandan kontrol edin
-Kritik Ön alt yan bağlantı kolunun yerinden çıkması 2023–2023 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: tff-forum.de autohaus.de autoreliabilityindex.com
+Kritik Ön alt yan bağlantı kolunun yerinden çıkması 2023 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Önce düşük hızda dönüşlerde gıcırtı duyulabilir; çoğu zaman uyarı olmadan ön tekerleği taşıyan alt kol bağlantısından ayrılır, direksiyon hâkimiyeti kaybolur ve araç çekiciyle taşınır. ABD'de 2021-2023 araçlar için soruşturma açıldı
 Alırken kontrol edin
 Ön alt kolların gövde bağlantı cıvatalarını ve burçlarını lifte kaldırıp kontrol ettirin; şasi numarasıyla geri çağırma kaydını sorun
-Yüksek Ön üst salıncak rotili ve burçlarının erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) vehicleflaws.com auto123.com
+Yüksek Ön üst salıncak rotili ve burçlarının erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Düşük hızda dönerken, park ederken ve rampadan geçerken önden gıcırtı ya da tıkırtı gelir; ilerleyince direksiyonda boşluk ve düzensiz lastik aşınması görülür. Almanya'daki ilk muayenede en sık bulunan kusurdur
 Alırken kontrol edin
 Direksiyonu dururken ve yürür halde sağa sola tam çevirip ses dinleyin; kasisli yolda yavaş sürün; lastiklerin iç kenarına bakın ve ön düzende salıncak boşluğunu bağımsız serviste kontrol ettirin
-Yüksek Fren disklerinin paslanması ve yüzeyinin bozulması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: adac.de pressroom.consumerreports.org ( ABD pazarı verisi ) bgr.com notebookcheck.com
+Yüksek Fren disklerinin paslanması ve yüzeyinin bozulması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rejeneratif frenleme yüzünden mekanik frenler az kullanılır; diskler paslanır, frenlemede titreşim ya da sürtünme sesi olur, fren gücü düşer. Muayenede sık kusur sebebidir
 Alırken kontrol edin
 Jantların arasından disk yüzeyine bakın: kenarlarda pas halkası, oyuk ya da çizgi olmamalı; test sürüşünde birkaç kez sert fren yapın; disk ve balataları serviste ölçtürün
-Yüksek Isı pompasının soğukta çalışmaması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: adac.de tuvsud.com elektroauto-news.net
+Yüksek Isı pompasının soğukta çalışmaması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kışın kalorifer açıkken kabine soğuk hava gelir, ekranda klima sistemi uyarısı çıkar, camlar buğulanır ya da buzlanır; bazı araçlarda kompresör ya da ısı pompası valfi değişir
 Alırken kontrol edin
 Soğuk havada aracı soğukken çalıştırıp kaloriferin 5-10 dakikada ısındığını görün; servis kayıtlarında klima kompresörü ya da ısı pompası değişimi olup olmadığını sorun
-Yüksek Otonom sürüş bilgisayarında (HW4) kısa devre: geri görüş kamerasının kaybı 2023–2024 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: teslabs.de recharged.com electrek.co
+Yüksek Otonom sürüş bilgisayarında (HW4) kısa devre: geri görüş kamerasının kaybı 2023–2024 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Araç açılırken bilgisayar kartında kısa devre olur; geri görüş kamerası görüntü vermez, bazı araçlarda ekran, navigasyon ve sürücü destek sistemleri de çalışmaz
 Alırken kontrol edin
 Geri vitese takıp kameranın hemen açıldığını görün; şasi numarasıyla geri çağırma kaydını ve bilgisayar değişimi yapılıp yapılmadığını sorun
-Orta Bagaj kapağından bagaja su girmesi 2023–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: tesla.com kbb.com shop4tesla.com
+Orta Bagaj kapağından bagaja su girmesi 2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağmurdan ya da yıkamadan sonra bagaj fitillerinde su, alt bagaj bölmesinde birikinti ve halıda ıslaklık görülür; sebep bagaj kapağı ve stop lambası contalarındaki eksik sızdırmazlık
 Alırken kontrol edin
 Alt bagaj bölmesinin kapağını kaldırıp ıslaklık, su lekesi ve koku arayın; stop lambalarının içinde buğu olup olmadığına bakın
-Düşük İç mekânda gıcırtı ve tıkırtılar Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) insideevs.com tff-forum.de
+Düşük İç mekânda gıcırtı ve tıkırtılar Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda arka koltuk, bagaj kapağı, kapı ve torpido çevresinden tıkırtı ve gıcırtı gelir; birkaç bin kilometrede başlayabilir
 Alırken kontrol edin
 Bagajı boşaltıp bozuk yolda radyo kapalıyken sürün; arka koltuğu ve bagaj kapağını dinleyin
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: recharged.com tff-forum.de teslamotorsclub.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/volkswagen-id.4/kronik-sorunlar
 
-Volkswagen ID.4 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Volkswagen ID.4 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,17 +64,17 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Volkswagen ID.4 Kronik Sorunları
+Volkswagen ID.4 Bilinen Sorunlar
 Detaylar, kullanıcı değerlendirmeleri ve dokümanlar
 Model
 Volkswagen ID.4
 Volkswagen ID.4 genel bakış
 Volkswagen ID.4 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar Değerlendirmeler Dokümanlar
-Volkswagen ID.4 Kronik Sorunları
+Detaylar Bilinen Sorunlar Değerlendirmeler Dokümanlar
+Volkswagen ID.4 Bilinen Sorunlar ve Geri Çağırmalar
 Kayıtlı sorun yok
-Bu araç için onaylanmış kronik sorun kaydı henüz yok.
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Bu araç için onaylanmış sorun ya da geri çağırma kaydı henüz yok.
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

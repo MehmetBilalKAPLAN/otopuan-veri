@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/mini-cooper/kronik-sorunlar
 
-Mini Cooper Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Mini Cooper Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Mini Cooper Kronik Sorunları
-3 nesil · 4 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Mini Cooper Bilinen Sorunlar
+3 nesil · 4 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Mini Cooper
 Mini Cooper genel bakış
@@ -80,170 +81,232 @@ Mini Cooper ailesi
 Mini Cooper Clubman
 Mini Cooper Electric
 Mini Cooper Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 29 Değerlendirmeler Dokümanlar
-Mini Cooper Kronik Sorunları
-29 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 29 Değerlendirmeler Dokümanlar
+Mini Cooper Bilinen Sorunlar ve Geri Çağırmalar
+25 bilinen sorun · 4 geri çağırma · önem sırasıyla · nesle göre
 4 kritik 3 yüksek 16 orta 6 düşük
-Mini F66 2024– 3 Mini F56 (makyajlı) 2018–2024 5 Mini F56 2014–2018 8 Tüm nesiller 13
-Mini F66 2024– 3 sorun
-Kritik Entegre fren ünitesi geri çağırması 2024–2024 Onarım maliyeti düşük
+Mini F66 2024– 3 Mini F56 (makyajlı) 2018–2024 5 Mini F56 2014–2018 8 Motor ve şanzıman 13
+Mini F66 2024– 3 kayıt
+Kritik Geri çağırma: Entegre fren ünitesinin arızalanabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren güçlendirmesini, ABS'yi ve denge kontrolünü tek gövdede toplayan fren ünitesinin elektroniği arızalanabilir; fren pedalı birden sertleşir, daha çok basmak gerekir, ABS ve denge kontrolü devre dışı kalabilir. Frenler mekanik olarak çalışmaya devam eder
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla entegre fren sistemi geri çağırmasının yapılıp yapılmadığını sorun; göstergede fren ya da denge kontrolü uyarısı olmamalı
-Kritik Ön emniyet kemeri makarası geri çağırması 2025–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mini yetkili servisinden öğrenin.
+Kaynaklar: autocar.co.uk connexionfrance.com fleetnews.co.uk
+Kritik Geri çağırma: Ön emniyet kemeri makarasının kusurlu olabileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü bir şey fark etmez. Üretimde ön emniyet kemeri makaralarındaki burulma çubuğu hasar görmüş olabilir; kemer çarpışmada yolcuyu doğru tutmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun
-Orta Yuvarlak multimedya ekranının yazılım hataları 2024–2026 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mini yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwhere.com
+Orta Yuvarlak multimedya ekranının yazılım hataları 2024–2026 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Multimedya kendi kendine yeniden başlar, geç açılır; navigasyon, Bluetooth, ses ve sesli komut ara ara çalışmaz, bazı ekranlar ve uygulamalar görünmez; güncelleme sonrası telefon otomatik bağlanmayabilir. Çözümü aracın tüm yazılımının güncellenmesidir
 Alırken kontrol edin
 Telefonu bağlayıp 15 dakika navigasyon, müzik ve sesli komut kullanın; aracın yazılım sürümünü ve son güncellemenin yapılıp yapılmadığını serviste sorun
-Mini F56 (makyajlı) 2018–2024 5 sorun
-Neslin tamamında · 4
-Orta Klima yoğuşma suyu tahliyesinden ayak boşluğuna su girmesi 2018–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) autoexpress.co.uk
+Mini F56 (makyajlı) 2018–2024 5 kayıt
+Neslin tamamında 4 kayıt
+Orta Klima yoğuşma suyu tahliyesinden ayak boşluğuna su girmesi 2018–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön ayak boşluğu halısı ıslanır, içeride rutubet ve küf kokusu olur; klima çalıştıkça artar. Klima ünitesinin altındaki yoğuşma suyu hortumunun contası ezilir ya da yerinden çıkar ve su kabine akar
 Alırken kontrol edin
 Ön ayak boşluklarında halıyı bastırıp nem olup olmadığına bakın, küf kokusuna dikkat edin; klima çalıştıktan sonra ıslanıyorsa tahliye hortumu kontrol ettirilmeli
-Orta Apple CarPlay / Android Auto bağlantısının kopması 2018–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) hella.com
+Orta Apple CarPlay / Android Auto bağlantısının kopması 2018–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Telefon bağlantısı ara ara kopar, CarPlay açılmaz ya da donar, Bluetooth yeniden bağlanmaz; navigasyon ve multimedya yavaşlar, bazen sistem yeniden başlar. Çoğu zaman yazılım güncellemesi ya da yeniden başlatma düzeltir
 Alırken kontrol edin
 Telefonu bağlayıp 15 dakika CarPlay ya da Android Auto ile navigasyon ve müzik kullanın; yazılım sürümünü serviste sorun
-Orta Ön salıncak burçlarının aşınıp ses yapması 100.000–160.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: redriven.com recharged.com fastcar.co.uk
+Orta Ön salıncak burçlarının aşınıp ses yapması 100.000–160.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yaşla birlikte ön takımdan kasiste ve bozuk yolda tok ses ya da gıcırtı gelir; arka amortisör takozları da çatlayabilir
 Alırken kontrol edin
 Kasis ve bozuk yoldan yavaşça geçip ön taraftan ses dinleyin; burç ve takozları lift üstünde kontrol ettirin
-Düşük Kapı fitilinin orta direkte boyayı aşındırması 2018–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: motoringfile.com openlaborproject.com
+Düşük Kapı fitilinin orta direkte boyayı aşındırması 2018–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kapı fitili orta direğin alt kısmında boyaya sürtünür, boya incelir ve metal görünür; bakımsız kalırsa paslanma başlar
 Alırken kontrol edin
 Kapıları açıp orta direğin alt kısmında ve kapı kenarlarında boya aşınmasına bakın
-Cabrio gövdesinde · 1
-Orta Elektrikli kumaş tavanın yarıda kalması ya da kapanmaması 2018–2024 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: redriven.com fastcar.co.uk
+Cabrio gövdesinde 1 kayıt
+Orta Elektrikli kumaş tavanın yarıda kalması ya da kapanmaması 2018–2024 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tavan kapanmaz, yarıda durur ya da yerine tam oturmaz ve su alır; göstergede tavan güvenli değil uyarısı çıkar. Neden çoğu zaman konum sensörü, tavan beyni ya da mekanizmadır; onarımı pahalıdır
 Alırken kontrol edin
 Tavanı birkaç kez tam açıp kapatın, her seferinde uyarı çıkmadan bitmeli; tavanın kenarlarında ve iç döşemede su izi arayın
-Mini F56 2014–2018 8 sorun
-Neslin tamamında · 7
-Kritik Ön yolcu hava yastığı geri çağırması 2014–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: redriven.com carhoodsnorthern.co.uk go-parts.com
+Mini F56 2014–2018 8 kayıt
+Neslin tamamında 7 kayıt
+Kritik Geri çağırma: Ön yolcu hava yastığının gerektiğinde doğru açılmayabileceği Yaklaşık üretim dönemi: 2014–2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü bir şey fark etmez. Üretim hatası yüzünden ön yolcu hava yastığı düşük hızlı çarpışmada doğru açılmayabilir; ayrıca koltuk minderi değişmiş araçlarda yolcu algılama minderi yanlış programlanmış olabilir ve hava yastığı gerektiğinde devreye girmeyebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ön yolcu hava yastığı ve yolcu algılama minderi geri çağırmalarının yapılıp yapılmadığını sorun
-Orta Klima yoğuşma suyu tahliyesinden ayak boşluğuna su girmesi 2014–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mini yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi )
+Orta Klima yoğuşma suyu tahliyesinden ayak boşluğuna su girmesi 2014–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön ayak boşluğu halısı ıslanır, içeride rutubet ve küf kokusu olur; klima çalıştıkça artar. Klima ünitesinin altındaki yoğuşma suyu hortumunun contası ezilir, hortum ısı kalkanına dayanır ya da yerinden çıkar ve su dışarı yerine kabine akar
 Alırken kontrol edin
 Ön ayak boşluklarında halıyı bastırıp nem olup olmadığına bakın, küf kokusuna dikkat edin; yağmurdan sonra değil klima çalıştıktan sonra ıslanıyorsa tahliye hortumu kontrol ettirilmeli
-Orta Ön salıncak burçlarından ses gelmesi 2014–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) hella.com
+Orta Ön salıncak burçlarından ses gelmesi 2014–2016 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda, kasiste ve hemzemin geçitte ön takımdan çıtırtı ya da gıcırtı gelir; sıcak havada ve düşük hızda belirginleşir. Erken üretimde salıncak burcu ve bağlantı braketi değiştirilerek giderilir
 Alırken kontrol edin
 Test sürüşünde kasis ve bozuk yoldan yavaşça geçin, ön taraftan ses dinleyin; burç değişiminin yapılıp yapılmadığını servis kaydından sorun
-Orta Multimedya ve navigasyon yazılım hataları 2014–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) motoringfile.com
+Orta Multimedya ve navigasyon yazılım hataları 2014–2018 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bluetooth telefon bağlantısı kopar, navigasyon donar ya da yavaş çalışır, sistem kendi kendine yeniden başlar ya da yeniden başlatma döngüsüne girer; ekranda ölü pikseller çıkabilir. Apple CarPlay 2017 ortası üretimle geldi, ilk sürümlerde bağlantı kopuyordu
 Alırken kontrol edin
 Telefonu bağlayıp 15 dakika müzik ve navigasyon kullanın, ekranı ölü piksel için kontrol edin; yazılım sürümünü serviste sorun
-Düşük Kapı fitilinin orta direkte boyayı aşındırması 2014–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: redriven.com fastcar.co.uk motoringfile.com
+Düşük Kapı fitilinin orta direkte boyayı aşındırması 2014–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kapı fitili orta direğin alt kısmında boyaya sürtünür, boya incelir ve metal görünür; bakımsız kalırsa paslanma başlar
 Alırken kontrol edin
 Kapıları açıp orta direğin alt kısmında ve kapı kenarlarında boya aşınmasına bakın
-Düşük Parlak siyah dış trim parçalarının solması 2014–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: redriven.com fastcar.co.uk
+Düşük Parlak siyah dış trim parçalarının solması 2014–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön plaka arkasındaki ve çevresindeki parlak siyah plastikler morumsu renge döner, dış plastikler zamanla sertleşip kırılganlaşır
 Alırken kontrol edin
 Ön tampon ve plaka çevresindeki siyah trimlere gün ışığında bakın
-Düşük Direksiyon korna butonu ve küçük kumandaların arızası 2014–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: redriven.com fastcar.co.uk
+Düşük Direksiyon korna butonu ve küçük kumandaların arızası 2014–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Korna çalmaz ya da ara ara çalışır; klima kanal kapakçığı motorları ve bazı küçük düğmeler çalışmayabilir
 Alırken kontrol edin
 Kornayı direksiyonun farklı noktalarından deneyin; klimada hava yönünü ve sıcaklığı değiştirip tüm çıkışlardan hava geldiğini kontrol edin
-Cabrio gövdesinde · 1
-Orta Elektrikli kumaş tavanın yarıda kalması ya da kapanmaması 2016–2018 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fastcar.co.uk redriven.com
+Cabrio gövdesinde 1 kayıt
+Orta Elektrikli kumaş tavanın yarıda kalması ya da kapanmaması 2016–2018 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tavan kapanmaz, yarıda durur ya da yerine tam oturmaz ve su alır; göstergede tavan güvenli değil uyarısı çıkar. Neden çoğu zaman konum sensörü, tavan beyni ya da mekanizmadır; onarımı pahalıdır
 Alırken kontrol edin
 Tavanı birkaç kez tam açıp kapatın, her seferinde uyarı çıkmadan bitmeli; tavanın kenarlarında ve iç döşemede su izi arayın
-Tüm nesillerde (motor ve şanzıman) 13 sorun
-B47-2.0d motorunda · 3
-Yüksek EGR soğutucusunun içten çatlayıp soğutma suyu kaçırması 80.000 km sonrası 2015–2017 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: redriven.com carhoodsnorthern.co.uk go-parts.com
+Motor ve şanzıman sorunları 13 kayıt
+B47-2.0d motorunda 3 kayıt
+Yüksek EGR soğutucusunun içten çatlayıp soğutma suyu kaçırması 80.000 km sonrası 2015–2017 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Görünür kaçak olmadan antifriz eksilir; biriken tortu emme manifoldunu eritebilir, nadiren motor bölmesinde yangın çıkar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla EGR geri çağırmasının yapılıp yapılmadığını sorun; antifriz seviyesini kontrol edin
-Yüksek Yüksek kilometrede triger zincirinin uzaması 200.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro which.co.uk ( BMW, aynı motor ailesi ) bmwblog.com ( BMW, aynı motor ailesi )
+Yüksek Yüksek kilometrede triger zincirinin uzaması 200.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ritmik zincir şıkırtısı, arıza lambası
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyelerdeki sesi dinleyin; yağ değişim aralıklarını sorun
-Orta Dizel partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carwiki.de ( BMW, aynı motor ailesi )
+Orta Dizel partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, güç kısıtlanır; filtrenin temizlenmesi ya da değiştirilmesi gerekir
 Alırken kontrol edin
 Aracın ağırlıkla şehir içinde kullanılıp kullanılmadığını sorun; arıza kaydını cihazla okutun
-B48-2.0 motorunda · 2
-Yüksek Yağ filtresi gövdesinin çatlaması 80.000–160.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: bmwblog.com ( BMW, aynı motor ailesi ) autoscore.pro
+B48-2.0 motorunda 2 kayıt
+Yüksek Yağ filtresi gövdesinin çatlaması 80.000–160.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motorun altında yağ ya da soğutma suyu kaçağı; seviyeler düşer, iki sıvı birbirine karışabilir
 Alırken kontrol edin
 Yağ çubuğunda ve antifriz kabında köpük ya da çamur olup olmadığına, motor altında kaçak izine bakın
-Orta Devirdaim pompası, genleşme kabı ve soğutma hortumlarından su kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: slashgear.com ( BMW, aynı motor ailesi ) gebrauchtwagenberater.de ( BMW, aynı motor ailesi ) bmwblog.com ( BMW, aynı motor ailesi )
+Orta Devirdaim pompası, genleşme kabı ve soğutma hortumlarından su kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet uyarısı yanar; hortum patlarsa araç yolda kalır
 Alırken kontrol edin
 Antifriz seviyesine ve hortum bağlantılarında kurumuş antifriz izine bakın; soğutma sistemi değişim kaydını sorun
-B38-1.5 motorunda · 2
-Orta Devirdaim pompası, termostat ve soğutma hortumlarından su kaçağı 70.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: slashgear.com ( BMW, aynı motor ailesi ) gebrauchtwagenberater.de ( BMW, aynı motor ailesi ) bmwblog.com ( BMW, aynı motor ailesi )
+B38-1.5 motorunda 2 kayıt
+Orta Devirdaim pompası, termostat ve soğutma hortumlarından su kaçağı 70.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet yükselir; motor bölmesinde tatlı koku ve kurumuş antifriz izi görülür
 Alırken kontrol edin
 Soğuk motorda antifriz seviyesine, devirdaim ve termostat çevresinde kurumuş antifriz izine bakın; değişim kaydını sorun
-Düşük Emme supaplarında karbon birikmesi 80.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: wapcar.my ( BMW, aynı motor ailesi ) bmwblog.com ( BMW, aynı motor ailesi ) autoscore.pro
+Düşük Emme supaplarında karbon birikmesi 80.000 km sonrası Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Supaplar tam kapanmaz; çekiş düşer, rölanti düzensizleşir
 Alırken kontrol edin
 Supap temizliği yapılıp yapılmadığını sorun; rölantide titreme olup olmadığına bakın
-B37-1.5d motorunda · 3
-Orta EGR valfinin kurumla tıkanması ve EGR soğutucu geri çağırması 80.000 km sonrası 2014–2020 Onarım maliyeti orta
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: wapcar.my ( BMW, aynı motor ailesi ) bmwblog.com ( BMW, aynı motor ailesi )
+B37-1.5d motorunda 3 kayıt
+Orta Geri çağırma: EGR valfinin kurumla tıkanabileceği ve EGR soğutucusunun kusurlu olabileceği 80.000 km sonrası Yaklaşık üretim dönemi: 2014–2020 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Çekiş düşer, rölanti düzensizleşir, arıza lambası yanar; nadiren durduktan sonra çalışmaz
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla EGR soğutucu geri çağırmasının yapıldığını sorun; serviste EGR temizliği kaydı arayın
-Orta Partikül filtresinin kısa yol kullanımında tıkanması Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mini yetkili servisinden öğrenin.
+Kaynaklar: autoscore.pro carverif.fr carchecker.pro
+Orta Partikül filtresinin kısa yol kullanımında tıkanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi uyarısı, güç kaybı; yenileme sırasında yağ seviyesi yükselir
 Alırken kontrol edin
 Yağ seviyesini kontrol edin; aracın uzun yol kullanılıp kullanılmadığını ve zorla yenileme kaydını sorun
-Düşük Motor takozlarının aşınması 50.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carverif.fr carchecker.pro
+Düşük Motor takozlarının aşınması 50.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide direksiyon ve pedallarda titreşim artar
 Alırken kontrol edin
 Rölantide titreşimi hissedin; kalkışta motorun sallanmasına bakın
-7 ileri EDC şanzımanında · 3
-Kritik Şanzıman beyni ve kavramanın tamamen arızalanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro
+7 ileri EDC şanzımanında 3 kayıt
+Kritik Şanzıman beyni ve kavramanın tamamen arızalanması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Devir oynar, geçişlerde vuruntu, uyarı lambası; araç kısıtlı moda geçer ya da yürümez
 Alırken kontrol edin
 Şanzıman beynindeki arıza kayıtlarını okutun, kavrama ya da şanzıman değişim geçmişini sorun
-Orta Kavrama paketi aşınması: 3'ten 4'e geçişte ses ve vuruntu 33.000–70.000 km Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr ( Renault, aynı şanzıman ) planeterenault.com planeterenault.com
+Orta Kavrama paketi aşınması: 3'ten 4'e geçişte ses ve vuruntu 33.000–70.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hafif gazda 3'ten 4'e geçerken uğultu sesi ve hafif silkeleme
 Alırken kontrol edin
 Sıcak motorda hafif gazla 3–4 geçişlerini dinleyin; garantide kavrama değişimi yapılmış mı ve şanzıman yağı değişti mi sorun
-Orta Kalkışta silkeleme ve yazılım güncellemesi gerektiren sert geçişler Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: sikayetvar.com ( Renault, aynı şanzıman ) andcetin.com fiches-auto.fr ( Renault, aynı şanzıman )
+Orta Kalkışta silkeleme ve yazılım güncellemesi gerektiren sert geçişler Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Soğukta birinci viteste kalkış sarsıntılı, dur-kalkta titreme
 Alırken kontrol edin
 Soğuk motorla dur-kalk trafikte ve hafif yokuşta deneyin; yazılım güncelleme geçmişini serviste sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr ( Renault, aynı şanzıman ) planeterenault.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

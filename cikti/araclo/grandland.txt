@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/opel-grandland/kronik-sorunlar
 
-Opel Grandland Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Opel Grandland Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Opel Grandland Kronik Sorunları
-2 nesil · 5 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Opel Grandland Bilinen Sorunlar
+2 nesil · 5 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Opel Grandland
 Opel Grandland genel bakış
@@ -77,97 +78,117 @@ Grandland X 2017–2022 1.2 Turbo
 1.6 Dizel
 1.5 Dizel
 Opel Grandland Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 15 Değerlendirmeler Dokümanlar
-Opel Grandland Kronik Sorunları
-15 bilinen sorun · önem sırasıyla · nesle göre
-8 kritik 3 yüksek 4 orta
-Grandland 2025– 4 Grandland (makyajlı) 2022–2024 3 Tüm nesiller 8
-Grandland 2025– 4 sorun
-Neslin tamamında · 3
-Kritik Ön salıncak rotil bağlantı cıvatalarının kırılması (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 13 Değerlendirmeler Dokümanlar
+Opel Grandland Bilinen Sorunlar ve Geri Çağırmalar
+8 bilinen sorun · 5 geri çağırma · önem sırasıyla · nesle göre
+7 kritik 2 yüksek 4 orta
+Grandland 2025– 4 Grandland (makyajlı) 2022–2024 3 Motor ve şanzıman 6
+Grandland 2025– 4 kayıt
+Neslin tamamında 3 kayıt
+Kritik Geri çağırma: Ön salıncak rotil bağlantı cıvatalarının kırılabileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön takımdan vuruntu ve tıkırtı gelir; cıvatalar koparsa tekerlek yön değiştirip çamurluğa dayanabilir, direksiyon hakimiyeti kaybolabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; rotil bağlantılarının değiştirilip değiştirilmediğini servis geçmişinden doğrulayın, ön takımdan ses varsa aracı almayın
-Kritik Ön koltuk hava yastığı kablo demetinin sürtünüp hasar görmesi (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Opel yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu auto-motor-und-sport.de oeamtc.at
+Kritik Geri çağırma: Ön koltuk hava yastığı kablo demetinin sürtünüp hasar görebileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Koltuk sırtı en arkaya yatırıldığında yanlış döşenmiş kablo demeti koltuk iskeletine sürtünür; hava yastığı uyarı lambası yanabilir, yan hava yastığı çarpışmada açılmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; kontağı açınca hava yastığı uyarı lambasının söndüğünü kontrol edin
-Orta Yazılım kaynaklı elektronik hatalar ve yanlış uyarılar Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Opel yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de car-recalls.eu
+Orta Yazılım kaynaklı elektronik hatalar ve yanlış uyarılar Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç kilitlendikten sonra ekranlar açık kalır; sürüş sırasında yanlış "bagaj açık" ya da "çarpışma önleme arızası" uyarısı çıkar; şerit takip asistanı çizgiden uzaktayken de direksiyona müdahale eder; bazı hatalar yazılım güncellemesiyle giderilir
 Alırken kontrol edin
 Test sürüşünde şerit asistanını ve tüm uyarıları gözleyin; aracı kilitleyip ekranların kapandığını görün; yazılım güncellemelerinin yapılıp yapılmadığını serviste sorun
-1.2 Hybrid motorunda · 1
-Kritik 48 V ısıtıcı kablo bağlantısının gevşemesi (geri çağırma) 2025–2025 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwow.co.uk autoexpress.co.uk hh-autos.com
+1.2 Hybrid motorunda 1 kayıt
+Kritik Geri çağırma: 48 V ısıtıcı kablo bağlantısının gevşeyebileceği Yaklaşık üretim dönemi: 2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ek ısıtıcı çalışmaz, kabin geç ısınır; gevşek bağlantı aşırı ısınıp kıvılcım yapabilir, en kötü durumda araç yangını riski vardır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; soğuk havada kaloriferin motor ısınmadan da ılık hava verdiğini kontrol edin
-Grandland (makyajlı) 2022–2024 3 sorun
-Kritik Tekerlek bijonlarının yetersiz sıkılması (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Opel yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at car-recalls.eu
+Grandland (makyajlı) 2022–2024 3 kayıt
+Kritik Geri çağırma: Tekerlek bijonlarının yetersiz sıkılmış olabileceği Yaklaşık üretim dönemi: 2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Yolda titreşim ve tekerlekten gelen ses; en kötü durumda tekerlek yerinden çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; 2023 yaz sonu üretimi araçlarda bijonların kontrol edilip edilmediğini servis geçmişinden doğrulayın
-Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Opel yetkili servisinden öğrenin.
+Kaynaklar: vehicle-recall.co.uk car-recalls.eu
+Orta Multimedya ekranının donması ve telefon bağlantısının kopması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran donar ya da yavaş tepki verir, kendi kendine yeniden başlar; Apple CarPlay / Android Auto bağlantısı kopar
 Alırken kontrol edin
 Ekranı ve telefon bağlantısını 15 dakika kullanın; multimedya yazılımının güncel olup olmadığını serviste sorun
-Orta Nedensiz yanan uyarı lambaları ve sensör arızaları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com au7o.io
+Orta Nedensiz yanan uyarı lambaları ve sensör arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gösterge panelinde belirgin bir sebep olmadan uyarı lambaları ve mesajlar çıkar; park sensörleri ya da sürücü destek sistemleri devre dışı kaldığını bildirir
 Alırken kontrol edin
 Kontağı açıp tüm uyarı lambalarının söndüğünü görün; park sensörlerini ve şerit uyarısını deneyin; arıza kayıtlarını yetkili serviste okutun
-Tüm nesillerde (motor ve şanzıman) 8 sorun
-EB-1.2PureTech-T-MHEV motorunda · 1
-Kritik 48V marş-şarj ünitesinde elektrik arkı (geri çağırma) 2023–2026 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autopartspro.co.uk
+Motor ve şanzıman sorunları 6 kayıt
+EB-1.2PureTech-T-MHEV motorunda 1 kayıt
+Kritik Geri çağırma: 48V marş-şarj ünitesinde elektrik arkı oluşabileceği Yaklaşık üretim dönemi: 2023–2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Islak havada ünitenin kutup kapağına su girer; ünite aşırı ısınır, en kötü durumda motor bölmesinde yangın çıkar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-DV5-1.5BlueHDi motorunda · 2
-Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Opel yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com caroom.fr
+DV5-1.5BlueHDi motorunda 1 kayıt
+Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motordan anormal metalik ses gelir; zincir koparsa supaplar pistona çarpar ve motor ağır hasar görür
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla zincir kontrol kampanyası ve garanti uzatması kaydını sorun; soğuk çalıştırmada motoru dinleyin
-Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek
-Belirtiler
-AdBlue uyarısı yanar, depo dolu olsa da boş görünür; geri sayım bitince motor çalışmaz ya da güç kısılır
-Alırken kontrol edin
-AdBlue uyarı geçmişini ve depo değişim kaydını sorun; yetkili serviste özel kapsam kaydına baktırın
-EB-1.2PureTech-T motorunda · 2
-Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: moparinsiders.com am-online.com fiches-auto.fr clubalfa.it
+EB-1.2PureTech-T motorunda 2 kayıt
+Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış şişer ve parçalanır, parçalar yağ süzgecini tıkar; yağ basıncı uyarısı, kayış koparsa motor ağır hasar görür
 Alırken kontrol edin
 Kayış değişim ve bakım faturalarını isteyin; uzatılmış garanti kapsamını şasi numarasıyla yetkili serviste sorun
-Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de largus.fr
+Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, kısa mesafe kullanımda yağ yakıtla incelir ve kayışı bozar
 Alırken kontrol edin
 Yağ çubuğuna bakın; bakım arasında yağ eklenip eklenmediğini sorun
-6 ileri e-DCT şanzımanında · 1
-Kritik Şanzıman yazılımı kaynaklı kavrama açılması (geri çağırma) 2023–2024 Onarım maliyeti düşük
-Belirtiler
-Kavramalar sürüş sırasında aniden açılır, araç çekişini kaybeder
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla şanzıman ve motor beyni yazılım güncellemesinin yapılıp yapılmadığını sorun
-8 ileri otomatik şanzımanında · 2
-Yüksek Tork konvertörü titremesi ve kirlenmiş solenoidler 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr autobild.de
+8 ileri otomatik (AISIN-AWF8F35) şanzımanında 2 kayıt
+Yüksek Tork konvertörü titremesi ve kirlenmiş solenoidler 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hafif gazda titreme, kayma, vites geçişlerinde düzensizlik; ağır durumda şanzıman değişimi
 Alırken kontrol edin
 Şanzıman yağının 60-80 bin km'de değiştiğini sorun; 60-80 km/s sabit hızda hafif gazda titreme olmamalı
-Orta Düşük hızda sarsıntılı ve gecikmeli vites geçişi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forum-peugeot.com service4service.co.uk ( Peugeot, aynı şanzıman ) kfz-dietrich.com
+Orta Düşük hızda sarsıntılı ve gecikmeli vites geçişi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Şehir içinde 1-2 ve 2-3 geçişlerinde vuruntu, yavaşlarken sert vites küçültme; çoğu yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Soğuk motorla dur-kalk trafikte geçişleri deneyin; serviste şanzıman yazılım güncellemesinin yapıldığını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr ( Peugeot, aynı şanzıman ) forum-peugeot.com ( Peugeot, aynı şanzıman ) sicurauto.it ( Peugeot, aynı şanzıman ) service4service.co.uk ( Peugeot, aynı şanzıman )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

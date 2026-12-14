@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/mercedes-benz-c-serisi/kronik-sorunlar
 
-Mercedes-Benz C Serisi Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Mercedes-Benz C Serisi Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Mercedes-Benz C Serisi Kronik Sorunları
-9 nesil · 36 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Mercedes-Benz C Serisi Bilinen Sorunlar
+9 nesil · 36 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Mercedes-Benz C Serisi
 Mercedes-Benz C Serisi genel bakış
@@ -128,1108 +129,1577 @@ C Serisi W202 1993–1997 1.8
 2.5 D
 2.5 TD
 Mercedes-Benz C Serisi Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 225 Değerlendirmeler Dokümanlar
-Mercedes-Benz C Serisi Kronik Sorunları
-225 bilinen sorun · önem sırasıyla · nesle göre
-31 kritik 54 yüksek 102 orta 38 düşük
-C Serisi W206 2021– 6 C Serisi W205 makyajlı 2018–2021 7 C Serisi W205 2014–2018 8 C Serisi W204 makyajlı 2011–2014 6 C Serisi W204 2007–2011 10 C Serisi W203 makyajlı 2004–2007 8 C Serisi W203 2000–2004 10 C Serisi W202 makyajlı 1997–2000 5 C Serisi W202 1993–1997 6 Tüm nesiller 159
-C Serisi W206 2021– 6 sorun
-Neslin tamamında · 5
-Kritik Direksiyon kaplini cıvatasının gevşek sıkılması (geri çağırma) 2022–2025 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 224 Değerlendirmeler Dokümanlar
+Mercedes-Benz C Serisi Bilinen Sorunlar ve Geri Çağırmalar
+198 bilinen sorun · 26 geri çağırma · önem sırasıyla · nesle göre
+31 kritik 53 yüksek 102 orta 38 düşük
+C Serisi W206 2021– 6 C Serisi W205 makyajlı 2018–2021 7 C Serisi W205 2014–2018 8 C Serisi W204 makyajlı 2011–2014 6 C Serisi W204 2007–2011 10 C Serisi W203 makyajlı 2004–2007 8 C Serisi W203 2000–2004 10 C Serisi W202 makyajlı 1997–2000 5 C Serisi W202 1993–1997 6 Motor ve şanzıman 158
+C Serisi W206 2021– 6 kayıt
+Neslin tamamında 5 kayıt
+Kritik Geri çağırma: Direksiyon kaplini cıvatasının gevşek sıkılmış olabileceği Yaklaşık üretim dönemi: 2022–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kaplin bağlantısı gevşeyebilir; en kötü durumda direksiyon ile tekerlekler arasındaki bağlantı tamamen kopar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon kaplini geri çağırma kaydını sorun
-Kritik Ön sigorta kutusundaki güç bağlantısının gevşek sıkılması (geri çağırma) 2021–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de oeamtc.at gebrauchtwagenberater.de
+Kritik Geri çağırma: Ön sigorta kutusundaki güç bağlantısının gevşek sıkılmış olabileceği Yaklaşık üretim dönemi: 2021–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Yolcu ayak boşluğundaki sigorta kutusu bağlantısı ısınır; ani güç kaybı, gösterge ve hava yastığı sistemi uyarıları görülebilir, yangın riski doğar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sigorta kutusu bağlantısı geri çağırma kaydını sorun
-Yüksek Bijon cıvatalarının yeterince sıkılmamış olması (geri çağırma) 2022–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at gebrauchtwagenberater.de
+Yüksek Geri çağırma: Bijon cıvatalarının yeterince sıkılmamış olabileceği Yaklaşık üretim dönemi: 2022–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fabrikada bijon cıvataları gereken torkla sıkılmamış olabilir; jant gevşeyip vuruntu yapabilir
 Alırken kontrol edin
 Şasi numarasıyla bijon geri çağırma kaydını serviste sorun; lastik değişimi yapılmadıysa bijonları torkla kontrol ettirin
-Orta Kapı kontrol ünitesinin uykuya geçmeyip aküyü boşaltması 2021–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de gebrauchtwagenberater.de
+Orta Kapı kontrol ünitesinin uykuya geçmeyip aküyü boşaltması 2021–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gösterge panelinde akü kritik ya da aracı çalıştırın uyarısı çıkar, araç birkaç gün bekleyince çalışmaz; yanında sürüş destek sistemi uyarıları da görülebilir
 Alırken kontrol edin
 Kapı kontrol ünitelerinin yazılımının güncellenip güncellenmediğini serviste sorun; akü uyarısı kaydı olup olmadığını okutun
-Orta Multimedya ekranı ve dijital göstergenin donması ya da kararması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) gebrauchtwagenberater.de
+Orta Multimedya ekranı ve dijital göstergenin donması ya da kararması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Orta ekran ya da dijital gösterge donar, kararır veya kendi kendine yeniden başlar; geri görüş kamerası açılmayabilir
 Alırken kontrol edin
 Ekranı, navigasyonu ve geri görüş kamerasını 15 dakika kullanın; yazılım sürümünün güncel olduğunu serviste sorun
-Sedan gövdesinde · 1
-Kritik Bagaja su girip arka gövde beyninin nem alması (geri çağırma) 2021–2022 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de au7o.io
+Sedan gövdesinde 1 kayıt
+Kritik Geri çağırma: Bagaja su girip arka gövde beyninin nem alabileceği Yaklaşık üretim dönemi: 2021–2022 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Bagaj kapağı ıslakken açılınca su bagajın bir bölümüne girer; arka gövde beynine nem ulaşırsa elektrik arızaları ve yangın riski oluşur
 Alırken kontrol edin
 Bagaj tabanını ve yan bölmeleri nem ve su izi açısından kontrol edin; şasi numarasıyla arka modül koruma kapağı geri çağırma kaydını serviste sorun
-C Serisi W205 makyajlı 2018–2021 7 sorun
-Neslin tamamında · 6
-Kritik Direksiyon kontrol ünitesi kablo demetinin kısa devre yapması (geri çağırma) 2019–2020 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) mlit.go.jp carscoops.com
+C Serisi W205 makyajlı 2018–2021 7 kayıt
+Neslin tamamında 6 kayıt
+Kritik Geri çağırma: Direksiyon kontrol ünitesi kablo demetinin kısa devre yapabileceği Yaklaşık üretim dönemi: 2019–2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Üretimde hasar görmüş kablo demetine nem girer; elektrikli direksiyon desteği aniden kesilir, en kötü durumda yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon kablo demeti geri çağırma kaydını sorun
-Kritik Direksiyon kutusu bağlantı somununun kırılması (geri çağırma) 2018–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: mbpassion.de carwiki.de australiancar.reviews
+Kritik Geri çağırma: Direksiyon kutusu bağlantı somununun kırılabileceği Yaklaşık üretim dönemi: 2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önceden hasarlı somun kaldırım çarpması gibi yanal yükte kırılabilir ve direksiyon kutusunu kilitleyebilir
 Alırken kontrol edin
 2018 üretimlerde şasi numarasıyla direksiyon kutusu geri çağırma kaydını serviste sorun
-Yüksek Panoramik cam tavanın ön kaplamasının yapıştırmasının zayıflaması (geri çağırma) 2018–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: mbpassion.de gebrauchtwagenberater.de
+Yüksek Geri çağırma: Panoramik cam tavanın ön kaplamasının yapıştırmasının zayıflayabileceği Yaklaşık üretim dönemi: 2018–2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön cam ile panoramik tavan arasındaki kaplama yerinden oynar, rüzgar sesi yapar; zamanla kısmen ya da tamamen kopabilir
 Alırken kontrol edin
 Panoramik tavanlı araçlarda ön cam ile tavan arasındaki kaplamanın sağlam oturduğuna bakın; şasi numarasıyla geri çağırma kaydını serviste sorun
-Orta Ön takımda rotil ve burç aşınması, ön takımdan vuruntu Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at mbpassion.de gebrauchtwagenberater.de
+Orta Ön takımda rotil ve burç aşınması, ön takımdan vuruntu Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden takırtı ve vuruntu gelir; arka bağlantı çubuğu burçları aşınınca direksiyon belirsizleşir
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön takımı dinleyin; lifte rotilleri, ön salıncak burçlarını ve arka bağlantı çubuğu burçlarını kontrol ettirin
-Orta Havalı süspansiyonda hava kaçağı ve kompresör arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de
+Orta Havalı süspansiyonda hava kaçağı ve kompresör arızası Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Araç bir köşeden ya da tamamen çöker, süspansiyon uyarısı yanar, kompresör sık ve uzun çalışır
 Alırken kontrol edin
 Havalı süspansiyonlu araçları bir gece bekletip sabah yerden yüksekliğin değişmediğine bakın; kontak açılınca kompresörün kısa sürede susması gerekir
-Düşük İç mekanda tıkırtı ve titreşim sesleri Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk
+Düşük İç mekanda tıkırtı ve titreşim sesleri Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Torpido ve kapı kaplamalarından gıcırtı ve tıkırtı gelir, ses sisteminin bas hoparlörü titreşir, kalorifer fanının titreşimi direksiyona geçer
 Alırken kontrol edin
 Bozuk yolda müzik kapalıyken iç mekanı dinleyin; fanı tüm kademelerde çalıştırıp direksiyonda titreşim olup olmadığına bakın
-Cabriolet gövdesinde · 1
-Kritik Arka koltuk başlıklarının bağlantısının hatalı olması (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-motor-und-sport.de carwiki.de
+Cabriolet gövdesinde 1 kayıt
+Kritik Geri çağırma: Arka koltuk başlıklarının bağlantısının hatalı olabileceği Yaklaşık üretim dönemi: 2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Arka koltuk başlığı yuvasına tam bağlanmamış olabilir; kazada başlık kayabilir ya da yerinden çıkabilir
 Alırken kontrol edin
 Arka başlıkları yukarı aşağı oynatıp sağlam oturduğunu kontrol edin; şasi numarasıyla geri çağırma kaydını serviste sorun
-C Serisi W205 2014–2018 8 sorun
-Kritik Direksiyon kutusu bağlantı somun ve cıvatalarının kırılması ya da gevşemesi (geri çağırma) 2014–2018 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at australiancar.reviews
+C Serisi W205 2014–2018 8 kayıt
+Kritik Geri çağırma: Direksiyon kutusu bağlantı somun ve cıvatalarının kırılabileceği ya da gevşeyebileceği Yaklaşık üretim dönemi: 2014–2018 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon kutusunu tutan somun kırılabilir ya da cıvata gevşeyebilir; direksiyon takılır, direksiyon desteği kesilir ve direksiyon ağırlaşır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon kutusu geri çağırma kayıtlarını sorun; kaldırım çarpması geçmişi varsa direksiyonu kontrol ettirin
-Kritik Direksiyon kaplininin gevşek sıkılması (geri çağırma, ilk üretim) 2014–2014 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de mbpassion.de australiancar.reviews
+Kritik Geri çağırma: Direksiyon kaplininin gevşek sıkılmış olabileceği (ilk üretim) Yaklaşık üretim dönemi: 2014 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon gıcırdar ve zor döner; ileri aşamada kaplin mili ayrılıp direksiyon ile tekerlekler arasındaki bağlantı kopabilir
 Alırken kontrol edin
 2014 üretimlerde şasi numarasıyla direksiyon kaplini geri çağırma kaydını serviste sorun
-Kritik Direksiyon yay kablosunun kopmasıyla hava yastığının istemsiz açılma riski (geri çağırma) 2014–2017 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at mbworld.org
+Kritik Geri çağırma: Direksiyon yay kablosunun kopmasıyla hava yastığının istemsiz açılma riski Yaklaşık üretim dönemi: 2014–2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon içindeki hava yastığı kablo makarası koparsa hava yastığı uyarısı ve kırmızı lamba yanar; topraklama yetersizse statik elektrikle sürücü hava yastığı kendiliğinden açılabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü hava yastığı topraklama geri çağırma kaydını sorun; gösterge panelinde hava yastığı uyarısı olmamalı
-Kritik Ön koltuk sırtlığı kilidinin tam oturmaması (geri çağırma) 2017–2017 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de fleetworld.co.uk carcomplaints.com ( ABD pazarı verisi )
+Kritik Geri çağırma: Ön koltuk sırtlığı kilidinin tam oturmayabileceği Yaklaşık üretim dönemi: 2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön koltuk sırtlığı kilitlenmiş görünse de tam oturmayabilir; sert frende ya da kazada sırtlık öne yatabilir
 Alırken kontrol edin
 Şasi numarasıyla koltuk sırtlığı geri çağırma kaydını serviste sorun; sırtlığı yatırıp kaldırarak her iki tarafta da kilidin kesin oturduğunu kontrol edin
-Yüksek Panoramik cam tavanın ön kaplamasının yapıştırmasının zayıflaması (geri çağırma) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de australiancar.reviews
+Yüksek Geri çağırma: Panoramik cam tavanın ön kaplamasının yapıştırmasının zayıflayabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön cam ile panoramik tavan arasındaki kaplama yerinden oynar, rüzgar sesi yapar; zamanla kısmen ya da tamamen kopabilir
 Alırken kontrol edin
 Panoramik tavanlı araçlarda ön cam ile tavan arasındaki kaplamanın sağlam oturduğuna bakın; şasi numarasıyla geri çağırma kaydını serviste sorun
-Orta Ön takımda rotil ve burç aşınması, ön takımdan vuruntu Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at mbpassion.de gebrauchtwagenberater.de
+Orta Ön takımda rotil ve burç aşınması, ön takımdan vuruntu Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden takırtı ve vuruntu gelir; arka bağlantı çubuğu burçları aşınınca direksiyon belirsizleşir
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön takımı dinleyin; lifte rotilleri, ön salıncak burçlarını ve arka bağlantı çubuğu burçlarını kontrol ettirin
-Orta Havalı süspansiyonda hava kaçağı ve kompresör arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-motor-und-sport.de carwiki.de gebrauchtwagenberater.de
+Orta Havalı süspansiyonda hava kaçağı ve kompresör arızası Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Araç bir köşeden ya da tamamen çöker, süspansiyon uyarısı yanar, kompresör sık ve uzun çalışır
 Alırken kontrol edin
 Havalı süspansiyonlu araçları bir gece bekletip sabah yerden yüksekliğin değişmediğine bakın; kontak açılınca kompresörün kısa sürede susması gerekir
-Düşük İç mekanda tıkırtı ve titreşim sesleri Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk
+Düşük İç mekanda tıkırtı ve titreşim sesleri Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Torpido ve kapı kaplamalarından gıcırtı ve tıkırtı gelir, ses sisteminin bas hoparlörü titreşir, kalorifer fanının titreşimi direksiyona geçer
 Alırken kontrol edin
 Bozuk yolda müzik kapalıyken iç mekanı dinleyin; fanı tüm kademelerde çalıştırıp direksiyonda titreşim olup olmadığına bakın
-C Serisi W204 makyajlı 2011–2014 6 sorun
-Kritik Arka aks taşıyıcısının içten paslanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-motor-und-sport.de carwiki.de
+C Serisi W204 makyajlı 2011–2014 6 kayıt
+Kritik Arka aks taşıyıcısının içten paslanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Dışarıdan belli olmaz; taşıyıcı içten çürür, arka takımdan vuruntu gelir, muayenede delinme bulunur ve araç muayeneden kalır
 Alırken kontrol edin
 Aracı lifte alıp arka aks taşıyıcısını, özellikle bağlantı noktalarını ve alt yüzeyini yoklatın; Mercedes'in kısmi destek verip vermediğini serviste sorun
-Kritik Direksiyon yay kablosunun kopmasıyla hava yastığının istemsiz açılma riski (geri çağırma) 2011–2014 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de motor-talk.de
+Kritik Geri çağırma: Direksiyon yay kablosunun kopmasıyla hava yastığının istemsiz açılma riski Yaklaşık üretim dönemi: 2011–2014 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon içindeki hava yastığı kablo makarası koparsa hava yastığı uyarısı ve kırmızı lamba yanar; topraklama yetersizse statik elektrikle sürücü hava yastığı kendiliğinden açılabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü hava yastığı topraklama geri çağırma kaydını sorun; gösterge panelinde hava yastığı uyarısı olmamalı
-Yüksek Fren borularının paslanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: fleetworld.co.uk m.carcomplaints.com ( ABD pazarı verisi )
+Yüksek Fren borularının paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Alttaki metal fren boruları paslanır; ileri aşamada boru delinir, fren pedalı yumuşar ve hidrolik kaçar
 Alırken kontrol edin
 Lifte fren borularını arka aks ve yakıt deposu çevresi boyunca inceleyin; pul pul kalkmış ya da kabarmış borular değiştirilmeli
-Yüksek Elektronik direksiyon kilidinin arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de autodoc.co.uk
+Yüksek Elektronik direksiyon kilidinin arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Anahtar döner ama kontak açılmaz, direksiyon kilitli kalır ve araç çalışmaz; başta ara ara, soğukta daha sık görülür
 Alırken kontrol edin
 Soğuk motorla her iki anahtarla birkaç kez çalıştırın; kontak açılırken direksiyon kilidinin çözülme sesini dinleyin, ilk denemede çalışmalı
-Orta Multimedya ekranının açılmaması (yazılım güncellemesiyle giderilir) Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com autodoc.co.uk
+Orta Multimedya ekranının açılmaması (yazılım güncellemesiyle giderilir) Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Multimedya ünitesi açılmaz, ekran karanlık kalır; araç uzun süre bekleyince ya da akü bağlantısı kesilince geçici olarak düzelir
 Alırken kontrol edin
 Aracı birkaç kez kapatıp açarak multimedya ekranının her seferinde açıldığını kontrol edin; yazılımın güncellenip güncellenmediğini serviste sorun
-Orta El freninin kullanılmadığı için tutukluk yapması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) kfz-dietrich.com whatcar.com
+Orta El freninin kullanılmadığı için tutukluk yapması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni çekildiğinde aracı tutmaz ya da bırakıldığında arka tekerlek sürter; muayenede el freni etkisi yetersiz çıkar
 Alırken kontrol edin
 Eğimde el frenini çekip aracın kımıldamadığını, bırakınca arka tekerleklerin serbest döndüğünü kontrol edin
-C Serisi W204 2007–2011 10 sorun
-Kritik Hava yastığı şişiricisinin yaşlanıp patlama riski (geri çağırma) 2007–2011 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de
+C Serisi W204 2007–2011 10 kayıt
+Kritik Geri çağırma: Hava yastığı şişiricisinin yaşlanıp patlama riski Yaklaşık üretim dönemi: 2007–2011 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü ve yolcu hava yastığı şişiricisinin itici maddesi sıcak ve nemli iklimde bozulur; kazada şişirici gövdesi parçalanıp metal parça fırlatabilir, önceden belirti vermez
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü ve yolcu hava yastığı geri çağırma kaydını sorun
-Kritik Hava yastığı kontrol ünitesinin paslanması (geri çağırma) 2007–2009 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: productsafety.gov.au gebrauchtwagenberater.de carcomplaints.com ( ABD pazarı verisi )
+Kritik Geri çağırma: Hava yastığı kontrol ünitesinin paslanabileceği Yaklaşık üretim dönemi: 2007–2009 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hava yastığı uyarı lambası yanar, hava yastıkları devre dışı kalabilir; nadiren kaza olmadan hava yastığı ya da kemer gerdiricisi tetiklenebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla hava yastığı kontrol ünitesi geri çağırma kaydını sorun; kontakta hava yastığı lambasının yanıp söndüğünü kontrol edin
-Kritik Cam sunroof panelinin yapıştırmasının zayıflaması (geri çağırma) 2007–2010 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: goauto.com.au fox5atlanta.com gebrauchtwagenberater.de
+Kritik Geri çağırma: Cam sunroof panelinin yapıştırmasının zayıflayabileceği Yaklaşık üretim dönemi: 2007–2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sunroof bölgesinden sürüşte rüzgar uğultusu artar; yapıştırma çözülürse cam panel seyir halinde yerinden kopabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sunroof geri çağırma kaydını sorun; cam panelin çerçeveye oturuşunu ve kenarlarında boşluk olup olmadığını kontrol edin
-Kritik Arka aks taşıyıcısının içten paslanması Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de mbworld.org car-recalls.eu
+Kritik Arka aks taşıyıcısının içten paslanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Dışarıdan belli olmaz; taşıyıcı içten çürür, arka takımdan vuruntu gelir, muayenede delinme bulunur ve araç muayeneden kalır
 Alırken kontrol edin
 Aracı lifte alıp arka aks taşıyıcısını, özellikle bağlantı noktalarını ve alt yüzeyini yoklatın; Mercedes'in kısmi destek verip vermediğini serviste sorun
-Yüksek Fren borularının paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de motor-talk.de
+Yüksek Fren borularının paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Alttaki metal fren boruları paslanır; ileri aşamada boru delinir, fren pedalı yumuşar ve hidrolik kaçar
 Alırken kontrol edin
 Lifte fren borularını arka aks ve yakıt deposu çevresi boyunca inceleyin; pul pul kalkmış ya da kabarmış borular değiştirilmeli
-Yüksek Elektronik direksiyon kilidinin arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de autodoc.co.uk
+Yüksek Elektronik direksiyon kilidinin arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Anahtar döner ama kontak açılmaz, direksiyon kilitli kalır ve araç çalışmaz; başta ara ara, soğukta daha sık görülür
 Alırken kontrol edin
 Soğuk motorla her iki anahtarla birkaç kez çalıştırın; kontak açılırken direksiyon kilidinin çözülme sesini dinleyin, ilk denemede çalışmalı
-Yüksek Hidrolik direksiyon hattından yağ kaçağı (geri çağırma) Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com autodoc.co.uk m.carcomplaints.com ( ABD pazarı verisi )
+Yüksek Geri çağırma: Hidrolik direksiyon hattından yağ kaçağı olabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon hidrolik hattından yağ sızar, direksiyon pompası öter ve direksiyon ağırlaşabilir
 Alırken kontrol edin
 Motor altında direksiyon hattı çevresinde yağ izi arayın; şasi numarasıyla geri çağırma kaydını serviste sorun
-Orta Ön takımda amortisör, üst takoz ve salıncak burçlarının erken aşınması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: carwiki.de whatcar.com
+Orta Ön takımda amortisör, üst takoz ve salıncak burçlarının erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden tok vuruntu gelir, araç yaylanır, salıncak burçları boşluk yapar
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön takımı dinleyin; lifte amortisörlerde yağ izi, salıncak ve viraj demiri bağlantılarında boşluk arayın
-Orta El freninin kullanılmadığı için tutukluk yapması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de
+Orta El freninin kullanılmadığı için tutukluk yapması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 El freni çekildiğinde aracı tutmaz ya da bırakıldığında arka tekerlek sürter; muayenede el freni etkisi yetersiz çıkar
 Alırken kontrol edin
 Eğimde el frenini çekip aracın kımıldamadığını, bırakınca arka tekerleklerin serbest döndüğünü kontrol edin
-Orta Multimedya ve navigasyon ünitesinin arızalanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de
+Orta Multimedya ve navigasyon ünitesinin arızalanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Multimedya ekranı kararır ya da donar, disk okuma hataları ve iç aydınlatma ile kumandalarda ara ara arızalar görülür
 Alırken kontrol edin
 Multimedya ekranını, navigasyonu, radyoyu ve CD sürücüsünü 15 dakika kullanın; tüm tuşların tepki verdiğini kontrol edin
-C Serisi W203 makyajlı 2004–2007 8 sorun
-Kritik Arka aks taşıyıcısının içten çürümesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com whatcar.com
+C Serisi W203 makyajlı 2004–2007 8 kayıt
+Kritik Arka aks taşıyıcısının içten çürümesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Dışarıdan belli olmaz; arka takımdan vuruntu gelir, muayenede taşıyıcıda delinme ya da çatlak bulunur ve araç muayeneden kalır
 Alırken kontrol edin
 Aracı lifte alıp arka aks taşıyıcısını, özellikle salıncak bağlantı noktalarını ve kaynak yerlerini tornavida ucuyla yoklatın
-Kritik Cam sunroof panelinin yapıştırmasının zayıflaması (geri çağırma) Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de motor-talk.de automationpanda.com
+Kritik Geri çağırma: Cam sunroof panelinin yapıştırmasının zayıflayabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sunroof bölgesinden sürüşte rüzgar uğultusu artar; yapıştırma çözülürse cam panel seyir halinde yerinden kopabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sunroof geri çağırma kaydını sorun; cam panelin çerçeveye oturuşunu ve kenarlarında boşluk olup olmadığını kontrol edin
-Yüksek Sigorta kutusundaki gövde beyinlerinin su alıp bozulması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) vehiclerecalls.gov.au mbworld.org
+Yüksek Sigorta kutusundaki gövde beyinlerinin su alıp bozulması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Farlar, sinyaller, silecekler, kalorifer fanı ya da bagaj kilidi birbiriyle ilgisiz görünen biçimde kendi kendine çalışır veya çalışmaz; uyarı lambaları yanar
 Alırken kontrol edin
 Ön cam altındaki su tahliye kanallarının ve bagaj fitilinin temiz ve sağlam olduğunu, ön sigorta kutusunda ve bagajdaki arka modülde nem ya da oksit izi olmadığını kontrol edin
-Yüksek Elektronik kontak kilidi ve direksiyon kilidinin arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com carchecker.pro au7o.io
+Yüksek Elektronik kontak kilidi ve direksiyon kilidinin arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Anahtar kontakta dönmez ya da tanınmaz, direksiyon kilitli kalır, marş basmaz; ara ara soğuk sabahlarda araç hiç çalışmaz
 Alırken kontrol edin
 Her iki anahtarla da birkaç kez çalıştırın; anahtarın takıldıktan hemen sonra rahatça döndüğüne ve direksiyon kilidinin açılma sesinin geldiğine bakın
-Yüksek Helezon yayların kırılması 200.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com mercedesblog.com 2carpros.com
+Yüksek Helezon yayların kırılması 200.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bir köşe çöker, çukurda metalik vuruntu gelir; kırık yay parçası lastiğe sürtebilir
 Alırken kontrol edin
 Lifte dört yayı uçlarına kadar inceleyin; aracın iki yanının yerden yüksekliğini karşılaştırın
-Orta Kaporta paslanması: kapı kenarları, bagaj kapağı, çamurluk davlumbazları Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscout24.de gebrauchtwagenberater.de carwiki.de
+Orta Kaporta paslanması: kapı kenarları, bagaj kapağı, çamurluk davlumbazları Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kapı kenarlarında, bagaj kapağının kilit ve plaka çevresinde, arka davlumbazlarda ve birleşim yerlerinde boya altından pas yürür; makyaj öncesine göre daha seyrek ve daha geç görülür
 Alırken kontrol edin
 Kapı fitillerini aralayın, bagaj kapağının plaka bölümünü, arka davlumbaz kenarlarını ve marşpiyelleri inceleyin
-Orta Süspansiyon burçları, rot başları ve viraj demiri bağlantılarının erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de kfz-dietrich.com autoscout24.de
+Orta Süspansiyon burçları, rot başları ve viraj demiri bağlantılarının erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden ve arkadan takırtı, gıcırtı gelir; araç bir yana çeker, lastikler düzensiz aşınır
 Alırken kontrol edin
 Lifte salıncak burçlarını, viraj demiri bağlantılarını ve direksiyon körüğü içindeki rot mafsallarını kontrol ettirin; yeni takılmış lastikler düzensiz aşınmayı gizleyebilir, rot ayarını ölçtürün
-Orta Cam krikosu mekanizmasının kırılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscout24.de gebrauchtwagenberater.de carwiki.de
+Orta Cam krikosu mekanizmasının kırılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Cam inerken ya da kalkarken hırıltı ve tıkırtı gelir, cam yamuk gider, takılır ya da kapının içine düşer
 Alırken kontrol edin
 Tüm camları birkaç kez sonuna kadar indirip kaldırın; ses yapmadan, düz ve aynı hızda hareket etmeli
-C Serisi W203 2000–2004 10 sorun
-Kritik Arka aks taşıyıcısının içten çürümesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mercedesmedic.com
+C Serisi W203 2000–2004 10 kayıt
+Kritik Arka aks taşıyıcısının içten çürümesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Dışarıdan belli olmaz; arka takımdan vuruntu gelir, muayenede taşıyıcıda delinme ya da çatlak bulunur ve araç muayeneden kalır
 Alırken kontrol edin
 Aracı lifte alıp arka aks taşıyıcısını, özellikle salıncak bağlantı noktalarını ve kaynak yerlerini tornavida ucuyla yoklatın
-Kritik Cam sunroof panelinin yapıştırmasının zayıflaması (geri çağırma) Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de motor-talk.de automationpanda.com
+Kritik Geri çağırma: Cam sunroof panelinin yapıştırmasının zayıflayabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sunroof bölgesinden sürüşte rüzgar uğultusu artar; yapıştırma çözülürse cam panel seyir halinde yerinden kopabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sunroof geri çağırma kaydını sorun; cam panelin çerçeveye oturuşunu ve kenarlarında boşluk olup olmadığını kontrol edin
-Yüksek Kaporta paslanması: kapı kenarları, bagaj kapağı, çamurluk davlumbazları 2000–2004 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) vehiclerecalls.gov.au mbworld.org carwiki.de
+Yüksek Kaporta paslanması: kapı kenarları, bagaj kapağı, çamurluk davlumbazları 2000–2004 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kapı alt ve üst kenarlarında, bagaj kapağının plaka lambası ve kilit çevresinde, arka çamurluk davlumbazlarında, marşpiyellerde ve sunroof çerçevesinde kabarma ve pas görülür; birleşim yerlerinde boya altından pas yürür
 Alırken kontrol edin
 Kapı fitillerini aralayın, bagaj kapağının plaka bölümünü ve kilit çevresini, arka davlumbaz kenarlarını ve marşpiyelleri dikkatle inceleyin; makyajlı modeller bu açıdan daha iyidir
-Yüksek Sigorta kutusundaki gövde beyinlerinin su alıp bozulması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de kfz-dietrich.com autoscout24.de carwiki.de motor-talk.de
+Yüksek Sigorta kutusundaki gövde beyinlerinin su alıp bozulması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Farlar, sinyaller, silecekler, kalorifer fanı ya da bagaj kilidi birbiriyle ilgisiz görünen biçimde kendi kendine çalışır veya çalışmaz; uyarı lambaları yanar
 Alırken kontrol edin
 Ön cam altındaki su tahliye kanallarının ve bagaj fitilinin temiz ve sağlam olduğunu, ön sigorta kutusunda ve bagajdaki arka modülde nem ya da oksit izi olmadığını kontrol edin
-Yüksek Elektronik kontak kilidi ve direksiyon kilidinin arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com carchecker.pro youcanic.com au7o.io
+Yüksek Elektronik kontak kilidi ve direksiyon kilidinin arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Anahtar kontakta dönmez ya da tanınmaz, direksiyon kilitli kalır, marş basmaz; ara ara soğuk sabahlarda araç hiç çalışmaz
 Alırken kontrol edin
 Her iki anahtarla da birkaç kez çalıştırın; anahtarın takıldıktan hemen sonra rahatça döndüğüne ve direksiyon kilidinin açılma sesinin geldiğine bakın
-Yüksek Helezon yayların kırılması 200.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com mercedesblog.com mbworld.org
+Yüksek Helezon yayların kırılması 200.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bir köşe çöker, çukurda metalik vuruntu gelir; kırık yay parçası lastiğe sürtebilir
 Alırken kontrol edin
 Lifte dört yayı uçlarına kadar inceleyin; aracın iki yanının yerden yüksekliğini karşılaştırın
-Orta Gösterge paneli ekranının silikleşmesi ve panelin arızalanması 2000–2003 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscout24.de gebrauchtwagenberater.de carwiki.de
+Orta Gösterge paneli ekranının silikleşmesi ve panelin arızalanması 2000–2003 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ortadaki bilgi ekranında satırlar ya da pikseller kaybolur, ekran soluklaşır; bazı araçlarda gösterge paneli tamamen kararır
 Alırken kontrol edin
 Kontağı açıp gösterge ekranındaki tüm yazıların eksiksiz okunduğunu ve aydınlatmanın düzgün olduğunu kontrol edin
-Orta Klima hava yönlendirme klapelerinin motor ve kollarının kırılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de minitools.com
+Orta Klima hava yönlendirme klapelerinin motor ve kollarının kırılması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Torpido arkasından sürekli tıkırtı gelir; hava hep ayaklara ya da hep cama verir, bir taraf sıcak bir taraf soğuk üfler
 Alırken kontrol edin
 Klimayı tüm üfleme yönleri ve sıcaklıklar arasında değiştirip havanın doğru yerden geldiğini dinleyin; torpidodan tıkırtı gelmemeli
-Orta Süspansiyon burçları, rot başları ve viraj demiri bağlantılarının erken aşınması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de forums.mbclub.co.uk forum-mercedes.com motor-talk.de
+Orta Süspansiyon burçları, rot başları ve viraj demiri bağlantılarının erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden ve arkadan takırtı, gıcırtı gelir; araç bir yana çeker, lastikler düzensiz aşınır
 Alırken kontrol edin
 Lifte salıncak burçlarını, viraj demiri bağlantılarını ve direksiyon körüğü içindeki rot mafsallarını kontrol ettirin; yeni takılmış lastikler düzensiz aşınmayı gizleyebilir, rot ayarını ölçtürün
-Orta Cam krikosu mekanizmasının kırılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscout24.de gebrauchtwagenberater.de carwiki.de
+Orta Cam krikosu mekanizmasının kırılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Cam inerken ya da kalkarken hırıltı ve tıkırtı gelir, cam yamuk gider, takılır ya da kapının içine düşer
 Alırken kontrol edin
 Tüm camları birkaç kez sonuna kadar indirip kaldırın; ses yapmadan, düz ve aynı hızda hareket etmeli
-C Serisi W202 makyajlı 1997–2000 5 sorun
-Kritik Arka yay yuvalarının çürümesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mercedesmedic.com
+C Serisi W202 makyajlı 1997–2000 5 kayıt
+Kritik Arka yay yuvalarının çürümesi Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Arka taraf bir yana çöker, arkadan vuruntu ve gıcırtı gelir; ileri aşamada yay yuvası kopar ve yay yerinden çıkar
 Alırken kontrol edin
 Aracı lifte alıp arka yayların gövdeye oturduğu yuvaları ve üstlerindeki koruyucu kaplamanın çatlaklarını inceleyin; bagaj içinden yay yuvası bölgesine de bakın
-Yüksek Kaporta paslanması: kapı altları, bagaj kapağı ve kilit çevresi, çamurluklar Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de motor-talk.de motor-talk.de
+Yüksek Kaporta paslanması: kapı altları, bagaj kapağı ve kilit çevresi, çamurluklar Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kapı alt kenarlarında ve fitil altlarında, bagaj kapağı kilidi çevresinde, çamurluk kenarlarında, kriko yuvalarında ve anten dibinde boya kabarır, pas çıkar; ilerleyince delinme olur
 Alırken kontrol edin
 1998 ve 1999 üretimlerinde alt gövde astarı değiştirildiği için pas daha yaygındır; kapı fitillerinin altını, bagaj kilidi çevresini, arka çamurlukları ve kriko yuvalarını inceleyin
-Orta Ön takımda rotil, rot başı ve burç aşınması, direksiyon boşluğu 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscout24.de classics.honestjohn.co.uk carwiki.de mbworld.org
+Orta Ön takımda rotil, rot başı ve burç aşınması, direksiyon boşluğu 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden takırtı gelir, direksiyonda boşluk hissedilir, araç düz yolda yalpalar ve yön tutmaz
 Alırken kontrol edin
 Motor çalışırken direksiyonu orta konumda hafifçe sağa sola oynatıp boşluğa bakın; lifte rotilleri, rot başlarını ve direksiyon amortisörünü kontrol ettirin
-Düşük Gösterge paneli ibrelerinin takılması ve yakıt göstergesinin yanlış göstermesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscout24.de carwiki.de forums.mbclub.co.uk
+Düşük Gösterge paneli ibrelerinin takılması ve yakıt göstergesinin yanlış göstermesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğukta hız ibresi sıfırda takılı kalır, belli bir hızdan sonra kurtulur; yakıt göstergesi dolu depoda boş gösterir, yedek lambası yanıp söner
 Alırken kontrol edin
 Soğuk motorla yola çıkıp hız ibresinin hemen kalktığına, yakıt ibresinin sürüş boyunca sabit kaldığına bakın
-Düşük Vakumlu merkezi kilit pompasının arızası ve hat kaçakları Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: techtips.ie motor-talk.de autoplenum.de
+Düşük Vakumlu merkezi kilit pompasının arızası ve hat kaçakları Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Kapılardan biri kilitlenmez, kilitlerken tıslama duyulur; kilit pompası bagajda uzun süre çalışıp inler ya da hiç çalışmaz
 Alırken kontrol edin
 Kumandayla birkaç kez kilitleyip açın; tüm kapıların, bagajın ve yakıt kapağının birlikte kilitlendiğini, pompanın birkaç saniyede durduğunu kontrol edin
-C Serisi W202 1993–1997 6 sorun
-Kritik Arka yay yuvalarının çürümesi Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: vincheck.info forums.mbclub.co.uk peachparts.com
+C Serisi W202 1993–1997 6 kayıt
+Kritik Arka yay yuvalarının çürümesi Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Arka taraf bir yana çöker, arkadan vuruntu ve gıcırtı gelir; ileri aşamada yay yuvası kopar ve yay yerinden çıkar
 Alırken kontrol edin
 Aracı lifte alıp arka yayların gövdeye oturduğu yuvaları ve üstlerindeki koruyucu kaplamanın çatlaklarını inceleyin; bagaj içinden yay yuvası bölgesine de bakın
-Kritik Sürücü hava yastığının nemden kendiliğinden açılma riski (geri çağırma) Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de autobild.de motor-talk.de motor-talk.de
+Kritik Geri çağırma: Sürücü hava yastığının nemden kendiliğinden açılma riski Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hava yastığı ateşleyicisi nemle paslanır; hava yastığı uyarı lambası yanabilir, nadiren kaza olmadan açılabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla hava yastığı geri çağırma kaydını sorun; kontakta hava yastığı lambasının yanıp söndüğünü kontrol edin
-Yüksek Kaporta paslanması: kapı altları, bagaj kapağı ve kilit çevresi, çamurluklar Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: vehiclerecalls.gov.au australiancar.reviews carwiki.de
+Yüksek Kaporta paslanması: kapı altları, bagaj kapağı ve kilit çevresi, çamurluklar Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Kapı alt kenarlarında ve fitil altlarında, bagaj kapağı kilidi çevresinde, çamurluk kenarlarında, kriko yuvalarında ve anten dibinde boya kabarır, pas çıkar; ilerleyince delinme olur
 Alırken kontrol edin
 Kapı fitillerini aralayıp altına bakın; bagaj kapağı kilidi çevresini, arka çamurluk kenarlarını, kriko yuvalarını ve stepne yuvasını kontrol edin
-Orta Ön takımda rotil, rot başı ve burç aşınması, direksiyon boşluğu 150.000 km sonrası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de motor-talk.de mbworld.org forums.mbclub.co.uk
+Orta Ön takımda rotil, rot başı ve burç aşınması, direksiyon boşluğu 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden takırtı gelir, direksiyonda boşluk hissedilir, araç düz yolda yalpalar ve yön tutmaz
 Alırken kontrol edin
 Motor çalışırken direksiyonu orta konumda hafifçe sağa sola oynatıp boşluğa bakın; lifte rotilleri, rot başlarını ve direksiyon amortisörünü kontrol ettirin
-Düşük Gösterge paneli ibrelerinin takılması ve yakıt göstergesinin yanlış göstermesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscout24.de carwiki.de forums.mbclub.co.uk
+Düşük Gösterge paneli ibrelerinin takılması ve yakıt göstergesinin yanlış göstermesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğukta hız ibresi sıfırda takılı kalır, belli bir hızdan sonra kurtulur; yakıt göstergesi dolu depoda boş gösterir, yedek lambası yanıp söner
 Alırken kontrol edin
 Soğuk motorla yola çıkıp hız ibresinin hemen kalktığına, yakıt ibresinin sürüş boyunca sabit kaldığına bakın
-Düşük Vakumlu merkezi kilit pompasının arızası ve hat kaçakları Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: techtips.ie motor-talk.de autoplenum.de
+Düşük Vakumlu merkezi kilit pompasının arızası ve hat kaçakları Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Kapılardan biri kilitlenmez, kilitlerken tıslama duyulur; kilit pompası bagajda uzun süre çalışıp inler ya da hiç çalışmaz
 Alırken kontrol edin
 Kumandayla birkaç kez kilitleyip açın; tüm kapıların, bagajın ve yakıt kapağının birlikte kilitlendiğini, pompanın birkaç saniyede durduğunu kontrol edin
-Tüm nesillerde (motor ve şanzıman) 159 sorun
-M139-2.0-MHEV motorunda · 1
-Kritik 48 volt sistem şase bağlantılarının gevşek sıkılması (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: vincheck.info forums.mbclub.co.uk peachparts.com
+Motor ve şanzıman sorunları 158 kayıt
+M139-2.0-MHEV motorunda 1 kayıt
+Kritik Geri çağırma: 48 volt sistem şase bağlantılarının gevşek sıkılmış olabileceği Yaklaşık üretim dönemi: 2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Bağlantı noktası ısınır, yangın riski doğar; uyarı vermeden ortaya çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla açık geri çağırma kaydını sorun
-M264-1.5-MHEV motorunda · 3
-Kritik 48 volt akü ve kayışlı marş-şarj ünitesi arızası Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) cars.com
+M264-1.5-MHEV motorunda 3 kayıt
+Kritik 48 volt akü ve kayışlı marş-şarj ünitesi arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kırmızı 48 volt uyarısı, araç çekişi keser, yeniden çalışmaz ve çekiciyle servise gider; beklemede akü boşalır
 Alırken kontrol edin
 48 volt sistemin arıza hafızasını yetkili serviste okutun; akü ya da ünite değişim kaydını sorun
-Kritik 48 volt şase bağlantılarının gevşek sıkılması (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forums.mbclub.co.uk carchecker.pro mymotorlist.com autobiz.ie autodoc.co.uk
+Kritik Geri çağırma: 48 volt şase bağlantılarının gevşek sıkılmış olabileceği Yaklaşık üretim dönemi: 2020–2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Bağlantı noktası ısınır, yangın riski doğar
 Alırken kontrol edin
 Şasi numarasıyla açık geri çağırma kaydını yetkili serviste sorun
-Yüksek Egzoz supap yuvası ve kılavuz aşınması 50.000 km sonrası Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: mlit.go.jp mbpassion.de carchecker.pro
+Yüksek Egzoz supap yuvası ve kılavuz aşınması 50.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, tekleme ve düzensiz çalışma, sarsıntılı vites geçişi; çözüm silindir kapağı değişimi
 Alırken kontrol edin
 Kompresyon ya da kaçak testi yaptırın; silindir kapağı değişimi yapılıp yapılmadığını sorun
-M156-6.2 motorunda · 5
-Kritik Silindir kapak cıvatalarının kopması (2010 ortasına kadarki motorlar) 2006–2010 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) bobistheoilguy.com autoentusiastas.com.br
+M156-6.2 motorunda 5 kayıt
+Kritik Silindir kapak cıvatalarının kopması (2010 ortasına kadarki motorlar) 2006–2010 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu sık eksilir, yağ seviyesi yükselir, beyaz duman, tekleme ve arıza lambası; ileri aşamada motor kilitlenebilir
 Alırken kontrol edin
 2011 öncesi araçta cıvata değişiminin yapıldığını belgeyle isteyin; soğutma sistemine basınç testi yaptırın
-Yüksek Eksantrik lobu ve hidrolik külbütör aşınması 150.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews en.wikipedia.org fcpeuro.com autotrader.co.nz
+Yüksek Eksantrik lobu ve hidrolik külbütör aşınması 150.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Rölantide normalden fazla tıkırtı, çalıştırmada takırtı; ilerlerse güç kaybı
 Alırken kontrol edin
 Sıcak ve soğuk rölantide tıkırtı dinleyin; yüksek kilometrede yağ analizi ya da kapak altı kontrolü isteyin
-Orta Eksantrik ayarlayıcılarının aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews en.wikipedia.org fcpeuro.com autotrader.co.nz carwiki.de
+Orta Eksantrik ayarlayıcılarının aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada takırtı, ilerleyince her devirde ses
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırıp ilk saniyelerdeki takırtıyı dinleyin
-Orta Karter havalandırma valfi zarının yırtılması 95.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fcpeuro.com en.wikipedia.org autotrader.co.nz carwiki.de
+Orta Karter havalandırma valfi zarının yırtılması 95.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ yakma, tekleme, egzozdan yoğun duman
-Orta Magnezyum emme manifoldunun orta bağlantı plakasının bozulması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fcpeuro.com autotrader.co.nz
+Orta Magnezyum emme manifoldunun orta bağlantı plakasının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Özellikle rölantide düzensiz çalışma
-M177-4.0 motorunda · 2
-Kritik Turbo yağ besleme hattının ısıyla kaçırması (geri çağırma) Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fcpeuro.com autotrader.co.nz
+M177-4.0 motorunda 2 kayıt
+Kritik Geri çağırma: Turbo yağ besleme hattının ısı nedeniyle yağ kaçırabileceği Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Yanık yağ kokusu, turbo hattında yağ terlemesi; yangın riski
 Alırken kontrol edin
 Turbo yağ hatlarında yağ izi arayın; şasi numarasıyla açık geri çağırma kaydını sorun
-Orta Tekleme: ateşleme bobini ve motor yazılımı 2015–2019 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) australiancar.reviews europremiumparts.com
+Orta Tekleme: ateşleme bobini ve motor yazılımı 2015–2019 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, düzensiz çalışma ve sarsıntı
 Alırken kontrol edin
 Arıza hafızasında tekleme kayıtlarını okutun; motor yazılımı güncellemesinin ve bobin değişiminin yapıldığını sorun
-M254-1.5-MHEV motorunda · 3
-Kritik 12 ve 48 volt şase bağlantılarının gevşek sıkılması (geri çağırma) 2021–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) forums.mbclub.co.uk autotrader.co.za evo.co.uk
+M254-1.5-MHEV motorunda 3 kayıt
+Kritik Geri çağırma: 12 ve 48 volt şase bağlantılarının gevşek sıkılmış olabileceği Yaklaşık üretim dönemi: 2021–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Bağlantı ısınır, uyarı mesajı çıkar; yangın riski doğar
 Alırken kontrol edin
 Şasi numarasıyla açık geri çağırma kaydını yetkili serviste sorun
-Yüksek Eksantrik ayarlayıcı merkez valf süzgecinin kırılması (erken üretim) 2021–2024 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at static.nhtsa.gov ( ABD pazarı verisi ) gebrauchtwagenberater.de
+Yüksek Eksantrik ayarlayıcı merkez valf süzgecinin kırılması (erken üretim) 2021–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Düşük devirde titreme, soğuk çalıştırmada tıkırtı, arıza lambası, güç kaybı; kopan parçalar eksantrik yataklarına zarar verir
 Alırken kontrol edin
 Arıza hafızasında eksantrik zamanlama kayıtlarını okutun; merkez valflerin değiştirilip değiştirilmediğini sorun, Temmuz 2024 sonrası üretim tercih edin
-Yüksek 48 volt akü boşalması ve çalışmama Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) gebrauchtwagenberater.de carchecker.pro cj.sina.com.cn
+Yüksek 48 volt akü boşalması ve çalışmama Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Akü kritik uyarısı, hibrit ve dur-kalk uyarıları, beklemeden sonra çalışmama
 Alırken kontrol edin
 48 volt sistemin arıza hafızasını okutun; birkaç gün bekleyen araçta ilk çalıştırmayı deneyin
-OM642-3.0CDI motorunda · 5
-Kritik Krank yatağı aşınması (2005-2009 motorlar) 150.000–200.000 km 2005–2009 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro gebrauchtwagenberater.de europremiumparts.com au7o.io
+OM642-3.0CDI motorunda 5 kayıt
+Kritik Krank yatağı aşınması (2005-2009 motorlar) 150.000–200.000 km 2005–2009 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motordan metalik tıkırtı ya da vuruntu, yağ filtresinde metal talaş
 Alırken kontrol edin
 Sıcak motorda rölantide metalik tıkırtı dinleyin; yağ değişim aralıklarının kısa tutulduğunu belgeyle isteyin
-Yüksek Emme manifoldu girdap klapesi çubuklarının kırılması 130.000–240.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mercedesmedic.com mikmotoren.de gebrauchtwagenberater.de
+Yüksek Emme manifoldu girdap klapesi çubuklarının kırılması 130.000–240.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yaklaşık 3000 devirde acil moda girme, rölantide düzensizlik, güç kaybı; kırılan klape parçası motora emilebilir
 Alırken kontrol edin
 Arıza hafızasında emme klapesi kayıtlarını okutun; metal çubuk takımı takılıp takılmadığını sorun
-Orta Yağ soğutucu contalarının iki silindir sırası arasına yağ kaçırması 130.000–190.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: idpartsblog.com europremiumparts.com au7o.io kfz-dietrich.com
+Orta Yağ soğutucu contalarının iki silindir sırası arasına yağ kaçırması 130.000–190.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motorun V bölgesinde yağ birikir, kalorifer menfezlerinden yanık yağ kokusu gelir, yağ seviyesi düşer; arıza lambası yanmaz
 Alırken kontrol edin
 Motor kapağını kaldırıp iki silindir sırası arasında ve şanzıman bağlantısında yağ arayın; conta değişimi yapıldıysa faturasını isteyin
-Orta EGR valfi tıkanması ve EGR soğutucusunun çatlaması 130.000–210.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mercedesmedic.com idpartsblog.com gebrauchtwagenberater.de pawlikautomotive.com
+Orta EGR valfi tıkanması ve EGR soğutucusunun çatlaması 130.000–210.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, beyaz duman, görünür kaçak olmadan su eksilmesi
-Orta Turbo kanat ayar motoru arızası ya da kanatların kurumla sıkışması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mercedesmedic.com europremiumparts.com au7o.io pawlikautomotive.com
+Orta Turbo kanat ayar motoru arızası ya da kanatların kurumla sıkışması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Turbo basıncı düşer, araç acil moda girer
 Alırken kontrol edin
 Uzun yol testinde tam gazda acil moda girip girmediğini izleyin
-M274-2.0 motorunda · 5
-Kritik Eksantrik mili kaynak hatası (2015 üretimi, geri çağırma) 2015–2015 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mercedesmedic.com au7o.io pawlikautomotive.com kfz-dietrich.com
+M274-2.0 motorunda 5 kayıt
+Kritik Geri çağırma: Eksantrik milinde kaynak hatası olabileceği (2015 üretimi) Yaklaşık üretim dönemi: 2015 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Eksantrik mili kırılabilir, motor stop eder ve hasar görür
 Alırken kontrol edin
 2015 üretimi araçta şasi numarasıyla eksantrik mili geri çağırmasının yapıldığını sorun
-Yüksek Triger zinciri uzaması ve gergi sesi 80.000–100.000 km Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Mercedes-Benz yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) gebrauchtwagenberater.de mbpassion.de
+Yüksek Triger zinciri uzaması ve gergi sesi 80.000–100.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ya da rölantide zincir sesi; uzun süre ihmal edilirse zincir atlayabilir
 Alırken kontrol edin
 Motor soğukken çalıştırıp zincir sesini dinleyin; arıza hafızasında eksantrik zamanlama kaydı olup olmadığını okutun
-Yüksek Elektrikli devirdaim pompası ve besleme hattı arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autodoc.co.uk autotrader.co.za forums.mbclub.co.uk
+Yüksek Elektrikli devirdaim pompası ve besleme hattı arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Göstergede motor suyu sıcaklığı yüksek uyarısı, motor ısınır
-Orta Yağ tüketimi 40.000–60.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) europremiumparts.com
+Orta Yağ tüketimi 40.000–60.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi sık düşer, takviye gerekir
 Alırken kontrol edin
 Satıcıya bakımlar arasında yağ ekleyip eklemediğini sorun, yağ çubuğunu kontrol edin
-Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autodoc.co.uk autotrader.co.za mbpassion.de
+Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Başta belirti vermez; ilerleyince eksantrik arıza kayıtları ve elektrik arızaları, yağ motor beynine ulaşabilir
 Alırken kontrol edin
 Mıknatıs soketlerinde yağ ve yağ kesici ara kablo olup olmadığına bakın
-R9M-1.6dCi motorunda · 3
-Yüksek Değişken kanatlı turbonun arızalanması 60.000–80.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de mbpassion.de europremiumparts.com
+R9M-1.6dCi motorunda 2 kayıt
+Yüksek Değişken kanatlı turbonun arızalanması 60.000–80.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Gaz verince ıslık sesi, güç kaybı, motor kısıtlı moda geçer
 Alırken kontrol edin
 Yükte ıslık sesi dinleyin, arıza kayıtlarını okutun, yağ değişim geçmişini sorun
-Yüksek Triger zincirinin erken uzaması (2012 öncesi motorlar) 2011–2012 Onarım maliyeti yüksek
-Belirtiler
-Soğuk çalıştırmada ilk saniyelerde metalik şakırtı, arıza lambası
-Alırken kontrol edin
-Motoru tamamen soğukken çalıştırıp ilk saniyeleri dinleyin
-Orta EGR valfi ve partikül filtresi tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr minbilkoll.se ( Nissan, aynı motor ailesi ) planeterenault.com
+Orta EGR valfi ve partikül filtresi tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, çekiş düşer, sık rejenerasyon ve uyarı lambası
 Alırken kontrol edin
 Arıza kayıtlarını okutun; yalnız kısa yol kullanılmış araçta dikkatli olun
-OM651-2.1CDI motorunda · 5
-Yüksek Piezo enjektör arızası (2009-2013 motorlar) 50.000 km sonrası 2009–2013 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr minbilkoll.se ( Nissan, aynı motor ailesi ) autodoc.co.uk ( Renault, aynı motor ailesi )
+OM651-2.1CDI motorunda 5 kayıt
+Yüksek Piezo enjektör arızası (2009-2013 motorlar) 50.000 km sonrası 2009–2013 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, acil mod, düzensiz çalışma, hızlanırken titreme, yakıt tüketiminde artış; emme manifoldu altında mazot kokusu
 Alırken kontrol edin
 Şasi numarasıyla enjektör kampanyasının yapıldığını yetkili serviste sorgulatın; değiştirilen enjektörlerde siyah geri dönüş hortumları bulunur
-Yüksek Arkadaki triger zinciri ve gergisinin aşınması 2009–2011 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews minbilkoll.se gebrauchtwagenberater.de mbpassion.de forums.mbclub.co.uk
+Yüksek Arkadaki triger zinciri ve gergisinin aşınması 2009–2011 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmanın ilk 20-40 saniyesinde metalik zincir sesi; ihmal edilirse motor ağır hasar görür
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırıp ilk 40 saniyeyi dinleyin; 2014 üretiminde gergi contası geri çağırmasını şasi numarasıyla sorun
-Orta EGR valfinin takılması ve EGR soğutucusunun içten su kaçırması 60.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews minbilkoll.se gebrauchtwagenberater.de mbpassion.de
+Orta EGR valfinin takılması ve EGR soğutucusunun içten su kaçırması 60.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, güç kaybı; soğutucu kaçağında soğuk çalıştırmada tatlı kokulu beyaz duman ve su eksilmesi
-Orta Partikül filtresinin tıkanması 70.000–100.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: minbilkoll.se wheelstreet.lt europremiumparts.com forums.mbclub.co.uk
+Orta Partikül filtresinin tıkanması 70.000–100.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi uyarısı, sık rejenerasyon, acil mod
 Alırken kontrol edin
 Serviste is ve kül doluluğunu okutun; filtrenin sökülmediğini kontrol edin, ağırlıklı şehir içi kullanılmış araçtan kaçının
-Orta Silindir kapağı su bağlantısından soğutma suyu kaçağı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: minbilkoll.se wheelstreet.lt forums.mbclub.co.uk
+Orta Silindir kapağı su bağlantısından soğutma suyu kaçağı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yavaş ve geç fark edilen soğutma suyu eksilmesi
 Alırken kontrol edin
 Soğutma suyu seviyesinin geçmişini sorun; servis kampanyasının yapılıp yapılmadığını şasi numarasıyla öğrenin
-M271-1.6K motorunda · 4
-Yüksek Triger zinciri uzaması, gergi ve eksantrik ayarlayıcı dişlisi aşınması 80.000–150.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mbpassion.de gebrauchtwagenberater.de autoscore.pro
+M271-1.6K motorunda 4 kayıt
+Yüksek Triger zinciri uzaması, gergi ve eksantrik ayarlayıcı dişlisi aşınması 80.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniye metalik zincir sesi, arıza lambası, çekiş kaybı; zincir diş atlarsa motor ağır hasar görür
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırın; 2 saniyeden uzun zincir sesi varsa uzak durun, zincir seti değişim faturasını isteyin
-Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk kfz-dietrich.com
+Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Mıknatıs soketlerinde yağ görülür, arıza lambası yanar; yağ motor beynine ulaşırsa elektrik arızaları başlar
 Alırken kontrol edin
 Motorun önündeki mıknatıs ve sensör soketlerinde yağ ve yağ kesici ara kablo olup olmadığına bakın
-Orta Kompresör kavraması ve rulman aşınması 110.000–175.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk
+Orta Kompresör kavraması ve rulman aşınması 110.000–175.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gaz verirken ıslık ya da hırıltı sesi, çekişte düşüş
 Alırken kontrol edin
 Rölantiden 1500 devire kadar yavaşça gaz verip kompresör sesini dinleyin
-Düşük Termostatın yarı açık takılması 100.000–150.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carchecker.pro
+Düşük Termostatın yarı açık takılması 100.000–150.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Hararet göstergesi düşük kalır ya da oynar, kalorifer zayıf ısıtır
-M104-2.8 motorunda · 5
-Yüksek Motor kablo demeti yalıtımının çürümesi (1993-1995 araçlar) 1993–1995 Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de mbworld.org
+M104-2.8 motorunda 5 kayıt
+Yüksek Motor kablo demeti yalıtımının çürümesi (1993-1995 araçlar) 1993–1995 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Tekleme, düzensiz rölanti, stop etme, rastgele arıza kayıtları, çalışmama; kısa devre ve yanık kokusu
 Alırken kontrol edin
 Enjektör ve sensör çevresinde kabloları hafifçe bükerek yalıtımda çatlak arayın; 1993-95 araçta demet değişim faturasını isteyin
-Yüksek Triger zinciri, kızak ve gergi aşınması 200.000–290.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: slmarket.com carcomplaints.com ( ABD pazarı verisi ) au7o.io kfz-dietrich.com
+Yüksek Triger zinciri, kızak ve gergi aşınması 200.000–290.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi; zincir atlarsa supaplar eğilir
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırıp zincir sesini dinleyin; zincir ve kızak değişim kaydını sorun
-Orta Silindir kapak contası ve üst zincir kapağı contasından yağ terlemesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com meksta.com peachparts.com
+Orta Silindir kapak contası ve üst zincir kapağı contasından yağ terlemesi Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Kapağın sağ arka kısmından bloğa yağ akar, yanık yağ kokusu; ön kapaktan alternatöre yağ damlar
 Alırken kontrol edin
 Silindir kapağının sağ arka kısmında ve zincir kapağı önünde yağ izi arayın
-Orta Fan kavraması ve plastik soğutma parçalarının arızası 130.000–190.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: peachparts.com forums.mbclub.co.uk kfz-dietrich.com
+Orta Fan kavraması ve plastik soğutma parçalarının arızası 130.000–190.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Özellikle klima açıkken rölantide hararet; termostat yuvası, hortum ve genleşme kabı kırılır
 Alırken kontrol edin
 Klima açıkken uzun rölantide hararet göstergesini izleyin; motor soğukken fan kavramasının elle zorlandığını kontrol edin
-Düşük Hava akış sensörünün kirlenmesi ya da arızası 110.000–210.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com europremiumparts.com kfz-dietrich.com forums.mbclub.co.uk
+Düşük Hava akış sensörünün kirlenmesi ya da arızası 110.000–210.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Hızlanırken duraksama, dalgalanma, düzensiz rölanti, zor çalışma
-OM654-1.6d motorunda · 5
-Yüksek Triger zinciri uzaması (erken üretim) Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com europremiumparts.com mbworld.org
+OM654-1.6d motorunda 5 kayıt
+Yüksek Triger zinciri uzaması (erken üretim) Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi, düzensiz çalışma, eksantrik zamanlama arıza kaydı
 Alırken kontrol edin
 Soğuk çalıştırmanın ilk saniyelerini dinleyin; serviste eksantrik faz sapmasını ve zincir kampanyasını şasi numarasıyla sorgulatın
-Orta Külbütör ve eksantrik aşınması 100.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-motor-und-sport.de mercedesblog.com mlit.go.jp autocopilot.fr
+Orta Külbütör ve eksantrik aşınması 100.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Sıcak rölantide tıkırtı, dengesiz rölanti, güç kaybı
 Alırken kontrol edin
 Sıcak motorda rölantide tıkırtı dinleyin
-Orta AdBlue sistemi ve NOx sensörü arızası 60.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-motor-und-sport.de autocopilot.fr largus.fr
+Orta AdBlue sistemi ve NOx sensörü arızası 60.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 AdBlue uyarısı, çalıştırmaya kalan sayısı geri sayımı, acil mod
 Alırken kontrol edin
 AdBlue ve NOx arıza kayıtlarını okutun; yazılım güncellemelerinin yapıldığını sorun
-Orta Partikül filtresi tıkanması ve kısa yolda yağ incelmesi 60.000–130.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro kfz-dietrich.com europremiumparts.com
+Orta Partikül filtresi tıkanması ve kısa yolda yağ incelmesi 60.000–130.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sık rejenerasyon, yağ seviyesinin yükselmesi, filtre uyarısı
 Alırken kontrol edin
 Rejenerasyon sıklığını okutun, yağ çubuğunda seviyenin yükselip yükselmediğine bakın
-Orta EGR valfi ve soğutucusunda kurum birikmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-motor-und-sport.de europremiumparts.com autocopilot.fr
+Orta EGR valfi ve soğutucusunda kurum birikmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, güç kaybı
-OM604-2.2D motorunda · 4
-Yüksek Lucas elektronik yakıt pompası arızası 1993–1998 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com autocopilot.fr
+OM604-2.2D motorunda 4 kayıt
+Yüksek Lucas elektronik yakıt pompası arızası 1993–1998 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Motor kontak kapatılınca durmaz ya da hiç çalışmaz, düzensiz çalışma, duman, arıza lambası; pompa contalarından mazot kaçağı
 Alırken kontrol edin
 Motorun kontakla durduğunu ve ilk denemede çalıştığını kontrol edin; pompa çevresinde mazot izi arayın, pompa onarım kaydını sorun
-Orta Yakıt sistemine hava girmesi Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: en.wikipedia.org mymotorlist.com forums.mbclub.co.uk forums.mbclub.co.uk peachparts.com
+Orta Yakıt sistemine hava girmesi Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Çalıştıktan birkaç dakika sonra stop etme, düzensiz çalışma
 Alırken kontrol edin
 Motoru 5-10 dakika rölantide çalıştırıp stop edip etmediğini izleyin
-Orta Kızdırma bujilerinin kapağa yapışıp sökülürken kırılması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forums.mbclub.co.uk peachparts.com
+Orta Kızdırma bujilerinin kapağa yapışıp sökülürken kırılması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğukta zor ve düzensiz çalışma, beyaz duman, kızdırma lambasının uzun yanması
 Alırken kontrol edin
 Tam soğuk motorda ilk çalıştırmayı deneyin; kızdırma bujisi değişim kaydını sorun
-Orta Triger zinciri uzaması 200.000–250.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: peachparts.com forums.mbclub.co.uk
+Orta Triger zinciri uzaması 200.000–250.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi, püskürtme zamanlamasının kayması
 Alırken kontrol edin
 200 bin km üstü araçta zincir ve gergi değişim kaydını sorun
-M272-2.5 motorunda · 5
-Yüksek Denge mili dişlisinin aşınması (2006 sonuna kadarki motorlar) 60.000–140.000 km 2004–2006 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com cargurus.com
+M272-2.5 motorunda 5 kayıt
+Yüksek Denge mili dişlisinin aşınması (2006 sonuna kadarki motorlar) 60.000–140.000 km 2004–2006 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, düzensiz çalışma, zincir bölgesinden ses; ilerlerse zamanlama kayar, onarım için motor indirilir
 Alırken kontrol edin
 Şasi numarasıyla motor seri numarasını serviste sorgulatın; 2006 öncesi motorda denge mili onarım faturasını isteyin
-Orta Emme manifoldu klape kolunun kırılması 130.000–210.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org mercedesmedic.com 8020automotive.com gebrauchtwagenberater.de kfz-dietrich.com
+Orta Emme manifoldu klape kolunun kırılması 130.000–210.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Düşük ve orta devirde çekiş kaybı, rölantide düzensizlik, arıza lambası
-Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org youcanic.com 8020automotive.com fcpeuro.com gebrauchtwagenberater.de
+Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soketlerde yağ görülür, tekleme ve arıza lambası; yağ ilerlerse kablo demeti zarar görür
 Alırken kontrol edin
 Mıknatıs soketlerinde yağ olup olmadığına bakın
-Düşük Termostat arızası 100.000–160.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: tunerworks.com 8020automotive.com fcpeuro.com europremiumparts.com
+Düşük Termostat arızası 100.000–160.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor geç ısınır ya da hararet yapar, arıza lambası
-Düşük Yağ soğutucu ve yağ ayırıcı contalarının kaçırması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com fcpeuro.com
+Düşük Yağ soğutucu ve yağ ayırıcı contalarının kaçırması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kayış gergisine yağ bulaşır, egzoz manifolduna damlayan yağdan yanık koku gelir
-M272-3.5 motorunda · 5
-Yüksek Denge mili dişlisinin aşınması (2006 sonuna kadarki motorlar) 60.000–140.000 km 2004–2006 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com fcpeuro.com mbpassion.de
+M272-3.5 motorunda 5 kayıt
+Yüksek Denge mili dişlisinin aşınması (2006 sonuna kadarki motorlar) 60.000–140.000 km 2004–2006 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, düzensiz çalışma, zincir bölgesinden ses; ilerlerse zamanlama kayar, onarım için motor indirilir
 Alırken kontrol edin
 Şasi numarasıyla motor seri numarasını serviste sorgulatın; 2006 öncesi motorda denge mili onarım faturasını isteyin
-Orta Emme manifoldu klape kolunun kırılması 130.000–210.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org mercedesmedic.com 8020automotive.com gebrauchtwagenberater.de kfz-dietrich.com
+Orta Emme manifoldu klape kolunun kırılması 130.000–210.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Düşük ve orta devirde çekiş kaybı, rölantide düzensizlik, arıza lambası
-Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org youcanic.com 8020automotive.com fcpeuro.com gebrauchtwagenberater.de
+Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soketlerde yağ görülür, tekleme ve arıza lambası; yağ ilerlerse kablo demeti zarar görür
 Alırken kontrol edin
 Mıknatıs soketlerinde yağ olup olmadığına bakın
-Düşük Termostat arızası 100.000–160.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: tunerworks.com 8020automotive.com fcpeuro.com europremiumparts.com
+Düşük Termostat arızası 100.000–160.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor geç ısınır ya da hararet yapar, arıza lambası
-Düşük Yağ soğutucu ve yağ ayırıcı contalarının kaçırması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com fcpeuro.com
+Düşük Yağ soğutucu ve yağ ayırıcı contalarının kaçırması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kayış gergisine yağ bulaşır, egzoz manifolduna damlayan yağdan yanık koku gelir
-M112-2.4 motorunda · 4
-Yüksek Krank kasnağının (titreşim damperi) gevşemesi ya da kauçuğunun ayrılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com fcpeuro.com mbpassion.de
+M112-2.4 motorunda 4 kayıt
+Yüksek Krank kasnağının (titreşim damperi) gevşemesi ya da kauçuğunun ayrılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor bölmesinden takırtı ya da tıkırtı, rölantide düzensizlik, hızlanmada isteksizlik; ihmal edilirse motor hasar görür
 Alırken kontrol edin
 Motor çalışırken krank kasnağında yalpalama ve takırtı olup olmadığına bakın
-Yüksek Plastik soğutma parçalarının sertleşip çatlaması 130.000–190.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com gebrauchtwagenberater.de
+Yüksek Plastik soğutma parçalarının sertleşip çatlaması 130.000–190.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet uyarısı; genleşme kabı ve hortumlarda çatlak
 Alırken kontrol edin
 Genleşme kabı, termostat yuvası ve hortumlarda çatlak ve su izi arayın; hararet geçmişini sorun
-Düşük Külbütör kapağı contası ve ön krank keçesinden yağ kaçağı 145.000–240.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carwiki.de
+Düşük Külbütör kapağı contası ve ön krank keçesinden yağ kaçağı 145.000–240.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yanık yağ kokusu, kapak ve motor önünde yağ izi; buji yuvalarına yağ dolarsa tekleme
 Alırken kontrol edin
 Külbütör kapakları çevresinde ve motorun ön kısmında yağ izi arayın
-Düşük Ateşleme bobini ve buji aşınması 100.000–160.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com europremiumparts.com carwiki.de gebrauchtwagenberater.de
+Düşük Ateşleme bobini ve buji aşınması 100.000–160.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, rölantide düzensizlik, hızlanırken duraksama
-M112-2.6 motorunda · 4
-Yüksek Krank kasnağının (titreşim damperi) gevşemesi ya da kauçuğunun ayrılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carwiki.de
+M112-2.6 motorunda 4 kayıt
+Yüksek Krank kasnağının (titreşim damperi) gevşemesi ya da kauçuğunun ayrılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor bölmesinden takırtı ya da tıkırtı, rölantide düzensizlik, hızlanmada isteksizlik; ihmal edilirse motor hasar görür
 Alırken kontrol edin
 Motor çalışırken krank kasnağında yalpalama ve takırtı olup olmadığına bakın
-Yüksek Plastik soğutma parçalarının sertleşip çatlaması 130.000–190.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com gebrauchtwagenberater.de
+Yüksek Plastik soğutma parçalarının sertleşip çatlaması 130.000–190.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet uyarısı; genleşme kabı ve hortumlarda çatlak
 Alırken kontrol edin
 Genleşme kabı, termostat yuvası ve hortumlarda çatlak ve su izi arayın; hararet geçmişini sorun
-Düşük Külbütör kapağı contası ve ön krank keçesinden yağ kaçağı 145.000–240.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carwiki.de
+Düşük Külbütör kapağı contası ve ön krank keçesinden yağ kaçağı 145.000–240.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yanık yağ kokusu, kapak ve motor önünde yağ izi; buji yuvalarına yağ dolarsa tekleme
 Alırken kontrol edin
 Külbütör kapakları çevresinde ve motorun ön kısmında yağ izi arayın
-Düşük Ateşleme bobini ve buji aşınması 100.000–160.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com europremiumparts.com carwiki.de gebrauchtwagenberater.de
+Düşük Ateşleme bobini ve buji aşınması 100.000–160.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, rölantide düzensizlik, hızlanırken duraksama
-M112-2.8 motorunda · 4
-Yüksek Krank kasnağının (titreşim damperi) gevşemesi ya da kauçuğunun ayrılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carwiki.de
+M112-2.8 motorunda 4 kayıt
+Yüksek Krank kasnağının (titreşim damperi) gevşemesi ya da kauçuğunun ayrılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor bölmesinden takırtı ya da tıkırtı, rölantide düzensizlik, hızlanmada isteksizlik; ihmal edilirse motor hasar görür
 Alırken kontrol edin
 Motor çalışırken krank kasnağında yalpalama ve takırtı olup olmadığına bakın
-Yüksek Plastik soğutma parçalarının sertleşip çatlaması 130.000–190.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com gebrauchtwagenberater.de
+Yüksek Plastik soğutma parçalarının sertleşip çatlaması 130.000–190.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet uyarısı; genleşme kabı ve hortumlarda çatlak
 Alırken kontrol edin
 Genleşme kabı, termostat yuvası ve hortumlarda çatlak ve su izi arayın; hararet geçmişini sorun
-Düşük Külbütör kapağı contası ve ön krank keçesinden yağ kaçağı 145.000–240.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carwiki.de
+Düşük Külbütör kapağı contası ve ön krank keçesinden yağ kaçağı 145.000–240.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yanık yağ kokusu, kapak ve motor önünde yağ izi; buji yuvalarına yağ dolarsa tekleme
 Alırken kontrol edin
 Külbütör kapakları çevresinde ve motorun ön kısmında yağ izi arayın
-Düşük Ateşleme bobini ve buji aşınması 100.000–160.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com europremiumparts.com carwiki.de gebrauchtwagenberater.de
+Düşük Ateşleme bobini ve buji aşınması 100.000–160.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, rölantide düzensizlik, hızlanırken duraksama
-M112-3.2K motorunda · 4
-Yüksek Krank kasnağının (titreşim damperi) gevşemesi ya da kauçuğunun ayrılması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carwiki.de
+M112-3.2K motorunda 4 kayıt
+Yüksek Krank kasnağının (titreşim damperi) gevşemesi ya da kauçuğunun ayrılması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor bölmesinden takırtı ya da tıkırtı, rölantide düzensizlik, hızlanmada isteksizlik; ihmal edilirse motor hasar görür
 Alırken kontrol edin
 Motor çalışırken krank kasnağında yalpalama ve takırtı olup olmadığına bakın
-Yüksek Plastik soğutma parçalarının sertleşip çatlaması 130.000–190.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com gebrauchtwagenberater.de
+Yüksek Plastik soğutma parçalarının sertleşip çatlaması 130.000–190.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet uyarısı; genleşme kabı ve hortumlarda çatlak
 Alırken kontrol edin
 Genleşme kabı, termostat yuvası ve hortumlarda çatlak ve su izi arayın; hararet geçmişini sorun
-Düşük Külbütör kapağı contası ve ön krank keçesinden yağ kaçağı 145.000–240.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carwiki.de
+Düşük Külbütör kapağı contası ve ön krank keçesinden yağ kaçağı 145.000–240.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yanık yağ kokusu, kapak ve motor önünde yağ izi; buji yuvalarına yağ dolarsa tekleme
 Alırken kontrol edin
 Külbütör kapakları çevresinde ve motorun ön kısmında yağ izi arayın
-Düşük Ateşleme bobini ve buji aşınması 100.000–160.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com europremiumparts.com carwiki.de gebrauchtwagenberater.de
+Düşük Ateşleme bobini ve buji aşınması 100.000–160.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, rölantide düzensizlik, hızlanırken duraksama
-M271-1.8K motorunda · 4
-Yüksek Triger zinciri uzaması, gergi ve eksantrik ayarlayıcı dişlisi aşınması 80.000–150.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carwiki.de
+M271-1.8K motorunda 4 kayıt
+Yüksek Triger zinciri uzaması, gergi ve eksantrik ayarlayıcı dişlisi aşınması 80.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniye metalik zincir sesi, arıza lambası, çekiş kaybı; zincir diş atlarsa motor ağır hasar görür
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırın; 2 saniyeden uzun zincir sesi varsa uzak durun, zincir seti değişim faturasını isteyin
-Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro kfz-dietrich.com gebrauchtwagenberater.de forums.mbclub.co.uk
+Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Mıknatıs soketlerinde yağ görülür, arıza lambası yanar; yağ motor beynine ulaşırsa elektrik arızaları başlar
 Alırken kontrol edin
 Motorun önündeki mıknatıs ve sensör soketlerine bakın; yağ varsa ve yağ kesici ara kablo takılı değilse pazarlıkta düşün
-Orta Kompresör kavraması ve rulman aşınması 110.000–175.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk autoscore.pro
+Orta Kompresör kavraması ve rulman aşınması 110.000–175.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gaz verirken ıslık ya da hırıltı sesi, çekişte düşüş
 Alırken kontrol edin
 Rölantiden 1500 devire kadar yavaşça gaz verip kompresör sesini dinleyin
-Düşük Termostatın yarı açık takılması 100.000–150.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carchecker.pro
+Düşük Termostatın yarı açık takılması 100.000–150.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Hararet göstergesi düşük kalır ya da oynar, kalorifer zayıf ısıtır, yakıt tüketimi artar
-M274-1.6 motorunda · 5
-Yüksek Triger zinciri, gergisi ve eksantrik ayarlayıcısı aşınması (erken üretim) 80.000–120.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de carchecker.pro mbworld.org
+M274-1.6 motorunda 5 kayıt
+Yüksek Triger zinciri, gergisi ve eksantrik ayarlayıcısı aşınması (erken üretim) 80.000–120.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi, zor çalışma, arıza lambası; ihmal edilirse zincir atlayıp supaplara zarar verir
 Alırken kontrol edin
 Motor soğukken çalıştırıp zincir sesini dinleyin; arıza hafızasında eksantrik zamanlama kaydı olup olmadığını okutun
-Yüksek Elektrikli devirdaim pompası arızası 60.000–140.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autodoc.co.uk zr.ru minbilkoll.se kfz-dietrich.com forums.mbclub.co.uk
+Yüksek Elektrikli devirdaim pompası arızası 60.000–140.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hararet uyarısı yanar, motor ısınır
-Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru minbilkoll.se
+Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soketlerde yağ görülür; yağ motor beynine ulaşırsa elektrik arızaları başlar
 Alırken kontrol edin
 Mıknatıs soketlerinde yağ olup olmadığına ve yağ kesici ara kablonun takılı olup olmadığına bakın
-Orta Karter havalandırma zarının yırtılması 60.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mbpassion.de gebrauchtwagenberater.de europremiumparts.com
+Orta Karter havalandırma zarının yırtılması 60.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motordan ıslık sesi, rölantide titreme, yağ eksilmesi, mavi duman; parça külbütör kapağıyla birlikte değişir
 Alırken kontrol edin
 Rölantide motor kapağı çevresinde ıslık sesi olup olmadığını dinleyin, yağ çubuğunu kontrol edin
-Orta Emme supaplarında kurum birikmesi 80.000–130.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: minbilkoll.se europremiumparts.com zr.ru
+Orta Emme supaplarında kurum birikmesi 80.000–130.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, düzensiz çalışma, yakıt tüketiminde artış
-M271-1.8CGI motorunda · 4
-Yüksek Triger zinciri uzaması ve gergi aşınması 80.000–150.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mbpassion.de gebrauchtwagenberater.de europremiumparts.com
+M271-1.8CGI motorunda 4 kayıt
+Yüksek Triger zinciri uzaması ve gergi aşınması 80.000–150.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi, arıza lambası; zincir diş atlarsa motor ağır hasar görür
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırın; uzun süren zincir sesi varsa uzak durun, zincir seti değişim faturasını isteyin
-Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro tat.net.au gebrauchtwagenberater.de autodoc.co.uk
+Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soketlerde yağ görülür, arıza lambası yanar; yağ motor beynine ulaşırsa elektrik arızaları başlar
 Alırken kontrol edin
 Mıknatıs soketlerinde yağ ve yağ kesici ara kablo olup olmadığına bakın
-Orta Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro gebrauchtwagenberater.de
+Orta Emme supaplarında kurum birikmesi 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide titreme, soğukta tekleme, gaz tepkisinde gecikme, yakıt tüketiminde artış
 Alırken kontrol edin
 Sıcak motorda rölantinin dengeli olup olmadığına bakın; şehir içi kısa yol geçmişi riski artırır
-Düşük Termostatın yarı açık takılması 100.000–150.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com europremiumparts.com carchecker.pro
+Düşük Termostatın yarı açık takılması 100.000–150.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Hararet göstergesi düşük kalır, kalorifer zayıf ısıtır
-M272-3.0 motorunda · 5
-Yüksek Denge mili dişlisinin aşınması (2006 sonuna kadarki motorlar) 60.000–140.000 km 2004–2006 Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carchecker.pro mbworld.org
+M272-3.0 motorunda 5 kayıt
+Yüksek Denge mili dişlisinin aşınması (2006 sonuna kadarki motorlar) 60.000–140.000 km 2004–2006 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, düzensiz çalışma, zincir bölgesinden ses; ilerlerse zamanlama kayar, onarım için motor indirilir
 Alırken kontrol edin
 Şasi numarasıyla motor seri numarasını serviste sorgulatın; 2006 öncesi motorda denge mili onarım faturasını isteyin
-Orta Emme manifoldu klape kolunun kırılması 130.000–210.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org mercedesmedic.com 8020automotive.com gebrauchtwagenberater.de kfz-dietrich.com
+Orta Emme manifoldu klape kolunun kırılması 130.000–210.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Düşük ve orta devirde çekiş kaybı, rölantide düzensizlik, arıza lambası
-Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org youcanic.com 8020automotive.com fcpeuro.com
+Orta Eksantrik ayarlayıcı mıknatısından kablo demetine yağ yürümesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soketlerde yağ görülür, tekleme ve arıza lambası; yağ ilerlerse kablo demeti zarar görür
 Alırken kontrol edin
 Mıknatıs soketlerinde yağ olup olmadığına bakın
-Düşük Termostat arızası 100.000–160.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: tunerworks.com 8020automotive.com fcpeuro.com europremiumparts.com
+Düşük Termostat arızası 100.000–160.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor geç ısınır ya da hararet yapar, arıza lambası
-Düşük Yağ soğutucu ve yağ ayırıcı contalarının kaçırması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com fcpeuro.com
+Düşük Yağ soğutucu ve yağ ayırıcı contalarının kaçırması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kayış gergisine yağ bulaşır, egzoz manifolduna damlayan yağdan yanık koku gelir
-OM612-2.7CDI motorunda · 5
-Yüksek Emme manifoldu girdap klapelerinin gevşeyip kopması 160.000–240.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com fcpeuro.com mbpassion.de
+OM612-2.7CDI motorunda 5 kayıt
+Yüksek Emme manifoldu girdap klapelerinin gevşeyip kopması 160.000–240.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Araç acil moda girer, rölantide düzensizlik, düşük devirde çekiş kaybı; kopan klape silindire düşerse motor hasar görür
 Alırken kontrol edin
 Klape ya da manifold değişim kaydını sorun; arıza hafızasında emme klapesi kaydı olup olmadığını okutun
-Orta Enjektör altı bakır pulunun kaçırması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk forums.mbclub.co.uk
+Orta Enjektör altı bakır pulunun kaçırması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Kabinde mazot ve egzoz kokusu, gaz verirken tıslama, enjektör çevresinde siyah katran; ihmal edilirse enjektör yerine yapışır
 Alırken kontrol edin
 Motor kapağını kaldırıp enjektörlerin çevresinde siyah katran arayın, rölantide tıslama dinleyin
-Orta Enjektör aşınması ve geri dönüş kaçağının artması 160.000–290.000 km Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: idparts.com forums.mbclub.co.uk forums.mbclub.co.uk automotivetechinfo.com
+Orta Enjektör aşınması ve geri dönüş kaçağının artması 160.000–290.000 km Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Özellikle sıcakken uzun marş, soğukta rölantide titreme, duman
 Alırken kontrol edin
 Sıcak motoru kapatıp yeniden çalıştırın; marş uzunsa geri dönüş kaçağı testi isteyin
-Orta EGR valfinin kurumla tıkanması 130.000–190.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk
+Orta EGR valfinin kurumla tıkanması 130.000–190.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Rölantide düzensizlik, güç kaybı, siyah duman
-Düşük Vakum hortumları ve turbo ayar körüğünün kaçırması 130.000–240.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk
+Düşük Vakum hortumları ve turbo ayar körüğünün kaçırması 130.000–240.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Aralıklı acil moda girme, turbo basıncının dalgalanması
-M276-3.5 motorunda · 5
-Yüksek Eksantrik sensörü ve mıknatısından kablo demetine yağ yürümesi Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk
+M276-3.5 motorunda 5 kayıt
+Yüksek Eksantrik sensörü ve mıknatısından kablo demetine yağ yürümesi Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Başta belirti vermez, sonra tekleme ve arıza lambası; yağ motor beynine ulaşırsa onarım çok pahalı
 Alırken kontrol edin
 Dört eksantrik sensörü ve dört mıknatısın soketlerinde yağ arayın
-Orta İkincil triger zinciri gergisinin ses yapması (erken motorlar) 2011–2013 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: mbworld.org carcomplaints.com ( ABD pazarı verisi )
+Orta İkincil triger zinciri gergisinin ses yapması (erken motorlar) 2011–2013 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç uzun beklemişse çalıştırmada birkaç saniye zincir sesi; eksantrik ayarlayıcı aşınması da eşlik edebilir
 Alırken kontrol edin
 Saatlerce beklemiş motoru çalıştırıp zincir sesi dinleyin; gergi güncellemesinin yapıldığını serviste sorun
-Orta Yağ soğutucu, zincir kapağı ve karter contalarından yağ kaçağı Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) 8020automotive.com forums.mbclub.co.uk europremiumparts.com
+Orta Yağ soğutucu, zincir kapağı ve karter contalarından yağ kaçağı Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor çevresinde yağ terlemesi, alternatöre yağ damlaması
 Alırken kontrol edin
 Yağ soğutucu çevresinde, zincir kapağında ve alternatör üstünde yağ izi arayın
-Orta Emme supaplarında kurum birikmesi 160.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi ) youcanic.com
+Orta Emme supaplarında kurum birikmesi 160.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide titreme, tekleme
-Düşük Ateşleme bobini ve buji arızası 65.000–130.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com rerev.com europremiumparts.com
+Düşük Ateşleme bobini ve buji arızası 65.000–130.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme, arıza lambası
-OM611-2.2CDI motorunda · 3
-Yüksek Yüksek basınç yakıt pompasının aşınması 150.000–200.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: 8020automotive.com europremiumparts.com
+OM611-2.2CDI motorunda 3 kayıt
+Yüksek Yüksek basınç yakıt pompasının aşınması 150.000–200.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, güç kaybı; pompadan dökülen talaş yakıt sistemine yayılırsa enjektörler de değişir
 Alırken kontrol edin
 150 bin km üstü araçta pompa değişim kaydını sorun; soğuk çalıştırmanın gecikip gecikmediğine bakın
-Orta Enjektör altı bakır pulunun kaçırması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com europremiumparts.com
+Orta Enjektör altı bakır pulunun kaçırması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Rölantide düzensizlik, kabinde egzoz kokusu; enjektör çevresinde katran birikip enjektörü yerine yapıştırır
 Alırken kontrol edin
 Enjektör çevresinde siyah kurum arayın; yoğun katran bakımsızlık işaretidir
-Orta EGR valfi ve emme hattının kurumla tıkanması 130.000–190.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forums.mbclub.co.uk cr4.globalspec.com carchecker.pro mymotorlist.com
+Orta EGR valfi ve emme hattının kurumla tıkanması 130.000–190.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, siyah duman, çekiş kaybı
-OM605-2.5TD motorunda · 4
-Yüksek Hararet sonrası silindir kapağının eğilmesi ya da çatlaması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carchecker.pro mymotorlist.com
+OM605-2.5TD motorunda 4 kayıt
+Yüksek Hararet sonrası silindir kapağının eğilmesi ya da çatlaması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Rölantide ya da trafikte hararetin yükselmesi, su eksilmesi; ileri aşamada suda yağ
 Alırken kontrol edin
 Uzun rölantide hararet göstergesini izleyin, fan kavramasının devreye girdiğini ve suda yağ olmadığını kontrol edin
-Orta Yakıt pompası ve yakıt hattı contalarının kaçırması, sisteme hava girmesi Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: mymotorlist.com peachparts.com forum.retro-rides.org
+Orta Yakıt pompası ve yakıt hattı contalarının kaçırması, sisteme hava girmesi Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Uzun süre bekleyince zor çalışır, şeffaf yakıt hortumlarında kabarcık görülür, pompa üstünde mazot terlemesi
 Alırken kontrol edin
 Soğuk motoru çalıştırın, şeffaf yakıt hortumlarında kabarcık ve pompa üstünde mazot izi arayın
-Orta Kızdırma bujilerinin kapağa yapışıp sökülürken kırılması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forums.mbclub.co.uk forums.mbclub.co.uk peachparts.com mymotorlist.com
+Orta Kızdırma bujilerinin kapağa yapışıp sökülürken kırılması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğukta zor ve düzensiz çalışma, beyaz duman, kızdırma lambasının uzun yanması
 Alırken kontrol edin
 Tam soğuk motorda ilk çalıştırmayı deneyin; kızdırma bujisi değişim kaydını ve kırılan buji olup olmadığını sorun
-Orta Triger zinciri uzaması 200.000–250.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: peachparts.com forums.mbclub.co.uk forums.mbclub.co.uk
+Orta Triger zinciri uzaması 200.000–250.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada zincir sesi, püskürtme zamanlamasının kayması, düzensiz çalışma
 Alırken kontrol edin
 200 bin km üstü araçta zincir ve gergi değişim kaydını sorun
-M111-2.3K motorunda · 5
-Orta Kompresör kavrama kasnağı rulmanı ve kaplin aşınması 100.000–190.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: mymotorlist.com forums.mbclub.co.uk
+M111-2.3K motorunda 5 kayıt
+Orta Kompresör kavrama kasnağı rulmanı ve kaplin aşınması 100.000–190.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Kompresör devreye girerken uğultu ya da ıslık, sonra çığlık sesi; kaplin koparsa vuruntu ve ani güç kaybı
 Alırken kontrol edin
 1500 devir civarında kompresör devreye girerken ses dinleyin, rölantide tıkırtı olup olmadığına bakın
-Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forums.mbclub.co.uk forums.mbclub.co.uk peachparts.com europremiumparts.com gebrauchtwagenberater.de
+Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kapağın arkasından su ya da yağ sızar, soğutma suyu eksilir, genleşme kabında çamur oluşur; ilerlerse hararet ve beyaz duman
 Alırken kontrol edin
 Silindir kapağının arka kısmında ıslaklık, genleşme kabında yağlı çamur arayın
-Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org forums.mbclub.co.uk gebrauchtwagenberater.de europremiumparts.com
+Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada birkaç saniye zincir sesi; ihmal edilirse zincir atlayıp supapları eğebilir
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir değişim kaydını sorun
-Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk forums.mbclub.co.uk
+Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soketlerde yağ görülür; yağ motor beynine ulaşırsa arıza lambası ve elektrik arızaları başlar
 Alırken kontrol edin
 Mıknatıs, sensör ve motor beyni soketlerinde yağ olup olmadığına bakın
-Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk
+Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Gaz tepkisinde gecikme, hızlanırken duraksama, rölantide düzensizlik
-OM605-2.5D motorunda · 3
-Orta Yakıt pompası ve yakıt hattı contalarının kaçırması, sisteme hava girmesi Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk
+OM605-2.5D motorunda 3 kayıt
+Orta Yakıt pompası ve yakıt hattı contalarının kaçırması, sisteme hava girmesi Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Uzun süre bekleyince zor çalışır, şeffaf yakıt hortumlarında kabarcık, pompa üstünde mazot terlemesi
 Alırken kontrol edin
 Soğuk motoru çalıştırın, şeffaf yakıt hortumlarında kabarcık ve pompa üstünde mazot izi arayın
-Orta Kızdırma bujilerinin kapağa yapışıp sökülürken kırılması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: peachparts.com mymotorlist.com forums.mbclub.co.uk
+Orta Kızdırma bujilerinin kapağa yapışıp sökülürken kırılması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğukta zor ve düzensiz çalışma, beyaz duman, kızdırma lambasının uzun yanması
 Alırken kontrol edin
 Tam soğuk motorda ilk çalıştırmayı deneyin; kızdırma bujisi değişim kaydını sorun
-Orta Triger zinciri uzaması 200.000–250.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: peachparts.com forums.mbclub.co.uk
+Orta Triger zinciri uzaması 200.000–250.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada zincir sesi, püskürtme zamanlamasının kayması
 Alırken kontrol edin
 200 bin km üstü araçta zincir ve gergi değişim kaydını sorun
-M111-1.8 motorunda · 5
-Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: mymotorlist.com forums.mbclub.co.uk
+M111-1.8 motorunda 5 kayıt
+Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kapağın arkasından su ya da yağ sızar, soğutma suyu eksilir, genleşme kabında çamur oluşur; ilerlerse hararet ve beyaz duman
 Alırken kontrol edin
 Silindir kapağının arka kısmında ıslaklık, genleşme kabında yağlı çamur arayın
-Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org forums.mbclub.co.uk gebrauchtwagenberater.de europremiumparts.com
+Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada birkaç saniye zincir sesi; ihmal edilirse zincir atlayıp supapları eğebilir
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir değişim kaydını sorun
-Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk forums.mbclub.co.uk
+Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soketlerde yağ görülür; yağ motor beynine ulaşırsa arıza lambası ve elektrik arızaları başlar
 Alırken kontrol edin
 Mıknatıs, sensör ve motor beyni soketlerinde yağ olup olmadığına bakın
-Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk
+Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Gaz tepkisinde gecikme, hızlanırken duraksama, rölantide düzensizlik
-Düşük Buji kabloları ve bobin uzatmalarının ısınıp bozulması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk
+Düşük Buji kabloları ve bobin uzatmalarının ısınıp bozulması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Sıcakken ya da soğukken hafif tekleme, arıza lambası
-M111-2.2 motorunda · 5
-Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forums.mbclub.co.uk peachparts.com
+M111-2.2 motorunda 5 kayıt
+Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kapağın arkasından su ya da yağ sızar, soğutma suyu eksilir, genleşme kabında çamur oluşur; ilerlerse hararet ve beyaz duman
 Alırken kontrol edin
 Silindir kapağının arka kısmında ıslaklık, genleşme kabında yağlı çamur arayın
-Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org forums.mbclub.co.uk gebrauchtwagenberater.de europremiumparts.com
+Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada birkaç saniye zincir sesi; ihmal edilirse zincir atlayıp supapları eğebilir
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir değişim kaydını sorun
-Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk forums.mbclub.co.uk
+Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soketlerde yağ görülür; yağ motor beynine ulaşırsa arıza lambası ve elektrik arızaları başlar
 Alırken kontrol edin
 Mıknatıs, sensör ve motor beyni soketlerinde yağ olup olmadığına bakın
-Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk
+Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Gaz tepkisinde gecikme, hızlanırken duraksama, rölantide düzensizlik
-Düşük Buji kabloları ve bobin uzatmalarının ısınıp bozulması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk
+Düşük Buji kabloları ve bobin uzatmalarının ısınıp bozulması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Sıcakken ya da soğukken hafif tekleme, arıza lambası
-M111-2.3 motorunda · 5
-Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forums.mbclub.co.uk peachparts.com
+M111-2.3 motorunda 5 kayıt
+Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kapağın arkasından su ya da yağ sızar, soğutma suyu eksilir, genleşme kabında çamur oluşur; ilerlerse hararet ve beyaz duman
 Alırken kontrol edin
 Silindir kapağının arka kısmında ıslaklık, genleşme kabında yağlı çamur arayın
-Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org forums.mbclub.co.uk gebrauchtwagenberater.de europremiumparts.com
+Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada birkaç saniye zincir sesi; ihmal edilirse zincir atlayıp supapları eğebilir
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir değişim kaydını sorun
-Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk forums.mbclub.co.uk
+Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soketlerde yağ görülür; yağ motor beynine ulaşırsa arıza lambası ve elektrik arızaları başlar
 Alırken kontrol edin
 Mıknatıs, sensör ve motor beyni soketlerinde yağ olup olmadığına bakın
-Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk
+Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Gaz tepkisinde gecikme, hızlanırken duraksama, rölantide düzensizlik
-Düşük Buji kabloları ve bobin uzatmalarının ısınıp bozulması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk
+Düşük Buji kabloları ve bobin uzatmalarının ısınıp bozulması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Sıcakken ya da soğukken hafif tekleme, arıza lambası
-OM646-2.2CDI motorunda · 5
-Orta Enjektör altı bakır pulunun kaçırması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forums.mbclub.co.uk peachparts.com
+OM646-2.2CDI motorunda 5 kayıt
+Orta Enjektör altı bakır pulunun kaçırması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kabinde egzoz ve mazot kokusu, rölantide puflama sesi; enjektör çevresinde siyah katran birikir, ihmal edilirse enjektör yerine yapışır
 Alırken kontrol edin
 Motor kapağını kaldırıp enjektörlerin çevresinde siyah kurum ya da katran arayın; pul değişim kaydını sorun
-Orta Enjektör iç kaçağı ve meme kurumlanması 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro forums.mbclub.co.uk carchecker.pro europremiumparts.com
+Orta Enjektör iç kaçağı ve meme kurumlanması 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğukken rölantide titreme ve vuruntu, siyah duman, zor çalışma
 Alırken kontrol edin
 Serviste enjektör düzeltme değerlerini ve geri dönüş kaçağı testini yaptırın
-Orta Emme manifoldu girdap klapelerinin kurumlanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com carchecker.pro
+Orta Emme manifoldu girdap klapelerinin kurumlanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, arıza lambası yanar; klape parçası koparsa silindire düşüp motora zarar verebilir
 Alırken kontrol edin
 Arıza hafızasını okutun; manifold temizliği ya da değişimi yapıldı mı sorun
-Orta EGR valfi tıkanması ve EGR soğutucu kaçağı 100.000–160.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com forums.mbclub.co.uk europremiumparts.com
+Orta EGR valfi tıkanması ve EGR soğutucu kaçağı 100.000–160.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, güç kaybı, siyah duman; soğutucu kaçağında beyaz duman ve görünür kaçak olmadan su eksilmesi
-Orta Turbo kanat ayar motorunun takılması 120.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com kfz-dietrich.com carwiki.de autoscore.pro
+Orta Turbo kanat ayar motorunun takılması 120.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç acil moda girer, çekiş ve turbo basıncı düşer
 Alırken kontrol edin
 En az 30 dakikalık yol testinde tam gazda acil moda girip girmediğine bakın
-M111-2.0 motorunda · 5
-Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carchecker.pro forums.mbclub.co.uk
+M111-2.0 motorunda 5 kayıt
+Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kapağın arkasından su ya da yağ sızar, soğutma suyu eksilir, genleşme kabında çamur oluşur; ilerlerse hararet ve beyaz duman
 Alırken kontrol edin
 Silindir kapağının arka kısmında ıslaklık, genleşme kabında yağlı çamur arayın
-Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org forums.mbclub.co.uk gebrauchtwagenberater.de europremiumparts.com
+Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada birkaç saniye zincir sesi; ihmal edilirse zincir atlayıp supapları eğebilir
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir değişim kaydını sorun
-Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk forums.mbclub.co.uk motor-talk.de
+Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soketlerde yağ görülür; yağ motor beynine ulaşırsa arıza lambası ve elektrik arızaları başlar
 Alırken kontrol edin
 Mıknatıs, sensör ve motor beyni soketlerinde yağ olup olmadığına bakın
-Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk
+Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Gaz tepkisinde gecikme, hızlanırken duraksama, rölantide düzensizlik
-Düşük Buji kabloları ve bobin uzatmalarının ısınıp bozulması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk forums.mbclub.co.uk
+Düşük Buji kabloları ve bobin uzatmalarının ısınıp bozulması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Sıcakken ya da soğukken hafif tekleme, arıza lambası
-M111-2.0K motorunda · 5
-Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forums.mbclub.co.uk peachparts.com
+M111-2.0K motorunda 5 kayıt
+Orta Silindir kapak contası sızıntısı 120.000–180.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kapağın arkasından su ya da yağ sızar, soğutma suyu eksilir, genleşme kabında çamur oluşur; ilerlerse hararet ve beyaz duman
 Alırken kontrol edin
 Silindir kapağının arka kısmında ıslaklık, genleşme kabında yağlı çamur arayın
-Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org forums.mbclub.co.uk gebrauchtwagenberater.de europremiumparts.com
+Orta Triger zinciri gergisi zayıflaması ve zincir uzaması 130.000–240.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soğuk çalıştırmada birkaç saniye zincir sesi; ihmal edilirse zincir atlayıp supapları eğebilir
 Alırken kontrol edin
 Motor tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir değişim kaydını sorun
-Orta Kompresör kavrama kasnağı rulmanı ve kaplin aşınması 100.000–190.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk forums.mbclub.co.uk motor-talk.de
+Orta Kompresör kavrama kasnağı rulmanı ve kaplin aşınması 100.000–190.000 km Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Kompresör devreye girerken uğultu ya da ıslık, sonra çığlık sesi; kaplin koparsa vuruntu ve ani güç kaybı
 Alırken kontrol edin
 1500 devir civarında kompresör devreye girerken ses dinleyin, rölantide tıkırtı olup olmadığına bakın
-Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forums.mbclub.co.uk forums.mbclub.co.uk peachparts.com europremiumparts.com gebrauchtwagenberater.de
+Orta Eksantrik ayarlayıcı ve sensör soketinden kablo demetine yağ yürümesi Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Soketlerde yağ görülür; yağ motor beynine ulaşırsa arıza lambası ve elektrik arızaları başlar
 Alırken kontrol edin
 Mıknatıs, sensör ve motor beyni soketlerinde yağ olup olmadığına bakın
-Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: gebrauchtwagenberater.de forums.mbclub.co.uk
+Düşük Hava akış sensörünün kirlenmesi ya da arızası 100.000–160.000 km Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Gaz tepkisinde gecikme, hızlanırken duraksama, rölantide düzensizlik
-7 ileri 7G-Tronic şanzımanında · 3
-Yüksek İletken plaka (şanzıman beyni) arızası Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: europremiumparts.com forums.mbclub.co.uk forums.mbclub.co.uk
+7 ileri 7G-Tronic şanzımanında 3 kayıt
+Yüksek İletken plaka (şanzıman beyni) arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Şanzıman acil moda geçip ikinci viteste kalır, D ya da R girmez, göstergede vites görünmez
 Alırken kontrol edin
 Şanzıman beyninin arıza hafızasını uygun cihazla okutun; plaka değişim kaydını sorun
-Orta Valf gövdesinde kirlenme ve sert vites geçişi 100.000–180.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ecutesting.com mercedesmedic.com transmissiondigest.com automotivetechinfo.com
+Orta Valf gövdesinde kirlenme ve sert vites geçişi 100.000–180.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Birden ikiye ve ikiden üçe sert geçiş, gecikmeli kavrama, soğukta kötü vites geçişi
 Alırken kontrol edin
 Soğukken ve sıcakken ilk üç vites geçişini deneyin; şanzıman yağı değişim kaydını isteyin
-Orta Tork konvertörü kilitleme kavramasının titremesi 50.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com mercedesmedic.com service4service.co.uk
+Orta Tork konvertörü kilitleme kavramasının titremesi 50.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kilitleme anında ya da otoyol hızında titreme, ileride kayma
 Alırken kontrol edin
 Şanzıman yağının 60-80 bin km'de değiştirildiğini belgeyle isteyin
-9 ileri 9G-Tronic şanzımanında · 3
-Yüksek Mekatronik ünitesi ve iç basınç sensörü arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com service4service.co.uk automotivetechinfo.com
+9 ileri 9G-Tronic şanzımanında 3 kayıt
+Yüksek Mekatronik ünitesi ve iç basınç sensörü arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sıcakken sert geçiş, dururken D'den N'ye düşme, geri vites girmez, göstergede acil mod uyarısı
 Alırken kontrol edin
 Sıcak motorla dur-kalk trafikte D'de kalıp kalmadığını ve geri vitesi deneyin
-Orta Tork konvertörü kilitleme kavramasının titremesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ecutesting.com controlunits.com absstuurapparaten.nl
+Orta Tork konvertörü kilitleme kavramasının titremesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Saatte 20-60 km arasında hafif gaz değişimlerinde titreme ya da vuruntu
 Alırken kontrol edin
 Şanzıman yağının 60-80 bin km'de değiştirildiğini belgeyle isteyin
-Düşük Sert ya da gecikmeli vites geçişi (yazılım güncellemesiyle giderilir) Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com absstuurapparaten.nl
+Düşük Sert ya da gecikmeli vites geçişi (yazılım güncellemesiyle giderilir) Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Vites geçişlerinde vuruntu, gecikme ya da titreme
 Alırken kontrol edin
 Yetkili serviste şanzıman yazılımının güncel olup olmadığını sorun
-5 ileri 5G-Tronic şanzımanında · 3
-Orta Şanzıman elektrik soketi contasından yağ kaçağı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) kfz-dietrich.com
+5 ileri 5G-Tronic şanzımanında 3 kayıt
+Orta Şanzıman elektrik soketi contasından yağ kaçağı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Soket çevresinde yağ, sert ya da gecikmeli vites geçişi; yağ kablodan şanzıman beynine yürürse beyin arızalanır
 Alırken kontrol edin
 Şanzımanın yanındaki elektrik soketinde ve kablo ucunda yağ olup olmadığına bakın
-Orta Hız sensörü ve iletken plaka arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mercedesmedic.com underhoodservice.com tomorrowstechnician.com idpartsblog.com
+Orta Hız sensörü ve iletken plaka arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Şanzıman acil moda geçer, araç ikinci viteste kalır, devir yükselir, arıza lambası yanar
 Alırken kontrol edin
 Yol testinde tüm viteslere geçip geçmediğini izleyin; şanzıman beyninin arıza hafızasını uygun cihazla okutun
-Orta Valf gövdesi aşınması ve tork konvertörü titremesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mercedesmedic.com idpartsblog.com
+Orta Valf gövdesi aşınması ve tork konvertörü titremesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kilitleme anında titreme, soğukta D ya da R'ye alınca motorun stop etmesi
 Alırken kontrol edin
 Soğuk motorda D ve R'ye alıp gecikme ya da stop etme olup olmadığını deneyin
-7 ileri AMG Speedshift MCT şanzımanında · 1
-Düşük Düşük hızda vites geçişlerinde sarsıntı 2015–2018 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: tomorrowstechnician.com transmissiondigest.com automotivetechinfo.com
+7 ileri AMG Speedshift MCT şanzımanında 1 kayıt
+Düşük Düşük hızda vites geçişlerinde sarsıntı 2015–2018 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Comfort modunda kalkışta ileri atılma, durmaya yaklaşırken ikiden bire inişte sarsıntı
 Alırken kontrol edin
 Trafikte Comfort modunda yavaşlayıp durarak vites inişlerini deneyin; şanzıman yazılım güncellemesini ve yağ değişimini sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: drives.today jalopnik.com forums.mbclub.co.uk australiancar.reviews
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

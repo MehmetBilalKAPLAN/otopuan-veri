@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/opel-crossland/kronik-sorunlar
 
-Opel Crossland Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Opel Crossland Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Opel Crossland Kronik Sorunları
-1 nesil · 2 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Opel Crossland Bilinen Sorunlar
+1 nesil · 2 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Opel Crossland
 Opel Crossland genel bakış
@@ -75,61 +76,73 @@ Crossland X 2017–2020 1.2
 1.6 D
 1.5 D
 Opel Crossland Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 9 Değerlendirmeler Dokümanlar
-Opel Crossland Kronik Sorunları
-9 bilinen sorun · önem sırasıyla · nesle göre
-3 kritik 2 yüksek 4 orta
-Crossland 2021–2024 5 Tüm nesiller 4
-Crossland 2021–2024 5 sorun
-Kritik Arka aks traversinin kırılma riski (geri çağırma) 2022–2022 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 8 Değerlendirmeler Dokümanlar
+Opel Crossland Bilinen Sorunlar ve Geri Çağırmalar
+7 bilinen sorun · 1 geri çağırma · önem sırasıyla · nesle göre
+3 kritik 1 yüksek 4 orta
+Crossland 2021–2024 5 Motor ve şanzıman 3
+Crossland 2021–2024 5 kayıt
+Kritik Geri çağırma: Arka aks traversinin kırılma riski Yaklaşık üretim dönemi: 2022 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Çeliğin sertliği yetersiz olduğu için arka aks traversinde çatlak oluşabilir; yol tutuşu bozulur ve kaza riski artar
 Alırken kontrol edin
 Mayıs–Haziran 2022 üretimi araçlarda yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; traversin kontrol edilip gerekirse değiştirildiğini belgeleyin
-Orta Fren disklerinin erken paslanması ve aşınması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Opel yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu auto-motor-und-sport.de
+Orta Fren disklerinin erken paslanması ve aşınması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Özellikle arka diskler düşük kilometrede paslanır, arkadan sürtünme sesi gelir; disk ve balatalar beklenenden erken değişir
 Alırken kontrol edin
 Jant arasından arka disklerin dış yüzeyine ve kenarına bakın; deneme sürüşünde frenlemede ses ve titreme olup olmadığını dinleyin
-Orta Kalorifer fanı kontrol ünitesinin arızalanması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de sikayetvar.com sikayetvar.com
+Orta Kalorifer fanı kontrol ünitesinin arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Fan sıcaklıktan bağımsız olarak düzensiz hızlanır, ayak boşluğunda gümbürtü ya da vuruntu sesi yapar; ünite gaz pedalının arkasında olduğu için onarım işçiliği yüksektir
 Alırken kontrol edin
 Fanı tüm kademelerde çalıştırın, hızın kademeyle değiştiğini ve ayak boşluğundan ses gelmediğini kontrol edin
-Orta Multimedya ekranının ve geri görüş kamerasının kararması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de wheelsjoint.com
+Orta Multimedya ekranının ve geri görüş kamerasının kararması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Multimedya ekranı açılmaz ya da donar, geri vites takılınca kamera görüntüsü gelmez; kontak kapatıp açınca ya da yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Ekranı ve telefon bağlantısını 15 dakika kullanın, geri vitese birkaç kez takıp kamerayı kontrol edin; serviste yazılım sürümünü sorun
-Orta Aracın sağa çekmesi ve ön lastiklerin düzensiz aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: sikayetvar.com carwiki.de webtekno.com
+Orta Aracın sağa çekmesi ve ön lastiklerin düzensiz aşınması Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Araç özellikle gaz verirken sağa çeker, rot ayarı yapılsa da düzelmez; tam kırık direksiyonda sürtünme sesi gelir, ön lastikler iç ve dış kenardan farklı aşınır
 Alırken kontrol edin
 Düz yolda direksiyonu hafifçe bırakıp aracın yönünü izleyin; ön lastiklerin iç ve dış kenarlarına bakın, rot ayarı faturalarını sorun
-Tüm nesillerde (motor ve şanzıman) 4 sorun
-DV5-1.5BlueHDi motorunda · 2
-Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de sikayetvar.com sikayetvar.com
+Motor ve şanzıman sorunları 3 kayıt
+DV5-1.5BlueHDi motorunda 1 kayıt
+Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motordan anormal metalik ses gelir; zincir koparsa supaplar pistona çarpar ve motor ağır hasar görür
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla zincir kontrol kampanyası ve garanti uzatması kaydını sorun; soğuk çalıştırmada motoru dinleyin
-Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek
-Belirtiler
-AdBlue uyarısı yanar, depo dolu olsa da boş görünür; geri sayım bitince motor çalışmaz ya da güç kısılır
-Alırken kontrol edin
-AdBlue uyarı geçmişini ve depo değişim kaydını sorun; yetkili serviste özel kapsam kaydına baktırın
-EB-1.2PureTech-T motorunda · 2
-Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: moparinsiders.com am-online.com fiches-auto.fr clubalfa.it
+EB-1.2PureTech-T motorunda 2 kayıt
+Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış şişer ve parçalanır, parçalar yağ süzgecini tıkar; yağ basıncı uyarısı, kayış koparsa motor ağır hasar görür
 Alırken kontrol edin
 Kayış değişim ve bakım faturalarını isteyin; uzatılmış garanti kapsamını şasi numarasıyla yetkili serviste sorun
-Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de largus.fr
+Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, kısa mesafe kullanımda yağ yakıtla incelir ve kayışı bozar
 Alırken kontrol edin
 Yağ çubuğuna bakın; bakım arasında yağ eklenip eklenmediğini sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr autobild.de
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/nissan-micra/kronik-sorunlar
 
-Nissan Micra Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Nissan Micra Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Nissan Micra Kronik Sorunları
-5 nesil · 6 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Nissan Micra Bilinen Sorunlar
+5 nesil · 6 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Nissan Micra
 Nissan Micra genel bakış
@@ -80,253 +81,353 @@ Micra K12 2003–2007 1.2
 1.5 dCi
 1.6
 Nissan Micra Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 45 Değerlendirmeler Dokümanlar
-Nissan Micra Kronik Sorunları
-45 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 45 Değerlendirmeler Dokümanlar
+Nissan Micra Bilinen Sorunlar ve Geri Çağırmalar
+35 bilinen sorun · 10 geri çağırma · önem sırasıyla · nesle göre
 15 kritik 9 yüksek 16 orta 5 düşük
-Micra K14 2019–2023 1 Micra K13 makyajlı 2013–2018 4 Micra K13 2010–2013 7 Micra K12 makyajlı 2008–2009 6 Micra K12 2003–2007 9 Tüm nesiller 18
-Micra K14 2019–2023 1 sorun
-Kritik Sürücü koltuğu kızağının çatlama riski (geri çağırma) 2019–2021 Onarım maliyeti düşük
+Micra K14 2019–2023 1 Micra K13 makyajlı 2013–2018 4 Micra K13 2010–2013 7 Micra K12 makyajlı 2008–2009 6 Micra K12 2003–2007 9 Motor ve şanzıman 18
+Micra K14 2019–2023 1 kayıt
+Kritik Geri çağırma: Sürücü koltuğu kızağının çatlama riski Yaklaşık üretim dönemi: 2019–2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü fark etmez; koltuk belirli bir konumdayken kızak zorlanıp çatlayabilir, kaza anında koltuk ve emniyet kemeri bağlantısı görevini yapamayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü koltuğu kızağı geri çağırmasının yapılıp yapılmadığını sorun; koltuğu ileri geri oynatıp kızakta boşluk ya da ses olup olmadığını kontrol edin
-Micra K13 makyajlı 2013–2018 4 sorun
-Kritik Motor çalıştırma düğmesinin basılı kalması (geri çağırma) 2013–2015 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: honestjohn.co.uk car-recalls.eu planeterenault.com
+Micra K13 makyajlı 2013–2018 4 kayıt
+Kritik Geri çağırma: Motor çalıştırma düğmesinin basılı kalabileceği Yaklaşık üretim dönemi: 2013–2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sıcak havada çalıştırma düğmesi yuvasında sıkışıp basılı kalır; yol titreşimiyle motor seyir halinde kendiliğinden durabilir, marş motoru sürekli beslenip yanabilir
 Alırken kontrol edin
 Motoru birkaç kez çalıştırıp düğmenin her seferinde serbestçe geri geldiğini kontrol edin; yetkili serviste şasi numarasıyla düğme yuvası geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Motor beyni yazılım hatası ile istemsiz hızlanma (geri çağırma) 2013–2015 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whatcar.com autoexpress.co.uk techtips.ie
+Kritik Geri çağırma: Motor beyni yazılım hatasıyla aracın istemsiz hızlanabileceği Yaklaşık üretim dönemi: 2013–2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Gaz pedalına basılmadan motor devri kısa süreliğine yükselir, araç istemsiz hızlanabilir; fren pedalıyla durdurulabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla motor beyni yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun
-Düşük Alt salıncak burçları ve viraj demiri bağlantı çubuklarının erken aşınması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: autoexpress.co.uk whatcar.com regit.cars
+Düşük Alt salıncak burçları ve viraj demiri bağlantı çubuklarının erken aşınması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda önden vuruntu gelir, direksiyon boşluklu ve araç dağınık hisseder; düşük kilometrede bile bağlantı çubukları kırılabilir
 Alırken kontrol edin
 Bozuk yolda yavaş sürerek önden vuruntu dinleyin; aracı kaldırıp salıncak burçlarında çatlak ve bağlantı çubuklarında boşluk kontrol edin
-Düşük Torpido ve iç döşemeden tıkırtı ve gıcırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk whatcar.com whocanfixmycar.com
+Düşük Torpido ve iç döşemeden tıkırtı ve gıcırtı Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda ve tümseklerde ön konsoldan, torpidodan ve kapı panellerinden tıkırtı ve gıcırtı gelir
 Alırken kontrol edin
 Deneme sürüşünü radyo kapalıyken bozuk yolda yapın, torpido ve konsoldan gelen sesleri dinleyin
-Micra K13 2010–2013 7 sorun
-Kritik Sürücü hava yastığı şişiricisinin hatalı montajı (geri çağırma) 2010–2012 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: whatcar.com micra.org.uk
+Micra K13 2010–2013 7 kayıt
+Kritik Geri çağırma: Sürücü hava yastığı şişiricisinin hatalı monte edilmiş olabileceği Yaklaşık üretim dönemi: 2010–2012 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sürücü fark etmez; kaza anında sürücü hava yastığı normal açılmayabilir ve yaralanmaya yol açabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü hava yastığı geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Motor beyni yazılım hatası ile istemsiz hızlanma (geri çağırma) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: ccpc.ie whatcar.com pressreader.com
+Kritik Geri çağırma: Motor beyni yazılım hatasıyla aracın istemsiz hızlanabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Gaz pedalına basılmadan motor devri kısa süreliğine yükselir, araç istemsiz hızlanabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla motor beyni yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Yakıt basınç sensöründen yakıt sızması (geri çağırma) 2011–2011 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com regit.cars
+Kritik Geri çağırma: Yakıt basınç sensöründen yakıt sızabileceği Yaklaşık üretim dönemi: 2011 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bölmesinde benzin kokusu gelir, yakıt rampası çevresinde ıslaklık olur; yangın riski taşır
 Alırken kontrol edin
 Kaputu açıp yakıt rampası çevresinde ıslaklık ve benzin kokusu arayın; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Fren ana merkezinin üretim hatası (geri çağırma) 2012–2013 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: vehicle-recall.co.uk pressreader.com whatcar.com
+Kritik Geri çağırma: Fren ana merkezinde üretim hatası olabileceği Yaklaşık üretim dönemi: 2012–2013 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren pedalı hissi değişir, pedal uzar ya da frenleme gücü azalabilir
 Alırken kontrol edin
 Deneme sürüşünde fren pedalının sert ve sabit kaldığını kontrol edin; yetkili serviste şasi numarasıyla fren ana merkezi geri çağırmasının yapılıp yapılmadığını sorun
-Orta Park halinde akünün boşalması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: vehicle-recall.co.uk car-recalls.eu whatcar.com
+Orta Park halinde akünün boşalması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Araç 2-5 gün kullanılmayınca marş basmaz; akü değiştirilse de sorun tekrarlayabilir, bazı araçlarda yazılım güncellemesiyle giderilir
 Alırken kontrol edin
 Satıcıya aracın birkaç gün bekleyince sorunsuz çalışıp çalışmadığını sorun; serviste akü sağlığını ve park halindeki akım çekişini ölçtürün
-Düşük Alt salıncak burçlarının erken aşınması 40.000–80.000 km Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carchecker.pro micra.org.uk
+Düşük Alt salıncak burçlarının erken aşınması 40.000–80.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda ve tümseklerde önden vuruntu gelir, direksiyon boşluklu hisseder, lastikler düzensiz aşınır
 Alırken kontrol edin
 Bozuk yolda yavaş sürerek önden vuruntu dinleyin; ön lastiklerin iç ve dış kenarlarında düzensiz aşınma arayın; aracı kaldırıp salıncak burçlarında çatlak kontrol edin
-Düşük Torpido ve iç döşemeden tıkırtı ve gıcırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com whocanfixmycar.com carchecker.pro
+Düşük Torpido ve iç döşemeden tıkırtı ve gıcırtı Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Bozuk yolda ve tümseklerde ön konsoldan, torpidodan ve kapı panellerinden tıkırtı ve gıcırtı gelir
 Alırken kontrol edin
 Deneme sürüşünü radyo kapalıyken bozuk yolda yapın, torpido ve konsoldan gelen sesleri dinleyin
-Micra K12 makyajlı 2008–2009 6 sorun
-Neslin tamamında · 4
-Kritik Elektrikli direksiyon kolonunun arızalanması 80.000–150.000 km Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: whatcar.com micra.org.uk
+Micra K12 makyajlı 2008–2009 6 kayıt
+Neslin tamamında 4 kayıt
+Kritik Elektrikli direksiyon kolonunun arızalanması 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gösterge panelinde direksiyon uyarı lambası yanar, direksiyon birden ağırlaşır; özellikle park manevrasında çevirmek zorlaşır. Arıza bazen kendiliğinden gidip gelir
 Alırken kontrol edin
 Kontak açıkken direksiyon uyarı lambasının motor çalışınca söndüğünü görün; araç dururken ve yavaş giderken direksiyonu iki yöne sonuna kadar çevirip ağırlaşma ya da takılma olup olmadığını kontrol edin
-Yüksek Ön helezon yaylarının paslanıp kırılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com honestjohn.co.uk carchecker.pro micra.org.uk
+Yüksek Ön helezon yaylarının paslanıp kırılması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Dönüşlerde ve tümseklerde önden tok vuruntu gelir, araç bir yana yatık durur; muayenede kırık yay kusuru çıkar
 Alırken kontrol edin
 Aracı kaldırıp ön yayların alt sarımlarında kırık ve derin pas arayın; aracın düz zeminde iki yana eşit durduğuna bakın
-Orta Bagaj kapağı açma düğmesine su girmesi ve kilit arızası Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carchecker.pro micra.org.uk micra.org.uk
+Orta Bagaj kapağı açma düğmesine su girmesi ve kilit arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj kapağı düğmeye basınca açılmaz ya da seyir halindeyken kendiliğinden açılır; düğme ve kablolar nemden oksitlenir, park halinde aküyü boşaltabilir. Bagaj kapağından içeri su da sızabilir
 Alırken kontrol edin
 Bagaj kapağını dış düğmeden ve kumandadan birkaç kez açıp kapatın; bagaj tabanında nem ve pas izi arayın
-Orta Akünün kendiliğinden boşalması ve anahtarsız giriş arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro partinfo.co.uk micra.org.uk whatcar.com
+Orta Akünün kendiliğinden boşalması ve anahtarsız giriş arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç birkaç gün kullanılmayınca akü biter; anahtarsız giriş sistemi aracı tanımaz, kapılar açılmaz ya da immobilizer motorun çalışmasına izin vermez
 Alırken kontrol edin
 Satıcıya akünün kaç günde boşaldığını sorun; anahtarsız girişi ve yedek anahtarı deneyin; serviste park halindeki akım çekişini ölçtürün
-C+C gövdesinde · 2
-Yüksek Tavan katlama mekanizmasının takılması ve hidrolik kaçağı Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com whocanfixmycar.com micra.org.uk
+C+C gövdesinde 2 kayıt
+Yüksek Tavan katlama mekanizmasının takılması ve hidrolik kaçağı Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Tavan açılırken ya da kapanırken yarıda durur, bagaj kapağı kapanmaz; hidrolik sistemden yağ sızar, tavan açıkken bagaj tarafından gıcırtı gelir
 Alırken kontrol edin
 Tavanı birkaç kez tamamen açıp kapatın, hareketin kesintisiz bittiğini ve uyarı vermediğini görün; bagajda ve tavan mekanizmasında yağ izi arayın
-Orta Açılır cam tavanın fitillerinden su alması Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: nissanownersclub.com justanswer.co.uk micra.org.uk micra.org.uk
+Orta Açılır cam tavanın fitillerinden su alması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağmurda ya da yıkamada tavan birleşim yerlerinden kabine ve bagaja su damlar; bagajda nem birikir
 Alırken kontrol edin
 Tavanı kapalıyken hortumla yıkayıp tavan kenarlarından ve bagajdan su gelip gelmediğine bakın; fitillerde sertleşme ve çatlak arayın; bagaj halısının altını yoklayın
-Micra K12 2003–2007 9 sorun
-Neslin tamamında · 7
-Kritik Direksiyon simidi bağlantı cıvatasının gevşemesi (geri çağırma) 2003–2006 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk parkers.co.uk micra.org.uk
+Micra K12 2003–2007 9 kayıt
+Neslin tamamında 7 kayıt
+Kritik Geri çağırma: Direksiyon simidi bağlantı cıvatasının gevşeyebileceği Yaklaşık üretim dönemi: 2003–2006 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon simidi zamanla boşluk yapar ve sallanır; ihmal edilirse simit yerinden çıkabilir
 Alırken kontrol edin
 Direksiyon simidini tutup ileri geri ve yukarı aşağı oynatarak boşluk olup olmadığını kontrol edin; yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Kritik Elektrikli direksiyon kolonunun arızalanması 80.000–150.000 km Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com cdn1.carbuyer.co.uk regit.cars
+Kritik Elektrikli direksiyon kolonunun arızalanması 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gösterge panelinde direksiyon uyarı lambası yanar, direksiyon birden ağırlaşır; özellikle park manevrasında çevirmek zorlaşır. Arıza bazen kendiliğinden gidip gelir
 Alırken kontrol edin
 Kontak açıkken direksiyon uyarı lambasının motor çalışınca söndüğünü görün; araç dururken ve yavaş giderken direksiyonu iki yöne sonuna kadar çevirip ağırlaşma ya da takılma olup olmadığını kontrol edin
-Kritik Motor beyni rölesi arızası ile yolda stop etme (geri çağırma) 2004–2006 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com honestjohn.co.uk carchecker.pro micra.org.uk
+Kritik Geri çağırma: Motor beyni rölesi arızasıyla motorun yolda stop edebileceği Yaklaşık üretim dönemi: 2004–2006 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor seyir halinde birden durur ve bir süre yeniden çalışmaz; kontak açılınca marş basmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla röle değişimi geri çağırmasının yapılıp yapılmadığını sorun; deneme sürüşünde motoru birkaç kez kapatıp açın
-Kritik Koltuk altı hava yastığı soketinin temassızlığı Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com micra.org.uk largus.fr regit.cars
+Kritik Koltuk altı hava yastığı soketinin temassızlığı Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Gösterge panelinde hava yastığı uyarı lambası yanıp söner ya da sürekli yanar; koltuk ileri geri oynatılınca uyarı gelip gider. Uyarı yanarken hava yastıkları çalışmayabilir, araç muayeneden kalır
 Alırken kontrol edin
 Kontak açılınca hava yastığı lambasının birkaç saniye sonra söndüğünü görün; koltukları ileri geri oynatıp lambanın tekrar yanmadığını kontrol edin
-Yüksek Ön helezon yaylarının paslanıp kırılması Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: micra.org.uk micra.org.uk micra.org.uk justanswer.com
+Yüksek Ön helezon yaylarının paslanıp kırılması Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Dönüşlerde ve tümseklerde önden tok vuruntu gelir, araç bir yana yatık durur; muayenede kırık yay kusuru çıkar
 Alırken kontrol edin
 Aracı kaldırıp ön yayların alt sarımlarında kırık ve derin pas arayın; aracın düz zeminde iki yana eşit durduğuna bakın
-Orta Bagaj kapağı açma düğmesine su girmesi ve kilit arızası Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carchecker.pro micra.org.uk micra.org.uk
+Orta Bagaj kapağı açma düğmesine su girmesi ve kilit arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bagaj kapağı düğmeye basınca açılmaz ya da seyir halindeyken kendiliğinden açılır; düğme ve kablolar nemden oksitlenir, park halinde aküyü boşaltabilir. Bagaj kapağından içeri su da sızabilir
 Alırken kontrol edin
 Bagaj kapağını dış düğmeden ve kumandadan birkaç kez açıp kapatın; bagaj tabanında nem ve pas izi arayın
-Orta Akünün kendiliğinden boşalması ve anahtarsız giriş arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro partinfo.co.uk micra.org.uk whatcar.com
+Orta Akünün kendiliğinden boşalması ve anahtarsız giriş arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç birkaç gün kullanılmayınca akü biter; anahtarsız giriş sistemi aracı tanımaz, kapılar açılmaz ya da immobilizer motorun çalışmasına izin vermez
 Alırken kontrol edin
 Satıcıya akünün kaç günde boşaldığını sorun; anahtarsız girişi ve yedek anahtarı deneyin; serviste park halindeki akım çekişini ölçtürün
-C+C gövdesinde · 2
-Yüksek Tavan katlama mekanizmasının takılması ve hidrolik kaçağı 2006–2007 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com whocanfixmycar.com micra.org.uk
+C+C gövdesinde 2 kayıt
+Yüksek Tavan katlama mekanizmasının takılması ve hidrolik kaçağı 2006–2007 Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Tavan açılırken ya da kapanırken yarıda durur, bagaj kapağı kapanmaz; hidrolik sistemden yağ sızar, tavan açıkken bagaj tarafından gıcırtı gelir
 Alırken kontrol edin
 Tavanı birkaç kez tamamen açıp kapatın, hareketin kesintisiz bittiğini ve uyarı vermediğini görün; bagajda ve tavan mekanizmasında yağ izi arayın
-Orta Açılır cam tavanın fitillerinden su alması 2006–2007 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: nissanownersclub.com justanswer.co.uk micra.org.uk micra.org.uk
+Orta Açılır cam tavanın fitillerinden su alması 2006–2007 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağmurda ya da yıkamada tavan birleşim yerlerinden kabine ve bagaja su damlar; bagajda nem birikir
 Alırken kontrol edin
 Tavanı kapalıyken hortumla yıkayıp tavan kenarlarından ve bagajdan su gelip gelmediğine bakın; fitillerde sertleşme ve çatlak arayın; bagaj halısının altını yoklayın
-Tüm nesillerde (motor ve şanzıman) 18 sorun
-K9K-1.5dCi motorunda · 5
-Kritik Biyel yatağı aşınması ve sarması (2006 öncesi motorlar) 2001–2006 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk parkers.co.uk micra.org.uk
+Motor ve şanzıman sorunları 18 kayıt
+K9K-1.5dCi motorunda 5 kayıt
+Kritik Biyel yatağı aşınması ve sarması (2006 öncesi motorlar) 2001–2006 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğukta motordan vuruntu, yağ basıncı uyarısı; ihmal edilirse motor kilitlenir
 Alırken kontrol edin
 Soğuk çalıştırmada motoru dinleyin, yağ değişim kayıtlarını (10–15 bin km aralık) isteyin
-Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr planeterenault.com autocentrum.pl ( Renault, aynı motor ailesi )
+Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor aniden stop eder; supaplar eğilir, ağır motor hasarı olur
 Alırken kontrol edin
 Triger seti, devirdaim ve V kayışı değişim faturasını isteyin; 120 bin km'yi geçmişse değiştirin
-Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl ( Renault, aynı motor ailesi ) arabam.com ( Renault, aynı motor ailesi ) au7o.io ( Renault, aynı motor ailesi ) largus.fr ( Renault, aynı motor ailesi )
+Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, siyah duman, tekleme, güç kaybı ve arıza lambası
 Alırken kontrol edin
 Enjektör geri dönüş testi ve enjektör / pompa değişim faturasını sorun
-Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autocentrum.pl ( Renault, aynı motor ailesi ) autocopilot.fr arabam.com ( Renault, aynı motor ailesi )
+Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Gaz verince ıslık sesi, mavi duman, çekiş kaybı, motor kısıtlı moda geçer
 Alırken kontrol edin
 Yükte ıslık sesi dinleyin; turbo değiştiyse yağ besleme ve dönüş borularının da yenilenip yenilenmediğini sorun
-Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocopilot.fr minbilkoll.se fiches-auto.fr
+Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, çekiş düşer, partikül filtresi uyarısı yanar
 Alırken kontrol edin
 Arıza kayıtlarını cihazla okutun; yalnız kısa şehir içi kullanılmış araçta dikkatli olun
-Nissan-HR12DDR-1.2 motorunda · 3
-Kritik Ateşleme bobini kısa devresi (2015-2016 üretim, geri çağırma) 2015–2016 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autocopilot.fr autodoc.co.uk ( Renault, aynı motor ailesi )
+Nissan-HR12DDR-1.2 motorunda 3 kayıt
+Kritik Geri çağırma: Ateşleme bobininin kısa devre yapabileceği (2015-2016 üretim) Yaklaşık üretim dönemi: 2015–2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor tekler; sigorta atarsa araç yolda stop eder ve yeniden çalışmaz
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta Enjektör kirlenmesi ve emmede kurum birikmesi Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: hella.com car-recalls.eu gebrauchtwagenberater.de
+Orta Enjektör kirlenmesi ve emmede kurum birikmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, yakıt tüketimi artar, motor düzensiz çalışır
 Alırken kontrol edin
 Rölantinin düzgün olduğunu ve aracın gazı tereddütsüz aldığını kontrol edin; arıza hafızasını okutun
-Orta Triger zinciri ve gergisinin ses yapması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de zr.ru
+Orta Triger zinciri ve gergisinin ses yapması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada belirgin zincir sesi, bazen arıza lambası
 Alırken kontrol edin
 Soğuk motoru çalıştırıp zincir sesini dinleyin; zincir ya da kızak değişimi yapılmış mı sorun
-Nissan-CR12DE-1.2 motorunda · 2
-Yüksek Triger zincirinin erken uzaması (2003-2004 üretim) 2003–2004 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de autodoc.co.uk micra.org.uk
+Nissan-CR12DE-1.2 motorunda 2 kayıt
+Yüksek Triger zincirinin erken uzaması (2003-2004 üretim) 2003–2004 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi, arıza lambası, rölanti dalgalanması; araç stop eder ya da zor çalışır
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyelerde zincir sesi dinleyin; zincir değişim faturasını sorun
-Orta Eksantrik ve krank konum sensörü arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de autobiz.ie micra.org.uk mymotorlist.com
+Orta Eksantrik ve krank konum sensörü arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor sıcakken stop eder, zor çalışır ya da rölantide sarsılır, arıza lambası yanar
 Alırken kontrol edin
 Arıza hafızasını okutun; sensör birkaç kez değiştiyse zincir uzamasını da kontrol ettirin
-Nissan-CR14DE-1.4 motorunda · 1
-Yüksek Triger zinciri ve gergisinin uzaması 140.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com australiancar.reviews micra.org.uk
+Nissan-CR14DE-1.4 motorunda 1 kayıt
+Yüksek Triger zinciri ve gergisinin uzaması 140.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada zincir sesi, rölanti dalgalanması, arıza lambası; ihmal edilirse motor hasar görür
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyelerde zincir sesi dinleyin; zincir değişim faturasını sorun
-Nissan-HR16DE-1.6 motorunda · 4
-Yüksek Triger zinciri uzaması 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com autobiz.ie
+Nissan-HR16DE-1.6 motorunda 4 kayıt
+Yüksek Triger zinciri uzaması 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniye zincir sesi, arıza lambası; zincir atlarsa supaplar eğilir
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin
-Orta Yağ tüketimi 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com kfz-dietrich.com dailydriven.ro
+Orta Yağ tüketimi 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Bakım aralarında yağ eksilir, ileri aşamada egzozdan mavi duman
 Alırken kontrol edin
 Yağ ekleme geçmişini sorun, mavi dumana bakın, kompresyon ölçtürün
-Orta Supap boşluğu ayarının ihmal edilmesi 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru mymotorlist.com aif.ru largus.fr ( Dacia, aynı motor ailesi )
+Orta Supap boşluğu ayarının ihmal edilmesi 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Supap tıkırtısı, güç kaybı; LPG'li araçta supaplar yanabilir
 Alırken kontrol edin
 Özellikle LPG'li araçta supap ayarı kaydını isteyin, kompresyon ölçtürün
-Orta Katalizörün yağ kalıntısıyla tıkanması 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru aif.ru dailydriven.ro mymotorlist.com
+Orta Katalizörün yağ kalıntısıyla tıkanması 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, arıza lambası yanar
 Alırken kontrol edin
 Yüksek kilometreli araçta arıza kodlarını okutun, çekişi yokuşta deneyin
-H4D-1.0TCe motorunda · 3
-Orta Enjeksiyon uyarısı ve güç kaybı 2019–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: aif.ru zr.ru
+H4D-1.0TCe motorunda 3 kayıt
+Orta Enjeksiyon uyarısı ve güç kaybı 2019–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, enjeksiyonu kontrol ettirin uyarısı, ara ara çekiş düşer
 Alırken kontrol edin
 Arıza kodlarını okutun; yazılım güncellemesi ve turbo hava hortumu değişimi kaydını sorun
-Orta Çift kütleli volan arızası 30.000–90.000 km 2019–2021 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr ( Renault, aynı motor ailesi ) carverif.fr ( Renault, aynı motor ailesi ) carchecker.pro ( Dacia, aynı motor ailesi )
+Orta Çift kütleli volan arızası 30.000–90.000 km 2019–2021 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalkışta ve rölantide titreme, gaz bırakınca vuruntu, stop etme
 Alırken kontrol edin
 Soğuk motorda rölanti titreşimini ve gaz bırakırken vuruntuyu dinleyin
-Düşük Turbo atık gaz klapesi bağlantısından metalik tıkırtı 20.000–90.000 km 2019–2022 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr ( Renault, aynı motor ailesi ) carverif.fr ( Renault, aynı motor ailesi )
+Düşük Turbo atık gaz klapesi bağlantısından metalik tıkırtı 20.000–90.000 km 2019–2022 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yavaşlarken düşük devirde metalik tıkırtı sesi; çoğunlukla performansı etkilemez
 Alırken kontrol edin
 Gaz bırakıp devir düşerken motor bölmesinden gelen sesi dinleyin
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carverif.fr ( Renault, aynı motor ailesi ) largus.fr ( Renault, aynı motor ailesi )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

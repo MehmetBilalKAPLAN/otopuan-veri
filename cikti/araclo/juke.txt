@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/nissan-juke/kronik-sorunlar
 
-Nissan Juke Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Nissan Juke Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Nissan Juke Kronik Sorunları
-4 nesil · 5 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Nissan Juke Bilinen Sorunlar
+4 nesil · 5 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Nissan Juke
 Nissan Juke genel bakış
@@ -77,192 +78,257 @@ Juke F15 2010–2014 1.6
 1.6 DIG-T
 1.5 dCi
 Nissan Juke Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 34 Değerlendirmeler Dokümanlar
-Nissan Juke Kronik Sorunları
-34 bilinen sorun · önem sırasıyla · nesle göre
-6 kritik 8 yüksek 15 orta 5 düşük
-Juke F16 makyajlı 2024– 1 Juke F16 2021–2024 3 Juke F15 makyajlı 2014–2019 7 Juke F15 2010–2014 5 Tüm nesiller 18
-Juke F16 makyajlı 2024– 1 sorun
-Orta Ön emniyet kemerlerinin montajda hasar görmesi (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 33 Değerlendirmeler Dokümanlar
+Nissan Juke Bilinen Sorunlar ve Geri Çağırmalar
+29 bilinen sorun · 4 geri çağırma · önem sırasıyla · nesle göre
+5 kritik 8 yüksek 15 orta 5 düşük
+Juke F16 makyajlı 2024– 1 Juke F16 2021–2024 3 Juke F15 makyajlı 2014–2019 7 Juke F15 2010–2014 5 Motor ve şanzıman 17
+Juke F16 makyajlı 2024– 1 kayıt
+Orta Geri çağırma: Ön emniyet kemerlerinin montajda hasar görmüş olabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön emniyet kemeri kayışında üretim sırasında oluşmuş çizik ya da kesik bulunabilir; kemer kurallara uymayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; iki ön kemerin kayışını sonuna kadar çekip çizik ve kesik var mı bakın
-Juke F16 2021–2024 3 sorun
-Kritik Arka koltuk sırtının yerine kilitlenmemesi (geri çağırma) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu vehiclerecalls.gov.au carexpert.com.au
+Juke F16 2021–2024 3 kayıt
+Kritik Geri çağırma: Arka koltuk sırtının yerine kilitlenmeyebileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Katlanıp kaldırılan arka koltuk sırtı kilitlenmiş görünse de tam oturmayabilir; ani frende ya da kazada öne devrilebilir
 Alırken kontrol edin
 Erken üretim araçlarda yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; sırtı kaldırıp kilidin tam oturduğunu deneyin
-Orta Multimedya ekranının donması ve dokunmatiğin tepki vermemesi Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com car-recalls.eu australiancar.reviews
+Orta Multimedya ekranının donması ve dokunmatiğin tepki vermemesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran donar ya da kararır, dokunuşlara geç ya da hiç tepki vermez, USB beslemesi kesilir; çoğu zaman sıfırlama ya da yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Ekranı, telefon bağlantısını ve navigasyonu 15 dakika kullanın; yazılım sürümünü serviste sorun
-Düşük İç donanımda gıcırtı, tıkırtı ve gevşek trim parçaları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com whatcar.com
+Düşük İç donanımda gıcırtı, tıkırtı ve gevşek trim parçaları Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Torpido ve arka bölümden düşük hızda gıcırtı ve tıkırtı gelir, bazı plastik parçalar gevşer; kaporta ve iç aralıklar düzensizdir
 Alırken kontrol edin
 Bozuk yolda yavaş sürüp ön konsol ve arka koltuk çevresini dinleyin; kapı ve bagaj aralıklarına bakın
-Juke F15 makyajlı 2014–2019 7 sorun
-Kritik Kontak anahtarı yayı kusuru: motorun sürüşte kapanması (geri çağırma) 2017–2017 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: carwiki.de club.autodoc.co.uk
+Juke F15 makyajlı 2014–2019 7 kayıt
+Kritik Geri çağırma: Kontak anahtarı yayındaki kusur nedeniyle motorun sürüşte kapanabileceği Yaklaşık üretim dönemi: 2017 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Uzun kullanımda kontak yayı bozulur, motor yolda kendiliğinden kapanabilir; bu anda hava yastıkları devre dışı kalabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; kontak anahtarı grubunun değiştirildiğini teyit edin
-Kritik Sürücü hava yastığının açılırken yırtılması (geri çağırma) 2019–2019 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews caradvice.com.au whocanfixmycar.com
+Kritik Geri çağırma: Sürücü hava yastığının açılırken yırtılabileceği Yaklaşık üretim dönemi: 2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Şişirici çevresindeki ısı kalkanı yerine oturmamış olabilir; kazada hava yastığı yırtılıp koruma sağlayamayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun; sürücü hava yastığının değiştirildiğini teyit edin
-Yüksek Alt şasi, süspansiyon bağlantıları ve marşpiyellerde paslanma Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Nissan yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews car-recalls.eu
+Yüksek Alt şasi, süspansiyon bağlantıları ve marşpiyellerde paslanma Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Ön süspansiyon bağlantılarında, marşpiyellerde ve ön cam diplerinde pas; egzoz susturucusu ve askıları çürüyüp kopar
 Alırken kontrol edin
 Aracı lifte alın; ön ve arka alt şasiyi, marşpiyelleri, kaput altındaki süspansiyon bağlantılarını ve egzoz askılarını fenerle kontrol edin
-Orta Kablo demeti ve soket arızasından ABS, ESP ve diğer uyarı lambaları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk carwiki.de
+Orta Kablo demeti ve soket arızasından ABS, ESP ve diğer uyarı lambaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 ABS ya da patinaj önleme lambası yanar, sensör hataları gelip gider; bazı araçlarda ABS pompa ünitesi arızalanır ve lamba sürekli yanar
 Alırken kontrol edin
 Arıza kodlarını teşhis cihazıyla okutun; halı altında nem ve oksitlenmiş soket var mı bakın, sele girmiş araçtan uzak durun
-Orta Salıncak burçları, rotiller ve direksiyon kutusunun aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk whatcar.com ecutesting.com
+Orta Salıncak burçları, rotiller ve direksiyon kutusunun aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön takımdan tıkırtı ve vuruntu, lastiklerde düzensiz aşınma, araç yalpalar; ileri kilometrede direksiyon kutusunda boşluk
 Alırken kontrol edin
 Bozuk yolda dinleyin, lastik aşınmasına bakın; lift üzerinde burçları, rotilleri ve amortisörleri kontrol ettirin
-Düşük Silecek süpürgelerinin camı iyi temizlememesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk carwiki.de
+Düşük Silecek süpürgelerinin camı iyi temizlememesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Silecekler camda iz bırakır, yağmurda görüş bozulur; muayenede bu nedenle kusur yazılır
 Alırken kontrol edin
 Silecek lastiklerini ve kol baskısını kontrol edin, ıslak camda sileceği çalıştırıp temizleme izine bakın
-Düşük İç kaplamaların soyulması ve gıcırtılar Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: good-garage-guide.honestjohn.co.uk vehiclestats.co.uk
+Düşük İç kaplamaların soyulması ve gıcırtılar Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bazı plastik kaplamaların yüzeyi soyulur, torpido ve kapılardan gıcırtı ve tıkırtı gelir, koltuk ve bagaj kaplamaları yıpranır
 Alırken kontrol edin
 Kapı ve konsol kaplamalarına, ön koltuk arkalarına bakın; bozuk yolda iç gürültüyü dinleyin
-Juke F15 2010–2014 5 sorun
-Yüksek Alt şasi, süspansiyon bağlantıları ve marşpiyellerde paslanma Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carwiki.de parkers.co.uk
+Juke F15 2010–2014 5 kayıt
+Yüksek Alt şasi, süspansiyon bağlantıları ve marşpiyellerde paslanma Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Ön süspansiyon bağlantılarında, marşpiyellerde ve ön cam diplerinde pas; egzoz susturucusu ve askıları çürüyüp kopar
 Alırken kontrol edin
 Aracı lifte alın; ön ve arka alt şasiyi, marşpiyelleri, kaput altındaki süspansiyon bağlantılarını ve egzoz askılarını fenerle kontrol edin
-Orta Kablo demeti ve soket arızasından ABS, ESP ve diğer uyarı lambaları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk carwiki.de
+Orta Kablo demeti ve soket arızasından ABS, ESP ve diğer uyarı lambaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 ABS ya da patinaj önleme lambası yanar, sensör hataları gelip gider; bazı araçlarda ABS pompa ünitesi arızalanır ve lamba sürekli yanar
 Alırken kontrol edin
 Arıza kodlarını teşhis cihazıyla okutun; halı altında nem ve oksitlenmiş soket var mı bakın, sele girmiş araçtan uzak durun
-Orta Salıncak burçları, rotiller ve direksiyon kutusunun aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk whatcar.com ecutesting.com
+Orta Salıncak burçları, rotiller ve direksiyon kutusunun aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön takımdan tıkırtı ve vuruntu, lastiklerde düzensiz aşınma, araç yalpalar; ileri kilometrede direksiyon kutusunda boşluk
 Alırken kontrol edin
 Bozuk yolda dinleyin, lastik aşınmasına bakın; lift üzerinde burçları, rotilleri ve amortisörleri kontrol ettirin
-Orta Akünün kısa sürede boşalması ve erken ölmesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk carwiki.de
+Orta Akünün kısa sürede boşalması ve erken ölmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Birkaç gün park edilen araç çalışmaz, akü beklenenden erken değiştirilir
 Alırken kontrol edin
 Akü yaşını ve şarj durumunu ölçtürün; birkaç gün bekleyen aracın ilk çalıştırmasını gözlemleyin
-Düşük İç kaplamaların soyulması ve gıcırtılar Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: cargurus.co.uk autopartspro.co.uk
+Düşük İç kaplamaların soyulması ve gıcırtılar Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bazı plastik kaplamaların yüzeyi soyulur, torpido ve kapılardan gıcırtı ve tıkırtı gelir, koltuk ve bagaj kaplamaları yıpranır
 Alırken kontrol edin
 Kapı ve konsol kaplamalarına, ön koltuk arkalarına bakın; bozuk yolda iç gürültüyü dinleyin
-Tüm nesillerde (motor ve şanzıman) 18 sorun
-K9K-1.5dCi motorunda · 5
-Kritik Biyel yatağı aşınması ve sarması (2006 öncesi motorlar) 2001–2006 Onarım maliyeti yüksek
-Belirtiler
-Soğukta motordan vuruntu, yağ basıncı uyarısı; ihmal edilirse motor kilitlenir
-Alırken kontrol edin
-Soğuk çalıştırmada motoru dinleyin, yağ değişim kayıtlarını (10–15 bin km aralık) isteyin
-Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek
-Belirtiler
-Motor aniden stop eder; supaplar eğilir, ağır motor hasarı olur
-Alırken kontrol edin
-Triger seti, devirdaim ve V kayışı değişim faturasını isteyin; 120 bin km'yi geçmişse değiştirin
-Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek
-Belirtiler
-Zor çalışma, siyah duman, tekleme, güç kaybı ve arıza lambası
-Alırken kontrol edin
-Enjektör geri dönüş testi ve enjektör / pompa değişim faturasını sorun
-Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek
-Belirtiler
-Gaz verince ıslık sesi, mavi duman, çekiş kaybı, motor kısıtlı moda geçer
-Alırken kontrol edin
-Yükte ıslık sesi dinleyin; turbo değiştiyse yağ besleme ve dönüş borularının da yenilenip yenilenmediğini sorun
-Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta
-Belirtiler
-Rölanti dalgalanır, çekiş düşer, partikül filtresi uyarısı yanar
-Alırken kontrol edin
-Arıza kayıtlarını cihazla okutun; yalnız kısa şehir içi kullanılmış araçta dikkatli olun
-H5Ft-1.2TCe motorunda · 3
-Kritik Aşırı yağ tüketimi ve motor hasarı 40.000 km sonrası 2012–2016 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com carwiki.de parkers.co.uk
+Motor ve şanzıman sorunları 17 kayıt
+H5Ft-1.2TCe motorunda 3 kayıt
+Kritik Aşırı yağ tüketimi ve motor hasarı 40.000 km sonrası 2012–2016 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızla düşer, egzozdan mavi duman, çekiş kaybı; yağ uyarısı geç yanar, motor sarabilir
 Alırken kontrol edin
 Üretim tarihine bakın; yazılım güncellemesi, segman ya da motor değişimi faturasını isteyin, yağ çubuğunu kontrol edin
-Yüksek Triger zinciri uzaması ve gergi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: quechoisir.org ( Renault, aynı motor ailesi ) fiches-auto.fr ( Renault, aynı motor ailesi ) australiancar.reviews planeterenault.com
+Yüksek Triger zinciri uzaması ve gergi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ya da hızlanırken zincir şakırtısı; ilerlerse zincir atlar
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin; zincir değişimi ve yağ bakım kayıtlarını sorun
-Orta Emme supaplarında kurum birikmesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl gebrauchtwagenberater.de ( Renault, aynı motor ailesi ) fiches-auto.fr
+Orta Emme supaplarında kurum birikmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, tekleme ve stop etme görülür
 Alırken kontrol edin
 Sıcak motorda rölantinin düzgünlüğünü izleyin
-Nissan-MR16DDT-1.6 motorunda · 3
-Yüksek Triger zinciri ve kılavuzlarının erken uzaması 80.000–130.000 km 2010–2012 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Renault, aynı motor ailesi ) autocentrum.pl
+K9K-1.5dCi motorunda 4 kayıt
+Kritik Triger ya da V kayışının kopması Onarım maliyeti yüksek Servis ve basın kaynakları
+Belirtiler
+Motor aniden stop eder; supaplar eğilir, ağır motor hasarı olur
+Alırken kontrol edin
+Triger seti, devirdaim ve V kayışı değişim faturasını isteyin; 120 bin km'yi geçmişse değiştirin
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocentrum.pl ( Renault, aynı motor ailesi ) arabam.com ( Renault, aynı motor ailesi ) au7o.io ( Renault, aynı motor ailesi ) largus.fr ( Renault, aynı motor ailesi )
+Yüksek Yakıt pompası talaşı ve enjektör arızası 60.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
+Belirtiler
+Zor çalışma, siyah duman, tekleme, güç kaybı ve arıza lambası
+Alırken kontrol edin
+Enjektör geri dönüş testi ve enjektör / pompa değişim faturasını sorun
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autocentrum.pl ( Renault, aynı motor ailesi ) autocopilot.fr arabam.com ( Renault, aynı motor ailesi )
+Yüksek Yağsız kalan turbonun arızalanması 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
+Belirtiler
+Gaz verince ıslık sesi, mavi duman, çekiş kaybı, motor kısıtlı moda geçer
+Alırken kontrol edin
+Yükte ıslık sesi dinleyin; turbo değiştiyse yağ besleme ve dönüş borularının da yenilenip yenilenmediğini sorun
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autocopilot.fr minbilkoll.se fiches-auto.fr
+Orta EGR valfi ve partikül filtresi tıkanması 60.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
+Belirtiler
+Rölanti dalgalanır, çekiş düşer, partikül filtresi uyarısı yanar
+Alırken kontrol edin
+Arıza kayıtlarını cihazla okutun; yalnız kısa şehir içi kullanılmış araçta dikkatli olun
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr autocopilot.fr autodoc.co.uk ( Renault, aynı motor ailesi )
+Nissan-MR16DDT-1.6 motorunda 3 kayıt
+Yüksek Triger zinciri ve kılavuzlarının erken uzaması 80.000–130.000 km 2010–2012 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniye şakırtı ya da sürtme sesi, motor arıza lambası; ihmal edilirse zincir atlayıp motor zarar görür
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin; zincir değişim kaydını ve arıza kayıtlarını okutun
-Yüksek Turbo yağ besleme borusunun tıkanması ve turbo arızası 120.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: m.carcomplaints.com ( ABD pazarı verisi ) australiancar.reviews drive.com.au parkers.co.uk
+Yüksek Turbo yağ besleme borusunun tıkanması ve turbo arızası 120.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Araç ağırlaşır, gaza geç tepki verir ve gücü düşer; turbo yağsız kalıp ısınarak bozulur
 Alırken kontrol edin
 Ara gazda ve sollamada çekişi deneyin; düzenli yağ değişim kaydını ve turbo değişmişse yağ borusunun da değiştiğini sorun
-Orta Turbo basınç sensörü ve braketinin arızası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: uk.haynes.com parkers.co.uk m.carcomplaints.com ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi )
+Orta Turbo basınç sensörü ve braketinin arızası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, motor güç düşürerek korumaya geçebilir
 Alırken kontrol edin
 Arıza kayıtlarını okutun; sensörün emme borusuna sağlam bağlı olduğuna baktırın
-Nissan-HR16DE-1.6 motorunda · 4
-Yüksek Triger zinciri uzaması 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: uk.haynes.com mymotorlist.com
+Nissan-HR16DE-1.6 motorunda 4 kayıt
+Yüksek Triger zinciri uzaması 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada birkaç saniye zincir sesi, arıza lambası; zincir atlarsa supaplar eğilir
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyeleri dinleyin
-Orta Yağ tüketimi 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com kfz-dietrich.com dailydriven.ro
+Orta Yağ tüketimi 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Bakım aralarında yağ eksilir, ileri aşamada egzozdan mavi duman
 Alırken kontrol edin
 Yağ ekleme geçmişini sorun, mavi dumana bakın, kompresyon ölçtürün
-Orta Supap boşluğu ayarının ihmal edilmesi 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru mymotorlist.com aif.ru largus.fr ( Dacia, aynı motor ailesi )
+Orta Supap boşluğu ayarının ihmal edilmesi 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Supap tıkırtısı, güç kaybı; LPG'li araçta supaplar yanabilir
 Alırken kontrol edin
 Özellikle LPG'li araçta supap ayarı kaydını isteyin, kompresyon ölçtürün
-Orta Katalizörün yağ kalıntısıyla tıkanması 150.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: zr.ru aif.ru dailydriven.ro mymotorlist.com
+Orta Katalizörün yağ kalıntısıyla tıkanması 150.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, arıza lambası yanar
 Alırken kontrol edin
 Yüksek kilometreli araçta arıza kodlarını okutun, çekişi yokuşta deneyin
-H4D-1.0TCe motorunda · 3
-Orta Enjeksiyon uyarısı ve güç kaybı 2019–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: aif.ru zr.ru
+H4D-1.0TCe motorunda 3 kayıt
+Orta Enjeksiyon uyarısı ve güç kaybı 2019–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, enjeksiyonu kontrol ettirin uyarısı, ara ara çekiş düşer
 Alırken kontrol edin
 Arıza kodlarını okutun; yazılım güncellemesi ve turbo hava hortumu değişimi kaydını sorun
-Orta Çift kütleli volan arızası 30.000–90.000 km 2019–2021 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr ( Renault, aynı motor ailesi ) carverif.fr ( Renault, aynı motor ailesi ) carchecker.pro ( Dacia, aynı motor ailesi )
+Orta Çift kütleli volan arızası 30.000–90.000 km 2019–2021 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kalkışta ve rölantide titreme, gaz bırakınca vuruntu, stop etme
 Alırken kontrol edin
 Soğuk motorda rölanti titreşimini ve gaz bırakırken vuruntuyu dinleyin
-Düşük Turbo atık gaz klapesi bağlantısından metalik tıkırtı 20.000–90.000 km 2019–2022 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr ( Renault, aynı motor ailesi ) carverif.fr ( Renault, aynı motor ailesi )
+Düşük Turbo atık gaz klapesi bağlantısından metalik tıkırtı 20.000–90.000 km 2019–2022 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yavaşlarken düşük devirde metalik tıkırtı sesi; çoğunlukla performansı etkilemez
 Alırken kontrol edin
 Gaz bırakıp devir düşerken motor bölmesinden gelen sesi dinleyin
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carverif.fr ( Renault, aynı motor ailesi ) largus.fr ( Renault, aynı motor ailesi )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

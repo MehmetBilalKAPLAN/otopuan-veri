@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/peugeot-2008/kronik-sorunlar
 
-Peugeot 2008 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Peugeot 2008 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Peugeot 2008 Kronik Sorunları
-4 nesil · 10 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Peugeot 2008 Bilinen Sorunlar
+4 nesil · 10 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Peugeot 2008
 Peugeot 2008 genel bakış
@@ -83,285 +84,391 @@ Elektrik Elektrikli
 1.6 VTi
 1.6 e-HDi
 Peugeot 2008 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 51 Değerlendirmeler Dokümanlar
-Peugeot 2008 Kronik Sorunları
-51 bilinen sorun · önem sırasıyla · nesle göre
-22 kritik 10 yüksek 18 orta 1 düşük
-2008 II (P24) 2023– 7 2008 II (P24) 2020–2023 6 2008 I (A94) 2016–2019 3 2008 I (A94) 2013–2016 7 Tüm nesiller 28
-2008 II (P24) 2023– 7 sorun
-Neslin tamamında · 6
-Kritik Fren hidrolik destek fonksiyonunun devre dışı kalması (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Detaylar Bilinen Sorunlar 49 Değerlendirmeler Dokümanlar
+Peugeot 2008 Bilinen Sorunlar ve Geri Çağırmalar
+31 bilinen sorun · 18 geri çağırma · önem sırasıyla · nesle göre
+21 kritik 10 yüksek 17 orta 1 düşük
+2008 II (P24) 2023– 7 2008 II (P24) 2020–2023 6 2008 I (A94) 2016–2019 3 2008 I (A94) 2013–2016 7 Motor ve şanzıman 26
+2008 II (P24) 2023– 7 kayıt
+Neslin tamamında 6 kayıt
+Kritik Geri çağırma: Fren hidrolik destek fonksiyonunun devre dışı kalabileceği Yaklaşık üretim dönemi: 2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren pedalına basılı beklerken fren desteği kesilebilir; pedal sertleşir, fren mesafesi uzar
 Alırken kontrol edin
 2023 sonbaharında üretilen araçlarda şasi numarasıyla geri çağırma kaydını sorun; yazılım güncellemesinin yapıldığını serviste teyit edin
-Kritik ABS-ESP valf bloğunda iç fren hidroliği kaçağı (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr whocanfixmycar.com
+Kritik Geri çağırma: ABS-ESP valf bloğunda iç fren hidroliği kaçağı olabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Fren hidroliği seviyesi düşer; denge kontrolü, ABS ve fren kuvveti dağılımı uyarı lambalarıyla devre dışı kalabilir
 Alırken kontrol edin
 2024 ortasında üretilen araçlarda şasi numarasıyla geri çağırma kaydını sorun; fren hidroliği seviyesini ve ABS uyarı lambasını kontrol edin
-Kritik Yakıt deposunun sızdırmazlık kusuru, yangın riski (geri çağırma) 2023–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whocanfixmycar.com fiches-auto.fr
+Kritik Geri çağırma: Yakıt deposunda sızdırmazlık kusuru olabileceği (yangın riski) Yaklaşık üretim dönemi: 2023–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Araç altında ya da depo çevresinde yakıt kokusu ve damlama; sızan yakıt sıcak parçalarla temas ederse yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yakıt deposu geri çağırma kaydını sorun; park yerinde araç altında yakıt izi arayın
-Yüksek Acil fren ve şerit asistanının birlikte kapanması (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr
+Yüksek Geri çağırma: Acil fren ve şerit asistanının birlikte kapanabileceği Yaklaşık üretim dönemi: 2023–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Multimedya ünitesindeki sürüş destek düğmesine uzun basınca acil fren desteği ve şeritte tutma aynı anda devre dışı kalır; sürücü fark etmeyebilir
 Alırken kontrol edin
 Gösterge ve ekranda acil fren ile şerit asistanının açık olduğunu kontrol edin; multimedya yazılım güncellemesi geri çağırmasını şasi numarasıyla sorun
-Orta Multimedya ekranının kararması ve donması 2023–2025 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu eauto.org.ua whocanfixmycar.com
+Orta Multimedya ekranının kararması ve donması 2023–2025 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Ekran açılmaz, kararır ya da karıncalanır; klima ayarı, radyo ve geri görüş kamerası kullanılamaz, bazen akü bağlantısı kesilince düzelir
 Alırken kontrol edin
 Ekranı ve klima menüsünü 15 dakika kullanın, kamerayı birkaç kez açıp kapatın; ekran ünitesi değişimi ve yazılım güncellemesi kaydını serviste sorun
-Orta Telematik kutusu arızası: acil çağrı sisteminin çalışmaması (geri çağırma) 2024–2024 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: frenchcarforum.co.uk frenchcarforum.co.uk sikayetvar.com sikayetvar.com
+Orta Geri çağırma: Telematik kutusu arızası nedeniyle acil çağrı sisteminin çalışmayabileceği Yaklaşık üretim dönemi: 2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Acil çağrı ve bağlantılı servisler çalışmaz, ilgili uyarı yanar; hız sınırlayıcı devre dışı kalabilir, park halinde akü boşalabilir
 Alırken kontrol edin
 Göstergede acil çağrı arıza uyarısı olup olmadığına bakın; telematik kutusu değişimi geri çağırmasını şasi numarasıyla sorun
-1.2 PureTech motorunda · 1
-Kritik Yüksek basınçlı yakıt borusunda gevşek ya da eksik somun, yangın riski (geri çağırma) 2023–2025 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu whocanfixmycar.com
+1.2 PureTech motorunda 1 kayıt
+Kritik Geri çağırma: Yüksek basınçlı yakıt borusundaki somunun gevşek ya da eksik olabileceği (yangın riski) Yaklaşık üretim dönemi: 2023–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bölümünde benzin kokusu, tüketim artışı; yakıt pompası ile enjeksiyon rampası arasından sızıntı yangına yol açabilir
 Alırken kontrol edin
 Motor çalışırken kaputu açıp benzin kokusu arayın; yakıt borusu geri çağırmasını şasi numarasıyla sorun
-2008 II (P24) 2020–2023 6 sorun
-Neslin tamamında · 5
-Kritik Arka fren hortumunun yanlış yerleştirilmesi (geri çağırma) Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr whocanfixmycar.com
+2008 II (P24) 2020–2023 6 kayıt
+Neslin tamamında 5 kayıt
+Kritik Geri çağırma: Arka fren hortumunun yanlış yerleştirilmiş olabileceği Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Hortum sürtünerek zamanla yırtılabilir; fren pedalı boşa gider, fren mesafesi uzar
 Alırken kontrol edin
 2019 sonunda üretilen ilk araçlarda şasi numarasıyla geri çağırma kaydını sorun; arka fren hortumlarını lifte sürtünme izine karşı kontrol ettirin
-Orta Multimedya ekranının kararması ve donması 2020–2023 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr eauto.org.ua
+Orta Multimedya ekranının kararması ve donması 2020–2023 Onarım maliyeti orta Kullanıcı bildirimleri
 Belirtiler
 Ekran kararır ya da dokunmaya tepki vermez; klima ayarı, radyo ve geri görüş kamerası da devre dışı kalır, bazen kontak kapatıp açınca düzelir
 Alırken kontrol edin
 Ekranı ve klima menüsünü 15 dakika kullanın, geri vitese birkaç kez takıp kamerayı deneyin; yazılım güncellemesi ve ekran ünitesi değişimi kaydını serviste sorun
-Orta 12 V akünün zayıflaması ve start-stop sisteminin çalışmaması 2020–2023 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: frenchcarforum.co.uk sikayetvar.com forum-peugeot.com largus.fr
+Orta 12 V akünün zayıflaması ve start-stop sisteminin çalışmaması 2020–2023 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Start-stop devreye girmez, gösterge enerji tasarrufu moduna geçer, park halinde akü boşalır; anahtarsız giriş ve ekran gibi elektronik sistemlerde arızalar görülür
 Alırken kontrol edin
 Trafikte start-stop'un devreye girdiğini görün; akünün şarj durumunu ve park halindeki akım çekişini serviste ölçtürün
-Orta Anahtarsız giriş ve çalıştırmanın anahtarı tanımaması 2020–2023 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forum-peugeot.com forum-peugeot.com forum-auto.matmut.fr
+Orta Anahtarsız giriş ve çalıştırmanın anahtarı tanımaması 2020–2023 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Kapılar anahtarsız açılmaz, gösterge anahtarın algılanmadığını söyler ve motor çalışmaz; arıza aralıklı görülür
 Alırken kontrol edin
 Anahtarsız kilit açmayı ve çalıştırmayı birkaç kez deneyin; yedek anahtarı da test edin
-Düşük Lastik basınç uyarısının yersiz yanması 2020–2023 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: fiches-auto.fr forum-peugeot.com forum-peugeot.com
+Düşük Lastik basınç uyarısının yersiz yanması 2020–2023 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Lastik basınçları doğru olduğu halde basınç uyarısı yanar ya da sık sık tekrarlar
 Alırken kontrol edin
 Basınçları ölçüp sistemi sıfırlayın; uyarının kısa sürüşte geri gelip gelmediğine bakın
-Elektrik motorunda · 1
-Kritik Yüksek gerilim kablo demetinde kusur, yangın riski (geri çağırma) 2022–2022 Onarım maliyeti düşük
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: forum-auto.matmut.fr whocanfixmycar.com
+Elektrik motorunda 1 kayıt
+Kritik Geri çağırma: Yüksek gerilim kablo demetinde kusur olabileceği (yangın riski) Yaklaşık üretim dönemi: 2022 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirgin bir belirti vermeyebilir; kusurlu kablo demeti kısa devreye ve yangına yol açabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yüksek gerilim kablo demeti geri çağırmasının yapılıp yapılmadığını sorun
-2008 I (A94) 2016–2019 3 sorun
-Kritik Arka aks bağlantı cıvatalarının kırılma riski (geri çağırma) 2019–2019 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu journaldeleconomie.fr
+2008 I (A94) 2016–2019 3 kayıt
+Kritik Geri çağırma: Arka aks bağlantı cıvatalarının kırılma riski Yaklaşık üretim dönemi: 2019 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Arka takımdan vuruntu, araç yolda savrulma eğilimi gösterir; en kötü durumda arka aks bağlantısı kopar
 Alırken kontrol edin
 2019 ilk yarısında üretilen araçlarda şasi numarasıyla geri çağırma kaydını sorun; arka aks bağlantılarını lifte kontrol ettirin
-Kritik Marş motoru rölesi arızası: marşın basmaması ya da kendiliğinden çalışması (geri çağırma) 2016–2016 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr
+Kritik Geri çağırma: Marş motoru rölesi arızası nedeniyle marşın basmayabileceği ya da kendiliğinden çalışabileceği Yaklaşık üretim dönemi: 2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Marş basmaz ya da sürekli devrede kalır; marş motoru aşırı ısınıp yangın çıkarabilir, araç beklenmedik şekilde hareket edebilir
 Alırken kontrol edin
 2016 ortasında üretilen araçlarda şasi numarasıyla geri çağırma kaydını sorun; birkaç kez çalıştırıp marşın normal devreden çıktığını dinleyin
-Orta Multimedya dokunmatik ekranının donması ve Bluetooth bağlantı sorunları Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr auth.autoexpress.co.uk
+Orta Multimedya dokunmatik ekranının donması ve Bluetooth bağlantı sorunları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran kilitlenir, dokunmaya tepki vermez ya da ses tamamen kesilir; telefon bağlantısı kopar
 Alırken kontrol edin
 Telefonu eşleştirip müzik ve arama deneyin; ekranı 15 dakika kullanın, yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-2008 I (A94) 2013–2016 7 sorun
-Kritik Ön salıncak bağlantı cıvatalarının gevşemesi ya da kırılması (geri çağırma) 2013–2014 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auth.autoexpress.co.uk forum-peugeot.com fiches-auto.fr
+2008 I (A94) 2013–2016 7 kayıt
+Kritik Geri çağırma: Ön salıncak bağlantı cıvatalarının gevşeyebileceği ya da kırılabileceği Yaklaşık üretim dönemi: 2013–2014 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön takımdan vuruntu ve boşluk hissi; en kötü durumda salıncak yerinden çıkar ve direksiyon hakimiyeti kaybolur
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla salıncak bağlantısı geri çağırmasının yapılıp yapılmadığını sorun; ön takımı lifte kaldırıp kontrol ettirin
-Kritik Ön alt şasinin paslanmaya karşı korumasının yetersiz olması (geri çağırma) 2015–2015 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: whocanfixmycar.com fiches-auto.fr australiancar.reviews
+Kritik Geri çağırma: Ön alt şasinin paslanmaya karşı korumasının yetersiz olabileceği Yaklaşık üretim dönemi: 2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Ön alt şasi içten paslanır, zamanla çatlayabilir; ön takım ve direksiyon hakimiyeti etkilenir
 Alırken kontrol edin
 2015 başında üretilen araçlarda şasi numarasıyla geri çağırma kaydını sorun; alt şasiyi lifte paslanma ve çatlak için kontrol ettirin
-Kritik Yakıt deposundaki geri dönüşsüz valfin kusurlu olması (geri çağırma) 2015–2015 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr auth.autoexpress.co.uk
+Kritik Geri çağırma: Yakıt deposundaki geri dönüşsüz valfin kusurlu olabileceği Yaklaşık üretim dönemi: 2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Depo çevresinde yakıt kokusu ya da sızıntı; yangın riski taşır
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yakıt deposu geri çağırmasının yapılıp yapılmadığını sorun; depo altını sızıntı izine karşı kontrol edin
-Kritik El freninin fabrikada yanlış ayarlanması, aracı tutmaması (geri çağırma) 2014–2015 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: whocanfixmycar.com fiches-auto.fr
+Kritik Geri çağırma: El freninin fabrikada yanlış ayarlanmış olabileceği ve aracı tutmayabileceği Yaklaşık üretim dönemi: 2014–2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 El freni kolu sonuna kadar çekilmezse araç yokuşta ya da park halinde kayabilir
 Alırken kontrol edin
 Yokuşta el frenini normal kuvvetle çekip aracın tutup tutmadığını deneyin; şasi numarasıyla geri çağırma kaydını sorun
-Kritik Ön emniyet kemeri bağlantı vidasının yeterince sıkılmaması (geri çağırma) 2015–2015 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: thepeninsulaqatar.com australiancar.reviews fiches-auto.fr
+Kritik Geri çağırma: Ön emniyet kemeri bağlantı vidasının yeterince sıkılmamış olabileceği Yaklaşık üretim dönemi: 2015 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kemer bağlantısı gevşek kalabilir; kaza anında kemer yeterli koruma sağlamayabilir
 Alırken kontrol edin
 2015 ortasında üretilen araçlarda şasi numarasıyla geri çağırma kaydını sorun; kemer bağlantılarında oynama olup olmadığına bakın
-Orta Multimedya dokunmatik ekranının donması ve Bluetooth bağlantı sorunları Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: sicurauto.it fiches-auto.fr
+Orta Multimedya dokunmatik ekranının donması ve Bluetooth bağlantı sorunları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran kilitlenir ya da kendiliğinden yeniden başlar; telefon bağlanmaz, müzik listeleri açılmaz, Bluetooth menüsü kaybolabilir
 Alırken kontrol edin
 Telefonu eşleştirip müzik ve arama deneyin; ekranı 15 dakika kullanın, yazılım sürümünü serviste sorun
-Orta Klima gaz kaçağı ve kompresör arızası 2013–2016 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auth.autoexpress.co.uk forum-peugeot.com fiches-auto.fr
+Orta Klima gaz kaçağı ve kompresör arızası 2013–2016 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima soğutmaz ya da ılık hava verir; gaz dolumundan kısa süre sonra soğutma yine düşer
 Alırken kontrol edin
 Sıcak havada klimayı 10 dakika çalıştırıp havalandırma çıkışının soğuduğunu kontrol edin; kondenser bağlantılarında yağlı iz arayın
-Tüm nesillerde (motor ve şanzıman) 28 sorun
-STLA-ZK02-115kW-FWD motorunda · 3
-Kritik Kalkışta aracın seçilen yönün tersine hareket etmesi (geri çağırma) 2023–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whocanfixmycar.com autopartspro.co.uk
+Motor ve şanzıman sorunları 26 kayıt
+STLA-ZK02-115kW-FWD motorunda 3 kayıt
+Kritik Geri çağırma: Kalkışta aracın seçilen yönün tersine hareket edebileceği Yaklaşık üretim dönemi: 2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor ve gövde beyni arasındaki iletişim hatasıyla araç ileri yerine geri ya da tersi yönde hareket edebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma yazılım güncellemesinin yapıldığını sorun
-Yüksek Dahili şarj cihazı arızası 2023–2023 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: leinetal24.de ( Opel, aynı motor ailesi ) giga.de ( Opel, aynı motor ailesi )
+Yüksek Dahili şarj cihazı arızası 2023 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Evde ya da AC istasyonda şarj olmaz; hızlı DC şarj çalışmaya devam eder
 Alırken kontrol edin
 Aracı bir AC şarj ünitesinde şarj edin; serviste şasi numarasıyla şarj cihazı ek garanti kapsamını sorun
-Orta 12 V akünün boşalması ve elektrikli sürüş sistemi hatası 2023–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: newmobility.news radar.avrotros.nl media.stellantis.com
+Orta 12 V akünün boşalması ve elektrikli sürüş sistemi hatası 2023–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç açılmaz ya da hazır moduna geçmez, ekranda sistem hatası uyarısı çıkar
 Alırken kontrol edin
 12 V akünün tarihine ve voltajına baktırın; servis kayıtlarında akü değişimi ve yazılım güncellemesi var mı sorun
-EB-1.2PureTech-T motorunda · 2
-Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ev.care ( Opel, aynı motor ailesi ) carchecker.pro ( Opel, aynı motor ailesi ) whatcar.com
+EB-1.2PureTech-T motorunda 2 kayıt
+Kritik Yağ içinde çalışan triger kayışının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kayış şişer ve parçalanır, parçalar yağ süzgecini tıkar; yağ basıncı uyarısı, kayış koparsa motor ağır hasar görür
 Alırken kontrol edin
 Kayış değişim ve bakım faturalarını isteyin; uzatılmış garanti kapsamını şasi numarasıyla yetkili serviste sorun
-Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de ( Opel, aynı motor ailesi ) largus.fr
+Yüksek Yağ tüketimi ve yakıtla yağ incelmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi düşer, kısa mesafe kullanımda yağ yakıtla incelir ve kayışı bozar
 Alırken kontrol edin
 Yağ çubuğuna bakın; bakım arasında yağ eklenip eklenmediğini sorun
-DV5-1.5BlueHDi motorunda · 2
-Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr autobild.de ( Opel, aynı motor ailesi )
+DV5-1.5BlueHDi motorunda 2 kayıt
+Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motordan anormal metalik ses gelir; zincir koparsa supaplar pistona çarpar ve motor ağır hasar görür
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla zincir kontrol kampanyası ve garanti uzatması kaydını sorun; soğuk çalıştırmada motoru dinleyin
-Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: moparinsiders.com am-online.com fiches-auto.fr clubalfa.it
+Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 AdBlue uyarısı yanar, depo dolu olsa da boş görünür; geri sayım bitince motor çalışmaz ya da güç kısılır
 Alırken kontrol edin
 AdBlue uyarı geçmişini ve depo değişim kaydını sorun; yetkili serviste özel kapsam kaydına baktırın
-EB-1.2PureTech-T-MHEV motorunda · 1
-Kritik 48V marş-şarj ünitesinde elektrik arkı (geri çağırma) 2023–2026 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: peugeot.co.uk aol.com fiches-auto.fr
+EB-1.2PureTech-T-MHEV motorunda 1 kayıt
+Kritik Geri çağırma: 48V marş-şarj ünitesinde elektrik arkı oluşabileceği Yaklaşık üretim dönemi: 2023–2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Islak havada ünitenin kutup kapağına su girer; ünite aşırı ısınır, en kötü durumda motor bölmesinde yangın çıkar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-EB-1.2PureTech-NA motorunda · 2
-Kritik Piston soğutma yağ memesi kusuru (geri çağırma) 2022–2024 Onarım maliyeti düşük
-Belirtiler
-Hasarlı meme krank milini ve yatakları bozabilir; motor arızası ve egzoza yağ kaçağıyla yangın riski
-Alırken kontrol edin
-Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Yüksek Yağ içindeki triger kayışının dağılması Onarım maliyeti yüksek
-Belirtiler
-Kayış parçaları yağ pompası süzgecini tıkar; yağ basıncı uyarısı yanar, ileri aşamada eksantrik ve supaplar zarar görür
-Alırken kontrol edin
-Kayış kontrol ve değişim kayıtlarını isteyin; serviste kayış genişliğini yağ dolum ağzından ölçtürün
-STLA-ECMP-100kW-FWD motorunda · 3
-Kritik Yazılım kaynaklı sürüş sırasında güç kesilmesi 2020–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com caroom.fr
+STLA-ECMP-100kW-FWD motorunda 3 kayıt
+Kritik Yazılım kaynaklı sürüş sırasında güç kesilmesi 2020–2023 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yolda uyarı lambası yanar, motor gücü kesilir; araç bir süre çalıştırılamayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla tahrik ve batarya yazılımı geri çağırmalarının yapılıp yapılmadığını sorun
-Yüksek Dahili şarj cihazı arızası 2020–2023 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr electrive.net ( Toyota, aynı motor ailesi ) ec.europa.eu
+Yüksek Dahili şarj cihazı arızası 2020–2023 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Evde ya da AC istasyonda şarj olmaz veya çok yavaş şarj olur; hızlı DC şarj çalışmaya devam eder
 Alırken kontrol edin
 Aracı AC prizde birkaç dakika şarj edip şarj gücüne bakın; serviste şarj cihazı değişimi ve yazılım güncellemesi kaydını sorun
-Orta 12 V akünün boşalması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: radar.avrotros.nl newmobility.news media.stellantis.com goingelectric.de
+Orta 12 V akünün boşalması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç uzun süre park edildikten sonra açılmaz ya da sürüşe hazır moduna geçmez
 Alırken kontrol edin
 Aracı birkaç kez kapatıp açın; 12 V akünün yaşını ve yazılım güncellemelerini sorun
-EP6-1.6VTi motorunda · 5
-Yüksek Triger zinciri uzaması ve gergi arızası 80.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr ( Opel, aynı motor ailesi ) goingelectric.de whatcar.com
+EB-1.2PureTech-NA motorunda 1 kayıt
+Yüksek Yağ içindeki triger kayışının dağılması Onarım maliyeti yüksek Servis ve basın kaynakları
+Belirtiler
+Kayış parçaları yağ pompası süzgecini tıkar; yağ basıncı uyarısı yanar, ileri aşamada eksantrik ve supaplar zarar görür
+Alırken kontrol edin
+Kayış kontrol ve değişim kayıtlarını isteyin; serviste kayış genişliğini yağ dolum ağzından ölçtürün
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: ntn-snr.com gebrauchtwagenberater.de ( Opel, aynı motor ailesi ) vauxhall.co.uk
+EP6-1.6VTi motorunda 5 kayıt
+Yüksek Triger zinciri uzaması ve gergi arızası 80.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada metalik takırtı, arıza lambası; ihmal edilirse zincir atlayıp motor hasar görebilir
 Alırken kontrol edin
 Motoru tamamen soğukken çalıştırıp ilk saniyeleri dinleyin; zincir setinin değiştiğini gösteren kayıt isteyin
-Orta Termostat, su pompası ve genleşme kabı kaçağı 70.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com
+Orta Termostat, su pompası ve genleşme kabı kaçağı 70.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Antifriz eksilir, hararet göstergesi oynar; ihmal edilirse silindir kapak contası yanabilir
 Alırken kontrol edin
 Antifriz seviyesini ve motorun arkasındaki termostat ve su borusu çevresini sızıntı izi için kontrol edin
-Orta Değişken supap kontrol (Valvetronic) sistemi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com fiches-auto.fr
+Orta Değişken supap kontrol (Valvetronic) sistemi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası, motor devir almaz ya da çekişi düşer, rölantide düzensizlik
 Alırken kontrol edin
 Arıza tespit cihazıyla supap kontrol sistemine ait kayıtlı hata olup olmadığına baktırın
-Orta Yağ tüketimi ve yağ kaçakları Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com fiches-auto.fr
+Orta Yağ tüketimi ve yağ kaçakları Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi bakımlar arasında düşer; motor üzerinde ve altında yağ izi
 Alırken kontrol edin
 Yağ çubuğunu kontrol edin, sahibine ne sıklıkla yağ eklediğini sorun; motor altında yağ izi arayın
-Orta Eksantrik faz ayar selenoidi ve dişlisi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com fiches-auto.fr
+Orta Eksantrik faz ayar selenoidi ve dişlisi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensizlik, egzoz emisyon arıza lambası; temizlik geçici çözüm olur, sorun geri döner
 Alırken kontrol edin
 Arıza tespit cihazıyla eksantrik zamanlamasına ait hata kaydı olup olmadığına baktırın
-DV6-1.6TDCi motorunda · 4
-Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com
+DV6-1.6TDCi motorunda 3 kayıt
+Yüksek Yağ yolları kurumla tıkanınca turbo arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, turbodan ıslık sesi, mavi duman; kök neden giderilmezse yeni takılan turbo da kısa sürede bozulur
 Alırken kontrol edin
 Yağ değişim kayıtlarına bakın; turbo değiştiyse yağ besleme hatları ve karter süzgecinin de yenilendiğini sorun
-Orta Enjektör contalarının kaçırması 2005–2010 Onarım maliyeti orta
-Belirtiler
-Motor üstünde siyah kurum birikir, tıslama sesi ve egzoz kokusu gelir; kaçan gaz motor yağını kirletir
-Alırken kontrol edin
-Motor kapağını kaldırıp enjektör diplerinde kurum ve yağlı kir olup olmadığına bakın
-Orta EGR valfi arızası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: pmmonline.co.uk nissens.com fiches-auto.fr
+Orta EGR valfi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç acil moda geçer, güç düşer, rölanti bozulur ve arıza lambası yanar
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com ( Ford, aynı motor ailesi ) fiches-auto.fr
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarı lambası yanar, güç kısılır; yakıt yağa karışır, yağ seviyesi yükselir ve rölanti devri artar
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst çizgiyi aşıp aşmadığına, filtre katkı sıvısının zamanında yenilendiğine bakın
-6 ileri e-DCT şanzımanında · 1
-Kritik Şanzıman yazılımı kaynaklı kavrama açılması (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: haynes.com ( Ford, aynı motor ailesi ) fiches-auto.fr
+6 ileri e-DCT şanzımanında 1 kayıt
+Kritik Geri çağırma: Şanzıman yazılımı nedeniyle kavramanın açılabileceği Yaklaşık üretim dönemi: 2023–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kavramalar sürüş sırasında aniden açılır, araç çekişini kaybeder
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla şanzıman ve motor beyni yazılım güncellemesinin yapılıp yapılmadığını sorun
-4 ileri otomatik (DP0) şanzımanında · 3
-Kritik Aşırı ısınma ve şanzıman yağının bozulması Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Peugeot yetkili servisinden öğrenin.
+Kaynaklar: caradisiac.com largus.fr
+4 ileri otomatik (DP0) şanzımanında 3 kayıt
+Kritik Aşırı ısınma ve şanzıman yağının bozulması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sıcakken kayma, vites geçmeme; yağ yanık kokar
 Alırken kontrol edin
 Uzun deneme sürüşü yapın, yağın rengine ve kokusuna bakın; LPG'li ve radyatörü tıkalı araçta dikkatli olun
-Kritik Valf gövdesi ve filtre kirlenmesiyle kavrama aşınması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kolesa.ru ( Renault, aynı şanzıman ) en.clickpetroleoegas.com.br forum.donanimhaber.com
+Kritik Valf gövdesi ve filtre kirlenmesiyle kavrama aşınması Onarım maliyeti yüksek Kullanıcı bildirimleri
 Belirtiler
 Yükte devir kaçırma ve kayma, sert ya da gecikmeli geçişler
 Alırken kontrol edin
 Sıcak motorda yükte kayma olup olmadığını deneyin; şanzıman yağı değişim kaydını sorun
-Yüksek Basınç ayar selenoidi arızası: şanzımanın 3. viteste kalması 100.000 km sonrası Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: kolesa.ru ( Renault, aynı şanzıman ) planeterenault.com forum.donanimhaber.com
+Yüksek Basınç ayar selenoidi arızası: şanzımanın 3. viteste kalması 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırdıktan birkaç dakika sonra sert geçiş, 'vites kutusunu kontrol ettirin' uyarısı, 3. viteste kalır
 Alırken kontrol edin
 Soğuk motorla 5–10 dakika sürün, uyarı ve 3. viteste kalma olup olmadığına bakın
-8 ileri otomatik şanzımanında · 2
-Yüksek Tork konvertörü titremesi ve kirlenmiş solenoidler 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: youcanic.com ( Renault, aynı şanzıman ) tat.net.au service4service.co.uk ( Renault, aynı şanzıman ) forum.donanimhaber.com planeterenault.com
+8 ileri otomatik (AISIN-AWF8F35) şanzımanında 2 kayıt
+Yüksek Tork konvertörü titremesi ve kirlenmiş solenoidler 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Hafif gazda titreme, kayma, vites geçişlerinde düzensizlik; ağır durumda şanzıman değişimi
 Alırken kontrol edin
 Şanzıman yağının 60-80 bin km'de değiştiğini sorun; 60-80 km/s sabit hızda hafif gazda titreme olmamalı
-Orta Düşük hızda sarsıntılı ve gecikmeli vites geçişi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: forum-peugeot.com service4service.co.uk kfz-dietrich.com
+Orta Düşük hızda sarsıntılı ve gecikmeli vites geçişi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Şehir içinde 1-2 ve 2-3 geçişlerinde vuruntu, yavaşlarken sert vites küçültme; çoğu yazılım güncellemesiyle düzelir
 Alırken kontrol edin
 Soğuk motorla dur-kalk trafikte geçişleri deneyin; serviste şanzıman yazılım güncellemesinin yapıldığını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: largus.fr forum-peugeot.com sicurauto.it service4service.co.uk
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

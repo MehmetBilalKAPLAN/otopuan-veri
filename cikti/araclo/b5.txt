@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/bmw-5-serisi/kronik-sorunlar
 
-BMW 5 Serisi Kronik Sorunlar ve Bilinen Arızalar | Araclo
+BMW 5 Serisi Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-BMW 5 Serisi Kronik Sorunları
-4 nesil · 7 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+BMW 5 Serisi Bilinen Sorunlar
+4 nesil · 7 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 BMW 5 Serisi
 BMW 5 Serisi genel bakış
@@ -82,249 +83,343 @@ BMW 5 Serisi genel bakış
 520d 190
 535d
 BMW 5 Serisi Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 44 Değerlendirmeler Dokümanlar
-BMW 5 Serisi Kronik Sorunları
-44 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 44 Değerlendirmeler Dokümanlar
+BMW 5 Serisi Bilinen Sorunlar ve Geri Çağırmalar
+38 bilinen sorun · 6 geri çağırma · önem sırasıyla · nesle göre
 8 kritik 11 yüksek 18 orta 7 düşük
-5 Serisi G60 2023– 3 5 Serisi G30 makyajlı 2020–2023 5 5 Serisi G30 2017–2020 6 5 Serisi F10 makyajlı 2013–2017 7 Tüm nesiller 23
-5 Serisi G60 2023– 3 sorun
-Kritik Torpido kablo demetinin polen filtresi vidasıyla zedelenmesi (geri çağırma, yangın riski) 2023–2025 Onarım maliyeti düşük
+5 Serisi G60 2023– 3 5 Serisi G30 makyajlı 2020–2023 5 5 Serisi G30 2017–2020 6 5 Serisi F10 makyajlı 2013–2017 7 Motor ve şanzıman 23
+5 Serisi G60 2023– 3 kayıt
+Kritik Geri çağırma: Torpido kablo demetinin polen filtresi vidasıyla zedelenebileceği (yangın riski) Yaklaşık üretim dönemi: 2023–2025 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Klima arızası ve kısa devre; en kötü durumda torpidodan duman gelir, yangın çıkabilir
 Alırken kontrol edin
 Yetkili BMW servisinde şasi numarasıyla kablo demeti geri çağırma kaydını sorun; yağ bakımında polen filtresi değişmişse kontrolün yapıldığından emin olun
-Kritik Entegre fren modülü elektronik arızası (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla BMW yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de web.de
+Kritik Geri çağırma: Entegre fren modülünde elektronik arıza olabileceği Yaklaşık üretim dönemi: 2023–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kırmızı fren uyarısı ve mesaj çıkar, fren pedalı sertleşir ve duruş mesafesi uzar, ABS ve denge kontrolü devre dışı kalabilir
 Alırken kontrol edin
 Yetkili BMW servisinde şasi numarasıyla fren modülü geri çağırma kaydını sorun
-Kritik Direksiyon simidi topraklama bağlantısının gevşek olması (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla BMW yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at bmwblog.com recharged.com
+Kritik Geri çağırma: Direksiyon simidi topraklama bağlantısının gevşek olabileceği Yaklaşık üretim dönemi: 2023–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Sistem eller direksiyonda değilken bile tutuluyor sanabilir; ellerin bırakıldığı uyarısı ya da acil durdurma gerektiğinde devreye girmeyebilir
 Alırken kontrol edin
 Yetkili BMW servisinde şasi numarasıyla direksiyon simidi geri çağırma kaydını sorun; özellikle gelişmiş sürüş asistanı paketi olan araçlarda
-5 Serisi G30 makyajlı 2020–2023 5 sorun
-Kritik Marş motoru ve rölesinin kısa devre yapması (geri çağırma, yangın riski) 2020–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla BMW yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at takaisinkutsut.traficom.fi takaisinkutsut.traficom.fi
+5 Serisi G30 makyajlı 2020–2023 5 kayıt
+Kritik Geri çağırma: Marş motoru ve rölesinin kısa devre yapabileceği (yangın riski) Yaklaşık üretim dönemi: 2020–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bazen çalışmaz; marş motoru aşırı ısınırsa araç seyir halindeyken ya da park halindeyken yanabilir
 Alırken kontrol edin
 Yetkili BMW servisinde şasi numarasıyla marş motoru geri çağırma kayıtlarını sorun; yapılmamışsa aracı çalışır halde yalnız bırakmayın ve uzaktan çalıştırmayı kullanmayın
-Yüksek Sürücü destek sistemlerinin yersiz çalışması (acil fren, şerit ve park asistanı) Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla BMW yetkili servisinden öğrenin.
+Kaynaklar: adac.de australiancar.reviews autozeitung.de
+Yüksek Sürücü destek sistemlerinin yersiz çalışması (acil fren, şerit ve park asistanı) Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ortada engel yokken acil fren devreye girer, geri giderken bile frenler; şerit asistanı düzensiz müdahale eder, park asistanı manevrayı yarıda keser
 Alırken kontrol edin
 Test sürüşünde şerit asistanını ve park asistanını deneyin; ön tamponda onarım izi varsa radar ayarının yapılıp yapılmadığını sorun
-Orta Dijital gösterge panelinin kararması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de
+Orta Dijital gösterge panelinin kararması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Gösterge ekranı tamamen ya da kısmen kararır, hız ve uyarılar görünmez olur
 Alırken kontrol edin
 Kontak açıp kapatarak ve sürüş boyunca gösterge ekranının eksiksiz göründüğünü kontrol edin
-Düşük Telefon bağlantısının kopması ve navigasyon güncellemesi sonrası hatalar Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com gebrauchtwagenberater.de
+Düşük Telefon bağlantısının kopması ve navigasyon güncellemesi sonrası hatalar Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bluetooth bağlantısı kurulamaz ya da kopar; navigasyon yazılım güncellemesinden sonra hatalı çalışır
 Alırken kontrol edin
 Kendi telefonunuzu bağlayıp bir süre müzik ve arama ile deneyin; navigasyonla kısa bir rota oluşturun
-Düşük Kablosuz telefon şarjının aralıklı çalışması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de
+Düşük Kablosuz telefon şarjının aralıklı çalışması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Telefon ya da ekranlı anahtar şarj yuvasında şarj olmaz, birkaç denemeden sonra şarj başlar
 Alırken kontrol edin
 Telefonunuzu şarj yuvasına koyup şarjın başladığını ve kesilmediğini kontrol edin
-5 Serisi G30 2017–2020 6 sorun
-Kritik Marş motoruna su girip kısa devre yapması (geri çağırma, yangın riski) 2017–2020 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de
+5 Serisi G30 2017–2020 6 kayıt
+Kritik Geri çağırma: Marş motoruna su girip kısa devre oluşabileceği (yangın riski) Yaklaşık üretim dönemi: 2017–2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor bazen çalışmaz; marş motoru ısınırsa araç park halindeyken bile saatler sonra yanabilir
 Alırken kontrol edin
 Yetkili BMW servisinde şasi numarasıyla marş motoru geri çağırma kaydını sorun; yapılmamışsa aracı kapalı garaja ya da bina dibine park etmeyin
-Yüksek Sürücü destek sistemlerinin yersiz çalışması (acil fren, şerit ve park asistanı) Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla BMW yetkili servisinden öğrenin.
+Kaynaklar: autozeitung.de australiancar.reviews
+Yüksek Sürücü destek sistemlerinin yersiz çalışması (acil fren, şerit ve park asistanı) Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ortada engel yokken acil fren devreye girer, geri giderken bile frenler; şerit asistanı düzensiz müdahale eder, park asistanı manevrayı yarıda keser
 Alırken kontrol edin
 Test sürüşünde şerit asistanını ve park asistanını deneyin; ön tamponda onarım izi varsa radar ayarının yapılıp yapılmadığını sorun
-Orta Dijital gösterge panelinin kararması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de europremiumparts.com
+Orta Dijital gösterge panelinin kararması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Gösterge ekranı tamamen ya da kısmen kararır, hız ve uyarılar görünmez olur
 Alırken kontrol edin
 Kontak açıp kapatarak ve sürüş boyunca gösterge ekranının eksiksiz göründüğünü kontrol edin
-Orta Multimedya sisteminin (iDrive) donması ve yazılım hataları 2017–2020 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com gebrauchtwagenberater.de
+Orta Multimedya sisteminin (iDrive) donması ve yazılım hataları 2017–2020 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran donar ya da yeniden başlar, navigasyon özellikle yazılım güncellemesinden sonra hatalı çalışır
 Alırken kontrol edin
 Ekranı ve navigasyonu 15 dakika kullanın; serviste yazılım sürümünü ve yapılan güncellemeleri sorun
-Düşük Telefon bağlantısının kopması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com carwiki.de gebrauchtwagenberater.de
+Düşük Telefon bağlantısının kopması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bluetooth bağlantısı, özellikle Apple telefonlarda, kurulamaz ya da yolculuk sırasında kopar
 Alırken kontrol edin
 Kendi telefonunuzu bağlayıp bir süre müzik ve arama ile deneyin
-Düşük Kablosuz telefon şarjının aralıklı çalışması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de
+Düşük Kablosuz telefon şarjının aralıklı çalışması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Telefon ya da ekranlı anahtar şarj yuvasında şarj olmaz, birkaç denemeden sonra şarj başlar
 Alırken kontrol edin
 Telefonunuzu şarj yuvasına koyup şarjın başladığını ve kesilmediğini kontrol edin
-5 Serisi F10 makyajlı 2013–2017 7 sorun
-Neslin tamamında · 6
-Orta Torpido önü kauçuk tıpanın ya da arka kapı su yalıtımının bozulup ayak boşluğuna su girmesi Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de
+5 Serisi F10 makyajlı 2013–2017 7 kayıt
+Neslin tamamında 6 kayıt
+Orta Torpido önü kauçuk tıpanın ya da arka kapı su yalıtımının bozulup ayak boşluğuna su girmesi Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağmurdan sonra arka ayak boşluğunda, bazen öndeki halıda su birikir
 Alırken kontrol edin
 Ön ve arka halıları elle bastırarak nem kontrol edin; motor bölmesindeki tahliye bölgesinde yaprak birikintisi olup olmadığına baktırın
-Orta Süspansiyon mafsalları ve amortisörlerin erken yıpranması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de f10.bimmerpost.com wapcar.my
+Orta Süspansiyon mafsalları ve amortisörlerin erken yıpranması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ön takımdan vuruntu ve tıkırtı, yol tutuşta belirsizlik; muayenede aks mafsalı ve amortisör kusuru çıkar
 Alırken kontrol edin
 Bozuk yolda yavaş sürerek ses dinleyin; lift üzerinde mafsal boşluklarını ve amortisör sızıntısını kontrol ettirin
-Orta Adaptif far sürücü modülünün yazılım hatası 2013–2014 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: t-online.de completecar.ie carwiki.de
+Orta Adaptif far sürücü modülünün yazılım hatası 2013–2014 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Gündüz farı, sinyal, kısa ya da uzun far için arıza uyarısı çıkar, sol far kısmen çalışmaz
 Alırken kontrol edin
 Tüm far fonksiyonlarını tek tek yakın; serviste far modülü yazılımının güncellenip güncellenmediğini sorun
-Orta Klima kondenserinin paslanıp gaz kaçırması 2013–2014 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) t-online.de
+Orta Klima kondenserinin paslanıp gaz kaçırması 2013–2014 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima zamanla soğutmaz, gaz dolumundan kısa süre sonra yine boşalır
 Alırken kontrol edin
 Klimayı en düşük derecede çalıştırıp ızgaradan gelen havanın soğukluğunu kontrol edin; kondenserin serviste değiştirilip değiştirilmediğini sorun
-Düşük Park sensörü, geri görüş kamerası ve koltuk kumandalarında elektronik aksaklıklar Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) completecar.ie
+Düşük Park sensörü, geri görüş kamerası ve koltuk kumandalarında elektronik aksaklıklar Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Park sensörü ya da kamera ara ara çalışmaz, multimedya ekranı takılır, elektrikli koltuk ayarı tepki vermez
 Alırken kontrol edin
 Park sensörlerini, kamerayı ve koltuk ayarlarını tek tek deneyin; arıza kayıtlarını serviste okutun
-Düşük Far ve sis farı camlarında taş izi, muayenede far kusurları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com completecar.ie
+Düşük Far ve sis farı camlarında taş izi, muayenede far kusurları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Far camları taş darbeleriyle matlaşır, ışık zayıflar; yaşlandıkça muayenede far kusuru çıkar
 Alırken kontrol edin
 Far, sis farı ve gündüz farı camlarında çatlak ve matlaşma arayın; farların düzgün ayarlı yandığını kontrol edin
-Touring gövdesinde · 1
-Orta Arka havalı süspansiyon körüğü kaçağı ve kompresör arızası 2013–2016 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk t-online.de
+Touring gövdesinde 1 kayıt
+Orta Arka havalı süspansiyon körüğü kaçağı ve kompresör arızası 2013–2016 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Araç bekleyince arkası çöker, seviye ayarı arıza uyarısı çıkar
 Alırken kontrol edin
 Aracı bir gece bekletip arka yüksekliğin düşüp düşmediğine bakın; çalıştırınca arkadan uzun süre kompresör sesi gelmediğini kontrol edin
-Tüm nesillerde (motor ve şanzıman) 23 sorun
-N47-2.0d motorunda · 2
-Kritik Motorun arkasındaki triger zincirinin aşınıp kopması 100.000–190.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de bimmerownersclub.com
+Motor ve şanzıman sorunları 23 kayıt
+N47-2.0d motorunda 2 kayıt
+Kritik Motorun arkasındaki triger zincirinin aşınıp kopması 100.000–190.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motorun arka tarafından, soğukta artan zincir şıkırtısı; zincir koparsa motor seyirde durur ve ağır hasar görür
 Alırken kontrol edin
 Soğuk motoru çalıştırıp motorun arka tarafını dinleyin; zincir değişimini fatura ile sorun
-Yüksek EGR soğutucusu ve EGR valfinde tortu birikmesi 130.000–240.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org europremiumparts.com
+Yüksek EGR soğutucusu ve EGR valfinde tortu birikmesi 130.000–240.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, rölantide titreme, duman ve arıza lambası; kopan tortu emme borusunu delip nadiren yangına yol açabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla EGR geri çağırmasının yapılıp yapılmadığını sorun; arıza kaydını okutun
-N20-1.6 motorunda · 1
-Kritik Triger zinciri plastik kızağının kırılması (2015 başı öncesi üretim) 80.000 km sonrası 2013–2015 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org europremiumparts.com
+N20-1.6 motorunda 1 kayıt
+Kritik Triger zinciri plastik kızağının kırılması (2015 başı öncesi üretim) 80.000 km sonrası 2013–2015 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Özellikle 4.000 devir civarında ıslık, tıkırtı ve şıngırtı; tekleme; zincir atlarsa motor ağır hasar görür ve araç yolda kalır
 Alırken kontrol edin
 Motoru soğukken çalıştırıp dinleyin, devri yükseltince ıslık var mı bakın; üretim tarihini ve zincir kızağı değişim kaydını sorun
-N57-3.0d motorunda · 5
-Kritik EGR soğutucusunun içeriden su kaçırması (geri çağırma konusu) 2010–2017 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: en.wikipedia.org carcomplaints.com ( ABD pazarı verisi ) bmwtuning.co
+N57-3.0d motorunda 5 kayıt
+Kritik Geri çağırma: EGR soğutucusunun içeriden su kaçırabileceği Yaklaşık üretim dönemi: 2010–2017 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Soğutma suyu eksilir, uyarı lambası yanar, güç düşer, egzozda kötü koku; nadiren emme manifoldu erir ve yangın riski doğar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla EGR geri çağırmasının yapılıp yapılmadığını sorun; soğutma suyu seviyesine bakın
-Yüksek Motorun arkasındaki triger zinciri, gergi ve kızaklarının aşınması 120.000–180.000 km Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla BMW yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) bmwblog.com bmwblog.com
+Yüksek Motorun arkasındaki triger zinciri, gergi ve kızaklarının aşınması 120.000–180.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ve rölantide tıkırtı ya da şıngırtı sesi; ilerlerse arıza lambası ve motor hasarı
 Alırken kontrol edin
 Motoru soğukken çalıştırıp ilk saniyeleri dinleyin; zincir değişim kaydını sorun
-Yüksek Emme manifoldundaki girdap klapelerinin arızası 80.000–130.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com bmwinsights.com mikmotoren.de
+Yüksek Emme manifoldundaki girdap klapelerinin arızası 80.000–130.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, motor tekler; klape parçası koparsa motorun içine düşüp ağır hasar verebilir
 Alırken kontrol edin
 Klapelerin değiştirilip değiştirilmediğini ya da iptal edilip edilmediğini servis kaydından sorun
-Yüksek Turbo yatak ve değişken kanat mekanizması arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com bmwinsights.com
+Yüksek Turbo yatak ve değişken kanat mekanizması arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı, turbodan ıslık ya da uğultu, egzozdan mavi-siyah duman, acil moda geçme
 Alırken kontrol edin
 Gaz verirken turbo sesini dinleyin; yazılım (chip) yapılmış araçta riskin arttığını unutmayın
-Orta EGR valfi, emme tarafı ve partikül filtresinin kurumla tıkanması 60.000–120.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com bmwinsights.com
+Orta EGR valfi, emme tarafı ve partikül filtresinin kurumla tıkanması 60.000–120.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölantide düzensiz çalışma, tüketim artışı, duman, partikül filtresi uyarısı ve güç kaybı; kısa yol kullanımında sık görülür
 Alırken kontrol edin
 Uzun yol testinde çekişi ve uyarı lambalarını izleyin; aracın çoğunlukla şehir içinde kullanılıp kullanılmadığını sorun
-B48-2.0 motorunda · 2
-Yüksek Yağ filtresi gövdesinin çatlaması 80.000–160.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: europremiumparts.com bmwinsights.com mikmotoren.de
+B48-2.0 motorunda 2 kayıt
+Yüksek Yağ filtresi gövdesinin çatlaması 80.000–160.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motorun altında yağ ya da soğutma suyu kaçağı; seviyeler düşer, iki sıvı birbirine karışabilir
 Alırken kontrol edin
 Yağ çubuğunda ve antifriz kabında köpük ya da çamur olup olmadığına, motor altında kaçak izine bakın
-Orta Devirdaim pompası, genleşme kabı ve soğutma hortumlarından su kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: slashgear.com gebrauchtwagenberater.de bmwblog.com
+Orta Devirdaim pompası, genleşme kabı ve soğutma hortumlarından su kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet uyarısı yanar; hortum patlarsa araç yolda kalır
 Alırken kontrol edin
 Antifriz seviyesine ve hortum bağlantılarında kurumuş antifriz izine bakın; soğutma sistemi değişim kaydını sorun
-B48-1.6 motorunda · 2
-Yüksek Yağ filtresi gövdesinin çatlaması 80.000–160.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: slashgear.com gebrauchtwagenberater.de bmwblog.com
+B48-1.6 motorunda 2 kayıt
+Yüksek Yağ filtresi gövdesinin çatlaması 80.000–160.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motorun altında yağ ya da soğutma suyu kaçağı; seviyeler düşer, iki sıvı birbirine karışabilir
 Alırken kontrol edin
 Yağ çubuğunda ve antifriz kabında köpük ya da çamur olup olmadığına, motor altında kaçak izine bakın
-Orta Devirdaim pompası, genleşme kabı ve soğutma hortumlarından su kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: slashgear.com gebrauchtwagenberater.de bmwblog.com
+Orta Devirdaim pompası, genleşme kabı ve soğutma hortumlarından su kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu eksilir, hararet uyarısı yanar; hortum patlarsa araç yolda kalır
 Alırken kontrol edin
 Antifriz seviyesine ve hortum bağlantılarında kurumuş antifriz izine bakın; soğutma sistemi değişim kaydını sorun
-B47-2.0d motorunda · 3
-Yüksek EGR soğutucusunun içten çatlayıp soğutma suyu kaçırması 80.000 km sonrası 2015–2017 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: slashgear.com gebrauchtwagenberater.de bmwblog.com
+B47-2.0d motorunda 3 kayıt
+Yüksek EGR soğutucusunun içten çatlayıp soğutma suyu kaçırması 80.000 km sonrası 2015–2017 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Görünür kaçak olmadan antifriz eksilir; biriken tortu emme manifoldunu eritebilir, nadiren motor bölmesinde yangın çıkar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla EGR geri çağırmasının yapılıp yapılmadığını sorun; antifriz seviyesini kontrol edin
-Yüksek Yüksek kilometrede triger zincirinin uzaması 200.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro which.co.uk bmwblog.com
+Yüksek Yüksek kilometrede triger zincirinin uzaması 200.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğuk çalıştırmada ritmik zincir şıkırtısı, arıza lambası
 Alırken kontrol edin
 Soğuk motoru çalıştırıp ilk saniyelerdeki sesi dinleyin; yağ değişim aralıklarını sorun
-Orta Dizel partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoscore.pro carwiki.de
+Orta Dizel partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, güç kısıtlanır; filtrenin temizlenmesi ya da değiştirilmesi gerekir
 Alırken kontrol edin
 Aracın ağırlıkla şehir içinde kullanılıp kullanılmadığını sorun; arıza kaydını cihazla okutun
-B48-2.0-MHEV motorunda · 3
-Yüksek Elektrikli su pompası ve plastik soğutma hortumlarının arızası 100.000–160.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: bmwblog.com autoscore.pro
+B48-2.0-MHEV motorunda 3 kayıt
+Yüksek Elektrikli su pompası ve plastik soğutma hortumlarının arızası 100.000–160.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu azalır, tatlı koku, hararet uyarısı; hortum aniden kırılırsa araç yolda kalabilir
 Alırken kontrol edin
 Genleşme kabı seviyesine ve hortum bağlantılarındaki su izlerine bakın; su pompası değişim kaydını sorun
-Orta Plastik yağ filtresi yuvasının çatlaması 80.000–160.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: bmwtuning.co slashgear.com autopartspro.co.uk
+Orta Plastik yağ filtresi yuvasının çatlaması 80.000–160.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motorun önünden yağ ya da soğutma suyu sızar; ilerlerse yağ ile soğutma suyu karışabilir
 Alırken kontrol edin
 Motor altında ve ön sol tarafta yağ ve su izine bakın; yağ kapağının altında köpük olup olmadığını kontrol edin
-Düşük Külbütör kapağı contası yağ kaçağı 110.000–160.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: bmwtuning.co slashgear.com autopartspro.co.uk
+Düşük Külbütör kapağı contası yağ kaçağı 110.000–160.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yağ egzoz manifolduna damlar; yanık yağ kokusu, duman ve yağ eksilmesi
 Alırken kontrol edin
 Motor çalışırken kaput altında yanık koku ve duman olup olmadığını kontrol edin
-B47-2.0d-MHEV motorunda · 1
-Orta Dizel partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: bmwtuning.co autopartspro.co.uk euroautopro.com.au
+B47-2.0d-MHEV motorunda 1 kayıt
+Orta Dizel partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, güç kısıtlanır; filtrenin temizlenmesi ya da değiştirilmesi gerekir
 Alırken kontrol edin
 Aracın ağırlıkla şehir içinde kullanılıp kullanılmadığını sorun; arıza kaydını cihazla okutun
-B58-3.0 motorunda · 3
-Orta Karter havalandırma zarı ve külbütör kapağı contası arızası 110.000–160.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: bmwblog.com autoscore.pro
+B58-3.0 motorunda 3 kayıt
+Orta Karter havalandırma zarı ve külbütör kapağı contası arızası 110.000–160.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Yanık yağ kokusu, motor üstünden duman, yağ eksilmesi, rölantide ıslık ve düzensiz çalışma
 Alırken kontrol edin
 Motor kapağının çevresinde yağ izi ve yanık koku arayın; rölantide ıslık sesi dinleyin
-Orta Soğutma suyu kaybı ve su pompası kaçağı 120.000–160.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: bmwtuning.co slashgear.com
+Orta Soğutma suyu kaybı ve su pompası kaçağı 120.000–160.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Genleşme kabında su sürekli azalır, uyarı lambası yanar; su pompasının tahliye deliğinde kurumuş su izi görülür
 Alırken kontrol edin
 Genleşme kabı seviyesini ve motor altında su izi olup olmadığını kontrol edin; su pompası değişim kaydını sorun
-Orta Supap zamanlama (VANOS) valflerinin arızası 130.000–160.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: bmwtuning.co slashgear.com
+Orta Supap zamanlama (VANOS) valflerinin arızası 130.000–160.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Düşük devirde takılma, güç kaybı, rölantide düzensizlik, acil moda geçme
 Alırken kontrol edin
 Soğuk motorda rölantiyi ve düşük devirde çekişi deneyin; arıza kaydı okutun
-8 ileri Steptronic şanzımanında · 1
-Orta Ömürlük denilen şanzıman yağının eskimesiyle vites geçişlerinin bozulması 100.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: bmwtuning.co slashgear.com
+8 ileri Steptronic şanzımanında 1 kayıt
+Orta Ömürlük denilen şanzıman yağının eskimesiyle vites geçişlerinin bozulması 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Soğukta vites geçişleri gecikir ya da sertleşir, çalıştırmada uğultu; ilerlerse şanzıman acil moda geçer ve tek viteste kalır
 Alırken kontrol edin
 Soğuk motorla ilk vites geçişlerini deneyin; yaklaşık 100 bin km'de şanzıman yağı ve filtresinin değiştirilip değiştirilmediğini sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: kfz-dietrich.com bimmerlife.com fcpeuro.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

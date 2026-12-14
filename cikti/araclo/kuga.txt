@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/ford-kuga/kronik-sorunlar
 
-Ford Kuga Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Ford Kuga Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Ford Kuga Kronik Sorunları
-5 nesil · 5 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Ford Kuga Bilinen Sorunlar
+5 nesil · 5 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Ford Kuga
 Ford Kuga genel bakış
@@ -79,228 +80,322 @@ Kuga II 2013–2016 1.6 EcoBoost
 2.0 TDCi
 Kuga I 2008–2012 2.0 TDCi
 Ford Kuga Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 41 Değerlendirmeler Dokümanlar
-Ford Kuga Kronik Sorunları
-41 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 41 Değerlendirmeler Dokümanlar
+Ford Kuga Bilinen Sorunlar ve Geri Çağırmalar
+29 bilinen sorun · 12 geri çağırma · önem sırasıyla · nesle göre
 9 kritik 10 yüksek 19 orta 3 düşük
-Kuga III makyajlı 2024– 1 Kuga III 2020–2024 9 Kuga II makyajlı 2017–2020 2 Kuga II 2013–2016 6 Kuga I 2008–2012 9 Tüm nesiller 14
-Kuga III makyajlı 2024– 1 sorun
-Orta Trafik işareti tanıma ve hız uyarısının kapalıyken açık görünmesi (geri çağırma) 2024–2026 Onarım maliyeti düşük
+Kuga III makyajlı 2024– 1 Kuga III 2020–2024 9 Kuga II makyajlı 2017–2020 2 Kuga II 2013–2016 6 Kuga I 2008–2012 9 Motor ve şanzıman 14
+Kuga III makyajlı 2024– 1 kayıt
+Orta Geri çağırma: Trafik işareti tanıma ve hız uyarısının kapalıyken açık görünebileceği Yaklaşık üretim dönemi: 2024–2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Trafik işareti tanıma ve hız uyarı sistemi devre dışı kalır ama göstergede çalışıyor görünür; sürücü uyarı almaz
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü destek sistemi geri çağırmasının yapılıp yapılmadığını sorun
-Kuga III 2020–2024 9 sorun
-Kritik Direksiyon kutusu kapak cıvatasının gevşemesi (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de web.de autohaus.de
+Kuga III 2020–2024 9 kayıt
+Kritik Geri çağırma: Direksiyon kutusu kapak cıvatasının gevşeyebileceği Yaklaşık üretim dönemi: 2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Direksiyon kolonunda boşluk hissedilir, direksiyon virajdan sonra ortaya dönmez; ileri durumda direksiyon hâkimiyeti kaybolabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla direksiyon kutusu geri çağırmasının yapılıp yapılmadığını sorun; test sürüşünde direksiyonun ortaya dönüşünü deneyin
-Kritik Panoramik cam tavanın yapıştırmasının zayıf olması (geri çağırma) 2021–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: oeamtc.at gebrauchtwagenberater.de heidelberg24.de
+Kritik Geri çağırma: Panoramik cam tavanın yapıştırmasının zayıf olabileceği Yaklaşık üretim dönemi: 2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Cam tavan paneli gövdeden ayrılabilir; yolda kopma riski vardır
 Alırken kontrol edin
 Panoramik tavanlı araçta yetkili serviste şasi numarasıyla tavan yapıştırma geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Emniyet kemerinin hatalı montajı (geri çağırma) 2020–2021 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu vehiclerecalls.gov.au fiches-auto.fr
+Kritik Geri çağırma: Emniyet kemerinin hatalı monte edilmiş olabileceği Yaklaşık üretim dönemi: 2020–2021 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kemer çarpışmada yolcuyu yeterince tutmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla emniyet kemeri geri çağırmasının yapılıp yapılmadığını sorun
-Yüksek Acil çağrı sisteminin (eCall) yazılım hatası (geri çağırma) 2020–2022 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu fiches-auto.fr
+Yüksek Geri çağırma: Acil çağrı sisteminde (eCall) yazılım hatası olabileceği Yaklaşık üretim dönemi: 2020–2022 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Göstergede acil çağrı arıza uyarısı çıkar; kazada otomatik acil çağrı yapılmayabilir
 Alırken kontrol edin
 Göstergede acil çağrı uyarısı olup olmadığına bakın; serviste şasi numarasıyla acil çağrı geri çağırmasını sorun
-Yüksek Akünün tamamen boşalması (park halinde akım çekişi) Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu blackcircles.com fiches-auto.fr
+Yüksek Akünün tamamen boşalması (park halinde akım çekişi) Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç birkaç gün beklediğinde çalışmaz; elektronik el freni ve gösterge uyarıları düzensizleşir
 Alırken kontrol edin
 Soğuk çalıştırmayı görün; servis kayıtlarında akü değişimi olup olmadığına bakın, ustaya bekleme akımını ölçtürün
-Orta Multimedya ekranının donması ve geri görüş kamerası görüntüsünün kaybolması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de fiches-auto.fr blackcircles.com
+Orta Multimedya ekranının donması ve geri görüş kamerası görüntüsünün kaybolması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran donar, kararır ya da yeniden başlar; Apple CarPlay / Android Auto kopar; geri vitese takınca kamera görüntüsü donar veya siyah kalır
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, telefonla bağlanın, kamerayı birkaç kez açıp kapatın; serviste kamera yazılım güncellemesinin yapılıp yapılmadığını sorun
-Orta Trafik işareti tanıma ve hız uyarısının kapalıyken açık görünmesi (geri çağırma) 2023–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr gebrauchtwagenberater.de whatcar.com
+Orta Geri çağırma: Trafik işareti tanıma ve hız uyarısının kapalıyken açık görünebileceği Yaklaşık üretim dönemi: 2023–2024 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Trafik işareti tanıma ve hız uyarı sistemi devre dışı kalır ama göstergede çalışıyor görünür; sürücü uyarı almaz
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla sürücü destek sistemi geri çağırmasının yapılıp yapılmadığını sorun
-Orta Süspansiyonda yay, amortisör ve bağlantıların erken aşınması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de web.de autohaus.de
+Orta Süspansiyonda yay, amortisör ve bağlantıların erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda vuruntu ve tıkırtı; muayenede süspansiyon kusuru çıkar
 Alırken kontrol edin
 Lifte amortisörlerde yağ izi, yaylarda kırık ve süspansiyon bağlantılarında boşluk kontrol ettirin
-Orta Fren disklerinin erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de gebrauchtwagenberater.de whatcar.com
+Orta Fren disklerinin erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreşim ve sürtünme sesi; disklerde çizik ve pas, muayenede disk kusuru
 Alırken kontrol edin
 Jant arasından disk yüzeyine bakın; frenlemede direksiyonda titreşim olup olmadığını deneyin
-Kuga II makyajlı 2017–2020 2 sorun
-Orta Multimedya ekranının (SYNC 3) donması ve kararması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de gebrauchtwagenberater.de
+Kuga II makyajlı 2017–2020 2 kayıt
+Orta Multimedya ekranının (SYNC 3) donması ve kararması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran donar, dokunmaya geç tepki verir ya da kararır; Bluetooth eşleşmesi kopar, geri görüş kamerası görüntüsü gelmez veya ekranda takılı kalır
 Alırken kontrol edin
 Ekranı 15 dakika kullanın, kamerayı birkaç kez açıp kapatın; serviste multimedya yazılım sürümünü sorun
-Orta Fren disklerinin erken aşınması ve paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: community.cyanlabs.net wheelstreet.lt whatcar.com
+Orta Fren disklerinin erken aşınması ve paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreşim ve sürtünme sesi; özellikle arka disklerde pas ve çizik
 Alırken kontrol edin
 Jant arasından disk yüzeyine bakın; arka disklerde pas halkası olup olmadığını kontrol edin
-Kuga II 2013–2016 6 sorun
-Kritik Emniyet kemeri gergisi çevresindeki yalıtımın tutuşma riski (geri çağırma) 2013–2014 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de web.de honestjohn.co.uk
+Kuga II 2013–2016 6 kayıt
+Kritik Geri çağırma: Emniyet kemeri gergisi çevresindeki yalıtımın tutuşma riski Yaklaşık üretim dönemi: 2013–2014 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Önden çarpışmada kemer gergisi patladığında orta direk kaplamasındaki yalıtım malzemesi alev alabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla emniyet kemeri yalıtımı geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Yan ve diz hava yastığı ateşleyicisinin arızalı olması (geri çağırma) 2016–2016 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: caradvice.com.au ccpc.ie car-recalls.eu
+Kritik Geri çağırma: Yan ve diz hava yastığı ateşleyicisinin arızalı olabileceği Yaklaşık üretim dönemi: 2016 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kazada yan hava yastıkları ya da sürücü diz hava yastığı açılmayabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla hava yastığı geri çağırmasının yapılıp yapılmadığını sorun
-Yüksek Dört çeker aktarma kutusu bağlantı cıvatalarının gevşemesi ve kırılması Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: whatcar.com australiancar.reviews carwiki.de
+Yüksek Dört çeker aktarma kutusu bağlantı cıvatalarının gevşemesi ve kırılması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Alttan vuruntu ve titreşim; ilerlemiş durumda aktarma kutusu şanzımandan ayrılır, araç yürümez
 Alırken kontrol edin
 Dört çekerli sürümlerde lifte aktarma kutusu cıvatalarını ve yağ izini kontrol ettirin
-Yüksek Akünün boşalması ve akü izleme sensörü arızası 2013–2014 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de autobild.de honestjohn.co.uk
+Yüksek Akünün boşalması ve akü izleme sensörü arızası 2013–2014 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç birkaç gün beklediğinde çalışmaz; göstergede elektrik uyarıları çıkar, bazı araçlarda marş kilidi anahtarı tanımaz
 Alırken kontrol edin
 Soğuk çalıştırmayı görün; servis kayıtlarında akü ya da akü sensörü değişimi olup olmadığına bakın
-Orta Fren disklerinin erken aşınması ve paslanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de haynes.com
+Orta Fren disklerinin erken aşınması ve paslanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Frenlemede titreşim ve sürtünme sesi; disklerde çizik ve pas, muayenede disk kusuru
 Alırken kontrol edin
 Jant arasından disk yüzeyine bakın; frenlemede direksiyonda titreşim olup olmadığını deneyin
-Düşük Radyo, navigasyon ve Bluetooth bağlantı arızaları Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de web.de
+Düşük Radyo, navigasyon ve Bluetooth bağlantı arızaları Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Telefon bağlantısı kopar ya da hiç eşleşmez, radyo sinyali kaybolur, navigasyon ekranı donar
 Alırken kontrol edin
 Telefonunuzu eşleştirip birkaç kez arama yapın; radyoyu ve navigasyonu 10-15 dakika kullanın
-Kuga I 2008–2012 9 sorun
-Neslin tamamında · 8
-Kritik Isıtmalı cam yıkama memelerinde kısa devre ve aşırı ısınma (geri çağırma) 2008–2010 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com opinautos.com autodoc.co.uk
+Kuga I 2008–2012 9 kayıt
+Neslin tamamında 8 kayıt
+Kritik Geri çağırma: Isıtmalı cam yıkama memelerinde kısa devre ve aşırı ısınma olabileceği Yaklaşık üretim dönemi: 2008–2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Memelerin ısıtıcısına su girip paslanır; meme aşırı ısınabilir, nadiren kaput önünde yangın riski doğar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla yıkama memesi geri çağırmasının yapılıp yapılmadığını sorun
-Yüksek Park halinde akünün boşalması (gizli akım çekişi) Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu carwiki.de
+Yüksek Park halinde akünün boşalması (gizli akım çekişi) Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç bir gece bekledikten sonra çalışmaz; kapılardan tık sesi gelir, uzaktan kilit çalışmaz, alarm kendiliğinden öter
 Alırken kontrol edin
 Satıcıdan aracı bir gün bekletip soğuk çalıştırmayı görün; ustaya kontak kapalıyken akım çekişini ölçtürün
-Orta Helezon yay kırılması ve amortisör yağ kaçırması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk gebrauchtwagenberater.de carwiki.de
+Orta Helezon yay kırılması ve amortisör yağ kaçırması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Tümsekte tok vuruntu ve gıcırtı, araç bir yana yatık durur; muayenede yay veya amortisör kusuru çıkar
 Alırken kontrol edin
 Lifte yayları kırık uç açısından, amortisörleri yağ izi açısından kontrol ettirin; bozuk yolda ses dinleyin
-Orta Dört çeker kavramasında (Haldex) pompa ve sensör arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de gebrauchtwagenberater.de
+Orta Dört çeker kavramasında (Haldex) pompa ve sensör arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kaygan zeminde ön tekerler patinaj yapar, arka tekerlere güç gitmez; göstergede dört çeker arıza uyarısı çıkar
 Alırken kontrol edin
 Dört çekerli sürümlerde kavrama yağı ve filtre değişim faturasını isteyin; arıza tarayıcıyla dört çeker ve ABS sensör kayıtlarına baktırın
-Orta Teker rulmanlarının erken aşınması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: parkers.co.uk gebrauchtwagenberater.de
+Orta Teker rulmanlarının erken aşınması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Hızla artan uğultu, virajda sesin değişmesi
 Alırken kontrol edin
 70-100 km/s arası düz yolda ve virajlarda uğultu dinleyin; lifte tekerleri sallatıp boşluk kontrol ettirin
-Orta Direksiyon sisteminde yaşla artan boşluk ve aşınma Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de autobild.de
+Orta Direksiyon sisteminde yaşla artan boşluk ve aşınma Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Direksiyonda boşluk hissi; araç yaşlandıkça muayenede direksiyon kusuru sık çıkar
 Alırken kontrol edin
 Son muayene raporunda direksiyon kusuru olup olmadığına bakın; lifte rot ve rotil boşluğunu kontrol ettirin
-Düşük Far ve stop ampullerinin sık yanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autobild.de carwiki.de
+Düşük Far ve stop ampullerinin sık yanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ön ve arka ampuller sık sık yanar; xenon farlı araçlarda far ampulü erken biter
 Alırken kontrol edin
 Tüm lambaları tek tek yakıp kontrol edin; voltaj dalgalanmasını gideren yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-Düşük Yüksek hızda motor kaputunun titremesi Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de autobild.de
+Düşük Yüksek hızda motor kaputunun titremesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Otoyol hızında kaput gözle görülür şekilde titrer ve dalgalanır
 Alırken kontrol edin
 Test sürüşünde otoyol hızına çıkıp kaputu izleyin; kaput tamponlarının yerinde olduğuna bakın
-2.0 TDCi motorunda · 1
-Kritik Fren güçlendiricisi vakum hattındaki tek yönlü valfin takılması (geri çağırma) 2008–2009 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de
+2.0 TDCi motorunda 1 kayıt
+Kritik Geri çağırma: Fren güçlendiricisi vakum hattındaki tek yönlü valfin takılabileceği Yaklaşık üretim dönemi: 2008–2009 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Soğuk havada fren pedalı sertleşir, fren desteği azalır; durma mesafesi uzar
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla fren valfi geri çağırmasının yapılıp yapılmadığını sorun; soğuk motorla ilk frenlerde pedal sertliğine dikkat edin
-Tüm nesillerde (motor ve şanzıman) 14 sorun
-DV5-1.5BlueHDi motorunda · 2
-Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: carwiki.de gebrauchtwagenberater.de
+Motor ve şanzıman sorunları 14 kayıt
+DV5-1.5BlueHDi motorunda 2 kayıt
+Kritik Eksantrik zincirinin erken aşınması ve kopması 2017–2023 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motordan anormal metalik ses gelir; zincir koparsa supaplar pistona çarpar ve motor ağır hasar görür
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla zincir kontrol kampanyası ve garanti uzatması kaydını sorun; soğuk çalıştırmada motoru dinleyin
-Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: moparinsiders.com am-online.com fiches-auto.fr clubalfa.it
+Yüksek AdBlue deposu ve pompasının arızalanması 2017–2020 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 AdBlue uyarısı yanar, depo dolu olsa da boş görünür; geri sayım bitince motor çalışmaz ya da güç kısılır
 Alırken kontrol edin
 AdBlue uyarı geçmişini ve depo değişim kaydını sorun; yetkili serviste özel kapsam kaydına baktırın
-Sigma-1.6EcoBoost motorunda · 1
-Kritik Yetersiz soğutma, silindir kapağı çatlağı ve yağ kaçağı (geri çağırma) Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: peugeot.co.uk aol.com fiches-auto.fr
+Sigma-1.6EcoBoost motorunda 1 kayıt
+Kritik Geri çağırma: Yetersiz soğutma nedeniyle silindir kapağının çatlayabileceği ve yağ kaçağı olabileceği Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Hararet, soğutma suyu eksilmesi; kapak çatlarsa yağ kaçar, motor bölmesinde duman ve yangın riski
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırmanın yapılıp yapılmadığını sorun; hararet geçmişini ve soğutma suyu seviyesini kontrol edin
-Sigma-1.5EcoBoost motorunda · 1
-Yüksek Silindirlere soğutma suyu sızması, motor bloğu değişimi 2015–2019 Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: goauto.com.au expressandstar.com
+Sigma-1.5EcoBoost motorunda 1 kayıt
+Yüksek Silindirlere soğutma suyu sızması, motor bloğu değişimi 2015–2019 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Soğutma suyu dışarıda iz olmadan eksilir, egzozdan beyaz duman çıkar, motor tekler; ihmal edilirse motor hasar görür
 Alırken kontrol edin
 Su seviyesini ve servis geçmişinde blok ya da conta değişimi olup olmadığını sorun; soğuk çalıştırmada beyaz dumana bakın
-DV6-1.5TDCi motorunda · 2
-Orta Partikül filtresinin çatlaması (geri çağırma) 2014–2018 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) m.carcomplaints.com ( ABD pazarı verisi ) go-parts.com
+DV6-1.5TDCi motorunda 2 kayıt
+Orta Geri çağırma: Partikül filtresinin çatlayabileceği Yaklaşık üretim dönemi: 2014–2018 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Arıza lambası yanar, egzoz emisyon muayenesinden kalabilir; kısa yolda filtre tıkanır, güç düşer
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla partikül filtresi geri çağırma işleminin yapılıp yapılmadığını sorun
-Orta EGR valfinin kurumla tıkanması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Ford yetkili servisinden öğrenin.
+Kaynaklar: gebrauchtwagenberater.de fordauthority.com carchecker.pro
+Orta EGR valfinin kurumla tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti dalgalanır, gaza basınca tutukluk ve çekiş kaybı olur, duman ve arıza lambası görülür
 Alırken kontrol edin
 Soğuk motorda rölantiyi dinleyin, sert hızlanmada tutukluk ve kara duman olup olmadığına bakın
-DW10-2.0TDCi motorunda · 4
-Orta Çift kütleli volan ve debriyaj aşınması 120.000–180.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: totalrenting.es carchecker.pro
+DW10-2.0TDCi motorunda 4 kayıt
+Orta Çift kütleli volan ve debriyaj aşınması 120.000–180.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Rölantide metalik takırtı, debriyaja basınca kesilir; ilerleyince titreşim ve debriyaj kayması
 Alırken kontrol edin
 Rölantide debriyaja basıp bırakarak takırtının değişip değişmediğini dinleyin
-Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carchecker.pro
+Orta EGR valfi ve soğutucusunun kurumlanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Rölanti düzensizleşir, tutukluk ve ani güç kaybı olur; yalnız valf değişirse arıza kısa sürede geri gelir
-Orta Partikül filtresinin tıkanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr carchecker.pro
+Orta Partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarı lambası yanar, güç kısılır; filtre katkı sıvısı biterse rejenerasyon yapılamaz
 Alırken kontrol edin
 Katkı sıvısı dolumunun ve filtre bakımının kayıtlarını sorun
-Orta Turbo ve vakum hortumu arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro fiches-auto.fr
+Orta Turbo ve vakum hortumu arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Güç kaybı ve acil mod; vakum hortumu kaçağı ya da sıkışan turbo kanatçığı aracı yavaşlatır
-6 ileri PowerShift şanzımanında · 3
-Yüksek Kavrama damper parçalarının kırılması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr haynes.com carchecker.pro
+6 ileri PowerShift (GETRAG-6DCT450) şanzımanında 3 kayıt
+Yüksek Kavrama damper parçalarının kırılması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kırılan plastik parçalar yağa karışır; vites takılı kalır ya da girmez, geri vites çalışmayabilir
 Alırken kontrol edin
 Şanzıman yağ ve filtre değişim kayıtlarını sorun; kayıt yoksa uzak durun
-Yüksek Şanzıman beyni valflerinin tıkanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de fordwreckers.com.au
+Yüksek Şanzıman beyni valflerinin tıkanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sert ya da sarsıntılı geçişler, bazı viteslerin kaybolması, şanzıman acil moda geçer
 Alırken kontrol edin
 Sıcak motorda dur-kalk trafikte bütün vitesleri deneyin; 60 bin km'de yağ değişimi yapılmış olsun
-Orta Ön kapak ve giriş mili keçesinden yağ kaçağı Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carchecker.pro carwiki.de
+Orta Ön kapak ve giriş mili keçesinden yağ kaçağı Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Şanzıman altında yağ izi; yağ kavramaya ulaşınca kavrama kayar
 Alırken kontrol edin
 Şanzıman ile motor birleşim yerinde yağ izi arayın
-8 ileri otomatik şanzımanında · 1
-Yüksek Planet dişli taşıyıcısı rulmanlarının aşınması 2019–2021 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: gebrauchtwagenberater.de carwiki.de
+8 ileri otomatik (FORD-8F35) şanzımanında 1 kayıt
+Yüksek Planet dişli taşıyıcısı rulmanlarının aşınması 2019–2021 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Şanzıman kayar, vites geçişleri ve vitese girişler sert olur, arıza lambası yanar
 Alırken kontrol edin
 Sıcak motorda park, geri ve ileri vitese geçişleri deneyin; şanzıman onarım kaydını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) transmissiondigest.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

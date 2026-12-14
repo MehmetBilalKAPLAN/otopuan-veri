@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/kia-sportage/kronik-sorunlar
 
-Kia Sportage Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Kia Sportage Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Kia Sportage Kronik Sorunları
-8 nesil · 8 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Kia Sportage Bilinen Sorunlar
+8 nesil · 8 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Kia Sportage
 Kia Sportage genel bakış
@@ -86,356 +87,508 @@ Sportage II (KM) makyajlı 2008–2010 2.0 CRDi
 Sportage II (KM) 2005–2008 2.0
 2.0 CRDi
 Kia Sportage Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 67 Değerlendirmeler Dokümanlar
-Kia Sportage Kronik Sorunları
-67 bilinen sorun · önem sırasıyla · nesle göre
+Detaylar Bilinen Sorunlar 67 Değerlendirmeler Dokümanlar
+Kia Sportage Bilinen Sorunlar ve Geri Çağırmalar
+49 bilinen sorun · 18 geri çağırma · önem sırasıyla · nesle göre
 20 kritik 9 yüksek 26 orta 12 düşük
-Sportage V (NQ5) makyajlı 2025– 1 Sportage V (NQ5) 2022–2025 3 Sportage IV (QL) makyajlı 2018–2021 3 Sportage IV (QL) 2016–2018 5 Sportage III (SL) makyajlı 2014–2015 3 Sportage III (SL) 2010–2014 6 Sportage II (KM) makyajlı 2008–2010 5 Sportage II (KM) 2005–2008 6 Tüm nesiller 35
-Sportage V (NQ5) makyajlı 2025– 1 sorun
-Kritik Dijital göstergenin sürüş sırasında kararması (geri çağırma) 2025–2026 Onarım maliyeti düşük
+Sportage V (NQ5) makyajlı 2025– 1 Sportage V (NQ5) 2022–2025 3 Sportage IV (QL) makyajlı 2018–2021 3 Sportage IV (QL) 2016–2018 5 Sportage III (SL) makyajlı 2014–2015 3 Sportage III (SL) 2010–2014 6 Sportage II (KM) makyajlı 2008–2010 5 Sportage II (KM) 2005–2008 6 Motor ve şanzıman 35
+Sportage V (NQ5) makyajlı 2025– 1 kayıt
+Kritik Geri çağırma: Dijital göstergenin sürüş sırasında kararabileceği Yaklaşık üretim dönemi: 2025–2026 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Gösterge ekranı sürüş sırasında kısa süre kararır ya da yeniden başlar; hız ve uyarı lambaları görünmez
 Alırken kontrol edin
 Yetkili serviste ya da uzaktan güncellemeyle gösterge yazılımının güncellenip güncellenmediğini sorun
-Sportage V (NQ5) 2022–2025 3 sorun
-Kritik Dijital göstergenin açılışta boş kalması (geri çağırma) 2022–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: kbb.com guideautoweb.com
+Sportage V (NQ5) 2022–2025 3 kayıt
+Kritik Geri çağırma: Dijital göstergenin açılışta boş kalabileceği Yaklaşık üretim dönemi: 2022–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Araç çalıştırıldığında gösterge ekranı açılmaz; hız, lastik basıncı ve uyarı lambaları görünmez
 Alırken kontrol edin
 Aracı birkaç kez çalıştırıp göstergenin her seferinde açıldığını kontrol edin; yetkili serviste gösterge yazılım güncellemesinin yapılıp yapılmadığını sorun
-Kritik Göstergede emniyet kemeri uyarısının görünmemesi (geri çağırma) 2022–2023 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: auto-motor-und-sport.de static.nhtsa.gov ( ABD pazarı verisi )
+Kritik Geri çağırma: Göstergede emniyet kemeri uyarısının görünmeyebileceği Yaklaşık üretim dönemi: 2022–2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Kemer takılmadığında göstergede kemer uyarı işareti çıkmaz
 Alırken kontrol edin
 Kemer takmadan kontağı açıp göstergede kemer uyarısının yandığını kontrol edin; yetkili serviste gösterge yazılım güncellemesini sorun
-Orta Multimedya ekranının donması ve sesin kesilmesi Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: vehiclerecalls.gov.au whichcar.com.au
+Orta Multimedya ekranının donması ve sesin kesilmesi Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Ekran donar ya da yeniden başlar, geri görüş kamerası açılmaz, radyo ve medya arasında geçişte ses kesilir; kablosuz telefon bağlantısı kopar
 Alırken kontrol edin
 Ekranı, kamerayı ve telefon bağlantısını 15 dakika kullanın; multimedya yazılım sürümünü serviste sorun
-Sportage IV (QL) makyajlı 2018–2021 3 sorun
-Kritik ABS ve ESP beyninin kısa devre yapması, motor bölmesinde yangın riski (geri çağırma) 2018–2020 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) au7o.io sikayetvar.com
+Sportage IV (QL) makyajlı 2018–2021 3 kayıt
+Kritik Geri çağırma: ABS ve ESP beyninin kısa devre yapabileceği (motor bölmesinde yangın riski) Yaklaşık üretim dönemi: 2018–2020 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Lastik basıncı, ABS ve arıza lambaları birlikte yanar, motor bölmesinden yanık kokusu ya da duman gelir; araç park halindeyken de görülebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ABS beyni sigorta değişimi ve yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Kalorifer ek ısıtıcısının aşırı ısınıp yangın riski oluşturması (geri çağırma) 2018–2021 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) australiancar.reviews
+Kritik Geri çağırma: Kalorifer ek ısıtıcısının aşırı ısınıp yangın riski oluşturabileceği Yaklaşık üretim dönemi: 2018–2021 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Klima kontrol yazılımındaki hata nedeniyle elektrikli ek ısıtıcı fazla ısınır, soketi erir; ileri durumda yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste klima kontrol ünitesi yazılım güncellemesi ve ısıtıcı soketi kontrolü yapılıp yapılmadığını sorun
-Orta Multimedya ve navigasyon ekranının donması Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: vehiclerecalls.gov.au auto-motor-und-sport.de australiancar.reviews
+Orta Multimedya ve navigasyon ekranının donması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran donar ya da kendiliğinden yeniden başlar; navigasyon, ses ve geri görüş kamerası bir süre çalışmaz
 Alırken kontrol edin
 Ekranı, navigasyonu ve geri görüş kamerasını 15 dakika kullanın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-Sportage IV (QL) 2016–2018 5 sorun
-Kritik ABS ve ESP beyninin kısa devre yapması, motor bölmesinde yangın riski (geri çağırma) 2016–2018 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autoscore.pro
+Sportage IV (QL) 2016–2018 5 kayıt
+Kritik Geri çağırma: ABS ve ESP beyninin kısa devre yapabileceği (motor bölmesinde yangın riski) Yaklaşık üretim dönemi: 2016–2018 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 Lastik basıncı, ABS ve arıza lambaları birlikte yanar, motor bölmesinden yanık kokusu ya da duman gelir; araç park halindeyken de görülebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ABS beyni sigorta değişimi ve yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Kalorifer ek ısıtıcısının aşırı ısınıp yangın riski oluşturması (geri çağırma) 2016–2018 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) australiancar.reviews
+Kritik Geri çağırma: Kalorifer ek ısıtıcısının aşırı ısınıp yangın riski oluşturabileceği Yaklaşık üretim dönemi: 2016–2018 Onarım maliyeti orta Resmî geri çağırma
 Belirtiler
 Klima kontrol yazılımındaki hata nedeniyle elektrikli ek ısıtıcı fazla ısınır, soketi erir; ileri durumda yangın çıkabilir
 Alırken kontrol edin
 Yetkili serviste klima kontrol ünitesi yazılım güncellemesi ve ısıtıcı soketi kontrolü yapılıp yapılmadığını sorun
-Orta Klimanın yeterince soğutmaması 2016–2017 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: vehiclerecalls.gov.au auto-motor-und-sport.de australiancar.reviews
+Orta Klimanın yeterince soğutmaması 2016–2017 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima zaman zaman zayıf soğutur ya da devreye girip çıkar
 Alırken kontrol edin
 Klimayı en az 15 dakika çalıştırıp hava sıcaklığının sabit kaldığını kontrol edin; evaporatör sensörü ve kompresör kontrol valfi değişiminin yapılıp yapılmadığını serviste sorun
-Orta Multimedya ve navigasyon ekranının donması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews whocanfixmycar.com whatcar.com
+Orta Multimedya ve navigasyon ekranının donması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Ekran donar ya da kendiliğinden yeniden başlar; navigasyon, ses ve geri görüş kamerası bir süre çalışmaz
 Alırken kontrol edin
 Ekranı, navigasyonu ve geri görüş kamerasını 15 dakika kullanın; yazılım güncellemesinin yapılıp yapılmadığını serviste sorun
-Düşük Kapı ve torpido panellerinden tıkırtı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autoscore.pro
+Düşük Kapı ve torpido panellerinden tıkırtı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda kapı panellerinden ve torpidodan tıkırtı ve gıcırtı gelir
 Alırken kontrol edin
 Test sürüşünde bozuk yolda radyo kapalıyken iç trimden gelen sesleri dinleyin
-Sportage III (SL) makyajlı 2014–2015 3 sorun
-Kritik ABS ve ESP beyninin kısa devre yapması, motor bölmesinde yangın riski (geri çağırma) 2014–2015 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: whatcar.com autoscore.pro
+Sportage III (SL) makyajlı 2014–2015 3 kayıt
+Kritik Geri çağırma: ABS ve ESP beyninin kısa devre yapabileceği (motor bölmesinde yangın riski) Yaklaşık üretim dönemi: 2014–2015 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 ABS, ESP ya da arıza lambaları yanar, motor bölmesinden yanık kokusu ya da duman gelir; araç park halindeyken de görülebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ABS beyni ve sigorta değişimi geri çağırmasının yapılıp yapılmadığını sorun
-Düşük Ön koltuk yan desteklerinin yırtılması Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews static.nhtsa.gov ( ABD pazarı verisi )
+Düşük Ön koltuk yan desteklerinin yırtılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sürücü koltuğunun yan desteğinde, öne yakın kısımda kaplama aşınır ve yırtılır
 Alırken kontrol edin
 Sürücü koltuğunun yan desteklerini ve oturma minderini yakından inceleyin
-Düşük Alüminyum jantların korozyonu Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk whocanfixmycar.com
+Düşük Alüminyum jantların korozyonu Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Jant yüzeyinde kabarma ve boya atması; ilerlerse lastik kenarından hava kaçırır
 Alırken kontrol edin
 Jantların iç ve dış yüzünde kabarma ve beyazlaşma olup olmadığına bakın
-Sportage III (SL) 2010–2014 6 sorun
-Kritik ABS ve ESP beyninin kısa devre yapması, motor bölmesinde yangın riski (geri çağırma) 2010–2014 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk autoexpress.co.uk
+Sportage III (SL) 2010–2014 6 kayıt
+Kritik Geri çağırma: ABS ve ESP beyninin kısa devre yapabileceği (motor bölmesinde yangın riski) Yaklaşık üretim dönemi: 2010–2014 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 ABS, ESP ya da arıza lambaları yanar, motor bölmesinden yanık kokusu ya da duman gelir; araç park halindeyken de görülebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ABS beyni ve sigorta değişimi geri çağırmasının yapılıp yapılmadığını sorun
-Kritik Fren lambası müşürünün arızalanması (geri çağırma) 2010–2011 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews static.nhtsa.gov ( ABD pazarı verisi )
+Kritik Geri çağırma: Fren lambası müşürünün arızalanabileceği Yaklaşık üretim dönemi: 2010–2011 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Frene basınca stop lambaları yanmaz; hız sabitleyici frenle kapanmaz, ESP uyarısı çıkar, otomatik vitesli araçta vites P konumundan çıkmayabilir
 Alırken kontrol edin
 Biri frene basarken stop lambalarını arkadan kontrol edin; 2011 ortasına kadar üretilen araçlarda yetkili serviste müşür geri çağırmasını sorun
-Kritik Ön emniyet kemeri gergisinin çarpışmada çalışmaması (geri çağırma) 2011–2012 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: autoexpress.co.uk auto-recalls.justia.com
+Kritik Geri çağırma: Ön emniyet kemeri gergisinin çarpışmada çalışmayabileceği Yaklaşık üretim dönemi: 2011–2012 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Belirti vermez; kemer gergisinin teli tam sıkıştırılmadığı için çarpışmada kemer yolcuyu tam tutmayabilir
 Alırken kontrol edin
 2011 ortası ile 2012 başı arasında üretilen araçlarda yetkili serviste şasi numarasıyla kemer gergisi geri çağırmasını sorun
-Orta Elektrikli cam düğme ünitesinin arızalanması 2010–2010 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: autoexpress.co.uk australiancar.reviews
+Orta Elektrikli cam düğme ünitesinin arızalanması 2010 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Camlar düğmeye basıldığında inip kalkmaz
 Alırken kontrol edin
 Tüm camları sürücü kapısındaki düğmelerden ve kendi kapılarından ayrı ayrı çalıştırın
-Düşük Ön koltuk yan desteklerinin yırtılması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews australiancar.reviews
+Düşük Ön koltuk yan desteklerinin yırtılması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Sürücü koltuğunun yan desteğinde, öne yakın kısımda kaplama aşınır ve yırtılır
 Alırken kontrol edin
 Sürücü koltuğunun yan desteklerini ve oturma minderini yakından inceleyin
-Düşük Alüminyum jantların korozyonu Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: autoexpress.co.uk whocanfixmycar.com
+Düşük Alüminyum jantların korozyonu Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Jant yüzeyinde kabarma ve boya atması; ilerlerse lastik kenarından hava kaçırır
 Alırken kontrol edin
 Jantların iç ve dış yüzünde kabarma ve beyazlaşma olup olmadığına bakın
-Sportage II (KM) makyajlı 2008–2010 5 sorun
-Kritik ABS ve ESP beyninin kısa devre yapması, motor bölmesinde yangın riski (geri çağırma) 2008–2009 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carbuyer.co.uk autoexpress.co.uk
+Sportage II (KM) makyajlı 2008–2010 5 kayıt
+Kritik Geri çağırma: ABS ve ESP beyninin kısa devre yapabileceği (motor bölmesinde yangın riski) Yaklaşık üretim dönemi: 2008–2009 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 ABS ya da ESP uyarı lambası yanar, motor bölmesinden yanık plastik kokusu ya da duman gelir; araç park halindeyken de görülebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ABS beyni geri çağırmasının yapılıp yapılmadığını sorun; ABS ve ESP lambalarının kontak açılınca sönüp sönmediğine bakın
-Kritik Fren lambası müşürünün arızalanması (geri çağırma) 2008–2010 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) australiancar.reviews consumerreports.org ( ABD pazarı verisi )
+Kritik Geri çağırma: Fren lambası müşürünün arızalanabileceği Yaklaşık üretim dönemi: 2008–2010 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Frene basınca stop lambaları yanmaz ya da sürekli yanık kalır; hız sabitleyici frenle kapanmaz, otomatik vitesli araçta vites P konumundan çıkmayabilir
 Alırken kontrol edin
 Biri frene basarken stop lambalarını arkadan kontrol edin; yetkili serviste şasi numarasıyla müşür değişim geri çağırmasını sorun
-Yüksek Arka taban ve şasi elemanlarının paslanması 2008–2009 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) repairpal.com vincheck.info
+Yüksek Arka taban ve şasi elemanlarının paslanması 2008–2009 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka taban kirişlerinde ve alt şaside pas, koruyucu mum ve dolgunun eksik olduğu kaynak yerlerinde çürüme
 Alırken kontrol edin
 Lift üzerinde arka taban kirişlerini, kaynak yerlerini ve alt şasiyi kontrol ettirin
-Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews vincheck.info
+Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima açılınca kompresörden ses ya da titreşim gelir, bir süre sonra soğuk hava kesilir
 Alırken kontrol edin
 Klimayı en az 10 dakika çalıştırıp hava sıcaklığını ve motor bölmesinden gelen sesi kontrol edin
-Düşük Kalorifer fanı hız kontrol ünitesinin arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: repairpal.com carcomplaints.com ( ABD pazarı verisi ) iatn.net
+Düşük Kalorifer fanı hız kontrol ünitesinin arızalanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kalorifer ve klima fanı hiç çalışmaz ya da yalnız en yüksek kademede çalışır
 Alırken kontrol edin
 Fanı tüm kademelerde çalıştırıp her kademede hava akışını kontrol edin
-Sportage II (KM) 2005–2008 6 sorun
-Kritik ABS ve ESP beyninin kısa devre yapması, motor bölmesinde yangın riski (geri çağırma) 2007–2008 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com 2carpros.com truedelta.com ( ABD pazarı verisi )
+Sportage II (KM) 2005–2008 6 kayıt
+Kritik Geri çağırma: ABS ve ESP beyninin kısa devre yapabileceği (motor bölmesinde yangın riski) Yaklaşık üretim dönemi: 2007–2008 Onarım maliyeti yüksek Resmî geri çağırma
 Belirtiler
 ABS ya da ESP uyarı lambası yanar, motor bölmesinden yanık plastik kokusu ya da duman gelir; araç park halindeyken de görülebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla ABS beyni geri çağırmasının yapılıp yapılmadığını sorun; ABS ve ESP lambalarının kontak açılınca sönüp sönmediğine bakın
-Kritik Fren lambası müşürünün arızalanması (geri çağırma) 2006–2008 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) australiancar.reviews consumerreports.org ( ABD pazarı verisi )
+Kritik Geri çağırma: Fren lambası müşürünün arızalanabileceği Yaklaşık üretim dönemi: 2006–2008 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Frene basınca stop lambaları yanmaz ya da sürekli yanık kalır; hız sabitleyici frenle kapanmaz, otomatik vitesli araçta vites P konumundan çıkmayabilir
 Alırken kontrol edin
 Biri frene basarken stop lambalarını arkadan kontrol edin; yetkili serviste şasi numarasıyla müşür değişim geri çağırmasını sorun
-Kritik El freni kolunun yanlış çekili ya da boşta kalması (geri çağırma) 2005–2005 Onarım maliyeti düşük
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi )
+Kritik Geri çağırma: El freni kolunun yanlış çekili ya da boşta kalabileceği Yaklaşık üretim dönemi: 2005 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 El freni çekildiği halde tam tutmaz ya da indirildiği halde boşalmaz
 Alırken kontrol edin
 Eğimde el frenini çekip aracın tuttuğunu deneyin; 2005 üretimi araçlarda yetkili serviste şasi numarasıyla el freni kolu geri çağırmasını sorun
-Yüksek Arka taban ve şasi elemanlarının paslanması 2005–2008 Onarım maliyeti orta
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: australiancar.reviews truedelta.com ( ABD pazarı verisi )
+Yüksek Arka taban ve şasi elemanlarının paslanması 2005–2008 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arka taban kirişlerinde, alt şaside ve yakıt deposu bağlantı kayışlarında pas; ileri durumda alt şasi çürür, depo kayışları kopabilir
 Alırken kontrol edin
 Lift üzerinde arka taban kirişlerini, alt şasiyi ve yakıt deposu kayışlarını kontrol ettirin
-Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews carcomplaints.com ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi )
+Orta Klima kompresörü kavramasının arızalanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima açılınca kompresörden ses ya da titreşim gelir, bir süre sonra soğuk hava kesilir
 Alırken kontrol edin
 Klimayı en az 10 dakika çalıştırıp hava sıcaklığını ve motor bölmesinden gelen sesi kontrol edin
-Düşük Kalorifer fanı hız kontrol ünitesinin arızalanması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: repairpal.com iatn.net
+Düşük Kalorifer fanı hız kontrol ünitesinin arızalanması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Kalorifer ve klima fanı hiç çalışmaz ya da yalnız en yüksek kademede çalışır
 Alırken kontrol edin
 Fanı tüm kademelerde çalıştırıp her kademede hava akışını kontrol edin
-Tüm nesillerde (motor ve şanzıman) 35 sorun
-GAMMA2-1.6TGDI-48V motorunda · 3
-Kritik Fren desteği vakum pompasının hasar görmesi (geri çağırma) 2022–2023 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com 2carpros.com truedelta.com ( ABD pazarı verisi )
+Motor ve şanzıman sorunları 35 kayıt
+GAMMA2-1.6TGDI-48V motorunda 3 kayıt
+Kritik Geri çağırma: Fren desteği vakum pompasının hasar görebileceği Üretim: 08.09.2022–14.06.2023 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Motor çalıştırılırken pompa zorlanır; fren pedalı sertleşir, fren desteği azalabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Orta Benzin partikül filtresinin tıkanması Onarım maliyeti orta
+Resmî kayıt: EU Safety Gate (Kia Sportage) SR/02418/25 · Üretici kodu 240S33
+Bu geri çağırma AB kayıtlarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at
+Orta Benzin partikül filtresinin tıkanması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, çekiş düşer; çoğunlukla yalnız kısa mesafe kullanılan araçlarda görülür
 Alırken kontrol edin
 Aracın kullanım şeklini sorun, serviste arıza kaydı ve filtre doluluk değerine baktırın
-Orta Emme supaplarında karbon birikmesi 60.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Emme supaplarında karbon birikmesi 60.000–150.000 km Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide titreme, tekleme ve çekiş kaybı
 Alırken kontrol edin
 Soğuk çalıştırmada ve rölantide motorun düzgün çalıştığını kontrol edin
-D4EA-2.0CRDi motorunda · 4
-Kritik Triger kayışının süresinden önce kopması Onarım maliyeti yüksek
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: auto-swiat.pl carchecker.pro
+D4EA-2.0CRDi motorunda 4 kayıt
+Kritik Triger kayışının süresinden önce kopması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor seyir halinde aniden stop eder, yeniden çalışmaz; supaplar eğilir, silindir kapağı onarımı gerekir
 Alırken kontrol edin
 Triger kayışı, gergi ve su pompası değişim faturasını sorun; kayıt yoksa alır almaz değiştirin
-Yüksek Enjektör aşınması ve enjektör pulu kaçağı 150.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi )
+Yüksek Enjektör aşınması ve enjektör pulu kaçağı 150.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, soğukta beyaz duman, rölantide titreme; enjektör dibinde kurum birikir
 Alırken kontrol edin
 Soğuk çalıştırmada dumanı ve rölantiyi kontrol edin, enjektör diplerinde kurum arayın
-Orta Değişken kanatlı turbonun kurumlanıp takılması 100.000–200.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi ) carverif.fr ( Hyundai, aynı motor ailesi )
+Orta Değişken kanatlı turbonun kurumlanıp takılması 100.000–200.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Islık sesi, ani güç kaybı, arıza lambası ve güç kısıtlı mod
 Alırken kontrol edin
 Test sürüşünde yüksek devirde çekişi ve turbo sesini kontrol edin
-Orta EGR valfi ve EGR soğutucusunun tıkanması 100.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi ) autodoc.co.uk ( Hyundai, aynı motor ailesi ) carverif.fr ( Hyundai, aynı motor ailesi )
+Orta EGR valfi ve EGR soğutucusunun tıkanması 100.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, siyah duman, arıza lambası ve güç kısıtlı mod
 Alırken kontrol edin
 Arıza kayıtlarına baktırın, test sürüşünde güç kısıtlı moda geçmediğini kontrol edin
-U3-1.6CRDi motorunda · 4
-Kritik Vakum ve yağ pompası ön filtresinin tıkanması (geri çağırma) 2018–2020 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) carverif.fr ( Hyundai, aynı motor ailesi )
+U3-1.6CRDi motorunda 4 kayıt
+Kritik Geri çağırma: Vakum ve yağ pompası ön filtresinin tıkanabileceği Yaklaşık üretim dönemi: 2018–2020 Onarım maliyeti düşük Resmî geri çağırma
 Belirtiler
 Pompa kayışından kopan lifler filtreyi tıkar; fren pedalı sertleşir, fren desteği ve yağ beslemesi azalabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla geri çağırma kaydını sorun
-Yüksek Enjektör arızası 120.000–180.000 km Onarım maliyeti yüksek
+Üreticinin geri çağırma kampanyasına dayanır.
+Bu geri çağırma yurt dışı kaynaklarına dayanır. Aracınızın kapsamda olup olmadığını şasi numarasıyla Kia yetkili servisinden öğrenin.
+Kaynaklar: car-recalls.eu oeamtc.at
+Yüksek Enjektör arızası 120.000–180.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, tekleme, duman ve yakıt tüketiminde artış; ihmal edilirse motor hasar görebilir
 Alırken kontrol edin
 Soğuk çalıştırmayı ve rölantiyi kontrol edin, serviste enjektör düzeltme değerlerine baktırın
-Orta EGR valfi ve alçak basınç EGR süzgecinin tıkanması 30.000 km sonrası Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) test-aankoop.be fiches-auto.fr ( Hyundai, aynı motor ailesi )
+Orta EGR valfi ve alçak basınç EGR süzgecinin tıkanması 30.000 km sonrası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Çekiş düşer, arıza lambası yanar; şehir içi kullanımda erken görülür
-Orta Dizel partikül filtresinin tıkanması Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi ) fiches-auto.fr ( Hyundai, aynı motor ailesi )
+Orta Dizel partikül filtresinin tıkanması Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi uyarısı, sık rejenerasyon ve güç kısıtlı mod
 Alırken kontrol edin
 Aracın kısa mesafe mi uzun yol mu kullanıldığını sorun, serviste filtre doluluk değerine baktırın
-U3-1.6CRDi-48V motorunda · 3
-Kritik Marş-şarj ünitesi kayış gergisi ve krank kasnağı kamasının arızası 3.000–75.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi )
+U3-1.6CRDi-48V motorunda 3 kayıt
+Kritik Marş-şarj ünitesi kayış gergisi ve krank kasnağı kamasının arızası 3.000–75.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Motor önünden hırıltı ya da tıkırtı, 48 V sistem uyarısı; ilerlerse kasnak boşalır, krank mili ve motor ağır hasar görür
 Alırken kontrol edin
 Kayış gergisi ve kasnak değişim kaydını ve yapılmış servis kampanyalarını şasi numarasıyla sorun; motor önünden gelen sesi dinleyin
-Orta Dizel partikül filtresi ve egzoz sensörü arızası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Hyundai, aynı motor ailesi ) fiches-auto.fr ( Hyundai, aynı motor ailesi ) fiches-auto.fr fiches-auto.fr carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Dizel partikül filtresi ve egzoz sensörü arızası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Sık rejenerasyon, arıza lambası ve güç kısıtlı mod; çoğunlukla kısa mesafe kullanımda
 Alırken kontrol edin
 Uzun bir yol testinde güç kısıtlı moda geçmediğini kontrol edin, serviste arıza kayıtlarına baktırın
-Orta 48 V ve 12 V akünün boşalması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) autohled.cz ( Hyundai, aynı motor ailesi )
+Orta 48 V ve 12 V akünün boşalması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Araç çalışmaz ya da 48 V sistem uyarısı yanar; birkaç gün park sonrası akü biter
 Alırken kontrol edin
 Akü test sonucunu ve 48 V sistem arıza kaydını serviste sorun
-BETA2-2.0CVVT motorunda · 3
-Yüksek Krank devir sensörünün arızalanması 60.000 km sonrası Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fiches-auto.fr ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) web.de ( Hyundai, aynı motor ailesi )
+BETA2-2.0CVVT motorunda 3 kayıt
+Yüksek Krank devir sensörünün arızalanması 60.000 km sonrası Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor çalışmaz ya da seyir halinde aniden stop eder, sıcakken tekleme yapar
 Alırken kontrol edin
 Motoru iyice ısıttıktan sonra kapatıp yeniden çalıştırın
-Orta Değişken supap zamanlaması yağ kontrol valfinin takılması 130.000–200.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hella.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Değişken supap zamanlaması yağ kontrol valfinin takılması 130.000–200.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Rölantide dalgalanma, tekleme ve arıza lambası
 Alırken kontrol edin
 Yağ değişim geçmişini sorun, rölantinin düzgün olduğunu kontrol edin
-Düşük Ateşleme bobini ve buji kablosu arızası 100.000–150.000 km Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: vehicleservicepros.com ( Hyundai, aynı motor ailesi ) carchecker.pro mymotorlist.com ( Hyundai, aynı motor ailesi )
+Düşük Ateşleme bobini ve buji kablosu arızası 100.000–150.000 km Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Tekleme ve düzensiz çalışma
-GAMMA-1.6GDI motorunda · 4
-Yüksek Silindir çizilmesine bağlı yağ tüketimi 70.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro mymotorlist.com ( Hyundai, aynı motor ailesi )
+GAMMA-1.6GDI motorunda 4 kayıt
+Yüksek Silindir çizilmesine bağlı yağ tüketimi 70.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi hızla düşer, soğukken motordan vuruntu sesi gelir; katalizör zarar görebilir
 Alırken kontrol edin
 Soğuk çalıştırmada motoru dinleyin, yağ ekleme geçmişini sorun; şüphede yağ tüketim testi isteyin
-Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro carchecker.pro ( Hyundai, aynı motor ailesi ) australiancar.reviews ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi )
+Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide titreme, tekleme, çekiş kaybı ve yakıt tüketiminde artış
 Alırken kontrol edin
 Soğuk çalıştırmada ve rölantide motorun düzgün çalıştığını kontrol edin
-Orta Yüksek basınç yakıt pompası ve enjektör arızası 80.000–150.000 km Onarım maliyeti orta
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) auto-swiat.pl mymotorlist.com ( Hyundai, aynı motor ailesi ) dailydriven.ro
+Orta Yüksek basınç yakıt pompası ve enjektör arızası 80.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, tekleme, çekiş kaybı ve arıza lambası
-Düşük Külbütör kapağı contasından yağ kaçağı Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) autopartswd.com ( Hyundai, aynı motor ailesi ) auto-swiat.pl
+Düşük Külbütör kapağı contasından yağ kaçağı Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Motor üstünde yağ izi, sıcak motordan yanık yağ kokusu
 Alırken kontrol edin
 Külbütör kapağı kenarlarını yağ sızıntısına karşı kontrol edin
-GAMMA-1.6TGDI motorunda · 4
-Yüksek Piston segmanı kaynaklı yağ tüketimi 100.000 km sonrası 2016–2018 Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: dailydriven.ro mymotorlist.com ( Hyundai, aynı motor ailesi ) 8020automotive.com ( Hyundai, aynı motor ailesi )
+GAMMA-1.6TGDI motorunda 4 kayıt
+Yüksek Piston segmanı kaynaklı yağ tüketimi 100.000 km sonrası 2016–2018 Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi sık düşer, egzozdan mavimsi duman çıkar; ilerlerse katalizör tıkanır ve arıza lambası yanar
 Alırken kontrol edin
 Yağ ekleme geçmişini sorun, egzoz ucunda yağlı kurum arayın; şüphede serviste yağ tüketim testi isteyin
-Yüksek Erken ateşleme kaynaklı buji ve piston hasarı Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: reidasofficial.lt wheelstreet.lt carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi )
+Yüksek Erken ateşleme kaynaklı buji ve piston hasarı Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Ani tekleme ve arıza lambası; ağır durumda bir silindirde buji erir, supap ya da piston zarar görür
 Alırken kontrol edin
 Motor yazılımının güncel olduğunu ve üreticinin onayladığı yağın kullanıldığını sorun
-Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) bobistheoilguy.com reidasofficial.lt
+Orta Emme supaplarında karbon birikmesi 80.000–150.000 km Onarım maliyeti orta Genel teknik bilgi
 Belirtiler
 Rölantide titreme, tekleme, çekiş kaybı ve yakıt tüketiminde artış
 Alırken kontrol edin
 Soğuk çalıştırmada ve rölantide motorun düzgün çalıştığını kontrol edin
-Orta Turbo yağ hattı kaçağı ve atık gaz klapesi arızası Onarım maliyeti orta
+Doğrudan enjeksiyonlu motorların genel özelliği. Genel teknik bilgidir; modele özgü bir kusur iddiası değildir.
+Kaynaklar: auto-swiat.pl wheelstreet.lt carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Turbo yağ hattı kaçağı ve atık gaz klapesi arızası Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Turbo çevresinde yağ izi, güç kaybı, arıza lambası ve motorun güç kısıtlı moda geçmesi
 Alırken kontrol edin
 Motor bölmesinde turbo çevresini yağ kaçağına karşı kontrol edin
-R-2.0CRDi motorunda · 5
-Yüksek Enjektör ve yüksek basınç yakıt pompası arızası 100.000 km sonrası Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: auto-swiat.pl mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+R-2.0CRDi motorunda 5 kayıt
+Yüksek Enjektör ve yüksek basınç yakıt pompası arızası 100.000 km sonrası Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Zor çalışma, tekleme ve duman; pompa dağılırsa tüm yakıt sistemi değişir
 Alırken kontrol edin
 Kaliteli yakıt ve yakıt filtresi değişim geçmişini sorun
-Orta Dizel partikül filtresinin tıkanması ve yağ seviyesinin yükselmesi 100.000–160.000 km Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Dizel partikül filtresinin tıkanması ve yağ seviyesinin yükselmesi 100.000–160.000 km Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Partikül filtresi uyarısı, güç kısıtlı mod; rejenerasyon tamamlanamazsa yağ seviyesi yükselir
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst sınırı aşmadığını kontrol edin, aracın kullanım şeklini sorun
-Orta EGR valfinin kurumlanması ve takılması 60.000–150.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi ) draft.carsguide.com.au ( Hyundai, aynı motor ailesi )
+Orta EGR valfinin kurumlanması ve takılması 60.000–150.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Arıza lambası yanar, çekiş düşer, güç kısıtlı moda geçer
-Orta Krank kasnağı titreşim sönümleyicisinin bozulması 80.000–100.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi ) productreview.com.au
+Orta Krank kasnağı titreşim sönümleyicisinin bozulması 80.000–100.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Motor önünden tıkırtı ya da takırtı gelir; ses çoğu zaman zincir sanılır
 Alırken kontrol edin
 Rölantide motor önünden gelen sesi dinleyin, kasnağın değişip değişmediğini sorun
-Orta Değişken kanatlı turbo aktüatörünün takılması 100.000–180.000 km Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: australiancar.reviews mymotorlist.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+Orta Değişken kanatlı turbo aktüatörünün takılması 100.000–180.000 km Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Turbo basıncı düşer, güç kaybı ve güç kısıtlı mod
-GAMMA2-1.6TGDI-HEV motorunda · 4
-Orta Motor yağına yakıt ve nem karışması Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carchecker.pro ( Hyundai, aynı motor ailesi ) mymotorlist.com ( Hyundai, aynı motor ailesi ) tat.net.au
+GAMMA2-1.6TGDI-HEV motorunda 4 kayıt
+Orta Motor yağına yakıt ve nem karışması Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Yağ seviyesi yükselir, yağ tüketimi ve beyaz duman görülebilir; kışın ve kısa yolda belirgin
 Alırken kontrol edin
 Yağ çubuğunda seviyenin üst sınırı aşmadığını kontrol edin, motor ve hibrit yazılım güncellemelerini sorun
-Orta 12 V akünün boşalması Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) auto-swiat.pl
+Orta 12 V akünün boşalması Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Kapı açılmaz ya da araç çalışmaz, hibrit sistem uyarısı ve güç kısıtlaması görülür
 Alırken kontrol edin
 Hibrit sistem uyarısı geçmişini ve batarya yönetim yazılımı güncellemesini serviste sorun
-Düşük İnverter soğutma suyu uyarısı ve su pompası zorlanması 2021–2022 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) enginepatrol.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) gebrauchtwagenberater.de ( Hyundai, aynı motor ailesi )
+Düşük İnverter soğutma suyu uyarısı ve su pompası zorlanması 2021–2022 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Gösterge yanlışlıkla soğutma suyu eksik uyarısı verir; ihmal edilirse elektrikli su pompası aşınır
 Alırken kontrol edin
 İnverter soğutma sisteminin yıkanıp sıvısının değiştirildiğini serviste sorun
-Düşük Kalkışta motor ile elektrik motoru geçişinde gecikme Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) static.nhtsa.gov ( ABD pazarı verisi ) carchecker.pro ( Hyundai, aynı motor ailesi ) enginepatrol.com ( Hyundai, aynı motor ailesi )
+Düşük Kalkışta motor ile elektrik motoru geçişinde gecikme Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Duruştan kalkarken 1-3 saniye tereddüt ya da sarsıntı
 Alırken kontrol edin
 Test sürüşünde dur-kalk trafikte birkaç kez kalkış yapın
-GAMMA2-1.6TGDI motorunda · 1
-Düşük Debriyaja basınca devrin geç düşmesi 2021–2022 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: enginepatrol.com ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi ) theweeklydriver.com ( Hyundai, aynı motor ailesi )
+GAMMA2-1.6TGDI motorunda 1 kayıt
+Düşük Debriyaja basınca devrin geç düşmesi 2021–2022 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Vites değişirken devir yüksekte asılı kalır, geçişler sarsıntılı olur; motor beyni yazılımıyla giderilir
 Alırken kontrol edin
 Yetkili serviste motor beyni yazılım güncellemesinin yapılıp yapılmadığını sorun
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: fastcar.co.uk ( Hyundai, aynı motor ailesi ) carchecker.pro ( Hyundai, aynı motor ailesi )
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com

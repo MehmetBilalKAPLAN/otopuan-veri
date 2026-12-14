@@ -1,6 +1,6 @@
 https://www.araclo.com/vehicles/hyundai-ioniq-5/kronik-sorunlar
 
-Hyundai Ioniq 5 Kronik Sorunlar ve Bilinen Arızalar | Araclo
+Hyundai Ioniq 5 Bilinen Sorunlar ve Geri Çağırmalar | Araclo
 Araclo
 Araçlar
 Araçlar
@@ -16,6 +16,7 @@ Sihirbazı Aç
 Topluluk
 Topluluk
 Forum Sorular, deneyimler ve tartışmalar
+Anketler Yeni Oy ver, sonuçları gör
 Blog Güncel yazılar ve rehberler
 Güncel Haberler Otomobil dünyasından gelişmeler
 Raporlar Yeni Pazar ve ilan istatistikleri
@@ -63,8 +64,8 @@ MEB müfredatına göre ders notları, trafik levhaları ve yasal hız sınırla
 4 ders, 71 konu — sınav ağırlıklarıyla.
 Derslere Başla
 Giriş Yap
-Hyundai Ioniq 5 Kronik Sorunları
-2 nesil · 4 motor · puanlar, kronik sorunlar ve kullanıcı değerlendirmeleri
+Hyundai Ioniq 5 Bilinen Sorunlar
+2 nesil · 4 motor · puanlar, bilinen sorunlar ve kullanıcı değerlendirmeleri
 Model
 Hyundai Ioniq 5
 Hyundai Ioniq 5 genel bakış
@@ -75,73 +76,95 @@ Ioniq 5 NE Elektrikli 2022–2024 58 kWh
 Hyundai Ioniq 5 ailesi
 Hyundai Ioniq 5 N
 Hyundai Ioniq 5 Nesiller ve motorlar arasında gezin
-Detaylar Kronik Sorunlar 11 Değerlendirmeler Dokümanlar
-Hyundai Ioniq 5 Kronik Sorunları
+Detaylar Bilinen Sorunlar 11 Değerlendirmeler Dokümanlar
+Hyundai Ioniq 5 Bilinen Sorunlar ve Geri Çağırmalar
 11 bilinen sorun · önem sırasıyla · nesle göre
 4 kritik 1 yüksek 3 orta 3 düşük
-Ioniq 5 NE (makyajlı) 2024– 1 Ioniq 5 NE 2022–2024 7 Tüm nesiller 3
-Ioniq 5 NE (makyajlı) 2024– 1 sorun
-Düşük Kablosuz CarPlay ve Android Auto bağlantısının kopması 2024–2025 Onarım maliyeti düşük
+Ioniq 5 NE (makyajlı) 2024– 1 Ioniq 5 NE 2022–2024 7 Motor ve şanzıman 3
+Ioniq 5 NE (makyajlı) 2024– 1 kayıt
+Düşük Kablosuz CarPlay ve Android Auto bağlantısının kopması 2024–2025 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Telefon bağlantısı sürüş sırasında kopar, harita donar ya da ekran gecikmeli tepki verir; aracı kapatıp açınca düzelir
 Alırken kontrol edin
 Kendi telefonunuzu kablosuz bağlayıp 15 dakika navigasyon ve müzik kullanın; multimedya yazılımının son sürüme güncellenip güncellenmediğini sorun
-Ioniq 5 NE 2022–2024 7 sorun
-Kritik Park konumunun kendiliğinden çözülmesi (vites kontrol ünitesi yazılımı) 2022–2022 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: hyundai.com recharged.com abrp.featurebase.app
+Ioniq 5 NE 2022–2024 7 kayıt
+Kritik Park konumunun kendiliğinden çözülmesi (vites kontrol ünitesi yazılımı) 2022 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Araç kapalı ve P konumundayken park kilidi bir anlığına bırakabilir; eğimli zeminde araç kendiliğinden yürüyebilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla vites kontrol ünitesi yazılım güncellemesi geri çağırmasının yapılıp yapılmadığını sorun; güncelleme yapılmamışsa park ederken elektronik el frenini de çekin
-Yüksek Ön koltuk altındaki kablo demetlerine su girmesi Onarım maliyeti yüksek
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) thebrakereport.com
+Yüksek Ön koltuk altındaki kablo demetlerine su girmesi Onarım maliyeti yüksek Servis ve basın kaynakları
 Belirtiler
 Kabine dökülen su ya da sızıntı sonrası gösterge panelinde çok sayıda uyarı yanar, sinyal ve bazı elektrikli sistemler çalışmaz; koltuk altı halı nemlidir
 Alırken kontrol edin
 Ön koltukların altındaki halıyı elle yoklayın, nem ya da küf kokusu var mı bakın; aynı anda yanan çok sayıda uyarı lambası varsa satın almayın
-Orta Klima ve kaloriferin tamamen çalışmaması 2022–2023 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: carscoops.com wdbo.com au7o.io
+Orta Klima ve kaloriferin tamamen çalışmaması 2022–2023 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Klima soğutmaz, kalorifer ısıtmaz; klima paneli komutlara tepki vermez, çoğunlukla aracın ilk aylarında görülür
 Alırken kontrol edin
 Klimayı hem soğutmada hem ısıtmada 10'ar dakika çalıştırın; serviste klima sistemi arıza kaydı ve yapılan onarımı sorun
-Orta Multimedya ekranının donması ve kararması 2022–2024 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) carcomplaints.com ( ABD pazarı verisi ) amp.consumerreports.org ( ABD pazarı verisi )
+Orta Multimedya ekranının donması ve kararması 2022–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Orta ekran ve gösterge birlikte kararır ya da sürüş sırasında yeniden başlar; klima ekran kontrolleri tepki vermez, kablolu CarPlay ve Android Auto bağlantısı kopar
 Alırken kontrol edin
 Ekranı, navigasyonu ve telefon bağlantısını 15 dakika kullanın, geri görüş kamerasını birkaç kez açıp kapatın; serviste yazılım sürümünü sorun
-Orta Şarj kapağı motorunun arızalanması 2022–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: au7o.io recharged.com piunikaweb.com
+Orta Şarj kapağı motorunun arızalanması 2022–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Elektrikli şarj kapağı açılmaz ya da şarj sırasında kablonun üzerine kapanır; soğukta takılır, kapağın elle açılan noktası işe yaramaz
 Alırken kontrol edin
 Şarj kapağını anahtarla ve kapak üzerindeki noktaya basarak birkaç kez açıp kapatın; kısa bir şarj başlatıp kapağın açık kaldığını görün
-Düşük Bagaj kapağından tıkırtı ve sürtünme sesi 2022–2024 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: insideevsforum.com amp.consumerreports.org ( ABD pazarı verisi ) au7o.io
+Düşük Bagaj kapağından tıkırtı ve sürtünme sesi 2022–2024 Onarım maliyeti düşük Servis ve basın kaynakları
 Belirtiler
 Bozuk yolda arkadan hızlı tıkırtı ya da gıcırtı gelir; ses bagaj kapağı yan tamponlarından ve kilit karşılığından kaynaklanır
 Alırken kontrol edin
 Bozuk zeminde arka koltuk tarafından sesi dinleyin; serviste bagaj kapağı tıkırtısı için yan tampon değişimi ve kilit ayarı yapılıp yapılmadığını sorun
-Düşük Ön tampondaki aktif hava klapesi motorunun arızası 2022–2022 Onarım maliyeti düşük
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) m.carcomplaints.com ( ABD pazarı verisi ) makerworld.com
+Düşük Ön tampondaki aktif hava klapesi motorunun arızası 2022 Onarım maliyeti düşük Kullanıcı bildirimleri
 Belirtiler
 Ön tampondaki hava kapakları açılıp kapanmaz, göstergede uyarı çıkar; özellikle donan havada ve karda görülür
 Alırken kontrol edin
 Gösterge panelinde uyarı olup olmadığına bakın; serviste hava klapesi motoru değişim kaydını sorun
-Tüm nesillerde (motor ve şanzıman) 3 sorun
-HMG-EGMP-125kW-RWD-58 motorunda · 1
-Kritik Şarj kontrol ünitesi (ICCU) arızası 2022–2024 Onarım maliyeti orta
+Kullanıcı bildirimlerine dayanır.
+Kaynaklar: m.carcomplaints.com ( ABD pazarı verisi ) insideevsforum.com
+Motor ve şanzıman sorunları 3 kayıt
+HMG-EGMP-125kW-RWD-58 motorunda 1 kayıt
+Kritik Şarj kontrol ünitesi (ICCU) arızası 2022–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarılar yanar, 12 V akü şarj olmaz; güç giderek düşer, araç kaplumbağa moduna geçip tamamen durabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla şarj ünitesi geri çağırmasının yapıldığını ve ünitenin değişip değişmediğini sorun
-HMG-EGMP-225kW-AWD-73 motorunda · 1
-Kritik Şarj kontrol ünitesi (ICCU) arızası 2022–2024 Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) guideautoweb.com recurrentauto.com
+HMG-EGMP-225kW-AWD-73 motorunda 1 kayıt
+Kritik Şarj kontrol ünitesi (ICCU) arızası 2022–2024 Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarılar yanar, 12 V akü şarj olmaz; güç giderek düşer, araç kaplumbağa moduna geçip tamamen durabilir
 Alırken kontrol edin
 Yetkili serviste şasi numarasıyla şarj ünitesi geri çağırmasının yapıldığını ve ünitenin değişip değişmediğini sorun
-HMG-EGMP-160kW-RWD-84 motorunda · 1
-Kritik Şarj kontrol ünitesi (ICCU) arızası 2025– Onarım maliyeti orta
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: static.nhtsa.gov ( ABD pazarı verisi ) guideautoweb.com recurrentauto.com
+HMG-EGMP-160kW-RWD-84 motorunda 1 kayıt
+Kritik Şarj kontrol ünitesi (ICCU) arızası 2025– Onarım maliyeti orta Servis ve basın kaynakları
 Belirtiler
 Uyarılar yanar, 12 V akü şarj olmaz; güç giderek düşer, araç kaplumbağa moduna geçip tamamen durabilir
 Alırken kontrol edin
 Bu kasa geri çağırma kapsamında değil; serviste şarj ünitesi arıza ve değişim kaydını sorun, 12 V aküyü test ettirin
-Bilgilendirme amaçlıdır; satın alma öncesi ekspertiz yaptırmanız önerilir.
+Servis ve otomobil basını kaynaklarından derlendi.
+Kaynaklar: lemberglaw.com carcomplaintdata.com lemberglaw.com
+Nasıl derecelendiriyoruz? Kritik: güvenliği etkiler ya da aracı yolda bırakır. Yüksek: araç kullanılamaz ya da onarımı pahalıdır. Orta: günlük kullanımı zorlaştırır. Düşük: kozmetik ya da ucuz onarılır. Kayıtlar resmî geri çağırmalardan, arıza istatistiklerinden, servis ve otomobil basınından, kullanıcı bildirimlerinden derlenir. Bilgilendirme amaçlıdır; satın almadan önce ekspertiz yaptırmanız önerilir.
 Araclo
 Otomobil platformu ve araç özellikleri rehberi.
 master@araclo.com
